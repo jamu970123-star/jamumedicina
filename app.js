@@ -32,7 +32,8 @@ const cfg = {
   get(k, d) { try { const v = localStorage.getItem('jm_' + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { localStorage.setItem('jm_' + k, JSON.stringify(v)); }
 };
-const urlDados = () => { let u = cfg.get('urlDados', '') || 'data/'; return u.endsWith('/') ? u : u + '/'; };
+const URL_PADRAO = location.hostname === 'appassets.androidplatform.net' ? 'https://jamu970123-star.github.io/jamumedicina/data/' : 'data/';
+const urlDados = () => { let u = cfg.get('urlDados', '') || URL_PADRAO; return u.endsWith('/') ? u : u + '/'; };
 
 /* ---------- Carregamento das bases ---------- */
 const DB = {};
@@ -288,7 +289,7 @@ async function iniciar() {
   await carregarBases();
   window.addEventListener('hashchange', rotear);
   rotear();
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol !== 'file:' && !/androidplatform/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
   // verificação automática diária
   const ult = cfg.get('ultimaVerificacao', 0);
   if (cfg.get('autoAtual', true) && navigator.onLine && Date.now() - ult > 864e5) {

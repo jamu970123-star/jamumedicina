@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'br.jamumedicina.app'
+  compileSdk 35
+  defaultConfig {
+    applicationId 'br.jamumedicina.app'
+    minSdk 24
+    targetSdk 35
+    versionCode 1
+    versionName '2.0.0'
+  }
+  buildTypes { release { minifyEnabled false; signingConfig signingConfigs.debug } }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  sourceSets { main { assets.srcDirs = ['../build-www'] } }
+}
+dependencies { implementation 'androidx.webkit:webkit:1.12.1' }

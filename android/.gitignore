@@ -1,0 +1,5 @@
+build-www/
+.gradle/
+build/
+app/build/
+local.properties
