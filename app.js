@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.2.0';
+const APP_VERSAO = '2.3.0';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -132,7 +132,7 @@ function telaInicio() {
     <button class="bt" id="btAtualizarHome">${ico('atualizar')} Atualizar</button>
   </div>
   <div class="grade">
-    ${MODULOS.map(m => `<a class="tile" href="#/m/${m.id}"><i style="--c:${m.cor}">${ico(m.id) || m.icone}</i>${esc(m.nome)}</a>`).join('')}
+    ${MODULOS.map(m => `<a class="tile" href="#/m/${m.id}"><i style="${Array.isArray(m.cor) ? `--b:${m.cor[0]};--c:${m.cor[1]}` : `--c:${m.cor}`}">${ico(m.id) || m.icone}</i>${esc(m.nome)}</a>`).join('')}
   </div>
   <p class="aviso">Ferramenta de apoio para profissionais de saúde. Confira sempre doses e condutas na bula oficial e nos protocolos da sua instituição.</p>`;
 }
