@@ -1,0 +1,42 @@
+{
+"versao":"2026.12.02",
+"fonte":"Resumo do Calendário Nacional de Vacinação (Programa Nacional de Imunizações – Ministério da Saúde). O calendário muda com frequência: confira sempre a versão vigente em gov.br/saude (Calendário de Vacinação).",
+"link":"https://www.gov.br/saude/pt-br/vacinacao/calendario",
+"grupos":[
+{"grupo":"Criança","itens":[
+["Ao nascer","BCG (dose única); Hepatite B (1ª dose, idealmente nas primeiras 24h)"],
+["2 meses","Pentavalente (DTP+Hib+HB) 1ª; VIP (poliomielite inativada) 1ª; Pneumocócica 10-valente 1ª; Rotavírus 1ª"],
+["3 meses","Meningocócica C 1ª"],
+["4 meses","Pentavalente 2ª; VIP 2ª; Pneumocócica 10-valente 2ª; Rotavírus 2ª"],
+["5 meses","Meningocócica C 2ª"],
+["6 meses","Pentavalente 3ª; VIP 3ª; Influenza (anual, 6 meses a < 6 anos); COVID-19 (esquema conforme vacina)"],
+["9 meses","Febre amarela (1ª dose)"],
+["12 meses","Tríplice viral (sarampo, caxumba, rubéola) 1ª; Pneumocócica 10-valente reforço; Meningocócica (reforço – C ou ACWY conforme calendário vigente)"],
+["15 meses","DTP 1º reforço; VIP reforço; Hepatite A; Tetraviral (SCR + varicela)"],
+["4 anos","DTP 2º reforço; Febre amarela reforço; Varicela (2ª dose)"],
+["9 a 14 anos","HPV (meninas e meninos)"],
+["11 a 14 anos","Meningocócica ACWY"]
+]},
+{"grupo":"Adolescente e adulto","itens":[
+["Hepatite B","3 doses (0, 1 e 6 meses) se não vacinado"],
+["dT (dupla adulto)","3 doses se não vacinado; reforço a cada 10 anos (5 anos em ferimentos graves)"],
+["Tríplice viral","Até 29 anos: 2 doses; 30 a 59 anos: 1 dose (conferir situação vacinal)"],
+["Febre amarela","Dose única se não vacinado (conferir faixa etária vigente)"],
+["Influenza / COVID-19","Conforme campanhas e grupos prioritários"]
+]},
+{"grupo":"Gestante","itens":[
+["dTpa","Uma dose a cada gestação, a partir da 20ª semana"],
+["Hepatite B","Completar esquema se não vacinada"],
+["Influenza","Em qualquer idade gestacional (campanha)"],
+["COVID-19","Conforme recomendação vigente"],
+["Contraindicadas","Vacinas de vírus vivos (tríplice viral, varicela; febre amarela apenas em situações especiais)"]
+]},
+{"grupo":"Idoso (≥ 60 anos)","itens":[
+["Influenza","Anual"],
+["COVID-19","Conforme recomendação vigente"],
+["dT","Reforço a cada 10 anos"],
+["Hepatite B","Completar esquema se não vacinado"],
+["Pneumocócica 23-valente","Acamados ou institucionalizados (e outras indicações dos CRIE)"]
+]}
+]
+}
