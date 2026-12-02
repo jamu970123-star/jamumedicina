@@ -1,0 +1,71 @@
+{
+ "gerado_em": "2026-12-02T20:17:30",
+ "arquivos": {
+  "antimicrobianos": {
+   "arquivo": "antimicrobianos.json",
+   "versao": "2026.12.02",
+   "sha1": "96bea9ca3517",
+   "tamanho": 10730
+  },
+  "anvisa_precos": {
+   "arquivo": "anvisa_precos.json",
+   "versao": "2026.12.02",
+   "sha1": "27d258735769",
+   "tamanho": 5625231
+  },
+  "anvisa_registros": {
+   "arquivo": "anvisa_registros.json",
+   "versao": "2026.12.02",
+   "sha1": "17315f26bea5",
+   "tamanho": 1658510
+  },
+  "cardiologia": {
+   "arquivo": "cardiologia.json",
+   "versao": "2026.12.02",
+   "sha1": "fd2533e82c3f",
+   "tamanho": 96593
+  },
+  "crescimento": {
+   "arquivo": "crescimento.json",
+   "versao": "",
+   "sha1": "e9c0745d0d13",
+   "tamanho": 35478
+  },
+  "flashcards": {
+   "arquivo": "flashcards.json",
+   "versao": "2026.12.02",
+   "sha1": "b018c95c0d78",
+   "tamanho": 5012
+  },
+  "interacoes": {
+   "arquivo": "interacoes.json",
+   "versao": "2026.12.02",
+   "sha1": "c20ccd2d6b87",
+   "tamanho": 9510
+  },
+  "medicamentos": {
+   "arquivo": "medicamentos.json",
+   "versao": "2026.12.02",
+   "sha1": "8682350160b1",
+   "tamanho": 29628
+  },
+  "noticias": {
+   "arquivo": "noticias.json",
+   "versao": "2026.12.02.2016",
+   "sha1": "a19eac2fa64f",
+   "tamanho": 10043
+  },
+  "procedimentos": {
+   "arquivo": "procedimentos.json",
+   "versao": "2026.12.02",
+   "sha1": "ad1bcb5a78ea",
+   "tamanho": 6225
+  },
+  "protocolos": {
+   "arquivo": "protocolos.json",
+   "versao": "2026.12.02",
+   "sha1": "b35e00f5ed49",
+   "tamanho": 9596
+  }
+ }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121a1f">
+<meta name="description" content="JAMUMEDICINA – guia médico de bolso com bulas, doses, calculadoras e protocolos, com base de dados brasileira atualizável.">
+<title>JAMUMEDICINA</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <a href="#/" aria-label="Início"><img class="logo" src="icon.svg" alt="JAMUMEDICINA"></a>
+  <div class="busca" id="buscaTopo">
+    <span aria-hidden="true">🔍</span>
+    <input id="q" type="search" placeholder="Buscar" autocomplete="off" aria-label="Buscar">
+  </div>
+  <button class="icone" id="btTema" aria-label="Alternar tema">🌙</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<nav class="abas" aria-label="Navegação principal">
+  <a href="#/" data-aba="inicio"><span>🏠</span>Início</a>
+  <a href="#/buscar" data-aba="buscar"><span>🔍</span>Buscar</a>
+  <a href="#/favoritos" data-aba="favoritos"><span>⭐</span>Meus itens</a>
+  <a href="#/ajustes" data-aba="ajustes"><span>⚙️</span>Ajustes</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+<script src="modulos.js"></script>
+</body>
+</html>
