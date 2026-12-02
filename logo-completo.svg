@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#fafafa"/>
+<defs><filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-opacity=".12"/></filter></defs>
+<g transform="translate(150 185) scale(.508)" filter="url(#s)">
+<rect width="512" height="512" rx="112" fill="#fff" stroke="#e8e8e8" stroke-width="4"/>
+<g fill="#e5383b"><rect x="250" y="100" width="36" height="92" rx="9"/><rect x="222" y="128" width="92" height="36" rx="9"/></g>
+<path d="M240 238 a28 28 0 0 1 56 0 V330 a92 92 0 0 1 -92 92 H186 a28 28 0 0 1 0 -56 H204 a36 36 0 0 0 36 -36 Z" fill="#111"/>
+</g>
+<text x="455" y="322" font-family="Inter,Helvetica,Arial,sans-serif" font-size="66" letter-spacing="5" fill="#111"><tspan font-weight="800">JAMU</tspan><tspan font-weight="300">MEDICINA</tspan></text>
+<polyline points="458,376 650,376 668,376 683,350 699,404 714,356 728,376 1032,376" fill="none" stroke="#e5383b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="458" y="442" font-family="Inter,Helvetica,Arial,sans-serif" font-size="25" fill="#666">Medicina de bolso, com dados oficiais do Brasil</text>
+</svg>

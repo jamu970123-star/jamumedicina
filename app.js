@@ -280,6 +280,7 @@ function md(txt) {
 
 /* ---------- Início ---------- */
 async function iniciar() {
+  const ab = $('#abertura'); if (ab) setTimeout(() => { ab.classList.add('fim'); setTimeout(() => ab.remove(), 500); }, 2300);
   aplicarTema();
   $('#btTema').onclick = () => { cfg.set('tema', cfg.get('tema') === 'claro' ? 'escuro' : 'claro'); aplicarTema(); };
   $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') location.hash = '#/buscar/' + encodeURIComponent(e.target.value); });

@@ -61,3 +61,18 @@ svg.curva{width:100%;height:auto;background:var(--bg2);border-radius:12px}
 .md p{margin:6px 0}.md ul,.md ol{padding-left:22px;margin:6px 0}
 .barra{height:8px;background:var(--bg3);border-radius:9px;overflow:hidden}.barra div{height:100%;background:var(--ac);width:0;transition:.2s}
 .logo{width:40px;height:40px;border-radius:11px;flex:none;box-shadow:var(--sh)}
+
+/* Animação de abertura */
+#abertura{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:var(--bg);transition:opacity .45s}
+#abertura.fim{opacity:0;pointer-events:none}
+.ab-ico{width:120px;height:120px;border-radius:26px;box-shadow:0 12px 32px rgba(0,0,0,.35);animation:abEntra .6s cubic-bezier(.2,1.4,.4,1) both}
+.ab-cruz{transform-origin:268px 146px;animation:abBate 1s ease-in-out .5s 2}
+.ab-ecg{width:240px;height:48px;overflow:visible}
+.ab-ecg polyline{fill:none;stroke:#e5383b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:abEcg 1.3s ease-out .35s forwards;filter:drop-shadow(0 0 4px rgba(229,56,59,.7))}
+.ab-nome{font-size:26px;letter-spacing:4px;font-weight:300;color:var(--tx,#fff);opacity:0;animation:abTexto .5s ease-out 1s forwards}
+.ab-nome b{font-weight:800}
+@keyframes abEntra{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+@keyframes abBate{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}60%{transform:scale(1)}}
+@keyframes abEcg{to{stroke-dashoffset:0}}
+@keyframes abTexto{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#abertura *{animation-duration:.01s!important;animation-delay:0s!important}}
