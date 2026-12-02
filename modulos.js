@@ -142,21 +142,26 @@ registrar({
         <p class="aviso">${esc(DB.medicamentos.fonte)}</p>`;
     }
     const nReg = (DB.anvisa_registros.itens || []).length;
-    return `<h1>Bulas</h1><input id="qMed" type="search" placeholder="Nome ou princípio ativo">
+    return `<h1>Bulas</h1><div class="buscaMod">${ico('bulas')}<input id="qMed" type="search" placeholder="Buscar medicamento (nome ou princípio ativo)"></div>
       <p class="mut" style="font-size:13px">${DB.medicamentos.itens.length} monografias resumidas · ${nReg ? nReg.toLocaleString('pt-BR') + ' produtos registrados na ANVISA' : 'Toque em Atualizar (início) para baixar a lista completa de registros da ANVISA'}</p>
       <ul class="lista card" id="lMed"></ul>`;
   },
   depois(sub) {
     if (sub[0] !== undefined) return;
+    // Busca só por medicamentos: nome comercial ou princípio ativo, pelo início das palavras
+    const casa = (txt, toks) => { const w = norm(txt).split(/[^a-z0-9]+/); return toks.every(t => w.some(x => x.startsWith(t))); };
     const f = () => {
-      const q = norm($('#qMed').value);
-      let h = DB.medicamentos.itens.map((m, i) => [m, i]).filter(([m]) => !q || norm(m.nome + ' ' + m.classe).includes(q))
-        .map(([m, i]) => `<li><a href="#/m/bulas/${i}">${esc(m.nome)}<br><small>${esc(m.classe)}</small></a></li>`);
+      const q = norm($('#qMed').value).trim(), toks = q.split(/\s+/).filter(Boolean);
+      const mon = DB.medicamentos.itens.map((m, i) => [m, i]).filter(([m]) => !toks.length || casa(m.nome + ' ' + (m.chaves || []).join(' '), toks))
+        .sort((a, b) => (norm(b[0].nome).startsWith(q) - norm(a[0].nome).startsWith(q)) || a[0].nome.localeCompare(b[0].nome, 'pt'));
+      let h = mon.map(([m, i]) => `<li><a href="#/m/bulas/${i}">${esc(m.nome)}<br><small>${esc(m.classe)}</small></a></li>`);
       if (q.length >= 3) {
-        const regs = DB.anvisa_registros.itens || []; let c = 0;
-        for (let i = 0; i < regs.length && c < 40; i++) if (norm(regs[i][0] + ' ' + regs[i][1]).includes(q)) { h.push(`<li><a href="#/m/bulas/r${i}">${esc(regs[i][0])} <span class="tag">ANVISA</span><br><small>${esc(regs[i][1])} · ${esc(regs[i][2])}</small></a></li>`); c++; }
+        const regs = DB.anvisa_registros.itens || [], ex = [];
+        for (let i = 0; i < regs.length; i++) { const r = regs[i]; if (/baixo risco|dinamizado|radiof/i.test(r[4])) continue; if (casa(r[0] + ' ' + r[1], toks)) ex.push(i); }
+        ex.sort((a, b) => (norm(regs[b][0]).startsWith(q) - norm(regs[a][0]).startsWith(q)) || regs[a][0].localeCompare(regs[b][0], 'pt'));
+        h = h.concat(ex.slice(0, 60).map(i => `<li><a href="#/m/bulas/r${i}">${esc(regs[i][0])} <span class="tag">${esc(regs[i][4] || 'ANVISA')}</span><br><small>${esc(regs[i][1].length > 90 ? regs[i][1].slice(0, 90) + '…' : regs[i][1])} · ${esc(regs[i][2])}</small></a></li>`));
       }
-      $('#lMed').innerHTML = h.join('') || '<li class="it mut">Nada encontrado.</li>';
+      $('#lMed').innerHTML = h.join('') || '<li class="it mut">Nenhum medicamento encontrado.</li>';
     };
     $('#qMed').oninput = f; f();
   }
