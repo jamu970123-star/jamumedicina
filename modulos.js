@@ -113,57 +113,148 @@ function fichaMed(m) {
   return `<div class="card ficha">${S.filter(([k]) => m[k]).map(([k, t]) => `<section><h3>${t}</h3><p>${esc(m[k])}</p></section>`).join('')}</div>`;
 }
 
+/* Índice de produtos (nomes comerciais): registros ANVISA + produtos só da CMED */
+const CAP = t => String(t || '').replace(/^[-\s]+/, '');
+const PA_CAP = t => { t = String(t || '').replace(/;/g, ', '); return t.charAt(0).toUpperCase() + t.slice(1); };
+const CHIPS = [
+  ['Analgésicos', /analgesic/], ['Anti-inflamatórios', /antinflam|anti-inflam/], ['Antibióticos', /antibiot|cefalospor|penicilin|quinolon|macrolid|sulfonam/],
+  ['Anti-hipertensivos', /hipertens|betabloq|diuretic|bloqueador.*calcio|inibidor.*eca|antagonista.*angiot/], ['Antidiabéticos', /antidiabet|insulin/],
+  ['Antidepressivos', /antidepress/], ['Ansiolíticos e hipnóticos', /ansiolit|hipnotic|sedativ|benzodiaz/], ['Antipsicóticos', /antipsicot|neurolept/],
+  ['Anticonvulsivantes', /anticonvuls|antiepilep/], ['Antialérgicos', /anti-histamin|antialerg/], ['Antilipêmicos', /antilipem|hipolipem/],
+  ['Corticoides', /glicocortic|corticost/], ['Gastro', /antiulcer|antiacid|antiemet|laxativ|antidiarr|antiespasm|digestiv|hepat/],
+  ['Respiratório', /broncodilat|expector|mucolit|antituss|antiasma|descongest/], ['Cardiovascular', /cardio|vasodilat|antiarritm|antianginos|antitromb|anticoag|antiagreg/],
+  ['Antimicóticos', /antimicot|antifung/], ['Antivirais', /antivir/], ['Antiparasitários', /anti-helm|antihelm|antiparasit|escabic|antiprotoz|antimalar/],
+  ['Hormônios', /anticoncep|estrogen|progest|hormon|tireo|androg/], ['Oftalmológicos', /oftalm|glaucom/], ['Dermatológicos', /dermat|topic|acne|queratol/],
+  ['Vitaminas e minerais', /vitamin|mineral|suplement|ferro|calcio/], ['Oncologia', /antineopl|neoplas|imunossup/], ['Urológicos', /urinari|prostat|disfuncao eret/],
+  ['Anestésicos', /anestes/], ['Vacinas e soros', /vacin|soro|imunoglob/], ['Fitoterápicos', /fitoter/]
+];
+const CHIP_COR = ['#f59e0b,#f97316', '#fbbf24,#f59e0b', '#fb923c,#f43f5e', '#34d399,#14b8a6', '#60a5fa,#6366f1', '#a78bfa,#ec4899'];
+let _prods = null;
+function produtos() {
+  const R = DB.anvisa_registros.itens || [], P = DB.anvisa_precos?.itens || [];
+  if (_prods && _prods.R === R && _prods.P === P) return _prods;
+  const vistos = new Set(), nomes = new Set(), l = [];
+  R.forEach((r, i) => {
+    if (!r[0] || /baixo risco|dinamizado|radiof|gases/i.test(r[4])) return;
+    const n = CAP(r[0]), k = norm(n) + '|' + basesPA(r[1]).sort().join('+');
+    nomes.add(norm(n));
+    if (vistos.has(k)) return; vistos.add(k);
+    l.push({n, pa: PA_CAP(r[1]), c: r[5] || '', h: '#/m/bulas/r' + i});
+  });
+  P.forEach((p, i) => {
+    const n = CAP(p[0]), k = norm(n) + '|' + basesPA(p[1].replace(/;/g, ',')).sort().join('+');
+    if (!n || nomes.has(norm(n)) || vistos.has(k)) return; vistos.add(k);
+    l.push({n, pa: PA_CAP(p[1]), c: '', h: '#/m/bulas/c' + i});
+  });
+  l.forEach(x => { x.k = norm(x.n + ' ' + x.pa); x.g = CHIPS.findIndex(([, re]) => re.test(norm(x.c))); const c = norm(x.n).charAt(0); x.L = /[a-z]/.test(c) ? c.toUpperCase() : '#'; });
+  l.sort((a, b) => a.n.localeCompare(b.n, 'pt', {sensitivity: 'base'}) || a.pa.localeCompare(b.pa, 'pt'));
+  return (_prods = {R, P, l});
+}
+/* Farmácia Popular (lista do Ministério da Saúde; chaves de princípio ativo) */
+const FARM_POP = new Set(['losartana', 'captopril', 'enalapril', 'atenolol', 'propranolol', 'hidroclorotiazida', 'anlodipino', 'espironolactona', 'metformina', 'glibenclamida',
+  'insulina regular', 'insulina humana regular', 'insulina nph', 'insulina humana', 'sinvastatina', 'salbutamol', 'ipratropio', 'brometo ipratropio', 'beclometasona', 'budesonida',
+  'carbidopa+levodopa', 'benserazida+levodopa', 'alendronato', 'timolol', 'etinilestradiol+levonorgestrel', 'noretisterona', 'medroxiprogesterona', 'dapagliflozina']);
+function secoesMed(m, pa, prod) {
+  // m: monografia (ou null); pa: princípio ativo; prod: {r: linha registro} | {c: linha CMED}
+  const R = DB.anvisa_registros.itens || [];
+  const bs = basesPA(pa || (m && (m.chaves || []).join(', ')) || ''), kc = [...bs].sort().join('+');
+  const mesmos = [];
+  if (bs.length) R.forEach((r, i) => { if (!r[1] || /baixo risco|dinamizado/i.test(r[4])) return; const b = basesPA(r[1]); if (b.length === bs.length && b.sort().join('+') === kc) mesmos.push(i); });
+  if (!pa && m) regsDe(m).forEach(i => mesmos.includes(i) || mesmos.push(i));
+  const marcas = {}, gen = [];
+  mesmos.forEach(i => { const r = R[i]; if (r[4] === 'Genérico') gen.push(r); else { const n = CAP(r[0]); (marcas[n] = marcas[n] || []).push(r[2]); } });
+  const g = k => m && m[k];
+  const fp = bs.length && (FARM_POP.has(kc) || bs.every(b => FARM_POP.has(b)));
+  const tarja = (() => { const t = norm(bs[0] || ''); if (!t) return ''; const it = DB.anvisa_precos?.itens || []; for (const p of it) if (norm(p[1]).includes(t) && p[9] && !p[9].includes('(*)')) return p[9]; return ''; })();
+  const recDeriv = tarja ? `${tarja}${/preta/i.test(tarja) ? ' — medicamento sujeito a controle especial (Portaria SVS/MS 344/98).' : /restri/i.test(tarja) ? ' — venda sob prescrição com retenção da receita.' : /sem tarja/i.test(tarja) ? ' — isento de prescrição (MIP).' : ' — venda sob prescrição médica.'}` : '';
+  const S = [
+    ['Nomes comerciais', Object.keys(marcas).length ? `<ul class="nomes">${Object.entries(marcas).sort((a, b) => a[0].localeCompare(b[0], 'pt')).map(([n, e]) => `<li><b>${esc(n)}</b> <small>${esc([...new Set(e)].slice(0, 2).join(', '))}</small></li>`).join('')}</ul>` : ''],
+    ['Genérico / Farmácia Popular', (gen.length || fp) ? `<p>${gen.length ? `Há <b>genérico</b> registrado (${[...new Set(gen.map(r => r[2]))].length} fabricantes): ${esc([...new Set(gen.map(r => r[2]))].slice(0, 6).join(', '))}.` : 'Sem genérico registrado.'}</p>${fp ? '<p>Disponível no programa <b>Farmácia Popular</b> (gratuito com receita e documento; confira a apresentação na farmácia credenciada).</p>' : ''}` : ''],
+    ['Classe terapêutica', esc([g('classe'), prod && prod.r && prod.r[5]].filter(Boolean).join(' · '))],
+    ['Mecanismo de ação', esc(g('mec'))],
+    ['Pico de concentração e meia-vida', esc(g('pk'))],
+    ['Tipo de receituário', esc(g('rec') || recDeriv)],
+    ['Apresentações', esc(g('apresentacoes'))],
+    ['Formas de administração / reconstituição e diluição', esc(g('dil'))],
+    ['Indicações', esc(g('ind'))],
+    ['Contraindicações', esc(g('contra'))],
+    ['Posologia adultos', esc(g('adulto'))],
+    ['Posologia crianças', esc(g('pediatrico'))],
+    ['Ajuste de dose', esc(g('renal'))],
+    ['Esquecimento de dose', m ? esc(g('esq') || 'Tomar assim que lembrar. Se estiver próximo do horário da dose seguinte, pular a dose esquecida e manter o esquema habitual. Não dobrar a dose.') : ''],
+    ['Interações medicamentosas', m ? `${esc(g('obs') || '')}<p><a href="#/m/interacoes/${encodeURIComponent(m.nome)}">Verificar interações com outros medicamentos ›</a></p>` : ''],
+    ['Interações com alimentos', esc(g('ali'))],
+    ['Uso na gestação', esc(g('gestacao'))],
+    ['Uso na lactação', esc(g('lact'))],
+    ['Uso geriátrico', esc(g('ger'))],
+    ['Uso perioperatório', esc(g('periop'))],
+    ['Uso em sonda nasogástrica', esc(g('sng'))],
+    ['Efeitos colaterais', esc(g('adv'))]
+  ];
+  return `<div class="acc">${S.filter(([, v]) => v).map(([t, v]) => `<details><summary>${t}</summary><div>${/^</.test(v) ? v : `<p>${v}</p>`}</div></details>`).join('')}</div>`;
+}
+
 registrar({
   id: 'bulas', nome: 'Bulas', icone: '💊', cor: '#ffffff',
   render(sub) {
     if (sub[0] !== undefined) {
-      if (sub[0].startsWith('r')) {
-        const idx = +sub[0].slice(1), r = DB.anvisa_registros.itens[idx];
-        if (!r) return '<p>Não encontrado.</p>';
-        const ms = monosDe(r[1]);
-        const ficha = ms.length ? ms.map(m => (ms.length > 1 ? `<h2 class="sep">${esc(m.nome)}</h2>` : '') + fichaMed(m)).join('')
-          : `<div class="card"><p class="mut" style="margin:0">A ficha clínica deste princípio ativo ainda não está na base do aplicativo. Abaixo estão os dados oficiais do registro.</p></div>`;
-        return `<div class="card prod">${botaoFav('#/m/bulas/' + sub[0], r[0])}<h1>${esc(r[0])}</h1>
-          <p class="pa">${esc(r[1])}</p>
-          <div>${r[4] ? `<span class="tag">${esc(r[4])}</span>` : ''}${r[5] ? `<span class="tag">${esc(r[5])}</span>` : ''}</div>
-          <p class="mut" style="font-size:13px;margin:8px 0 0">${esc(r[2])}</p></div>
-          ${ficha}
-          ${precosHtml(r[1])}
-          <div class="card"><h3 style="margin-top:0">Registro ANVISA</h3><table>${[['Registro', r[3]], ['Empresa', r[2]], ['Categoria', r[4]], ['Classe terapêutica', r[5]], ['Vencimento do registro', r[6]]].filter(x => x[1]).map(([k, v]) => `<tr><th>${k}</th><td>${esc(v)}</td></tr>`).join('')}</table></div>
-          <p class="aviso">${esc(DB.anvisa_registros.fonte)}. ${ms.length ? esc(DB.medicamentos.fonte) : ''} <a target="_blank" rel="noopener" href="${linkBulario(r[0])}">Bula completa no site da ANVISA</a></p>`;
+      const k = sub[0];
+      if (k.startsWith('r') || k.startsWith('c')) {
+        const ehR = k[0] === 'r', idx = +k.slice(1), row = ehR ? (DB.anvisa_registros.itens || [])[idx] : (DB.anvisa_precos?.itens || [])[idx];
+        if (!row) return '<p>Não encontrado.</p>';
+        const nome = CAP(row[0]), pa = ehR ? row[1] : row[1].replace(/;/g, ', '), emp = ehR ? row[2] : row[3];
+        const ms = monosDe(pa);
+        const corpo = ms.length ? ms.map(m => (ms.length > 1 ? `<h2 class="sep">${esc(m.nome)}</h2>` : '') + secoesMed(m, ms.length > 1 ? (m.chaves || [])[0] : pa, ehR ? {r: row} : {c: row})).join('')
+          : `<div class="card"><p class="mut" style="margin:0">A ficha clínica completa deste princípio ativo ainda não está na base do aplicativo. Veja abaixo os nomes comerciais, preços e dados oficiais.</p></div>${secoesMed(null, pa, ehR ? {r: row} : {c: row})}`;
+        return `<div class="card prod">${botaoFav('#/m/bulas/' + k, nome)}<h1>${esc(nome)}</h1>
+          <p class="pa">${esc(PA_CAP(pa))}</p>
+          <div>${row[4] ? `<span class="tag">${esc(row[4])}</span>` : ''}${ehR && row[5] ? `<span class="tag">${esc(row[5])}</span>` : ''}</div>
+          <p class="mut" style="font-size:13px;margin:8px 0 0">${esc(emp)}</p></div>
+          ${corpo}
+          ${precosHtml(pa)}
+          ${ehR ? `<details class="acc1"><summary>Registro ANVISA</summary><table>${[['Registro', row[3]], ['Empresa', row[2]], ['Categoria', row[4]], ['Classe terapêutica', row[5]], ['Vencimento do registro', row[6]]].filter(x => x[1]).map(([a, v]) => `<tr><th>${a}</th><td>${esc(v)}</td></tr>`).join('')}</table></details>` : ''}
+          <p class="aviso">${esc(DB.anvisa_registros.fonte || '')}. ${ms.length ? esc(DB.medicamentos.fonte) : ''} Confirme sempre na bula oficial. <a target="_blank" rel="noopener" href="${linkBulario(nome)}">Bula no site da ANVISA</a></p>`;
       }
-      const m = DB.medicamentos.itens[+sub[0]]; if (!m) return '<p>Não encontrado.</p>';
-      const regs = regsDe(m).slice(0, 30);
-      return `<div class="card prod">${botaoFav('#/m/bulas/' + sub[0], m.nome)}<h1>${esc(m.nome)}</h1><span class="tag">${esc(m.classe)}</span></div>
-        ${fichaMed(m)}
-        <p><a class="bt sec" style="text-decoration:none" href="#/m/interacoes/${encodeURIComponent(m.nome)}">Ver interações</a></p>
+      const m = DB.medicamentos.itens[+k]; if (!m) return '<p>Não encontrado.</p>';
+      return `<div class="card prod">${botaoFav('#/m/bulas/' + k, m.nome)}<h1>${esc(m.nome)}</h1><span class="tag">${esc(m.classe)}</span></div>
+        ${secoesMed(m, '', null)}
         ${precosHtml(m.nome)}
-        ${regs.length ? `<h2>Produtos registrados na ANVISA</h2><ul class="lista card">${regs.map(i => { const r = DB.anvisa_registros.itens[i]; return `<li><a href="#/m/bulas/r${i}">${esc(r[0])}<br><small>${esc(r[2])} · ${esc(r[4])}</small></a></li>`; }).join('')}</ul>` : ''}
         <p class="aviso">${esc(DB.medicamentos.fonte)}</p>`;
     }
-    const nReg = (DB.anvisa_registros.itens || []).length;
-    return `<h1>Bulas</h1><div class="buscaMod">${ico('bulas')}<input id="qMed" type="search" placeholder="Buscar medicamento (nome ou princípio ativo)"></div>
-      <p class="mut" style="font-size:13px">${DB.medicamentos.itens.length} monografias resumidas · ${nReg ? nReg.toLocaleString('pt-BR') + ' produtos registrados na ANVISA' : 'Toque em Atualizar (início) para baixar a lista completa de registros da ANVISA'}</p>
-      <ul class="lista card" id="lMed"></ul>`;
+    const L = produtos().l;
+    return `<div class="bulasTopo"><h1>Bulas</h1>
+      <div class="buscaMod">${ico('buscar')}<input id="qMed" type="search" placeholder="Busque pelo medicamento" autocomplete="off"></div>
+      <div class="chips" id="chMed"><button class="on" data-g="-1">Todos</button>${CHIPS.map(([t], i) => `<button data-g="${i}" style="--g:linear-gradient(135deg,${CHIP_COR[i % CHIP_COR.length]})">${t}</button>`).join('')}</div></div>
+      <p class="mut" id="nMed" style="font-size:12px;margin:4px 0 8px">${L.length.toLocaleString('pt-BR')} medicamentos · ${DB.medicamentos.itens.length} fichas clínicas completas</p>
+      <div class="bulasCorpo"><ul class="lstMed" id="lMed"></ul><nav class="az" id="azMed"></nav></div>`;
   },
   depois(sub) {
     if (sub[0] !== undefined) return;
-    // Busca só por medicamentos: nome comercial ou princípio ativo, pelo início das palavras
-    const casa = (txt, toks) => { const w = norm(txt).split(/[^a-z0-9]+/); return toks.every(t => w.some(x => x.startsWith(t))); };
-    const f = () => {
+    const L = produtos().l, LET = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
+    let grupo = -1, letra = 'A';
+    const casa = (k, toks) => { const w = k.split(/[^a-z0-9]+/); return toks.every(t => w.some(x => x.startsWith(t))); };
+    const item = x => `<li><a href="${x.h}"><b>${esc(x.n)}</b><small>${esc(x.pa.length > 110 ? x.pa.slice(0, 110) + '…' : x.pa)}</small></a></li>`;
+    const desenhar = () => {
       const q = norm($('#qMed').value).trim(), toks = q.split(/\s+/).filter(Boolean);
-      const mon = DB.medicamentos.itens.map((m, i) => [m, i]).filter(([m]) => !toks.length || casa(m.nome + ' ' + (m.chaves || []).join(' '), toks))
-        .sort((a, b) => (norm(b[0].nome).startsWith(q) - norm(a[0].nome).startsWith(q)) || a[0].nome.localeCompare(b[0].nome, 'pt'));
-      let h = mon.map(([m, i]) => `<li><a href="#/m/bulas/${i}">${esc(m.nome)}<br><small>${esc(m.classe)}</small></a></li>`);
-      if (q.length >= 3) {
-        const regs = DB.anvisa_registros.itens || [], ex = [];
-        for (let i = 0; i < regs.length; i++) { const r = regs[i]; if (/baixo risco|dinamizado|radiof/i.test(r[4])) continue; if (casa(r[0] + ' ' + r[1], toks)) ex.push(i); }
-        ex.sort((a, b) => (norm(regs[b][0]).startsWith(q) - norm(regs[a][0]).startsWith(q)) || regs[a][0].localeCompare(regs[b][0], 'pt'));
-        h = h.concat(ex.slice(0, 60).map(i => `<li><a href="#/m/bulas/r${i}">${esc(regs[i][0])} <span class="tag">${esc(regs[i][4] || 'ANVISA')}</span><br><small>${esc(regs[i][1].length > 90 ? regs[i][1].slice(0, 90) + '…' : regs[i][1])} · ${esc(regs[i][2])}</small></a></li>`));
+      let l = grupo < 0 ? L : L.filter(x => x.g === grupo);
+      $('#azMed').hidden = !!toks.length;
+      if (toks.length) {
+        l = l.filter(x => casa(x.k, toks)).sort((a, b) => (norm(b.n).startsWith(q) - norm(a.n).startsWith(q)));
+        $('#nMed').textContent = l.length.toLocaleString('pt-BR') + ' resultados';
+        $('#lMed').innerHTML = l.slice(0, 300).map(item).join('') || '<li class="vazio">Nenhum medicamento encontrado.</li>';
+        return;
       }
-      $('#lMed').innerHTML = h.join('') || '<li class="it mut">Nenhum medicamento encontrado.</li>';
+      const tem = new Set(l.map(x => x.L));
+      if (!tem.has(letra)) letra = LET.find(c => tem.has(c)) || 'A';
+      $('#azMed').innerHTML = LET.map(c => `<a data-l="${c}" class="${c === letra ? 'on' : ''} ${tem.has(c) ? '' : 'off'}">${c}</a>`).join('');
+      const da = l.filter(x => x.L === letra);
+      $('#nMed').textContent = l.length.toLocaleString('pt-BR') + ' medicamentos' + (grupo < 0 ? ` · ${DB.medicamentos.itens.length} fichas clínicas completas` : '') + ` · letra ${letra}: ${da.length}`;
+      $('#lMed').innerHTML = `<li class="letra">${letra}</li>` + da.map(item).join('');
     };
-    $('#qMed').oninput = f; f();
+    $('#qMed').oninput = desenhar;
+    $('#chMed').onclick = e => { const b = e.target.closest('button'); if (!b) return; grupo = +b.dataset.g; $('#chMed').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); desenhar(); };
+    $('#azMed').onclick = e => { const a = e.target.closest('a'); if (!a || a.classList.contains('off')) return; letra = a.dataset.l; desenhar(); window.scrollTo({top: 0}); };
+    desenhar();
   }
 });
 

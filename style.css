@@ -126,3 +126,36 @@ h2.sep{margin-top:22px}
 .atual{border-left:3px solid var(--ac)}
 .atual li small{color:var(--tx2)}
 .grade{margin-top:14px}
+
+/* Bulas estilo lista comercial */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;border:0;border-radius:999px;padding:8px 14px;font:600 13px/1 inherit;font-family:inherit;color:#fff;background:var(--g,linear-gradient(135deg,#94a3b8,#64748b));opacity:.82;cursor:pointer;white-space:nowrap}
+.chips button.on{opacity:1;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ac)}
+.chips button[data-g="-1"]{background:var(--bg3);color:var(--tx)}
+.bulasCorpo{position:relative;padding-right:22px}
+.lstMed{list-style:none;margin:0;padding:0}
+.lstMed li a{display:block;padding:11px 4px;border-bottom:1px solid var(--bd);text-decoration:none;color:var(--tx)}
+.lstMed li a b{display:block;font-weight:600;font-size:15.5px}
+.lstMed li a small{display:block;color:var(--tx2);font-size:13px;margin-top:2px}
+.lstMed li.letra{font-weight:700;color:var(--ac);padding:6px 4px;font-size:14px}
+.lstMed li.vazio{padding:16px 4px;color:var(--tx2)}
+.az{position:fixed;right:4px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;z-index:5;background:color-mix(in srgb,var(--bg) 70%,transparent);border-radius:10px;padding:4px 0}
+.az a{font:700 10.5px/1 inherit;font-family:inherit;color:var(--ac);padding:2.4px 5px;cursor:pointer;text-decoration:none}
+.az a.on{background:var(--ac);color:var(--ac-tx,#fff);border-radius:6px}
+.az a.off{opacity:.25}
+.acc{margin:12px 0}
+.acc details,.acc1{border-bottom:1px solid var(--bd)}
+.acc1{background:var(--bg2);border-radius:14px;padding:0 14px;margin:12px 0;border:1px solid var(--bd)}
+.acc summary,.acc1 summary{list-style:none;cursor:pointer;padding:15px 30px 15px 2px;font-weight:600;font-size:16px;position:relative}
+.acc summary::-webkit-details-marker,.acc1 summary::-webkit-details-marker{display:none}
+.acc summary::after,.acc1 summary::after{content:'';position:absolute;right:8px;top:50%;width:9px;height:9px;border:solid var(--tx2);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.acc details[open] summary::after,.acc1[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.acc details>div{padding:0 2px 14px;line-height:1.55}
+.acc details>div p{margin:0 0 8px}
+.acc details[open] summary{color:var(--ac)}
+.nomes{list-style:none;margin:0;padding:0;columns:1}
+.nomes li{padding:4px 0}
+.nomes small{color:var(--tx2)}
+.az{top:150px;bottom:74px;transform:none;justify-content:space-between}
+.bulasTopo .buscaMod,.bulasTopo .chips{margin-right:20px}
