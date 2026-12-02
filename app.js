@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.4.0';
+const APP_VERSAO = '2.5.0';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -127,23 +127,12 @@ function registrar(m) { MODULOS.push(m); }
 /* ---------- Telas principais ---------- */
 function telaInicio() {
   return `
-  <div class="banner">
-    <div><b>JAMUMEDICINA</b><small id="txtAtual">${esc(textoUltimaAtualizacao())}</small></div>
-    <button class="bt" id="btAtualizarHome">${ico('atualizar')} Atualizar</button>
-  </div>
   <div class="grade">
     ${MODULOS.map(m => `<a class="tile" href="#/m/${m.id}"><i style="${Array.isArray(m.cor) ? `--b:${m.cor[0]};--c:${m.cor[1]}` : `--c:${m.cor}`}">${ico(m.id) || m.icone}</i>${esc(m.nome)}</a>`).join('')}
   </div>
   <p class="aviso">Ferramenta de apoio para profissionais de saúde. Confira sempre doses e condutas na bula oficial e nos protocolos da sua instituição.</p>`;
 }
-function posInicio() {
-  $('#btAtualizarHome').onclick = async ev => {
-    ev.target.disabled = true; ev.target.textContent = '…';
-    await atualizarDados(m => $('#txtAtual') && ($('#txtAtual').textContent = m));
-    ev.target.disabled = false; ev.target.textContent = '⟳ Atualizar';
-    if ($('#txtAtual')) $('#txtAtual').textContent = textoUltimaAtualizacao();
-  };
-}
+function posInicio() {}
 
 function indiceBusca() {
   const r = [];
@@ -194,7 +183,7 @@ function telaAjustes() {
   <div class="card">
     <h2 style="margin-top:0">Atualização de dados</h2>
     <p class="mut" id="txtAtual2">${esc(textoUltimaAtualizacao())}</p>
-    <button class="bt" id="btAtualizar">⟳ Atualizar dados agora</button>
+    <button class="bt" id="btAtualizar">${ico('atualizar')} Atualizar dados agora</button>
     <pre id="logAtual" class="mut" style="white-space:pre-wrap;font-size:13px"></pre>
     <label for="urlDados">Servidor de dados (pasta que contém manifest.json)</label>
     <input id="urlDados" placeholder="data/" value="${esc(cfg.get('urlDados', ''))}">
@@ -293,7 +282,8 @@ async function iniciar() {
   $('#btTema').onclick = () => { const o = Object.keys(TEMAS), t = o[(o.indexOf(temaAtual()) + 1) % 3]; cfg.set('tema', t); aplicarTema(); toast('Tema: ' + TEMAS[t]); if (location.hash === '#/ajustes') rotear(); };
   $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') location.hash = '#/buscar/' + encodeURIComponent(e.target.value); });
   $('#q').addEventListener('focus', () => { if (!location.hash.startsWith('#/buscar')) location.hash = '#/buscar'; setTimeout(() => $('#qBusca')?.focus(), 50); });
-  const ORDEM = ['especialidades','flashcards','diagnapp','bulas','doses','hidro','iot','pcr','infusoes','crescimento','gaso','atb','proced','noticias','interacoes','calc','prescricoes','exames','cid','cardio','precos','vacinas','checklists','notas'];
+  const ORDEM = ['especialidades','diagnapp','bulas','doses','hidro','iot','pcr','infusoes','crescimento','gaso','atb','proced','noticias','interacoes','calc','prescricoes','exames','cid','cardio','precos','vacinas','checklists','notas'];
+  const iFc = MODULOS.findIndex(m => m.id === 'flashcards'); if (iFc >= 0) MODULOS.splice(iFc, 1);
   MODULOS.sort((a, b) => (ORDEM.indexOf(a.id) + 1 || 99) - (ORDEM.indexOf(b.id) + 1 || 99));
   await carregarBases();
   window.addEventListener('hashchange', rotear);
