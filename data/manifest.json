@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T20:17:30",
+ "gerado_em": "2026-12-02T20:23:37",
  "arquivos": {
   "antimicrobianos": {
    "arquivo": "antimicrobianos.json",
@@ -10,8 +10,8 @@
   "anvisa_precos": {
    "arquivo": "anvisa_precos.json",
    "versao": "2026.12.02",
-   "sha1": "27d258735769",
-   "tamanho": 5625231
+   "sha1": "d6689b3a2810",
+   "tamanho": 5625202
   },
   "anvisa_registros": {
    "arquivo": "anvisa_registros.json",
@@ -51,8 +51,8 @@
   },
   "noticias": {
    "arquivo": "noticias.json",
-   "versao": "2026.12.02.2016",
-   "sha1": "a19eac2fa64f",
+   "versao": "2026.12.02.2023",
+   "sha1": "8533c1cd46e0",
    "tamanho": 10043
   },
   "procedimentos": {
