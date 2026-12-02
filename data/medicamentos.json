@@ -1,5 +1,5 @@
 {
-"versao": "2026.12.04",
+"versao": "2026.12.05",
 "fonte": "Monografias resumidas elaboradas a partir de bulas ANVISA, diretrizes brasileiras (MS, sociedades médicas) e referências farmacológicas. Confira sempre a bula oficial e protocolos locais.",
 "itens": [
 {
@@ -285,7 +285,8 @@
 "ali": "Tomar com estômago vazio (2–3 h após refeição), de preferência ao deitar após esvaziar a bexiga.",
 "lact": "Compatível com a amamentação. Dose única, baixo risco.",
 "ger": "Sem ajuste habitual; evitar se ClCr < 10.",
-"sng": "Dissolver o sachê em ½ copo de água e administrar imediatamente."
+"sng": "Dissolver o sachê em ½ copo de água e administrar imediatamente.",
+"dil": "Via oral: dissolver o envelope em ½ copo de água (sem aquecer) e tomar imediatamente, de estômago vazio."
 },
 {
 "nome": "Metronidazol",
@@ -1534,7 +1535,8 @@
 "rec": "Receita simples (comum) — venda sob prescrição médica. Uso hospitalar.",
 "lact": "Compatível com a amamentação.",
 "periop": "Correção de hipoglicemia.",
-"dil": "IV: 25–50 mL em veia calibrosa (irritante); em criança diluir para 10% (2–5 mL/kg de SG 10%)."
+"dil": "IV: 25–50 mL em veia calibrosa (irritante); em criança diluir para 10% (2–5 mL/kg de SG 10%).",
+"ger": "Preferir concentrações menores (glicose 10–25%) em acesso periférico frágil; monitorar glicemia."
 },
 {
 "nome": "Tiamina (vitamina B1)",
@@ -2642,7 +2644,8 @@
 "lact": "Compatível com a amamentação.",
 "periop": "Reversão de varfarina antes de cirurgia.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"dil": "IV: diluir em 50 mL SF/SG e infundir em 20–30 min (risco de anafilaxia se rápido). IM em RN."
+"dil": "IV: diluir em 50 mL SF/SG e infundir em 20–30 min (risco de anafilaxia se rápido). IM em RN.",
+"ger": "Na reversão de varfarina, usar doses baixas (1–2,5 mg VO) se INR alto sem sangramento, para evitar resistência na reintrodução."
 },
 {
 "nome": "Gliclazida",
@@ -4263,7 +4266,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura. Suprime a prolactina.",
 "ger": "Alucinações, ortostatismo, discinesias.",
 "periop": "Manter rigorosamente no horário (risco de síndrome neuroléptica maligna-símile se suspensa).",
-"sng": "T (liberação imediata); dispersível de benserazida ideal para sonda. HBS/CR: NT."
+"sng": "T (liberação imediata); dispersível de benserazida ideal para sonda. HBS/CR: NT.",
+"dil": "Via oral: engolir com água; a forma dispersível pode ser dissolvida em água (≥ 25 mL) e tomada em até 30 min. Não partir/triturar formas HBS/CR."
 },
 {
 "nome": "Pramipexol",
@@ -6268,7 +6272,8 @@
 "rec": "Receita simples (comum) — venda sob prescrição médica.",
 "ali": "Pode ser tomado com ou sem alimentos; repetir se vomitar em até 3 h.",
 "lact": "Compatível com a amamentação.",
-"sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois."
+"sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
+"ger": "Geralmente não se aplica a esta faixa etária."
 },
 {
 "nome": "Etinilestradiol + levonorgestrel",
@@ -6339,7 +6344,8 @@
 "ali": "Tomar diariamente no mesmo horário, sem pausa (atraso tolerado de até 12 h).",
 "lact": "Compatível com a amamentação.",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois."
+"sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
+"ger": "Geralmente não se aplica a esta faixa etária."
 },
 {
 "nome": "Dienogeste",
@@ -6362,7 +6368,8 @@
 "ali": "Tomar no mesmo horário, contínuo.",
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois."
+"sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
+"ger": "Geralmente não se aplica a esta faixa etária."
 },
 {
 "nome": "Medroxiprogesterona",
@@ -6437,7 +6444,8 @@
 "ali": "Tomar à noite (sonolência).",
 "lact": "Compatível com a amamentação.",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"dil": "Via vaginal: introduzir as cápsulas profundamente à noite."
+"dil": "Via vaginal: introduzir as cápsulas profundamente à noite.",
+"ger": "Na terapia hormonal da menopausa, associada ao estrogênio para proteção endometrial; avaliar risco cardiovascular."
 },
 {
 "nome": "Cabergolina",
@@ -6604,7 +6612,8 @@
 "ali": "Tomar 30 min após a mesma refeição diariamente.",
 "ger": "Ortostatismo; síndrome da íris flácida em cirurgia de catarata (avisar oftalmologista).",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"sng": "NT (cápsula de liberação modificada)."
+"sng": "NT (cápsula de liberação modificada).",
+"lact": "Não se aplica (uso masculino)."
 },
 {
 "nome": "Doxazosina",
@@ -6985,7 +6994,8 @@
 "ali": "Tomar com refeição gordurosa. Evitar suplementos de vitamina A e álcool.",
 "lact": "Contraindicado durante a amamentação.",
 "periop": "Suspender cirurgias eletivas/laser durante o uso (cicatrização).",
-"sng": "Não abrir as cápsulas (teratogênico)."
+"sng": "Não abrir as cápsulas (teratogênico).",
+"ger": "Geralmente não se aplica a esta faixa etária."
 },
 {
 "nome": "Minoxidil",
@@ -7696,7 +7706,8 @@
 "rec": "Receita simples (comum) — venda sob prescrição médica. Uso hospitalar.",
 "lact": "Compatível com a amamentação.",
 "periop": "Prevenção de hemorragia pós-parto: 10 UI IM após o nascimento.",
-"dil": "Indução: 5 UI em 500 mL SG 5% em bomba (iniciar 1–2 mUI/min); HPP: 20–40 UI em 500–1.000 mL a 125–250 mL/h. Nunca em bolus IV rápido (hipotensão)."
+"dil": "Indução: 5 UI em 500 mL SG 5% em bomba (iniciar 1–2 mUI/min); HPP: 20–40 UI em 500–1.000 mL a 125–250 mL/h. Nunca em bolus IV rápido (hipotensão).",
+"ger": "Geralmente não se aplica a esta faixa etária."
 },
 {
 "nome": "Misoprostol",
@@ -7718,7 +7729,8 @@
 "rec": "Lista C1 da Portaria 344/98 — venda proibida em farmácias; uso restrito a hospitais cadastrados.",
 "lact": "Compatível com cautela — usar a menor dose eficaz e observar o lactente. Evitar amamentar por 4–6 h após dose.",
 "periop": "HPP: 800 mcg via retal/sublingual.",
-"dil": "Via vaginal (indução: 25 mcg no fundo de saco posterior a cada 6 h), sublingual ou retal conforme protocolo."
+"dil": "Via vaginal (indução: 25 mcg no fundo de saco posterior a cada 6 h), sublingual ou retal conforme protocolo.",
+"ger": "Como gastroprotetor, causa diarreia e cólicas; pouco usado."
 },
 {
 "nome": "Terbutalina",
@@ -8028,7 +8040,8 @@
 "ger": "Não indicado.",
 "periop": "Suspender 4 semanas antes de cirurgia de grande porte.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Cefaleia, mastalgia, náuseas, sangramento intermenstrual."
+"adv": "Cefaleia, mastalgia, náuseas, sangramento intermenstrual.",
+"renal": "Sem ajuste renal; contraindicado na hepatopatia grave ou tumores hepáticos."
 },
 {
 "nome": "Ibandronato",
@@ -8053,7 +8066,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "periop": "Evitar procedimentos dentários invasivos.",
 "sng": "Não usar em sonda.",
-"adv": "Dispepsia, mialgia, reação de fase aguda (IV)."
+"adv": "Dispepsia, mialgia, reação de fase aguda (IV).",
+"ger": "Útil em osteoporose; checar função renal e capacidade de ficar em pé por 60 min."
 },
 {
 "nome": "Etinilestradiol + gestodeno",
@@ -8076,7 +8090,8 @@
 "ger": "Não indicado.",
 "periop": "Suspender 4 semanas antes de cirurgia de grande porte.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Sangramento irregular, cefaleia, mastalgia, TEV."
+"adv": "Sangramento irregular, cefaleia, mastalgia, TEV.",
+"renal": "Sem ajuste renal; contraindicado na hepatopatia grave ou tumores hepáticos."
 },
 {
 "nome": "Galantamina",
@@ -8099,7 +8114,8 @@
 "ger": "Bradicardia, perda de peso, náuseas.",
 "periop": "Manter, inclusive no dia da cirurgia. Prolonga succinilcolina.",
 "sng": "Cápsula LP pode ser aberta sem triturar os grânulos.",
-"adv": "Náuseas, vômitos, diarreia, anorexia, bradicardia, tontura."
+"adv": "Náuseas, vômitos, diarreia, anorexia, bradicardia, tontura.",
+"gestacao": "Não indicada (uso em demência); dados insuficientes na gestação."
 },
 {
 "nome": "Orlistate",
@@ -8121,7 +8137,9 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "periop": "Suspender no jejum.",
 "sng": "Cápsula pode ser aberta.",
-"adv": "Esteatorreia, urgência fecal, flatulência com eliminação oleosa."
+"adv": "Esteatorreia, urgência fecal, flatulência com eliminação oleosa.",
+"renal": "Sem ajuste (ação local, sem absorção relevante); cautela em quem tem litíase por oxalato.",
+"ger": "Risco de deficiência de vitaminas lipossolúveis; rever interações (levotiroxina, anticonvulsivantes)."
 },
 {
 "nome": "Voriconazol",
@@ -8192,7 +8210,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "periop": "Evitar procedimentos dentários invasivos.",
 "sng": "Não usar em sonda.",
-"adv": "Dispepsia, artralgia, esofagite."
+"adv": "Dispepsia, artralgia, esofagite.",
+"ger": "Útil em osteoporose; checar função renal e postura após a dose."
 },
 {
 "nome": "Benzidamina",
@@ -8213,7 +8232,8 @@
 "gestacao": "C",
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
-"adv": "Dormência e ardor locais."
+"adv": "Dormência e ardor locais.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Dropropizina",
@@ -8262,7 +8282,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "ger": "Seguro.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Dispepsia, náuseas, diarreia."
+"adv": "Dispepsia, náuseas, diarreia.",
+"renal": "Sem ajuste descrito."
 },
 {
 "nome": "Tacrolimo",
@@ -8308,7 +8329,9 @@
 "gestacao": "Evitar no 1º trimestre.",
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "sng": "Preferir a forma líquida (solução/suspensão oral) diluída; lavar a sonda antes e depois.",
-"adv": "Náuseas, diarreia, dispepsia."
+"adv": "Náuseas, diarreia, dispepsia.",
+"renal": "Sem ajuste habitual; cautela na hepatopatia e IR grave.",
+"ger": "Sem ajuste específico para idosos; usar a menor dose eficaz e considerar função renal e polifarmácia."
 },
 {
 "nome": "Tenoxicam",
@@ -8356,7 +8379,8 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Hiperglicemia, osteoporose.",
 "periop": "Avaliar dose de estresse se uso recente sistêmico.",
-"adv": "Atrofia cutânea/lipodistrofia local, hiperglicemia, rubor facial."
+"adv": "Atrofia cutânea/lipodistrofia local, hiperglicemia, rubor facial.",
+"renal": "Sem ajuste; uso local."
 },
 {
 "nome": "Bromexina",
@@ -8377,7 +8401,8 @@
 "gestacao": "Evitar no 1º trimestre.",
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "sng": "Preferir a forma líquida (solução/suspensão oral) diluída; lavar a sonda antes e depois.",
-"adv": "Náuseas, dispepsia, exantema."
+"adv": "Náuseas, dispepsia, exantema.",
+"ger": "Sem ajuste específico para idosos; usar a menor dose eficaz e considerar função renal e polifarmácia."
 },
 {
 "nome": "Sibutramina",
@@ -8422,7 +8447,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "ger": "Seguro.",
 "sng": "Preferir a forma líquida (solução/suspensão oral) diluída; lavar a sonda antes e depois.",
-"adv": "Boca seca, sonolência leve, reação cutânea."
+"adv": "Boca seca, sonolência leve, reação cutânea.",
+"renal": "Sem ajuste habitual; cautela na IR/hepatopatia grave."
 },
 {
 "nome": "Guaifenesina",
@@ -8443,7 +8469,9 @@
 "gestacao": "Evitar no 1º trimestre.",
 "lact": "Compatível com cautela — usar a menor dose eficaz e observar o lactente.",
 "sng": "Preferir a forma líquida (solução/suspensão oral) diluída; lavar a sonda antes e depois.",
-"adv": "Náuseas, vômitos, tontura."
+"adv": "Náuseas, vômitos, tontura.",
+"renal": "Sem ajuste habitual; evitar uso prolongado na IR grave.",
+"ger": "Sem ajuste específico para idosos; usar a menor dose eficaz e considerar função renal e polifarmácia."
 },
 {
 "nome": "Carmelose",
@@ -8463,7 +8491,8 @@
 "gestacao": "C",
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
-"adv": "Visão turva transitória."
+"adv": "Visão turva transitória.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Ciclopirox olamina",
@@ -8483,7 +8512,8 @@
 "gestacao": "Evitar.",
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
-"adv": "Irritação local."
+"adv": "Irritação local.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Tibolona",
@@ -8506,7 +8536,8 @@
 "ger": "Risco de AVC.",
 "periop": "Suspender 4 semanas antes de cirurgia com alto risco de TEV.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Sangramento vaginal, ganho de peso, mastalgia."
+"adv": "Sangramento vaginal, ganho de peso, mastalgia.",
+"renal": "Sem ajuste renal; contraindicada na hepatopatia grave."
 },
 {
 "nome": "Desonida",
@@ -8526,7 +8557,8 @@
 "gestacao": "C",
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
-"adv": "Atrofia cutânea com uso prolongado, telangiectasias."
+"adv": "Atrofia cutânea com uso prolongado, telangiectasias.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Algestona + enantato de estradiol",
@@ -8548,7 +8580,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "ger": "Não indicado.",
 "periop": "Suspender 4 semanas antes de cirurgia de grande porte.",
-"adv": "Irregularidade menstrual, mastalgia, cefaleia."
+"adv": "Irregularidade menstrual, mastalgia, cefaleia.",
+"renal": "Sem ajuste renal; contraindicado na hepatopatia grave."
 },
 {
 "nome": "Olopatadina",
@@ -8568,7 +8601,8 @@
 "gestacao": "C",
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
-"adv": "Ardor, cefaleia, disgeusia."
+"adv": "Ardor, cefaleia, disgeusia.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Levanlodipino",
@@ -8591,7 +8625,8 @@
 "ger": "Iniciar com 1,25–2,5 mg.",
 "periop": "Manter, inclusive no dia da cirurgia.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Edema, cefaleia, rubor."
+"adv": "Edema, cefaleia, rubor.",
+"renal": "Sem ajuste renal; iniciar com 1,25–2,5 mg na hepatopatia."
 },
 {
 "nome": "Cisatracúrio",
@@ -8658,7 +8693,8 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"adv": "Hiperemia, prurido, crescimento de cílios, hiperpigmentação periocular."
+"adv": "Hiperemia, prurido, crescimento de cílios, hiperpigmentação periocular.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Piroxicam",
@@ -8704,7 +8740,8 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"adv": "Hiperemia, prurido, crescimento de cílios."
+"adv": "Hiperemia, prurido, crescimento de cílios.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Fluvoxamina",
@@ -8750,7 +8787,8 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Candidíase oral.",
 "periop": "Manter.",
-"adv": "Candidíase oral, disfonia, tosse."
+"adv": "Candidíase oral, disfonia, tosse.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Cefalotina",
@@ -8816,7 +8854,9 @@
 "obs": "Uso prolongado: ocronose exógena.",
 "gestacao": "Evitar.",
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
-"adv": "Irritação, eritema, ocronose (uso prolongado)."
+"adv": "Irritação, eritema, ocronose (uso prolongado).",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima).",
+"ger": "Sem ajuste específico para idosos; usar a menor dose eficaz e considerar função renal e polifarmácia."
 },
 {
 "nome": "Pitavastatina",
@@ -8912,7 +8952,9 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "periop": "Manter, inclusive no dia da cirurgia.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Astenia, náuseas, elevação de transaminases."
+"adv": "Astenia, náuseas, elevação de transaminases.",
+"pediatrico": "Não indicado em crianças.",
+"ger": "Monitorar transaminases e neutrófilos; risco de perda de peso."
 },
 {
 "nome": "Rasagilina",
@@ -8935,7 +8977,8 @@
 "ger": "Ortostatismo, alucinações.",
 "periop": "Suspender 14 dias antes se uso de petidina/vasopressores indiretos previsto; discutir com anestesista.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Cefaleia, ortostatismo, discinesia."
+"adv": "Cefaleia, ortostatismo, discinesia.",
+"pediatrico": "Não indicada em crianças."
 },
 {
 "nome": "Leflunomida",
@@ -8981,7 +9024,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "ger": "Sedação.",
 "sng": "Preferir a forma líquida (solução/suspensão oral) diluída; lavar a sonda antes e depois.",
-"adv": "Sonolência, aumento de apetite, ganho de peso."
+"adv": "Sonolência, aumento de apetite, ganho de peso.",
+"renal": "Sem ajuste habitual."
 },
 {
 "nome": "Testosterona",
@@ -9006,7 +9050,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "ger": "Policitemia, piora de apneia.",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"adv": "Policitemia, acne, retenção hídrica, ginecomastia, infertilidade."
+"adv": "Policitemia, acne, retenção hídrica, ginecomastia, infertilidade.",
+"renal": "Sem ajuste renal; cautela na hepatopatia e IC/IR (retenção hídrica)."
 },
 {
 "nome": "Cilostazol",
@@ -9073,7 +9118,8 @@
 "obs": "Pode atrasar epitelização; leucopenia transitória.",
 "gestacao": "Evitar próximo ao termo.",
 "lact": "Compatível com cautela — usar a menor dose eficaz e observar o lactente.",
-"adv": "Ardor, leucopenia transitória, argiria."
+"adv": "Ardor, leucopenia transitória, argiria.",
+"ger": "Atenção à absorção em grandes áreas (leucopenia, hipersensibilidade a sulfa)."
 },
 {
 "nome": "Dolutegravir",
@@ -9138,7 +9184,9 @@
 "obs": "Irritação nas primeiras semanas; fotoproteção diária.",
 "gestacao": "Evitar.",
 "lact": "Compatível com a amamentação. Não aplicar nas mamas.",
-"adv": "Ressecamento, eritema, ardor, descamação."
+"adv": "Ressecamento, eritema, ardor, descamação.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima).",
+"ger": "Sem ajuste específico para idosos; usar a menor dose eficaz e considerar função renal e polifarmácia."
 },
 {
 "nome": "Adapaleno + peróxido de benzoíla",
@@ -9157,7 +9205,9 @@
 "obs": "Descolore tecidos e cabelos; fotoproteção.",
 "gestacao": "Evitar.",
 "lact": "Compatível com a amamentação.",
-"adv": "Irritação, ressecamento, ardor."
+"adv": "Irritação, ressecamento, ardor.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima).",
+"ger": "Sem ajuste específico para idosos; usar a menor dose eficaz e considerar função renal e polifarmácia."
 },
 {
 "nome": "Loxoprofeno",
@@ -9223,7 +9273,9 @@
 "gestacao": "Não usar.",
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
-"adv": "Irritação local."
+"adv": "Irritação local.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima).",
+"pediatrico": "Não indicado."
 },
 {
 "nome": "Fluticasona (nasal)",
@@ -9244,7 +9296,8 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"adv": "Epistaxe, ressecamento nasal, cefaleia."
+"adv": "Epistaxe, ressecamento nasal, cefaleia.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Flurbiprofeno",
@@ -9287,7 +9340,9 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Raros (náuseas)."
+"adv": "Raros (náuseas).",
+"renal": "Sem ajuste.",
+"pediatrico": "Não indicada (usar tiamina conforme deficiência)."
 },
 {
 "nome": "Bezafibrato",
@@ -9380,7 +9435,8 @@
 "gestacao": "Avaliar risco.",
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "periop": "PONV.",
-"adv": "Cefaleia, constipação."
+"adv": "Cefaleia, constipação.",
+"ger": "Sem ajuste."
 },
 {
 "nome": "Ropivacaína",
@@ -9447,7 +9503,8 @@
 "obs": "Flebite frequente; hepatite e neutropenia em uso prolongado.",
 "gestacao": "C",
 "lact": "Compatível com a amamentação.",
-"adv": "Flebite, exantema, neutropenia, hepatite, nefrite intersticial."
+"adv": "Flebite, exantema, neutropenia, hepatite, nefrite intersticial.",
+"ger": "Monitorar função hepática, hemograma e flebite."
 },
 {
 "nome": "Neomicina",
@@ -9469,7 +9526,8 @@
 "ger": "Ototoxicidade.",
 "periop": "Preparo intestinal.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Diarreia, ototoxicidade e nefrotoxicidade (uso prolongado), dermatite de contato."
+"adv": "Diarreia, ototoxicidade e nefrotoxicidade (uso prolongado), dermatite de contato.",
+"pediatrico": "Encefalopatia/preparo: 50–100 mg/kg/dia divididos (uso restrito, orientação especializada)."
 },
 {
 "nome": "Desmopressina",
@@ -9564,7 +9622,9 @@
 "ger": "Perda óssea.",
 "periop": "Manter, inclusive no dia da cirurgia.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Fogachos, artralgia, perda óssea."
+"adv": "Fogachos, artralgia, perda óssea.",
+"renal": "Sem ajuste necessário na IR ou hepatopatia.",
+"pediatrico": "Não indicado."
 },
 {
 "nome": "Oximetazolina",
@@ -9584,7 +9644,8 @@
 "gestacao": "Evitar.",
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "ger": "HAS.",
-"adv": "Rebote, ardor nasal, HAS."
+"adv": "Rebote, ardor nasal, HAS.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima)."
 },
 {
 "nome": "Rizatriptana",
@@ -9606,7 +9667,8 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Evitar em doença vascular.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Tontura, sonolência, sensação de aperto torácico."
+"adv": "Tontura, sonolência, sensação de aperto torácico.",
+"renal": "Sem ajuste renal; cautela na hepatopatia moderada."
 },
 {
 "nome": "Azatioprina",
@@ -9676,7 +9738,8 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Tremor, taquicardia.",
 "periop": "Manter, inclusive no dia da cirurgia.",
-"adv": "Tremor, taquicardia, hipocalemia."
+"adv": "Tremor, taquicardia, hipocalemia.",
+"renal": "Sem ajuste."
 },
 {
 "nome": "Brometo de pinavério",
@@ -9698,7 +9761,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "ger": "Seguro.",
 "sng": "Não triturar (irritante esofágico).",
-"adv": "Dor epigástrica, constipação."
+"adv": "Dor epigástrica, constipação.",
+"renal": "Sem ajuste (absorção mínima)."
 },
 {
 "nome": "Buprenorfina",
@@ -9770,7 +9834,8 @@
 "ger": "Beers: evitar em demência.",
 "periop": "Manter, inclusive no dia da cirurgia.",
 "sng": "Cápsula pode ser aberta (absorção reduzida sem alimento).",
-"adv": "Sonolência, acatisia, QT longo."
+"adv": "Sonolência, acatisia, QT longo.",
+"renal": "Sem ajuste renal (VO); cautela na hepatopatia."
 },
 {
 "nome": "Saccharomyces boulardii",
@@ -9792,7 +9857,8 @@
 "lact": "Compatível com a amamentação.",
 "ger": "Seguro (exceto imunossuprimidos).",
 "sng": "Abrir e dispersar em água fria.",
-"adv": "Distensão, constipação; fungemia rara."
+"adv": "Distensão, constipação; fungemia rara.",
+"renal": "Sem ajuste."
 },
 {
 "nome": "Lamivudina + tenofovir",
@@ -9885,7 +9951,8 @@
 "gestacao": "Contraindicado.",
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "sng": "Cápsula pode ser aberta.",
-"adv": "Náuseas, fotossensibilidade, esofagite."
+"adv": "Náuseas, fotossensibilidade, esofagite.",
+"ger": "Geralmente não se aplica a esta faixa etária."
 },
 {
 "nome": "Lisinopril",
@@ -9928,7 +9995,9 @@
 "obs": "Fotossensibilidade; irritação inicial.",
 "gestacao": "Evitar.",
 "lact": "Compatível com a amamentação.",
-"adv": "Eritema, descamação, ardor."
+"adv": "Eritema, descamação, ardor.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima).",
+"ger": "Pele mais sensível: iniciar em dias alternados."
 },
 {
 "nome": "Isoniazida",
@@ -10069,7 +10138,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "periop": "PONV.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Cefaleia, constipação."
+"adv": "Cefaleia, constipação.",
+"ger": "Sem ajuste; atenção à constipação."
 },
 {
 "nome": "Mepivacaína",
@@ -10090,7 +10160,8 @@
 "gestacao": "C",
 "lact": "Compatível com a amamentação.",
 "ger": "Reduzir dose.",
-"adv": "Toxicidade sistêmica em sobredose."
+"adv": "Toxicidade sistêmica em sobredose.",
+"renal": "Reduzir dose total na hepatopatia e IR grave."
 },
 {
 "nome": "Tiocolchicosídeo",
@@ -10112,7 +10183,9 @@
 "gestacao": "Contraindicado.",
 "lact": "Contraindicado durante a amamentação.",
 "sng": "Cápsula pode ser aberta.",
-"adv": "Diarreia, sonolência, convulsão (raro)."
+"adv": "Diarreia, sonolência, convulsão (raro).",
+"renal": "Sem ajuste descrito; cautela na IR/hepatopatia.",
+"ger": "Usar menor dose e duração."
 },
 {
 "nome": "Picossulfato de sódio",
@@ -10157,7 +10230,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "ger": "Sonolência.",
 "sng": "Preferir a forma líquida (solução/suspensão oral) diluída; lavar a sonda antes e depois.",
-"adv": "Sonolência, boca seca."
+"adv": "Sonolência, boca seca.",
+"renal": "Sem ajuste habitual."
 },
 {
 "nome": "Dexlansoprazol",
@@ -10180,7 +10254,8 @@
 "lact": "Compatível com a amamentação.",
 "periop": "Manter, inclusive no dia da cirurgia.",
 "sng": "Cápsula pode ser aberta e grânulos dispersos em água/purê.",
-"adv": "Diarreia, dor abdominal."
+"adv": "Diarreia, dor abdominal.",
+"ger": "Beers: evitar uso > 8 semanas sem indicação."
 },
 {
 "nome": "Ertapenem",
@@ -10221,7 +10296,9 @@
 "pediatrico": "Não recomendado.",
 "gestacao": "Evitar.",
 "lact": "Compatível com a amamentação.",
-"adv": "Ardor periungueal."
+"adv": "Ardor periungueal.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima).",
+"ger": "Sem ajuste específico para idosos; usar a menor dose eficaz e considerar função renal e polifarmácia."
 },
 {
 "nome": "Deltametrina",
@@ -10240,7 +10317,9 @@
 "obs": "Passar pente fino.",
 "gestacao": "C",
 "lact": "Compatível com a amamentação.",
-"adv": "Irritação cutânea."
+"adv": "Irritação cutânea.",
+"renal": "Não requer ajuste na insuficiência renal ou hepática (uso local, absorção sistêmica mínima).",
+"ger": "Sem ajuste específico para idosos; usar a menor dose eficaz e considerar função renal e polifarmácia."
 },
 {
 "nome": "Cinacalcete",
@@ -10261,7 +10340,10 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "periop": "Manter, inclusive no dia da cirurgia.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Náuseas, vômitos, hipocalcemia."
+"adv": "Náuseas, vômitos, hipocalcemia.",
+"renal": "Sem ajuste renal (inclusive diálise); cautela na hepatopatia moderada/grave.",
+"pediatrico": "Não estabelecido em crianças.",
+"ger": "Monitorar cálcio (hipocalcemia, arritmias)."
 },
 {
 "nome": "Tofacitinibe",
@@ -10284,7 +10366,8 @@
 "ger": "Maior risco em ≥ 65 anos e fumantes.",
 "periop": "Suspender 1 semana antes de cirurgia eletiva.",
 "sng": "Pode ser triturado e disperso em 10–20 mL de água; lavar a sonda com 20–30 mL de água antes e depois.",
-"adv": "Infecções, herpes-zóster, dislipidemia, TEV."
+"adv": "Infecções, herpes-zóster, dislipidemia, TEV.",
+"pediatrico": "AIJ ≥ 2 anos: solução oral conforme peso (protocolo especializado)."
 },
 {
 "nome": "Imatinibe",
@@ -10331,7 +10414,8 @@
 "ger": "HAS, hipocalemia.",
 "periop": "Manter prednisona.",
 "sng": "Não triturar (manipulação por gestantes).",
-"adv": "HAS, edema, hipocalemia, hepatotoxicidade."
+"adv": "HAS, edema, hipocalemia, hepatotoxicidade.",
+"pediatrico": "Não indicada."
 },
 {
 "nome": "Denosumabe",
@@ -10353,7 +10437,8 @@
 "lact": "Evitar durante a amamentação; preferir alternativa mais segura.",
 "ger": "Hipocalcemia.",
 "periop": "Evitar procedimentos dentários invasivos.",
-"adv": "Hipocalcemia, infecções cutâneas, osteonecrose de mandíbula (rara)."
+"adv": "Hipocalcemia, infecções cutâneas, osteonecrose de mandíbula (rara).",
+"pediatrico": "Não indicado (exceto tumor de células gigantes em adolescentes com esqueleto maduro)."
 },
 {
 "nome": "Ácido zoledrônico",
@@ -10376,7 +10461,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "ger": "Checar função renal e hidratação.",
 "periop": "Evitar procedimentos dentários invasivos.",
-"adv": "Reação de fase aguda, hipocalcemia, nefrotoxicidade, osteonecrose de mandíbula."
+"adv": "Reação de fase aguda, hipocalcemia, nefrotoxicidade, osteonecrose de mandíbula.",
+"pediatrico": "Uso off-label em osteogênese imperfeita/osteoporose secundária por especialista."
 },
 {
 "nome": "Micofenolato",
@@ -10423,7 +10509,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "ger": "Neuropatia.",
 "periop": "Avaliar com oncologista.",
-"adv": "Neuropatia periférica, trombocitopenia, herpes-zóster, hipotensão."
+"adv": "Neuropatia periférica, trombocitopenia, herpes-zóster, hipotensão.",
+"pediatrico": "Uso em protocolos pediátricos de LLA/linfoma por oncologista."
 },
 {
 "nome": "Paclitaxel",
@@ -10445,7 +10532,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "ger": "Neuropatia.",
 "periop": "Avaliar com oncologista.",
-"adv": "Mielossupressão, neuropatia, alopecia, hipersensibilidade, mialgia."
+"adv": "Mielossupressão, neuropatia, alopecia, hipersensibilidade, mialgia.",
+"pediatrico": "Não estabelecido."
 },
 {
 "nome": "Docetaxel",
@@ -10467,7 +10555,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "ger": "Mielossupressão.",
 "periop": "Avaliar com oncologista.",
-"adv": "Neutropenia febril, retenção hídrica, alopecia, alteração ungueal, neuropatia."
+"adv": "Neutropenia febril, retenção hídrica, alopecia, alteração ungueal, neuropatia.",
+"pediatrico": "Não estabelecido."
 },
 {
 "nome": "Oxaliplatina",
@@ -10490,7 +10579,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "ger": "Neuropatia.",
 "periop": "Avaliar com oncologista.",
-"adv": "Neuropatia periférica, náuseas, mielossupressão, diarreia."
+"adv": "Neuropatia periférica, náuseas, mielossupressão, diarreia.",
+"pediatrico": "Não estabelecido."
 },
 {
 "nome": "Gencitabina",
@@ -10512,7 +10602,8 @@
 "lact": "Contraindicado durante a amamentação.",
 "ger": "Mielossupressão.",
 "periop": "Avaliar com oncologista.",
-"adv": "Mielossupressão, febre, exantema, edema, elevação de transaminases."
+"adv": "Mielossupressão, febre, exantema, edema, elevação de transaminases.",
+"pediatrico": "Não estabelecido."
 },
 {
 "nome": "Temozolomida",
@@ -10556,7 +10647,10 @@
 "gestacao": "Contraindicado.",
 "lact": "Contraindicado durante a amamentação.",
 "periop": "Manter.",
-"adv": "Dor no local, fogachos, náuseas, artralgia."
+"adv": "Dor no local, fogachos, náuseas, artralgia.",
+"renal": "Sem ajuste renal; cautela na hepatopatia moderada; evitar na grave.",
+"pediatrico": "Não indicado.",
+"ger": "Sem ajuste; atenção a anticoagulados (via IM)."
 },
 {
 "nome": "Racemetionina + colina (hepatoprotetor)",

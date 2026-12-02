@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.7.0';
+const APP_VERSAO = '2.7.1';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -38,14 +38,21 @@ const urlDados = () => { let u = cfg.get('urlDados', '') || URL_PADRAO; return u
 /* ---------- Carregamento das bases ---------- */
 const DB = {};
 async function carregarBases() {
+  // Usa a cópia baixada (IndexedDB) só se for tão nova quanto a que veio com o app e não estiver vazia
+  let manLocal = {};
+  try { const r = await fetch('data/manifest.json'); if (r.ok) manLocal = (await r.json()).arquivos || {}; } catch {}
+  const vazio = d => !d || ((d.itens || []).length === 0 && !d.dados && !d.sociedades);
+  const hashes = cfg.get('hashes', {});
   await Promise.all(DATASETS.map(async nome => {
     let d = null;
     try { d = await idb.get(nome); } catch {}
-    if (!d) {
-      try { const r = await fetch('data/' + nome + '.json'); if (r.ok) d = await r.json(); } catch {}
+    const emb = manLocal[nome];
+    if (vazio(d) || (emb && String(emb.versao || '') > String(d.versao || ''))) {
+      try { const r = await fetch('data/' + nome + '.json'); if (r.ok) { const e = await r.json(); if (!vazio(e) || vazio(d)) { d = e; if (emb) hashes[nome] = emb.sha1; try { await idb.set(nome, e); } catch {} } } } catch {}
     }
     DB[nome] = d || {versao: '0', itens: []};
   }));
+  cfg.set('hashes', hashes);
 }
 
 /* ---------- Botão ATUALIZAR ---------- */

@@ -174,24 +174,40 @@ function secoesMed(ms, pa, prod) {
   ms = (Array.isArray(ms) ? ms : [ms]).filter(Boolean); const m = ms[0];
   const R = DB.anvisa_registros.itens || [];
   const bs = [...new Set(basesPA(pa || (m && (m.chaves || []).join(', ')) || ''))], kc = [...bs].sort().join('+');
+  const K = pa ? [kc] : ms.flatMap(x => (x.chaves || []).filter(k => k[0] !== '~'));
+  const casaK = txt => K.includes([...new Set(basesPA(txt))].sort().join('+'));
   const mesmos = [];
-  if (bs.length) R.forEach((r, i) => { if (!r[1] || /baixo risco|dinamizado/i.test(r[4])) return; const b = [...new Set(basesPA(r[1]))]; if (b.length === bs.length && b.sort().join('+') === kc) mesmos.push(i); });
-  if (!pa && m) regsDe(m).forEach(i => mesmos.includes(i) || mesmos.push(i));
+  if (K.length) R.forEach((r, i) => { if (!r[1] || /baixo risco|dinamizado/i.test(r[4])) return; if (casaK(r[1])) mesmos.push(i); });
   const marcas = {}, gen = [];
   mesmos.forEach(i => { const r = R[i]; if (r[4] === 'Genérico') gen.push(r); else { const n = CAP(r[0]); (marcas[n] = marcas[n] || []).push(r[2]); } });
+  if (!Object.keys(marcas).length && K.length) (DB.anvisa_precos?.itens || []).forEach(p => {
+    if (casaK(p[1].replace(/;/g, ', '))) { if (p[4] === 'Genérico') gen.push([p[0], '', p[3]]); else { const n = CAP(p[0]); (marcas[n] = marcas[n] || []).push(p[3]); } }
+  });
   const g = k => { const l = ms.filter(x => x[k]); if (!l.length) return ''; return l.length === 1 && ms.length === 1 ? esc(l[0][k]) : l.map(x => `<p><b>${esc(x.nome)}:</b> ${esc(x[k])}</p>`).join(''); };
   const fp = bs.length && (FARM_POP.has(kc) || bs.every(b => FARM_POP.has(b)));
   const tarja = (() => { const t = norm(bs[0] || ''); if (!t) return ''; const it = DB.anvisa_precos?.itens || []; for (const p of it) if (norm(p[1]).includes(t) && p[9] && !p[9].includes('(*)')) return p[9]; return ''; })();
   const recDeriv = tarja ? `${tarja}${/preta/i.test(tarja) ? ' — medicamento sujeito a controle especial (Portaria SVS/MS 344/98).' : /restri/i.test(tarja) ? ' — venda sob prescrição com retenção da receita.' : /sem tarja/i.test(tarja) ? ' — isento de prescrição (MIP).' : ' — venda sob prescrição médica.'}` : '';
+  const apr = norm(ms.map(x => (x.apresentacoes || '') + ' ' + (x.dil || '')).join(' ') + ' ' + (pa || ''));
+  const vOral = /comprimid|capsul|xarope|gotas|solucao oral|suspens|sache|drage|pastilha|granulad|elixir|flaconete|efervesc/.test(apr);
+  const vParent = /ampola|frasco|bolsa|injet|seringa|\biv\b|\bim\b|\bsc\b/.test(apr);
+  const vLocal = /creme|pomada|\bgel\b|locao|xampu|esmalte|colirio|nasal|aerossol|inala|vaginal|adesivo|spray|colutorio|topic|oftalm/.test(apr);
+  const viaTxt = [vOral && 'oral', vParent && 'parenteral (injetável)', vLocal && 'tópica/local'].filter(Boolean).join(', ');
+  const padrao = {
+    dil: viaTxt ? `Via ${viaTxt}, conforme a apresentação. ${vOral ? 'Formas orais: engolir com um copo de água; não partir/triturar comprimidos revestidos ou de liberação modificada. ' : ''}${vLocal ? 'Formas locais: aplicar na área indicada após higiene, lavar as mãos depois. ' : ''}Sem reconstituição/diluição especial descrita.` : '',
+    periop: m ? 'Sem recomendação específica de suspensão no perioperatório; manter conforme a indicação clínica e alinhar com a equipe cirúrgica/anestésica.' : '',
+    ali: m ? (vOral ? 'Sem interação clinicamente relevante com alimentos descrita; pode ser tomado com ou sem alimentos, de preferência sempre no mesmo horário.' : 'Sem interação com alimentos (uso não oral).') : '',
+    sng: m ? (vOral ? 'Sem dados específicos de administração por sonda; preferir a forma líquida, quando existir, e lavar a sonda com 20–30 mL de água antes e depois. Não triturar formas revestidas ou de liberação modificada.' : 'Não se aplica (medicamento de uso não oral).') : ''
+  };
+  const G = k => g(k) || esc(padrao[k] || '');
   const S = [
-    ['Nomes comerciais', Object.keys(marcas).length ? `<ul class="nomes">${Object.entries(marcas).sort((a, b) => a[0].localeCompare(b[0], 'pt')).map(([n, e]) => `<li><b>${esc(n)}</b> <small>${esc([...new Set(e)].slice(0, 2).join(', '))}</small></li>`).join('')}</ul>` : ''],
-    ['Genérico / Farmácia Popular', (gen.length || fp) ? `<p>${gen.length ? `Há <b>genérico</b> registrado (${[...new Set(gen.map(r => r[2]))].length} fabricantes): ${esc([...new Set(gen.map(r => r[2]))].slice(0, 6).join(', '))}.` : 'Sem genérico registrado.'}</p>${fp ? '<p>Disponível no programa <b>Farmácia Popular</b> (gratuito com receita e documento; confira a apresentação na farmácia credenciada).</p>' : ''}` : ''],
+    ['Nomes comerciais', Object.keys(marcas).length ? `<ul class="nomes">${Object.entries(marcas).sort((a, b) => a[0].localeCompare(b[0], 'pt')).map(([n, e]) => `<li><b>${esc(n)}</b> <small>${esc([...new Set(e)].slice(0, 2).join(', '))}</small></li>`).join('')}</ul>` : gen.length ? `<p>Sem marca de referência: comercializado como genérico pelo nome do princípio ativo (${esc([...new Set(gen.map(r => r[2]))].slice(0, 6).join(', '))}).</p>` : R.length && m ? '<p>Sem produto com nome comercial próprio no registro da ANVISA — uso principalmente hospitalar ou manipulado, dispensado pelo nome do princípio ativo.</p>' : ''],
+    ['Genérico / Farmácia Popular', (gen.length || fp || (R.length && m)) ? `<p>${gen.length ? `Há <b>genérico</b> registrado (${[...new Set(gen.map(r => r[2]))].length} fabricantes): ${esc([...new Set(gen.map(r => r[2]))].slice(0, 6).join(', '))}.` : 'Sem genérico registrado na ANVISA até a última atualização.'}</p>${fp ? '<p>Disponível no programa <b>Farmácia Popular</b> (gratuito com receita e documento; confira a apresentação na farmácia credenciada).</p>' : '<p>Não consta na lista do programa Farmácia Popular.</p>'}` : ''],
     ['Classe terapêutica', [ms.map(x => esc(x.classe)).join(' · '), prod && prod.r && prod.r[5] ? esc(prod.r[5]) : ''].filter(Boolean).join(' · ')],
     ['Mecanismo de ação', g('mec')],
     ['Pico de concentração e meia-vida', g('pk')],
     ['Tipo de receituário', g('rec') || esc(recDeriv)],
     ['Apresentações', g('apresentacoes')],
-    ['Formas de administração / reconstituição e diluição', g('dil')],
+    ['Formas de administração / reconstituição e diluição', G('dil')],
     ['Indicações', g('ind')],
     ['Contraindicações', g('contra')],
     ['Posologia adultos', g('adulto')],
@@ -199,16 +215,16 @@ function secoesMed(ms, pa, prod) {
     ['Ajuste de dose', g('renal')],
     ['Esquecimento de dose', g('esq') || esc('Tomar assim que lembrar. Se estiver próximo do horário da dose seguinte, pular a dose esquecida e manter o esquema habitual. Não dobrar a dose.')],
     ['Interações medicamentosas', m ? `${g('obs')}${ms.map(x => `<p><a href="#/m/interacoes/${encodeURIComponent(x.nome)}">Verificar interações de ${esc(x.nome)} ›</a></p>`).join('')}` : ''],
-    ['Interações com alimentos', g('ali')],
+    ['Interações com alimentos', G('ali')],
     ['Uso na gestação', g('gestacao')],
     ['Uso na lactação', g('lact')],
     ['Uso geriátrico', g('ger')],
-    ['Uso perioperatório', g('periop')],
-    ['Uso em sonda nasogástrica', g('sng')],
+    ['Uso perioperatório', G('periop')],
+    ['Uso em sonda nasogástrica', G('sng')],
     ['Efeitos colaterais', g('adv')]
   ];
   const nd = `<p class="mut">Informação ainda não disponível na base do aplicativo para este princípio ativo. Consulte a bula oficial${prod ? '' : ''}.</p>`;
-  return `<div class="acc">${S.map(([t, v]) => [t, v || nd]).map(([t, v]) => `<details><summary>${t}</summary><div>${/^</.test(v) ? v : `<p>${v}</p>`}</div></details>`).join('')}</div>`;
+  return `<div class="acc">${S.filter(([, v]) => v).map(([t, v]) => `<details><summary>${t}</summary><div>${/^</.test(v) ? v : `<p>${v}</p>`}</div></details>`).join('')}</div>`;
 }
 
 registrar({
