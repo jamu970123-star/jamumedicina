@@ -86,18 +86,21 @@ registrar({
 /* ===================== 3. Bulas ===================== */
 const linkBulario = nome => 'https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=' + encodeURIComponent(String(nome).replace(/\(.*?\)/g, '').split(/[+,]/)[0].trim());
 /* ---------- Fichas de medicamentos ---------- */
-const SAIS_RE = /\b(cloridrato|dicloridrato|bromidrato|maleato|besilato|mesilato|dimesilato|succinato|hemifumarato|fumarato|hemitartarato|tartarato|oxalato|citrato|sulfato|bissulfato|fosfato|acetato|valerato|dipropionato|propionato|furoato|trometamol|potassic[oa]|potassio|sodic[oa]|sodio|calcic[oa]|magnesic[oa]|zincic[oa]|monoidratad[oa]|di-?hidratad[oa]|tri-?hidratad[oa]|sesqui-?hidratad[oa]|hemi-?hidratad[oa]|hemiidratad[oa]|triidratad[oa]|anidr[oa]|medoxomila|cilexetila|axetil|de|do|da)\b/g;
-const basesPA = pa => norm(pa).split(/,\s*/).map(p => p.replace(SAIS_RE, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean);
+const SAIS_RE = /\b(cloridrato|dicloridrato|bromidrato|maleato|besilato|mesilato|dimesilato|succinato|hemifumarato|fumarato|hemitartarato|tartarato|oxalato|citrato|sulfato|bissulfato|fosfato|acetato|valerato|dipropionato|propionato|furoato|trometamol|potassic[oa]|potassio|sodic[oa]|sodio|calcic[oa]|magnesic[oa]|zincic[oa]|monoidratad[oa]|di-?hidratad[oa]|tri-?hidratad[oa]|sesqui-?hidratad[oa]|hemi-?hidratad[oa]|hemiidratad[oa]|triidratad[oa]|anidr[oa]|[a-z]*idratad[oa]|malato|olamina|dimeglumina|micronizad[oa]|arginina|betaciclodextrina|colestiramina|mofetila|nitrato|benzoato|fendizoato|suina|bovina|desoproxila|dietilamonio|dietilamina|propanodiol|resinato|hiclato|pamoato|estolato|estearato|tosilato|esilato|hidrobrometo|trissodic[oa]|dissodic[oa]|monossodic[oa]|lisinato|clonixinato|sodio monoidratado|medoxomila|cilexetila|axetil|de|do|da)\b/g;
+const ANIONS = /^(cloreto|bicarbonato|sulfato|gluconato|carbonato|citrato|oxido|hidroxido|fosfato|acetato|lactato|iodeto|fluoreto)$/;
+const basesPA = pa => norm(pa).split(/,\s*/).map(p => { const b = p.replace(SAIS_RE, ' ').replace(/\s+/g, ' ').trim().replace(/ acido$/, ''); return ANIONS.test(b) ? p.replace(/\b(de|do|da)\b/g, ' ').replace(/\s+/g, ' ').trim() : b; }).filter(Boolean);
 let _idxMed = null;
 function idxMed() {
   if (_idxMed && _idxMed.n === DB.medicamentos.itens) return _idxMed;
-  const s = {}, c = {};
-  DB.medicamentos.itens.forEach(m => (m.chaves || [norm(m.nome.split(/[ (]/)[0])]).forEach(k => { if (k.includes('+')) c[k] = c[k] || m; else s[k] = s[k] || m; }));
-  return (_idxMed = {n: DB.medicamentos.itens, s, c});
+  const s = {}, c = {}, sub = [];
+  DB.medicamentos.itens.forEach(m => (m.chaves || [norm(m.nome.split(/[ (]/)[0])]).forEach(k => { if (k[0] === '~') sub.push([k.slice(1).split('+'), m]); else if (k.includes('+')) c[k] = c[k] || m; else s[k] = s[k] || m; }));
+  return (_idxMed = {n: DB.medicamentos.itens, s, c, sub});
 }
 function monosDe(pa) {
   const bs = basesPA(pa), ix = idxMed(), combo = ix.c[[...bs].sort().join('+')];
   if (combo) return [combo];
+  const fam = ix.sub.find(([req]) => req.every(r => bs.includes(r)));
+  if (fam) return [fam[1]];
   const out = []; bs.forEach(b => { const m = ix.s[b]; if (m && !out.includes(m)) out.push(m); });
   return out;
 }
@@ -154,44 +157,58 @@ function produtos() {
 const FARM_POP = new Set(['losartana', 'captopril', 'enalapril', 'atenolol', 'propranolol', 'hidroclorotiazida', 'anlodipino', 'espironolactona', 'metformina', 'glibenclamida',
   'insulina regular', 'insulina humana regular', 'insulina nph', 'insulina humana', 'sinvastatina', 'salbutamol', 'ipratropio', 'brometo ipratropio', 'beclometasona', 'budesonida',
   'carbidopa+levodopa', 'benserazida+levodopa', 'alendronato', 'timolol', 'etinilestradiol+levonorgestrel', 'noretisterona', 'medroxiprogesterona', 'dapagliflozina']);
-function secoesMed(m, pa, prod) {
-  // m: monografia (ou null); pa: princípio ativo; prod: {r: linha registro} | {c: linha CMED}
+const SAIS_W = new RegExp('^' + SAIS_RE.source.replace(/\\b/g, '') + '$');
+function tituloPA(pa) {
+  const vistos = new Set(), out = [];
+  String(pa).split(/[,;]\s*/).forEach(p => {
+    let w = p.trim().split(/\s+/).filter(x => !SAIS_W.test(norm(x)));
+    if (!w.length || ANIONS.test(norm(w.join(' ')))) w = p.trim().split(/\s+/);
+    if (w.length > 1 && norm(w[w.length - 1]) === 'acido') w.pop();
+    const t = w.join(' '), k = norm(t);
+    if (t && !vistos.has(k)) { vistos.add(k); out.push(PA_CAP(t)); }
+  });
+  return out.join(' + ');
+}
+function secoesMed(ms, pa, prod) {
+  // ms: monografias (0..n); pa: princípio ativo; prod: {r: linha registro} | {c: linha CMED}
+  ms = (Array.isArray(ms) ? ms : [ms]).filter(Boolean); const m = ms[0];
   const R = DB.anvisa_registros.itens || [];
-  const bs = basesPA(pa || (m && (m.chaves || []).join(', ')) || ''), kc = [...bs].sort().join('+');
+  const bs = [...new Set(basesPA(pa || (m && (m.chaves || []).join(', ')) || ''))], kc = [...bs].sort().join('+');
   const mesmos = [];
-  if (bs.length) R.forEach((r, i) => { if (!r[1] || /baixo risco|dinamizado/i.test(r[4])) return; const b = basesPA(r[1]); if (b.length === bs.length && b.sort().join('+') === kc) mesmos.push(i); });
+  if (bs.length) R.forEach((r, i) => { if (!r[1] || /baixo risco|dinamizado/i.test(r[4])) return; const b = [...new Set(basesPA(r[1]))]; if (b.length === bs.length && b.sort().join('+') === kc) mesmos.push(i); });
   if (!pa && m) regsDe(m).forEach(i => mesmos.includes(i) || mesmos.push(i));
   const marcas = {}, gen = [];
   mesmos.forEach(i => { const r = R[i]; if (r[4] === 'Genérico') gen.push(r); else { const n = CAP(r[0]); (marcas[n] = marcas[n] || []).push(r[2]); } });
-  const g = k => m && m[k];
+  const g = k => { const l = ms.filter(x => x[k]); if (!l.length) return ''; return l.length === 1 && ms.length === 1 ? esc(l[0][k]) : l.map(x => `<p><b>${esc(x.nome)}:</b> ${esc(x[k])}</p>`).join(''); };
   const fp = bs.length && (FARM_POP.has(kc) || bs.every(b => FARM_POP.has(b)));
   const tarja = (() => { const t = norm(bs[0] || ''); if (!t) return ''; const it = DB.anvisa_precos?.itens || []; for (const p of it) if (norm(p[1]).includes(t) && p[9] && !p[9].includes('(*)')) return p[9]; return ''; })();
   const recDeriv = tarja ? `${tarja}${/preta/i.test(tarja) ? ' — medicamento sujeito a controle especial (Portaria SVS/MS 344/98).' : /restri/i.test(tarja) ? ' — venda sob prescrição com retenção da receita.' : /sem tarja/i.test(tarja) ? ' — isento de prescrição (MIP).' : ' — venda sob prescrição médica.'}` : '';
   const S = [
     ['Nomes comerciais', Object.keys(marcas).length ? `<ul class="nomes">${Object.entries(marcas).sort((a, b) => a[0].localeCompare(b[0], 'pt')).map(([n, e]) => `<li><b>${esc(n)}</b> <small>${esc([...new Set(e)].slice(0, 2).join(', '))}</small></li>`).join('')}</ul>` : ''],
     ['Genérico / Farmácia Popular', (gen.length || fp) ? `<p>${gen.length ? `Há <b>genérico</b> registrado (${[...new Set(gen.map(r => r[2]))].length} fabricantes): ${esc([...new Set(gen.map(r => r[2]))].slice(0, 6).join(', '))}.` : 'Sem genérico registrado.'}</p>${fp ? '<p>Disponível no programa <b>Farmácia Popular</b> (gratuito com receita e documento; confira a apresentação na farmácia credenciada).</p>' : ''}` : ''],
-    ['Classe terapêutica', esc([g('classe'), prod && prod.r && prod.r[5]].filter(Boolean).join(' · '))],
-    ['Mecanismo de ação', esc(g('mec'))],
-    ['Pico de concentração e meia-vida', esc(g('pk'))],
-    ['Tipo de receituário', esc(g('rec') || recDeriv)],
-    ['Apresentações', esc(g('apresentacoes'))],
-    ['Formas de administração / reconstituição e diluição', esc(g('dil'))],
-    ['Indicações', esc(g('ind'))],
-    ['Contraindicações', esc(g('contra'))],
-    ['Posologia adultos', esc(g('adulto'))],
-    ['Posologia crianças', esc(g('pediatrico'))],
-    ['Ajuste de dose', esc(g('renal'))],
-    ['Esquecimento de dose', m ? esc(g('esq') || 'Tomar assim que lembrar. Se estiver próximo do horário da dose seguinte, pular a dose esquecida e manter o esquema habitual. Não dobrar a dose.') : ''],
-    ['Interações medicamentosas', m ? `${esc(g('obs') || '')}<p><a href="#/m/interacoes/${encodeURIComponent(m.nome)}">Verificar interações com outros medicamentos ›</a></p>` : ''],
-    ['Interações com alimentos', esc(g('ali'))],
-    ['Uso na gestação', esc(g('gestacao'))],
-    ['Uso na lactação', esc(g('lact'))],
-    ['Uso geriátrico', esc(g('ger'))],
-    ['Uso perioperatório', esc(g('periop'))],
-    ['Uso em sonda nasogástrica', esc(g('sng'))],
-    ['Efeitos colaterais', esc(g('adv'))]
+    ['Classe terapêutica', [ms.map(x => esc(x.classe)).join(' · '), prod && prod.r && prod.r[5] ? esc(prod.r[5]) : ''].filter(Boolean).join(' · ')],
+    ['Mecanismo de ação', g('mec')],
+    ['Pico de concentração e meia-vida', g('pk')],
+    ['Tipo de receituário', g('rec') || esc(recDeriv)],
+    ['Apresentações', g('apresentacoes')],
+    ['Formas de administração / reconstituição e diluição', g('dil')],
+    ['Indicações', g('ind')],
+    ['Contraindicações', g('contra')],
+    ['Posologia adultos', g('adulto')],
+    ['Posologia crianças', g('pediatrico')],
+    ['Ajuste de dose', g('renal')],
+    ['Esquecimento de dose', g('esq') || esc('Tomar assim que lembrar. Se estiver próximo do horário da dose seguinte, pular a dose esquecida e manter o esquema habitual. Não dobrar a dose.')],
+    ['Interações medicamentosas', m ? `${g('obs')}${ms.map(x => `<p><a href="#/m/interacoes/${encodeURIComponent(x.nome)}">Verificar interações de ${esc(x.nome)} ›</a></p>`).join('')}` : ''],
+    ['Interações com alimentos', g('ali')],
+    ['Uso na gestação', g('gestacao')],
+    ['Uso na lactação', g('lact')],
+    ['Uso geriátrico', g('ger')],
+    ['Uso perioperatório', g('periop')],
+    ['Uso em sonda nasogástrica', g('sng')],
+    ['Efeitos colaterais', g('adv')]
   ];
-  return `<div class="acc">${S.filter(([, v]) => v).map(([t, v]) => `<details><summary>${t}</summary><div>${/^</.test(v) ? v : `<p>${v}</p>`}</div></details>`).join('')}</div>`;
+  const nd = `<p class="mut">Informação ainda não disponível na base do aplicativo para este princípio ativo. Consulte a bula oficial${prod ? '' : ''}.</p>`;
+  return `<div class="acc">${S.map(([t, v]) => [t, v || nd]).map(([t, v]) => `<details><summary>${t}</summary><div>${/^</.test(v) ? v : `<p>${v}</p>`}</div></details>`).join('')}</div>`;
 }
 
 registrar({
@@ -204,20 +221,18 @@ registrar({
         if (!row) return '<p>Não encontrado.</p>';
         const nome = CAP(row[0]), pa = ehR ? row[1] : row[1].replace(/;/g, ', '), emp = ehR ? row[2] : row[3];
         const ms = monosDe(pa);
-        const corpo = ms.length ? ms.map(m => (ms.length > 1 ? `<h2 class="sep">${esc(m.nome)}</h2>` : '') + secoesMed(m, ms.length > 1 ? (m.chaves || [])[0] : pa, ehR ? {r: row} : {c: row})).join('')
-          : `<div class="card"><p class="mut" style="margin:0">A ficha clínica completa deste princípio ativo ainda não está na base do aplicativo. Veja abaixo os nomes comerciais, preços e dados oficiais.</p></div>${secoesMed(null, pa, ehR ? {r: row} : {c: row})}`;
-        return `<div class="card prod">${botaoFav('#/m/bulas/' + k, nome)}<h1>${esc(nome)}</h1>
-          <p class="pa">${esc(PA_CAP(pa))}</p>
-          <div>${row[4] ? `<span class="tag">${esc(row[4])}</span>` : ''}${ehR && row[5] ? `<span class="tag">${esc(row[5])}</span>` : ''}</div>
-          <p class="mut" style="font-size:13px;margin:8px 0 0">${esc(emp)}</p></div>
+        const corpo = secoesMed(ms, pa, ehR ? {r: row} : {c: row});
+        const tit = tituloPA(pa);
+        return `<div class="cabMed">${botaoFav('#/m/bulas/' + k, nome)}<h1>${esc(tit)}</h1>
+          <p><b>${esc(nome)}</b> · ${esc(emp)}${row[4] ? ` <span class="tag">${esc(row[4])}</span>` : ''}</p></div>
           ${corpo}
           ${precosHtml(pa)}
           ${ehR ? `<details class="acc1"><summary>Registro ANVISA</summary><table>${[['Registro', row[3]], ['Empresa', row[2]], ['Categoria', row[4]], ['Classe terapêutica', row[5]], ['Vencimento do registro', row[6]]].filter(x => x[1]).map(([a, v]) => `<tr><th>${a}</th><td>${esc(v)}</td></tr>`).join('')}</table></details>` : ''}
           <p class="aviso">${esc(DB.anvisa_registros.fonte || '')}. ${ms.length ? esc(DB.medicamentos.fonte) : ''} Confirme sempre na bula oficial. <a target="_blank" rel="noopener" href="${linkBulario(nome)}">Bula no site da ANVISA</a></p>`;
       }
       const m = DB.medicamentos.itens[+k]; if (!m) return '<p>Não encontrado.</p>';
-      return `<div class="card prod">${botaoFav('#/m/bulas/' + k, m.nome)}<h1>${esc(m.nome)}</h1><span class="tag">${esc(m.classe)}</span></div>
-        ${secoesMed(m, '', null)}
+      return `<div class="cabMed">${botaoFav('#/m/bulas/' + k, m.nome)}<h1>${esc(m.nome)}</h1><p>${esc(m.classe)}</p></div>
+        ${secoesMed([m], '', null)}
         ${precosHtml(m.nome)}
         <p class="aviso">${esc(DB.medicamentos.fonte)}</p>`;
     }

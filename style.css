@@ -159,3 +159,8 @@ h2.sep{margin-top:22px}
 .nomes small{color:var(--tx2)}
 .az{top:150px;bottom:74px;transform:none;justify-content:space-between}
 .bulasTopo .buscaMod,.bulasTopo .chips{margin-right:20px}
+
+.cabMed{position:relative;padding:4px 40px 6px 0;text-align:left}
+.cabMed h1{font-size:23px;margin:2px 0 6px;line-height:1.25}
+.cabMed p{margin:0;color:var(--tx2);font-size:13.5px}
+.cabMed .estrela,.cabMed .fav{position:absolute;right:0;top:4px}
