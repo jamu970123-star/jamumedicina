@@ -1,42 +1,708 @@
 {
-"versao":"2026.12.02",
-"fonte":"Resumo baseado em diretrizes nacionais (Ministério da Saúde, SBI, SBPT, SBP) e internacionais. Sempre considere o perfil de resistência local (CCIH) e alergias.",
-"itens":[
-{"sindrome":"Pneumonia adquirida na comunidade – ambulatorial, sem comorbidades","grupo":"Respiratório","primeira":"Amoxicilina 500 mg 8/8h (ou 1 g 8/8h) por 5–7 dias","alternativa":"Azitromicina 500 mg/dia 3–5 dias ou doxiciclina 100 mg 12/12h","obs":"Usar CURB-65/CRB-65 para decidir local de tratamento."},
-{"sindrome":"Pneumonia adquirida na comunidade – ambulatorial com comorbidades","grupo":"Respiratório","primeira":"Amoxicilina-clavulanato 875/125 mg 12/12h + azitromicina 500 mg/dia","alternativa":"Levofloxacino 750 mg/dia (monoterapia)","obs":"Comorbidades: DPOC, DM, IC, DRC, etilismo, neoplasia, imunossupressão."},
-{"sindrome":"Pneumonia adquirida na comunidade – internação em enfermaria","grupo":"Respiratório","primeira":"Ceftriaxona 1–2 g/dia IV + azitromicina 500 mg/dia","alternativa":"Levofloxacino 750 mg/dia IV/VO","obs":"Duração 5–7 dias se estabilidade clínica."},
-{"sindrome":"Pneumonia adquirida na comunidade – UTI","grupo":"Respiratório","primeira":"Ceftriaxona 2 g/dia + azitromicina 500 mg/dia (ou + levofloxacino)","alternativa":"Fatores de risco para Pseudomonas: piperacilina-tazobactam 4,5 g 6/6h ou cefepima 2 g 8/8h; MRSA: associar vancomicina ou linezolida","obs":"Colher hemoculturas antes; considerar oseltamivir na sazonalidade."},
-{"sindrome":"Pneumonia na criança (> 2 meses) – ambulatorial","grupo":"Respiratório","primeira":"Amoxicilina 50 mg/kg/dia 8/8h ou 12/12h (alta dose 90 mg/kg/dia se risco de pneumococo resistente) por 5–7 dias","alternativa":"Atípica (> 5 anos): azitromicina 10 mg/kg/dia 3–5 dias","obs":"Hospitalizar se < 2 meses, tiragem subcostal, hipoxemia, recusa alimentar."},
-{"sindrome":"Faringoamigdalite estreptocócica","grupo":"Respiratório","primeira":"Penicilina G benzatina 1.200.000 UI IM dose única (< 27 kg: 600.000 UI) ou amoxicilina 50 mg/kg/dia (máx. 1 g/dia) 10 dias","alternativa":"Alergia: azitromicina 12 mg/kg/dia 5 dias ou cefalexina (alergia não grave)","obs":"Objetivo: prevenção de febre reumática."},
-{"sindrome":"Otite média aguda","grupo":"Respiratório","primeira":"Amoxicilina 80–90 mg/kg/dia 12/12h por 10 dias (< 2 anos) ou 5–7 dias (≥ 2 anos)","alternativa":"Falha/uso recente: amoxicilina-clavulanato 90 mg/kg/dia; alergia: azitromicina","obs":"Observação vigilante possível em casos leves > 2 anos."},
-{"sindrome":"Sinusite bacteriana aguda","grupo":"Respiratório","primeira":"Amoxicilina 500 mg 8/8h (ou 875 mg 12/12h) 5–7 dias; criança 45–90 mg/kg/dia","alternativa":"Amoxicilina-clavulanato; alergia: doxiciclina ou levofloxacino","obs":"Suspeitar se > 10 dias, piora bifásica ou febre alta + secreção purulenta ≥ 3 dias."},
-{"sindrome":"Exacerbação de DPOC","grupo":"Respiratório","primeira":"Amoxicilina-clavulanato 875/125 mg 12/12h 5 dias ou azitromicina 500 mg/dia 3 dias","alternativa":"Levofloxacino 500–750 mg/dia (risco de Pseudomonas)","obs":"Indicado se aumento da purulência do escarro + dispneia ou volume."},
-{"sindrome":"Cistite não complicada (mulher)","grupo":"Urinário","primeira":"Fosfomicina 3 g dose única ou nitrofurantoína 100 mg 6/6h 5 dias","alternativa":"Cefalexina 500 mg 6/6h 5–7 dias; SMX-TMP 800/160 mg 12/12h 3 dias se resistência local < 20%","obs":"Evitar quinolonas na cistite simples."},
-{"sindrome":"Pielonefrite aguda – ambulatorial","grupo":"Urinário","primeira":"Ciprofloxacino 500 mg 12/12h 7 dias (se resistência local < 10%)","alternativa":"Ceftriaxona 1 g IV/IM dose inicial seguida de antibiótico oral conforme cultura","obs":"Sempre urocultura."},
-{"sindrome":"Pielonefrite aguda – internada","grupo":"Urinário","primeira":"Ceftriaxona 1–2 g/dia IV","alternativa":"Risco de ESBL: ertapenem 1 g/dia; sepse grave: piperacilina-tazobactam ou meropenem","obs":"Descalonar com cultura; duração 7–14 dias."},
-{"sindrome":"ITU na gestante / bacteriúria assintomática","grupo":"Urinário","primeira":"Cefalexina 500 mg 6/6h 7 dias ou amoxicilina 500 mg 8/8h (se sensível)","alternativa":"Nitrofurantoína (evitar no termo); fosfomicina 3 g","obs":"Urocultura de controle após tratamento."},
-{"sindrome":"ITU na criança","grupo":"Urinário","primeira":"Cefalexina 50–100 mg/kg/dia 6/6h ou amoxicilina-clavulanato 7–10 dias","alternativa":"Febril/toxêmica ou < 2 meses: ceftriaxona 50–75 mg/kg/dia IV","obs":"Coleta por sondagem ou punção suprapúbica em crianças sem controle esfincteriano."},
-{"sindrome":"Celulite / erisipela não purulenta","grupo":"Pele e partes moles","primeira":"Cefalexina 500 mg 6/6h 5–10 dias; erisipela: penicilina/amoxicilina","alternativa":"Alergia: clindamicina 300–450 mg 8/8h; grave: oxacilina ou cefazolina IV","obs":"Marcar bordas; elevar membro; tratar porta de entrada (tinha interdigital)."},
-{"sindrome":"Abscesso cutâneo","grupo":"Pele e partes moles","primeira":"Drenagem é o tratamento principal","alternativa":"Antibiótico se extenso/sistêmico: SMX-TMP 800/160 mg 12/12h ou clindamicina (cobertura MRSA comunitário)","obs":"—"},
-{"sindrome":"Mordedura (cão/gato/humana)","grupo":"Pele e partes moles","primeira":"Amoxicilina-clavulanato 875/125 mg 12/12h 3–5 dias (profilaxia) ","alternativa":"Alergia: doxiciclina ou SMX-TMP + metronidazol/clindamicina","obs":"Avaliar profilaxia de raiva e tétano."},
-{"sindrome":"Pé diabético infectado – leve","grupo":"Pele e partes moles","primeira":"Cefalexina ou amoxicilina-clavulanato","alternativa":"Clindamicina; SMX-TMP se risco de MRSA","obs":"Moderado/grave: internação, ampicilina-sulbactam ou piperacilina-tazobactam ± vancomicina."},
-{"sindrome":"Meningite bacteriana (adulto)","grupo":"SNC","primeira":"Ceftriaxona 2 g IV 12/12h + dexametasona 10 mg 6/6h por 4 dias (iniciar antes/junto da 1ª dose)","alternativa":"> 50 anos/imunossuprimido: + ampicilina 2 g 4/4h (Listeria); pós-neurocirurgia: vancomicina + cefepima/meropenem","obs":"Não atrasar antibiótico por TC/punção. Notificação compulsória; quimioprofilaxia de contatos (meningococo): rifampicina."},
-{"sindrome":"Meningite bacteriana (criança > 1 mês)","grupo":"SNC","primeira":"Ceftriaxona 100 mg/kg/dia (12/12h ou 24/24h) + dexametasona 0,15 mg/kg 6/6h por 2–4 dias","alternativa":"Neonato: ampicilina + cefotaxima (ou gentamicina)","obs":"Notificação compulsória."},
-{"sindrome":"Sepse sem foco definido (comunitária)","grupo":"Sepse","primeira":"Ceftriaxona 2 g/dia IV (± azitromicina se foco respiratório possível)","alternativa":"Risco de germe resistente/hospitalar: piperacilina-tazobactam 4,5 g 6/6h ou meropenem 1 g 8/8h ± vancomicina","obs":"Antibiótico na 1ª hora; culturas antes, sem atrasar."},
-{"sindrome":"Neutropenia febril","grupo":"Sepse","primeira":"Cefepima 2 g 8/8h IV ou piperacilina-tazobactam 4,5 g 6/6h","alternativa":"Instabilidade/colonização: meropenem ± vancomicina","obs":"Iniciar em até 60 min."},
-{"sindrome":"Infecção intra-abdominal comunitária (ex.: apendicite complicada)","grupo":"Abdominal","primeira":"Ceftriaxona 2 g/dia + metronidazol 500 mg 8/8h","alternativa":"Ampicilina-sulbactam 3 g 6/6h; grave: piperacilina-tazobactam","obs":"Controle de foco. 4 dias após controle adequado."},
-{"sindrome":"Peritonite bacteriana espontânea","grupo":"Abdominal","primeira":"Ceftriaxona 2 g/dia (ou cefotaxima 2 g 8/8h) 5–7 dias + albumina 1,5 g/kg D1 e 1 g/kg D3","alternativa":"Nosocomial: piperacilina-tazobactam ou meropenem","obs":"PMN no líquido ascítico ≥ 250/mm³."},
-{"sindrome":"Diarreia aguda com disenteria","grupo":"Abdominal","primeira":"Adulto: ciprofloxacino 500 mg 12/12h 3 dias ou azitromicina 500 mg/dia 3 dias","alternativa":"Criança: azitromicina 10 mg/kg/dia 3 dias (ou ceftriaxona se grave)","obs":"Hidratação é a base (Plano A/B/C do MS)."},
-{"sindrome":"H. pylori","grupo":"Abdominal","primeira":"IBP dose plena 12/12h + amoxicilina 1 g 12/12h + claritromicina 500 mg 12/12h por 14 dias","alternativa":"Quádrupla com bismuto (IBP + bismuto + tetraciclina + metronidazol) 10–14 dias","obs":"Confirmar erradicação ≥ 4 semanas após (sem IBP 2 semanas)."},
-{"sindrome":"Sífilis primária, secundária ou latente recente","grupo":"IST","primeira":"Penicilina G benzatina 2.400.000 UI IM dose única","alternativa":"Doxiciclina 100 mg 12/12h por 15 dias (não gestantes)","obs":"Gestante: somente penicilina. VDRL trimestral. Notificação compulsória."},
-{"sindrome":"Sífilis latente tardia / indeterminada","grupo":"IST","primeira":"Penicilina G benzatina 2.400.000 UI IM semanal por 3 semanas (7,2 milhões UI)","alternativa":"Doxiciclina 100 mg 12/12h por 30 dias (não gestantes)","obs":"Neurossífilis: penicilina cristalina 18–24 milhões UI/dia por 14 dias."},
-{"sindrome":"Uretrite / cervicite","grupo":"IST","primeira":"Ceftriaxona 500 mg IM dose única + azitromicina 1 g VO dose única (PCDT MS)","alternativa":"Clamídia isolada: doxiciclina 100 mg 12/12h 7 dias","obs":"Tratar parcerias sexuais."},
-{"sindrome":"Vaginose bacteriana","grupo":"IST","primeira":"Metronidazol 500 mg 12/12h por 7 dias","alternativa":"Metronidazol gel 0,75% 1 aplicador/noite 5 dias; clindamicina","obs":"—"},
-{"sindrome":"Tricomoníase","grupo":"IST","primeira":"Metronidazol 500 mg 12/12h por 7 dias (ou 2 g dose única)","alternativa":"—","obs":"Tratar parcerias."},
-{"sindrome":"Candidíase vulvovaginal","grupo":"IST","primeira":"Fluconazol 150 mg VO dose única","alternativa":"Miconazol creme 2% 7 noites (gestante: tópico)","obs":"—"},
-{"sindrome":"Doença inflamatória pélvica (ambulatorial)","grupo":"IST","primeira":"Ceftriaxona 500 mg IM dose única + doxiciclina 100 mg 12/12h 14 dias + metronidazol 500 mg 12/12h 14 dias","alternativa":"—","obs":"Reavaliar em 72h."},
-{"sindrome":"Leptospirose","grupo":"Tropicais","primeira":"Leve: doxiciclina 100 mg 12/12h 5–7 dias ou amoxicilina 500 mg 8/8h","alternativa":"Grave: penicilina cristalina 1,5 milhão UI 6/6h ou ceftriaxona 1–2 g/dia","obs":"Notificação compulsória."},
-{"sindrome":"Influenza (grupo de risco ou SRAG)","grupo":"Respiratório","primeira":"Oseltamivir 75 mg 12/12h por 5 dias","alternativa":"—","obs":"Grupo de risco: iniciar independentemente do tempo de sintomas (MS)."},
-{"sindrome":"Profilaxia de endocardite (procedimento dentário)","grupo":"Profilaxia","primeira":"Amoxicilina 2 g VO (criança 50 mg/kg) 30–60 min antes","alternativa":"Alergia: azitromicina 500 mg (15 mg/kg)","obs":"Apenas cardiopatias de alto risco (prótese, EI prévia, cardiopatia congênita cianótica não corrigida)."}
+"versao": "2026.12.03",
+"fonte": "Resumo baseado em diretrizes nacionais (Ministério da Saúde, SBI, SBPT, SBP) e internacionais. Sempre considere o perfil de resistência local (CCIH) e alergias.",
+"itens": [
+{
+"sindrome": "Pneumonia adquirida na comunidade – ambulatorial, sem comorbidades",
+"grupo": "Respiratório",
+"primeira": "Amoxicilina 500 mg 8/8h (ou 1 g 8/8h) por 5–7 dias",
+"alternativa": "Azitromicina 500 mg/dia 3–5 dias ou doxiciclina 100 mg 12/12h",
+"obs": "Usar CURB-65/CRB-65 para decidir local de tratamento."
+},
+{
+"sindrome": "Pneumonia adquirida na comunidade – ambulatorial com comorbidades",
+"grupo": "Respiratório",
+"primeira": "Amoxicilina-clavulanato 875/125 mg 12/12h + azitromicina 500 mg/dia",
+"alternativa": "Levofloxacino 750 mg/dia (monoterapia)",
+"obs": "Comorbidades: DPOC, DM, IC, DRC, etilismo, neoplasia, imunossupressão."
+},
+{
+"sindrome": "Pneumonia adquirida na comunidade – internação em enfermaria",
+"grupo": "Respiratório",
+"primeira": "Ceftriaxona 1–2 g/dia IV + azitromicina 500 mg/dia",
+"alternativa": "Levofloxacino 750 mg/dia IV/VO",
+"obs": "Duração 5–7 dias se estabilidade clínica."
+},
+{
+"sindrome": "Pneumonia adquirida na comunidade – UTI",
+"grupo": "Respiratório",
+"primeira": "Ceftriaxona 2 g/dia + azitromicina 500 mg/dia (ou + levofloxacino)",
+"alternativa": "Fatores de risco para Pseudomonas: piperacilina-tazobactam 4,5 g 6/6h ou cefepima 2 g 8/8h; MRSA: associar vancomicina ou linezolida",
+"obs": "Colher hemoculturas antes; considerar oseltamivir na sazonalidade."
+},
+{
+"sindrome": "Pneumonia na criança (> 2 meses) – ambulatorial",
+"grupo": "Respiratório",
+"primeira": "Amoxicilina 50 mg/kg/dia 8/8h ou 12/12h (alta dose 90 mg/kg/dia se risco de pneumococo resistente) por 5–7 dias",
+"alternativa": "Atípica (> 5 anos): azitromicina 10 mg/kg/dia 3–5 dias",
+"obs": "Hospitalizar se < 2 meses, tiragem subcostal, hipoxemia, recusa alimentar."
+},
+{
+"sindrome": "Faringoamigdalite estreptocócica",
+"grupo": "Respiratório",
+"primeira": "Penicilina G benzatina 1.200.000 UI IM dose única (< 27 kg: 600.000 UI) ou amoxicilina 50 mg/kg/dia (máx. 1 g/dia) 10 dias",
+"alternativa": "Alergia: azitromicina 12 mg/kg/dia 5 dias ou cefalexina (alergia não grave)",
+"obs": "Objetivo: prevenção de febre reumática."
+},
+{
+"sindrome": "Otite média aguda",
+"grupo": "Respiratório",
+"primeira": "Amoxicilina 80–90 mg/kg/dia 12/12h por 10 dias (< 2 anos) ou 5–7 dias (≥ 2 anos)",
+"alternativa": "Falha/uso recente: amoxicilina-clavulanato 90 mg/kg/dia; alergia: azitromicina",
+"obs": "Observação vigilante possível em casos leves > 2 anos."
+},
+{
+"sindrome": "Sinusite bacteriana aguda",
+"grupo": "Respiratório",
+"primeira": "Amoxicilina 500 mg 8/8h (ou 875 mg 12/12h) 5–7 dias; criança 45–90 mg/kg/dia",
+"alternativa": "Amoxicilina-clavulanato; alergia: doxiciclina ou levofloxacino",
+"obs": "Suspeitar se > 10 dias, piora bifásica ou febre alta + secreção purulenta ≥ 3 dias."
+},
+{
+"sindrome": "Exacerbação de DPOC",
+"grupo": "Respiratório",
+"primeira": "Amoxicilina-clavulanato 875/125 mg 12/12h 5 dias ou azitromicina 500 mg/dia 3 dias",
+"alternativa": "Levofloxacino 500–750 mg/dia (risco de Pseudomonas)",
+"obs": "Indicado se aumento da purulência do escarro + dispneia ou volume."
+},
+{
+"sindrome": "Cistite não complicada (mulher)",
+"grupo": "Urinário",
+"primeira": "Fosfomicina 3 g dose única ou nitrofurantoína 100 mg 6/6h 5 dias",
+"alternativa": "Cefalexina 500 mg 6/6h 5–7 dias; SMX-TMP 800/160 mg 12/12h 3 dias se resistência local < 20%",
+"obs": "Evitar quinolonas na cistite simples."
+},
+{
+"sindrome": "Pielonefrite aguda – ambulatorial",
+"grupo": "Urinário",
+"primeira": "Ciprofloxacino 500 mg 12/12h 7 dias (se resistência local < 10%)",
+"alternativa": "Ceftriaxona 1 g IV/IM dose inicial seguida de antibiótico oral conforme cultura",
+"obs": "Sempre urocultura."
+},
+{
+"sindrome": "Pielonefrite aguda – internada",
+"grupo": "Urinário",
+"primeira": "Ceftriaxona 1–2 g/dia IV",
+"alternativa": "Risco de ESBL: ertapenem 1 g/dia; sepse grave: piperacilina-tazobactam ou meropenem",
+"obs": "Descalonar com cultura; duração 7–14 dias."
+},
+{
+"sindrome": "ITU na gestante / bacteriúria assintomática",
+"grupo": "Urinário",
+"primeira": "Cefalexina 500 mg 6/6h 7 dias ou amoxicilina 500 mg 8/8h (se sensível)",
+"alternativa": "Nitrofurantoína (evitar no termo); fosfomicina 3 g",
+"obs": "Urocultura de controle após tratamento."
+},
+{
+"sindrome": "ITU na criança",
+"grupo": "Urinário",
+"primeira": "Cefalexina 50–100 mg/kg/dia 6/6h ou amoxicilina-clavulanato 7–10 dias",
+"alternativa": "Febril/toxêmica ou < 2 meses: ceftriaxona 50–75 mg/kg/dia IV",
+"obs": "Coleta por sondagem ou punção suprapúbica em crianças sem controle esfincteriano."
+},
+{
+"sindrome": "Celulite / erisipela não purulenta",
+"grupo": "Pele e partes moles",
+"primeira": "Cefalexina 500 mg 6/6h 5–10 dias; erisipela: penicilina/amoxicilina",
+"alternativa": "Alergia: clindamicina 300–450 mg 8/8h; grave: oxacilina ou cefazolina IV",
+"obs": "Marcar bordas; elevar membro; tratar porta de entrada (tinha interdigital)."
+},
+{
+"sindrome": "Abscesso cutâneo",
+"grupo": "Pele e partes moles",
+"primeira": "Drenagem é o tratamento principal",
+"alternativa": "Antibiótico se extenso/sistêmico: SMX-TMP 800/160 mg 12/12h ou clindamicina (cobertura MRSA comunitário)",
+"obs": "—"
+},
+{
+"sindrome": "Mordedura (cão/gato/humana)",
+"grupo": "Pele e partes moles",
+"primeira": "Amoxicilina-clavulanato 875/125 mg 12/12h 3–5 dias (profilaxia) ",
+"alternativa": "Alergia: doxiciclina ou SMX-TMP + metronidazol/clindamicina",
+"obs": "Avaliar profilaxia de raiva e tétano."
+},
+{
+"sindrome": "Pé diabético infectado – leve",
+"grupo": "Pele e partes moles",
+"primeira": "Cefalexina ou amoxicilina-clavulanato",
+"alternativa": "Clindamicina; SMX-TMP se risco de MRSA",
+"obs": "Moderado/grave: internação, ampicilina-sulbactam ou piperacilina-tazobactam ± vancomicina."
+},
+{
+"sindrome": "Meningite bacteriana (adulto)",
+"grupo": "SNC",
+"primeira": "Ceftriaxona 2 g IV 12/12h + dexametasona 10 mg 6/6h por 4 dias (iniciar antes/junto da 1ª dose)",
+"alternativa": "> 50 anos/imunossuprimido: + ampicilina 2 g 4/4h (Listeria); pós-neurocirurgia: vancomicina + cefepima/meropenem",
+"obs": "Não atrasar antibiótico por TC/punção. Notificação compulsória; quimioprofilaxia de contatos (meningococo): rifampicina."
+},
+{
+"sindrome": "Meningite bacteriana (criança > 1 mês)",
+"grupo": "SNC",
+"primeira": "Ceftriaxona 100 mg/kg/dia (12/12h ou 24/24h) + dexametasona 0,15 mg/kg 6/6h por 2–4 dias",
+"alternativa": "Neonato: ampicilina + cefotaxima (ou gentamicina)",
+"obs": "Notificação compulsória."
+},
+{
+"sindrome": "Sepse sem foco definido (comunitária)",
+"grupo": "Sepse",
+"primeira": "Ceftriaxona 2 g/dia IV (± azitromicina se foco respiratório possível)",
+"alternativa": "Risco de germe resistente/hospitalar: piperacilina-tazobactam 4,5 g 6/6h ou meropenem 1 g 8/8h ± vancomicina",
+"obs": "Antibiótico na 1ª hora; culturas antes, sem atrasar."
+},
+{
+"sindrome": "Neutropenia febril",
+"grupo": "Sepse",
+"primeira": "Cefepima 2 g 8/8h IV ou piperacilina-tazobactam 4,5 g 6/6h",
+"alternativa": "Instabilidade/colonização: meropenem ± vancomicina",
+"obs": "Iniciar em até 60 min."
+},
+{
+"sindrome": "Infecção intra-abdominal comunitária (ex.: apendicite complicada)",
+"grupo": "Abdominal",
+"primeira": "Ceftriaxona 2 g/dia + metronidazol 500 mg 8/8h",
+"alternativa": "Ampicilina-sulbactam 3 g 6/6h; grave: piperacilina-tazobactam",
+"obs": "Controle de foco. 4 dias após controle adequado."
+},
+{
+"sindrome": "Peritonite bacteriana espontânea",
+"grupo": "Abdominal",
+"primeira": "Ceftriaxona 2 g/dia (ou cefotaxima 2 g 8/8h) 5–7 dias + albumina 1,5 g/kg D1 e 1 g/kg D3",
+"alternativa": "Nosocomial: piperacilina-tazobactam ou meropenem",
+"obs": "PMN no líquido ascítico ≥ 250/mm³."
+},
+{
+"sindrome": "Diarreia aguda com disenteria",
+"grupo": "Abdominal",
+"primeira": "Adulto: ciprofloxacino 500 mg 12/12h 3 dias ou azitromicina 500 mg/dia 3 dias",
+"alternativa": "Criança: azitromicina 10 mg/kg/dia 3 dias (ou ceftriaxona se grave)",
+"obs": "Hidratação é a base (Plano A/B/C do MS)."
+},
+{
+"sindrome": "H. pylori",
+"grupo": "Abdominal",
+"primeira": "IBP dose plena 12/12h + amoxicilina 1 g 12/12h + claritromicina 500 mg 12/12h por 14 dias",
+"alternativa": "Quádrupla com bismuto (IBP + bismuto + tetraciclina + metronidazol) 10–14 dias",
+"obs": "Confirmar erradicação ≥ 4 semanas após (sem IBP 2 semanas)."
+},
+{
+"sindrome": "Sífilis primária, secundária ou latente recente",
+"grupo": "IST",
+"primeira": "Penicilina G benzatina 2.400.000 UI IM dose única",
+"alternativa": "Doxiciclina 100 mg 12/12h por 15 dias (não gestantes)",
+"obs": "Gestante: somente penicilina. VDRL trimestral. Notificação compulsória."
+},
+{
+"sindrome": "Sífilis latente tardia / indeterminada",
+"grupo": "IST",
+"primeira": "Penicilina G benzatina 2.400.000 UI IM semanal por 3 semanas (7,2 milhões UI)",
+"alternativa": "Doxiciclina 100 mg 12/12h por 30 dias (não gestantes)",
+"obs": "Neurossífilis: penicilina cristalina 18–24 milhões UI/dia por 14 dias."
+},
+{
+"sindrome": "Uretrite / cervicite",
+"grupo": "IST",
+"primeira": "Ceftriaxona 500 mg IM dose única + azitromicina 1 g VO dose única (PCDT MS)",
+"alternativa": "Clamídia isolada: doxiciclina 100 mg 12/12h 7 dias",
+"obs": "Tratar parcerias sexuais."
+},
+{
+"sindrome": "Vaginose bacteriana",
+"grupo": "IST",
+"primeira": "Metronidazol 500 mg 12/12h por 7 dias",
+"alternativa": "Metronidazol gel 0,75% 1 aplicador/noite 5 dias; clindamicina",
+"obs": "—"
+},
+{
+"sindrome": "Tricomoníase",
+"grupo": "IST",
+"primeira": "Metronidazol 500 mg 12/12h por 7 dias (ou 2 g dose única)",
+"alternativa": "—",
+"obs": "Tratar parcerias."
+},
+{
+"sindrome": "Candidíase vulvovaginal",
+"grupo": "IST",
+"primeira": "Fluconazol 150 mg VO dose única",
+"alternativa": "Miconazol creme 2% 7 noites (gestante: tópico)",
+"obs": "—"
+},
+{
+"sindrome": "Doença inflamatória pélvica (ambulatorial)",
+"grupo": "IST",
+"primeira": "Ceftriaxona 500 mg IM dose única + doxiciclina 100 mg 12/12h 14 dias + metronidazol 500 mg 12/12h 14 dias",
+"alternativa": "—",
+"obs": "Reavaliar em 72h."
+},
+{
+"sindrome": "Leptospirose",
+"grupo": "Tropicais",
+"primeira": "Leve: doxiciclina 100 mg 12/12h 5–7 dias ou amoxicilina 500 mg 8/8h",
+"alternativa": "Grave: penicilina cristalina 1,5 milhão UI 6/6h ou ceftriaxona 1–2 g/dia",
+"obs": "Notificação compulsória."
+},
+{
+"sindrome": "Influenza (grupo de risco ou SRAG)",
+"grupo": "Respiratório",
+"primeira": "Oseltamivir 75 mg 12/12h por 5 dias",
+"alternativa": "—",
+"obs": "Grupo de risco: iniciar independentemente do tempo de sintomas (MS)."
+},
+{
+"sindrome": "Profilaxia de endocardite (procedimento dentário)",
+"grupo": "Profilaxia",
+"primeira": "Amoxicilina 2 g VO (criança 50 mg/kg) 30–60 min antes",
+"alternativa": "Alergia: azitromicina 500 mg (15 mg/kg)",
+"obs": "Apenas cardiopatias de alto risco (prótese, EI prévia, cardiopatia congênita cianótica não corrigida)."
+}
+],
+"patogenos": [
+{
+"tipo": "Bactérias",
+"grupo": "Gram-positivos",
+"nome": "Staphylococcus aureus sensível à oxacilina (MSSA)",
+"primeira": "Oxacilina 2 g IV 4/4h ou cefazolina 2 g IV 8/8h. Ambulatorial (pele): cefalexina 500 mg 6/6h.",
+"alternativa": "Clindamicina; SMX-TMP; vancomicina se alergia grave a betalactâmicos.",
+"obs": "Bacteremia: ecocardiograma e hemoculturas de controle; mínimo 14 dias."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-positivos",
+"nome": "Staphylococcus aureus resistente (MRSA)",
+"primeira": "Vancomicina 15–20 mg/kg IV 8/12h (guiada por nível) ou linezolida 600 mg 12/12h (pneumonia).",
+"alternativa": "Daptomicina 6–10 mg/kg/dia (não usar em pneumonia), teicoplanina. Comunitário de pele: SMX-TMP, doxiciclina, clindamicina.",
+"obs": "Drenar abscessos."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-positivos",
+"nome": "Streptococcus pyogenes (grupo A)",
+"primeira": "Penicilina benzatina 1.200.000 UI IM dose única ou amoxicilina 500 mg 8/8h por 10 dias (faringite).",
+"alternativa": "Cefalexina; azitromicina ou clindamicina (alérgicos).",
+"obs": "Infecção necrotizante: penicilina + clindamicina e cirurgia."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-positivos",
+"nome": "Streptococcus pneumoniae",
+"primeira": "Amoxicilina (ambulatorial) ou ceftriaxona 1–2 g/dia IV. Meningite: ceftriaxona 2 g 12/12h + vancomicina.",
+"alternativa": "Levofloxacino/moxifloxacino; macrolídeo se sensível.",
+"obs": ""
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-positivos",
+"nome": "Enterococcus faecalis",
+"primeira": "Ampicilina 2 g IV 4/4h (endocardite: + ceftriaxona 2 g 12/12h ou gentamicina). ITU: amoxicilina ou nitrofurantoína.",
+"alternativa": "Vancomicina; linezolida/daptomicina se VRE.",
+"obs": "Cefalosporinas não cobrem Enterococcus."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-positivos",
+"nome": "Listeria monocytogenes",
+"primeira": "Ampicilina 2 g IV 4/4h (± gentamicina).",
+"alternativa": "SMX-TMP.",
+"obs": "Cobrir em meningite > 50 anos, gestantes, imunossuprimidos e RN."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-positivos",
+"nome": "Clostridioides difficile",
+"primeira": "Vancomicina 125 mg VO 6/6h por 10 dias ou fidaxomicina 200 mg 12/12h.",
+"alternativa": "Metronidazol 500 mg VO 8/8h (casos leves, se outras indisponíveis). Fulminante: vancomicina 500 mg VO 6/6h + metronidazol IV.",
+"obs": "Suspender antibiótico desencadeante; higiene das mãos com água e sabão."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Escherichia coli (comunitária)",
+"primeira": "Cistite: nitrofurantoína 100 mg 6/6h por 5 dias ou fosfomicina 3 g dose única. Pielonefrite: ceftriaxona 1 g/dia.",
+"alternativa": "Cefuroxima, ciprofloxacino (conforme resistência local), SMX-TMP se sensível.",
+"obs": ""
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Enterobactérias produtoras de ESBL",
+"primeira": "Meropeném 1 g IV 8/8h (ou ertapeném 1 g/dia em casos estáveis).",
+"alternativa": "Cistite: fosfomicina ou nitrofurantoína; piperacilina-tazobactam apenas em casos selecionados.",
+"obs": ""
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Klebsiella pneumoniae produtora de carbapenemase (KPC)",
+"primeira": "Ceftazidima-avibactam 2,5 g IV 8/8h.",
+"alternativa": "Meropeném-vaborbactam; polimixina B associada (conforme antibiograma).",
+"obs": "Discutir com CCIH/infectologia."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Pseudomonas aeruginosa",
+"primeira": "Cefepima 2 g 8/8h, piperacilina-tazobactam 4,5 g 6/6h ou meropeném 1–2 g 8/8h.",
+"alternativa": "Ceftazidima, ciprofloxacino/levofloxacino, aminoglicosídeo associado; ceftolozano-tazobactam se multirresistente.",
+"obs": "Guiar pelo antibiograma."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Acinetobacter baumannii",
+"primeira": "Conforme antibiograma: ampicilina-sulbactam em altas doses ou polimixina B.",
+"alternativa": "Meropeném (se sensível), tigeciclina (não em bacteremia), cefiderocol.",
+"obs": ""
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Haemophilus influenzae",
+"primeira": "Amoxicilina-clavulanato (otite, sinusite, exacerbação de DPOC) ou ceftriaxona (graves/meningite).",
+"alternativa": "Azitromicina, cefuroxima, quinolona respiratória.",
+"obs": ""
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Neisseria meningitidis",
+"primeira": "Ceftriaxona 2 g IV 12/12h por 7 dias.",
+"alternativa": "Penicilina G cristalina (se sensível), cloranfenicol.",
+"obs": "Quimioprofilaxia de contactantes: rifampicina 600 mg 12/12h por 2 dias, ciprofloxacino 500 mg dose única ou ceftriaxona 250 mg IM."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Neisseria gonorrhoeae",
+"primeira": "Ceftriaxona 500 mg IM dose única + azitromicina 1 g VO dose única (protocolo PCDT IST).",
+"alternativa": "Conforme sensibilidade.",
+"obs": "Tratar parcerias; investigar sífilis, HIV e hepatites."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Helicobacter pylori",
+"primeira": "IBP 2x/dia + amoxicilina 1 g 12/12h + claritromicina 500 mg 12/12h por 14 dias.",
+"alternativa": "Quádrupla com bismuto: IBP + bismuto + tetraciclina + metronidazol por 14 dias; ou IBP + amoxicilina + levofloxacino.",
+"obs": "Confirmar erradicação ≥ 4 semanas após (teste respiratório ou antígeno fecal)."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Gram-negativos",
+"nome": "Salmonella / Shigella / Campylobacter",
+"primeira": "Shigella: ciprofloxacino 500 mg 12/12h por 3 dias ou azitromicina. Campylobacter: azitromicina 500 mg/dia por 3 dias. Salmonella não tifoide: só tratar se grave/imunossuprimido.",
+"alternativa": "Ceftriaxona (casos graves). Febre tifoide: ceftriaxona ou azitromicina.",
+"obs": "Hidratação é a base."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Atípicas e outras",
+"nome": "Mycoplasma / Chlamydophila / Legionella",
+"primeira": "Azitromicina 500 mg/dia por 3–5 dias.",
+"alternativa": "Doxiciclina 100 mg 12/12h; levofloxacino 750 mg/dia (Legionella: 7–14 dias).",
+"obs": ""
+},
+{
+"tipo": "Bactérias",
+"grupo": "Atípicas e outras",
+"nome": "Chlamydia trachomatis",
+"primeira": "Azitromicina 1 g VO dose única ou doxiciclina 100 mg 12/12h por 7 dias.",
+"alternativa": "Amoxicilina 500 mg 8/8h por 7 dias na gestação.",
+"obs": "Tratar parcerias."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Atípicas e outras",
+"nome": "Treponema pallidum (sífilis)",
+"primeira": "Recente: penicilina benzatina 2.400.000 UI IM dose única. Tardia/latente indeterminada: 2.400.000 UI semanal por 3 semanas. Neurossífilis: penicilina cristalina 18–24 milhões UI/dia por 14 dias.",
+"alternativa": "Doxiciclina 100 mg 12/12h por 15 dias (recente) ou 30 dias (tardia) – não na gestação; ceftriaxona.",
+"obs": "Gestante: somente penicilina (dessensibilizar se alergia). VDRL de controle trimestral."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Atípicas e outras",
+"nome": "Leptospira",
+"primeira": "Leve: doxiciclina 100 mg 12/12h por 7 dias. Grave: penicilina cristalina 1,5 milhão UI 6/6h ou ceftriaxona 1 g/dia.",
+"alternativa": "Amoxicilina, azitromicina.",
+"obs": "Não esperar confirmação laboratorial para iniciar."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Atípicas e outras",
+"nome": "Rickettsia (febre maculosa)",
+"primeira": "Doxiciclina 100 mg 12/12h (inclusive crianças) por 7 dias ou até 3 dias sem febre.",
+"alternativa": "Cloranfenicol (gestantes).",
+"obs": "Iniciar empiricamente na suspeita; alta letalidade."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Atípicas e outras",
+"nome": "Mycobacterium tuberculosis",
+"primeira": "RIPE: 2 meses de rifampicina + isoniazida + pirazinamida + etambutol, seguidos de 4 meses de rifampicina + isoniazida (dose fixa combinada por peso).",
+"alternativa": "Esquemas especiais para resistência e hepatotoxicidade (referência).",
+"obs": "Notificação compulsória; TDO; piridoxina se risco de neuropatia."
+},
+{
+"tipo": "Bactérias",
+"grupo": "Atípicas e outras",
+"nome": "Mycobacterium leprae (hanseníase)",
+"primeira": "Paucibacilar: PQT-U (rifampicina + dapsona + clofazimina) por 6 meses. Multibacilar: PQT-U por 12 meses.",
+"alternativa": "Esquemas substitutivos (ofloxacino, minociclina) em intolerância.",
+"obs": "Notificação compulsória; avaliação de contactantes e BCG."
+},
+{
+"tipo": "Fungos",
+"grupo": "Leveduras",
+"nome": "Candida albicans (mucocutânea)",
+"primeira": "Oral: nistatina suspensão ou miconazol gel. Vaginal: fluconazol 150 mg dose única ou clotrimazol/miconazol creme 7 dias. Esofágica: fluconazol 200–400 mg/dia por 14–21 dias.",
+"alternativa": "Itraconazol; equinocandina em refratários.",
+"obs": ""
+},
+{
+"tipo": "Fungos",
+"grupo": "Leveduras",
+"nome": "Candida spp. invasiva (candidemia)",
+"primeira": "Equinocandina: caspofungina 70 mg ataque e 50 mg/dia, micafungina 100 mg/dia ou anidulafungina 200 mg e 100 mg/dia.",
+"alternativa": "Fluconazol 800 mg ataque e 400 mg/dia (estáveis, espécie sensível); anfotericina B lipossomal.",
+"obs": "Remover cateter venoso central; fundoscopia; tratar 14 dias após hemocultura negativa. C. auris: equinocandina."
+},
+{
+"tipo": "Fungos",
+"grupo": "Leveduras",
+"nome": "Cryptococcus neoformans (meningite)",
+"primeira": "Indução: anfotericina B lipossomal 3–4 mg/kg/dia + flucitosina (ou fluconazol 800–1.200 mg/dia) por 2 semanas; consolidação: fluconazol 400–800 mg/dia por 8 semanas; manutenção 200 mg/dia.",
+"alternativa": "Anfotericina B desoxicolato 0,7–1 mg/kg/dia (com hidratação e reposição de K/Mg).",
+"obs": "Controlar pressão intracraniana com punções lombares de alívio."
+},
+{
+"tipo": "Fungos",
+"grupo": "Leveduras",
+"nome": "Malassezia (pitiríase versicolor)",
+"primeira": "Cetoconazol xampu 2% ou sulfeto de selênio no corpo por 5–7 dias.",
+"alternativa": "Fluconazol 300 mg/semana por 2 semanas; itraconazol 200 mg/dia por 5–7 dias.",
+"obs": "Recidiva frequente; manchas hipocrômicas demoram a repigmentar."
+},
+{
+"tipo": "Fungos",
+"grupo": "Filamentosos e dimórficos",
+"nome": "Dermatófitos (tinhas e onicomicose)",
+"primeira": "Tinea corporis/cruris/pedis: terbinafina ou imidazólico tópico por 2–4 semanas. Onicomicose: terbinafina 250 mg/dia por 6–12 semanas. Tinea capitis: griseofulvina ou terbinafina VO.",
+"alternativa": "Itraconazol em pulsos; fluconazol 150–300 mg/semana.",
+"obs": ""
+},
+{
+"tipo": "Fungos",
+"grupo": "Filamentosos e dimórficos",
+"nome": "Aspergillus spp.",
+"primeira": "Voriconazol 6 mg/kg IV 12/12h no D1, depois 4 mg/kg 12/12h (ou 200 mg VO 12/12h); isavuconazol.",
+"alternativa": "Anfotericina B lipossomal 3–5 mg/kg/dia; posaconazol.",
+"obs": "Monitorar nível sérico do voriconazol."
+},
+{
+"tipo": "Fungos",
+"grupo": "Filamentosos e dimórficos",
+"nome": "Sporothrix (esporotricose)",
+"primeira": "Itraconazol 200 mg/dia até 2–4 semanas após cura clínica (3–6 meses).",
+"alternativa": "Terbinafina; iodeto de potássio; anfotericina B nas formas disseminadas.",
+"obs": "Zoonose transmitida por gatos – endêmica no RJ e outras regiões."
+},
+{
+"tipo": "Fungos",
+"grupo": "Filamentosos e dimórficos",
+"nome": "Paracoccidioides (paracoccidioidomicose)",
+"primeira": "Itraconazol 200 mg/dia por 9–18 meses.",
+"alternativa": "SMX-TMP (800/160 mg 8/8–12/12h); anfotericina B em formas graves.",
+"obs": "Micose sistêmica endêmica do Brasil."
+},
+{
+"tipo": "Fungos",
+"grupo": "Filamentosos e dimórficos",
+"nome": "Histoplasma capsulatum",
+"primeira": "Leve/moderada: itraconazol 200 mg 8/8h por 3 dias, depois 12/12h. Grave/HIV: anfotericina B lipossomal 3 mg/kg/dia por 1–2 semanas, depois itraconazol.",
+"alternativa": "Voriconazol/posaconazol.",
+"obs": ""
+},
+{
+"tipo": "Fungos",
+"grupo": "Filamentosos e dimórficos",
+"nome": "Pneumocystis jirovecii",
+"primeira": "SMX-TMP 15–20 mg/kg/dia de TMP ÷ 6/6–8/8h por 21 dias + prednisona se PaO2 < 70.",
+"alternativa": "Clindamicina + primaquina; pentamidina IV.",
+"obs": "Profilaxia com SMX-TMP 800/160 mg/dia se CD4 < 200."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Protozoários",
+"nome": "Plasmodium vivax (malária)",
+"primeira": "Cloroquina 3 dias + primaquina 7 dias (0,5 mg/kg/dia) ou tafenoquina dose única (pacientes ≥ 16 anos com G6PD normal) – conforme Guia do MS.",
+"alternativa": "Artemeter-lumefantrina + primaquina.",
+"obs": "Testar G6PD antes de primaquina/tafenoquina. Gestante: sem primaquina (cloroquina semanal até o parto)."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Protozoários",
+"nome": "Plasmodium falciparum (malária)",
+"primeira": "Artemeter-lumefantrina por 3 dias + primaquina dose única (0,25–0,5 mg/kg) para bloquear transmissão.",
+"alternativa": "Artesunato-mefloquina. Grave: artesunato IV 2,4 mg/kg em 0, 12 e 24h, depois 1x/dia.",
+"obs": "Malária grave é emergência."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Protozoários",
+"nome": "Toxoplasma gondii",
+"primeira": "Sulfadiazina 1–1,5 g 6/6h + pirimetamina 50–75 mg/dia (ataque 200 mg) + ácido folínico 10–25 mg/dia por 6 semanas.",
+"alternativa": "SMX-TMP; clindamicina + pirimetamina. Gestante (infecção aguda < 16 semanas): espiramicina.",
+"obs": ""
+},
+{
+"tipo": "Parasitas",
+"grupo": "Protozoários",
+"nome": "Giardia lamblia",
+"primeira": "Metronidazol 250 mg 8/8h por 5–7 dias ou tinidazol/secnidazol 2 g dose única.",
+"alternativa": "Nitazoxanida 500 mg 12/12h por 3 dias; albendazol 400 mg/dia por 5 dias.",
+"obs": ""
+},
+{
+"tipo": "Parasitas",
+"grupo": "Protozoários",
+"nome": "Entamoeba histolytica",
+"primeira": "Colite/abscesso: metronidazol 750 mg 8/8h por 7–10 dias, seguido de agente luminal (teclozana/etofamida ou paromomicina).",
+"alternativa": "Tinidazol; secnidazol.",
+"obs": "Abscesso hepático grande: considerar drenagem."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Protozoários",
+"nome": "Trichomonas vaginalis",
+"primeira": "Metronidazol 500 mg 12/12h por 7 dias (ou 2 g dose única).",
+"alternativa": "Tinidazol/secnidazol 2 g dose única.",
+"obs": "Tratar parcerias; abstinência de álcool."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Protozoários",
+"nome": "Trypanosoma cruzi (doença de Chagas)",
+"primeira": "Benznidazol 5 mg/kg/dia (adultos) ÷ 2–3 por 60 dias.",
+"alternativa": "Nifurtimox.",
+"obs": "Indicado na fase aguda, crianças, crônica recente e reativação."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Protozoários",
+"nome": "Leishmania (tegumentar e visceral)",
+"primeira": "Tegumentar: antimoniato de meglumina 15–20 mg Sb/kg/dia por 20–30 dias (ou miltefosina VO). Visceral: anfotericina B lipossomal 3 mg/kg/dia por 7 dias.",
+"alternativa": "Anfotericina B desoxicolato; pentamidina.",
+"obs": "Antimonial: ECG (↑ QT), contraindicado na gestação."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Helmintos",
+"nome": "Ascaris / Ancilostomídeos / Trichuris / Enterobius",
+"primeira": "Albendazol 400 mg dose única (Trichuris: 400 mg/dia por 3 dias; Enterobius: repetir em 2 semanas).",
+"alternativa": "Mebendazol 100 mg 12/12h por 3 dias; pamoato de pirantel.",
+"obs": ""
+},
+{
+"tipo": "Parasitas",
+"grupo": "Helmintos",
+"nome": "Strongyloides stercoralis",
+"primeira": "Ivermectina 200 mcg/kg/dia por 2 dias (hiperinfecção: diário até negativação).",
+"alternativa": "Albendazol 400 mg 12/12h por 7 dias.",
+"obs": "Investigar/tratar antes de corticoide ou imunossupressão."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Helmintos",
+"nome": "Taenia / Cisticercose",
+"primeira": "Teníase: praziquantel 5–10 mg/kg dose única. Neurocisticercose: albendazol 15 mg/kg/dia por 10–14 dias + corticoide (± praziquantel).",
+"alternativa": "Niclosamida (teníase).",
+"obs": "Neurocisticercose: avaliar fundo de olho antes; tratar convulsões."
+},
+{
+"tipo": "Parasitas",
+"grupo": "Helmintos",
+"nome": "Schistosoma mansoni",
+"primeira": "Praziquantel 50 mg/kg (adultos) ou 60 mg/kg (crianças) dose única.",
+"alternativa": "Oxamniquina (pouco disponível).",
+"obs": ""
+},
+{
+"tipo": "Parasitas",
+"grupo": "Ectoparasitas",
+"nome": "Sarcoptes scabiei (escabiose) / Pediculose",
+"primeira": "Permetrina 5% (escabiose) ou 1% (piolho), repetir em 7 dias.",
+"alternativa": "Ivermectina 200 mcg/kg repetida em 7–14 dias (> 15 kg).",
+"obs": "Tratar contactantes e lavar roupas a 60 °C."
+},
+{
+"tipo": "Vírus",
+"grupo": "Respiratórios",
+"nome": "Influenza A e B",
+"primeira": "Oseltamivir 75 mg 12/12h por 5 dias (iniciar em até 48h; em grupos de risco/hospitalizados iniciar a qualquer tempo).",
+"alternativa": "Zanamivir inalatório; baloxavir.",
+"obs": "Ver dose pediátrica em Bulas."
+},
+{
+"tipo": "Vírus",
+"grupo": "Respiratórios",
+"nome": "SARS-CoV-2 (COVID-19)",
+"primeira": "Leve com risco de progressão: nirmatrelvir/ritonavir por 5 dias (até 5 dias de sintomas). Hospitalizado com O2: dexametasona 6 mg/dia por 10 dias (± remdesivir).",
+"alternativa": "Remdesivir 3 dias (ambulatorial de alto risco); tocilizumabe/baricitinibe em casos selecionados.",
+"obs": "Nirmatrelvir/ritonavir tem muitas interações (ritonavir)."
+},
+{
+"tipo": "Vírus",
+"grupo": "Herpesvírus",
+"nome": "Herpes simples (HSV-1/HSV-2)",
+"primeira": "Genital 1º episódio: aciclovir 400 mg 8/8h por 7–10 dias ou valaciclovir 1 g 12/12h. Encefalite: aciclovir 10 mg/kg IV 8/8h por 14–21 dias.",
+"alternativa": "Fanciclovir; foscarnete se resistente.",
+"obs": ""
+},
+{
+"tipo": "Vírus",
+"grupo": "Herpesvírus",
+"nome": "Varicela-zóster",
+"primeira": "Zóster: valaciclovir 1 g 8/8h ou aciclovir 800 mg 5x/dia por 7 dias (iniciar em 72h). Varicela em adultos: aciclovir 800 mg 5x/dia por 5–7 dias. Grave/imunossuprimido: aciclovir 10 mg/kg IV 8/8h.",
+"alternativa": "Fanciclovir.",
+"obs": "Imunoglobulina antivaricela pós-exposição em suscetíveis de risco."
+},
+{
+"tipo": "Vírus",
+"grupo": "Herpesvírus",
+"nome": "Citomegalovírus (CMV)",
+"primeira": "Ganciclovir 5 mg/kg IV 12/12h (indução 14–21 dias) ou valganciclovir 900 mg 12/12h.",
+"alternativa": "Foscarnete; letermovir (profilaxia em transplante).",
+"obs": "Monitorar hemograma (mielossupressão)."
+},
+{
+"tipo": "Vírus",
+"grupo": "Crônicos",
+"nome": "HIV",
+"primeira": "TARV inicial (PCDT/MS): tenofovir + lamivudina + dolutegravir 1x/dia.",
+"alternativa": "Esquemas alternativos conforme PCDT, genotipagem e comorbidades.",
+"obs": "PEP: TDF/3TC + DTG por 28 dias (iniciar até 72h). PrEP: TDF/FTC diário ou sob demanda."
+},
+{
+"tipo": "Vírus",
+"grupo": "Crônicos",
+"nome": "Hepatite B",
+"primeira": "Tenofovir (TDF 300 mg/dia ou TAF 25 mg/dia) ou entecavir 0,5 mg/dia.",
+"alternativa": "Interferon peguilado em casos selecionados.",
+"obs": "Profilaxia de reativação antes de imunossupressão."
+},
+{
+"tipo": "Vírus",
+"grupo": "Crônicos",
+"nome": "Hepatite C",
+"primeira": "Sofosbuvir + velpatasvir por 12 semanas (pangenotípico) ou glecaprevir + pibrentasvir por 8 semanas (PCDT/MS).",
+"alternativa": "Sofosbuvir + daclatasvir (esquemas anteriores).",
+"obs": "Rastrear HBV antes (risco de reativação)."
+},
+{
+"tipo": "Vírus",
+"grupo": "Arboviroses",
+"nome": "Dengue / Chikungunya / Zika",
+"primeira": "Não há antiviral: hidratação conforme classificação (A, B, C, D) e analgesia com paracetamol/dipirona.",
+"alternativa": "Chikungunya fase crônica: AINE, corticoide, hidroxicloroquina/metotrexato (especialista).",
+"obs": "Evitar AAS e AINE na dengue. Ver protocolo de Dengue em Especialidades."
+}
 ]
 }

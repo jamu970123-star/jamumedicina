@@ -1,7 +1,7 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.3.0';
-const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists'];
+const APP_VERSAO = '2.4.0';
+const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -149,8 +149,9 @@ function indiceBusca() {
   const r = [];
   MODULOS.forEach(m => r.push({t: m.nome, s: 'Ferramenta', rota: '#/m/' + m.id}));
   (DB.medicamentos.itens || []).forEach((x, i) => r.push({t: x.nome, s: 'Bula · ' + x.classe, rota: '#/m/bulas/' + i, extra: x.classe}));
-  (DB.protocolos.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Protocolo · ' + x.esp, rota: '#/m/especialidades/' + i}));
+  (DB.protocolos.itens || []).forEach((x, i) => r.push({t: x.titulo, s: x.bloco + ' · ' + x.sistema, rota: '#/m/especialidades/' + i}));
   (DB.antimicrobianos.itens || []).forEach((x, i) => r.push({t: x.sindrome, s: 'Antimicrobiano · ' + x.grupo, rota: '#/m/atb/' + i}));
+  (DB.antimicrobianos.patogenos || []).forEach((x, i) => r.push({t: x.nome, s: 'Patógeno · ' + x.tipo, rota: '#/m/atb/pp/' + i}));
   (DB.procedimentos.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Procedimento', rota: '#/m/proced/' + i}));
   (DB.cardiologia.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Diretriz · ' + x.soc + ' · ' + x.data.slice(0, 4), rota: '#/m/cardio/' + i}));
   MODULOS.forEach(m => (m.subitens || []).forEach(s => r.push({t: s.t, s: m.nome, rota: s.rota})));
@@ -265,7 +266,7 @@ function aplicarTema() {
   const t = temaAtual(), claro = t === 'claro' || (t === 'auto' && !mqEscuro.matches);
   document.body.classList.toggle('claro', claro);
   $('#btTema').innerHTML = ico(t); $('#btTema').title = 'Tema: ' + TEMAS[t];
-  $('meta[name=theme-color]').content = claro ? '#f6f7f9' : '#0e1116';
+  $('meta[name=theme-color]').content = document.documentElement.style.background = claro ? '#f6f7f9' : '#0e1116';
 }
 if (mqEscuro.addEventListener) mqEscuro.addEventListener('change', () => { if (temaAtual() === 'auto') aplicarTema(); });
 

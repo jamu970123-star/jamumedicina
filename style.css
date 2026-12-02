@@ -105,3 +105,23 @@ body:not(.claro) .tile i{box-shadow:none;filter:saturate(.92) brightness(.96)}
 .segm button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:0;background:none;color:var(--tx2);padding:9px 4px;border-radius:9px;font-size:14px;cursor:pointer}
 .segm button .svgi{font-size:17px}
 .segm button.on{background:var(--bg2);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+
+.prod h1{margin:0 0 4px}.prod .pa{color:var(--tx2);margin:0 0 8px;font-size:14px}
+.ficha section{padding:12px 0;border-bottom:1px solid var(--bd)}.ficha section:first-child{padding-top:2px}.ficha section:last-child{border-bottom:0;padding-bottom:2px}
+.ficha h3{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--ac)}.ficha p{margin:0;line-height:1.5}
+h2.sep{margin-top:22px}
+/* Cartões coloridos (Especialidades / Antimicrobianos) */
+.cartoes{display:flex;flex-direction:column;gap:10px;margin:12px 0}
+.cartao{display:flex;align-items:stretch;min-height:68px;background:var(--bg2);border:1px solid var(--bd);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--tx);transition:transform .12s}
+.cartao:active{transform:scale(.98)}
+.cartao .cb{width:68px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--k);color:#fff;font-size:30px}
+.cartao .cb .svgi{stroke-width:1.8}.cartao .cb .d{fill:#fff;fill-opacity:.28}
+.cartao .ct{flex:1;display:flex;flex-direction:column;justify-content:center;padding:10px 16px;min-width:0}
+.cartao .ct b{font-size:17px;font-weight:600}.cartao .ct small{color:var(--tx2);font-size:13px;margin-top:2px}
+.cartao .cf{width:8px;flex:none;background:var(--k)}
+.abasInt{display:flex;border-bottom:1px solid var(--bd);margin:12px 0 4px}
+.abasInt a{flex:1;text-align:center;padding:12px 0;text-decoration:none;color:var(--tx2);font-size:16px;border-bottom:3px solid transparent;border-radius:12px 12px 0 0}
+.abasInt a.on{color:var(--tx);font-weight:700;border-bottom-color:var(--ac);background:var(--bg2)}
+.buscaMod{position:relative}.buscaMod input{padding-left:40px}.buscaMod .svgi{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--tx2);font-size:18px}
+.atual{border-left:3px solid var(--ac)}
+.atual li small{color:var(--tx2)}

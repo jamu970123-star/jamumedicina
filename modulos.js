@@ -12,16 +12,44 @@ function ligar(ids, f) { ids.forEach(i => { const e = $('#' + i); if (e) { e.add
 registrar({
   id: 'especialidades', nome: 'Especialidades', icone: '⚕️', cor: '#2fa860',
   render(sub) {
-    const it = DB.protocolos.itens || [];
+    const it = DB.protocolos.itens || [], dec = decodeURIComponent;
+    const lista = l => `<ul class="lista card">${l.map(([p, i]) => `<li><a href="#/m/especialidades/${i}">${esc(p.titulo)}<br><small>${esc(p.bloco)} · ${esc(p.sistema)}</small></a></li>`).join('')}</ul>`;
+    if (sub[0] === 'b') {
+      const b = dec(sub[1] || ''), cor = COR_BLOCO[b] || '#64748b', doBloco = it.map((p, i) => [p, i]).filter(([p]) => p.bloco === b);
+      if (sub[2] !== undefined) {
+        const s = dec(sub[2]);
+        return `<h1>${esc(s)}</h1>${lista(doBloco.filter(([p]) => p.sistema === s))}`;
+      }
+      const sis = [...new Set(doBloco.map(([p]) => p.sistema))].sort((a, c) => a.localeCompare(c, 'pt'));
+      return `<h1>${esc(b)}</h1>
+        <div class="cartoes">${sis.map(s => cartao(`#/m/especialidades/b/${encodeURIComponent(b)}/${encodeURIComponent(s)}`, s, cor, icoSistema(s), doBloco.filter(([p]) => p.sistema === s).length + ' condiç' + (doBloco.filter(([p]) => p.sistema === s).length === 1 ? 'ão' : 'ões'))).join('')}</div>`;
+    }
     if (sub[0] !== undefined) {
       const p = it[+sub[0]]; if (!p) return '<p>Não encontrado.</p>';
-      return `<div class="card">${botaoFav('#/m/especialidades/' + sub[0], p.titulo)}<span class="tag">${esc(p.esp)}</span><h1>${esc(p.titulo)}</h1>${md(p.texto)}</div><p class="aviso">${esc(DB.protocolos.fonte || '')}</p>`;
+      const refs = (DB.diretrizes?.itens || {})[p.titulo] || [];
+      return `
+        <div class="card">${botaoFav('#/m/especialidades/' + sub[0], p.titulo)}<span class="tag">${esc(p.bloco)}</span><span class="tag">${esc(p.sistema)}</span><h1>${esc(p.titulo)}</h1>${md(p.texto)}</div>
+        ${refs.length ? `<h2>Diretrizes e revisões mais recentes</h2><ul class="lista card atual">${refs.map(r => `<li><a target="_blank" rel="noopener" href="${r.doi ? 'https://doi.org/' + esc(r.doi) : 'https://pubmed.ncbi.nlm.nih.gov/' + esc(r.pmid) + '/'}">${esc(r.t)}<br><small>${esc(r.j)} · ${esc(r.d)}</small></a></li>`).join('')}</ul>
+          <p class="mut" style="font-size:12px">Lista atualizada automaticamente toda semana (PubMed) · ${esc(DB.diretrizes.versao || '')}</p>` : ''}
+        <p class="aviso">${esc(DB.protocolos.fonte || '')}</p>`;
     }
-    const grupos = {};
-    it.forEach((p, i) => (grupos[p.esp] = grupos[p.esp] || []).push([p, i]));
-    return `<h1>Especialidades</h1>` + Object.keys(grupos).sort().map(g => `<h2>${esc(g)}</h2><ul class="lista card">${grupos[g].map(([p, i]) => `<li><a href="#/m/especialidades/${i}">${esc(p.titulo)}</a></li>`).join('')}</ul>`).join('');
+    const blocos = DB.protocolos.blocos || [...new Set(it.map(p => p.bloco))];
+    return `<h1>Especialidades</h1><div class="buscaMod">${ico('buscar')}<input id="qEsp" type="search" placeholder="Busque uma condição"></div>
+      <div id="rEsp"></div>
+      <div class="cartoes" id="cEsp">${blocos.map(b => cartao('#/m/especialidades/b/' + encodeURIComponent(b), b, COR_BLOCO[b] || '#64748b', ICO_BLOCO[b] || 'especialidades', it.filter(p => p.bloco === b).length + ' condições')).join('')}</div>`;
+  },
+  depois(sub) {
+    if (sub[0] !== undefined) return;
+    $('#qEsp').oninput = e => {
+      const q = norm(e.target.value), it = DB.protocolos.itens || [];
+      $('#cEsp').hidden = !!q;
+      $('#rEsp').innerHTML = q ? (() => { const l = it.map((p, i) => [p, i]).filter(([p]) => norm(p.titulo + ' ' + p.sistema + ' ' + p.bloco + ' ' + p.texto).includes(q));
+        return l.length ? `<ul class="lista card">${l.map(([p, i]) => `<li><a href="#/m/especialidades/${i}">${esc(p.titulo)}<br><small>${esc(p.bloco)} · ${esc(p.sistema)}</small></a></li>`).join('')}</ul>` : '<p class="mut">Nada encontrado.</p>'; })() : '';
+    };
   }
 });
+const COR_BLOCO = {'Cirurgia': '#f08a24', 'Clínica': '#f2a33a', 'Emergência': '#e5484d', 'Ginecologia': '#e9b308', 'Obstetrícia': '#4aa3c8', 'Odontologia': '#4fb3a9', 'Pediatria': '#2f7fc1', 'Preventiva': '#7c5cc4'};
+const ICO_BLOCO = {'Cirurgia': 'bisturi', 'Clínica': 'maleta', 'Emergência': 'sirene', 'Ginecologia': 'utero', 'Obstetrícia': 'bebe', 'Odontologia': 'dente', 'Pediatria': 'doses', 'Preventiva': 'maocoracao'};
 
 /* ===================== 2. Flashcards ===================== */
 registrar({
@@ -57,27 +85,60 @@ registrar({
 
 /* ===================== 3. Bulas ===================== */
 const linkBulario = nome => 'https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=' + encodeURIComponent(String(nome).replace(/\(.*?\)/g, '').split(/[+,]/)[0].trim());
+/* ---------- Fichas de medicamentos ---------- */
+const SAIS_RE = /\b(cloridrato|dicloridrato|bromidrato|maleato|besilato|mesilato|dimesilato|succinato|hemifumarato|fumarato|hemitartarato|tartarato|oxalato|citrato|sulfato|bissulfato|fosfato|acetato|valerato|dipropionato|propionato|furoato|trometamol|potassic[oa]|potassio|sodic[oa]|sodio|calcic[oa]|magnesic[oa]|zincic[oa]|monoidratad[oa]|di-?hidratad[oa]|tri-?hidratad[oa]|sesqui-?hidratad[oa]|hemi-?hidratad[oa]|hemiidratad[oa]|triidratad[oa]|anidr[oa]|medoxomila|cilexetila|axetil|de|do|da)\b/g;
+const basesPA = pa => norm(pa).split(/,\s*/).map(p => p.replace(SAIS_RE, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean);
+let _idxMed = null;
+function idxMed() {
+  if (_idxMed && _idxMed.n === DB.medicamentos.itens) return _idxMed;
+  const s = {}, c = {};
+  DB.medicamentos.itens.forEach(m => (m.chaves || [norm(m.nome.split(/[ (]/)[0])]).forEach(k => { if (k.includes('+')) c[k] = c[k] || m; else s[k] = s[k] || m; }));
+  return (_idxMed = {n: DB.medicamentos.itens, s, c});
+}
+function monosDe(pa) {
+  const bs = basesPA(pa), ix = idxMed(), combo = ix.c[[...bs].sort().join('+')];
+  if (combo) return [combo];
+  const out = []; bs.forEach(b => { const m = ix.s[b]; if (m && !out.includes(m)) out.push(m); });
+  return out;
+}
+function regsDe(m) {
+  const ks = m.chaves || [], out = [], regs = DB.anvisa_registros.itens || [];
+  regs.forEach((r, i) => { const bs = basesPA(r[1]); if (ks.some(k => k.includes('+') ? k === [...bs].sort().join('+') : bs.includes(k))) out.push(i); });
+  return out;
+}
+function fichaMed(m) {
+  const S = [['ind', 'Indicações', 'atb'], ['apresentacoes', 'Apresentações', 'bulas'], ['adulto', 'Posologia – adulto', 'doses'], ['pediatrico', 'Posologia – pediatria', 'doses'],
+    ['renal', 'Insuficiência renal / hepática', 'hidro'], ['gestacao', 'Gestação e lactação', 'especialidades'], ['contra', 'Contraindicações', 'pcr'],
+    ['adv', 'Efeitos adversos', 'gaso'], ['obs', 'Observações e interações', 'notas']];
+  return `<div class="card ficha">${S.filter(([k]) => m[k]).map(([k, t]) => `<section><h3>${t}</h3><p>${esc(m[k])}</p></section>`).join('')}</div>`;
+}
+
 registrar({
   id: 'bulas', nome: 'Bulas', icone: '💊', cor: '#ffffff',
   render(sub) {
     if (sub[0] !== undefined) {
       if (sub[0].startsWith('r')) {
-        const c = DB.anvisa_registros.colunas, r = DB.anvisa_registros.itens[+sub[0].slice(1)];
+        const idx = +sub[0].slice(1), r = DB.anvisa_registros.itens[idx];
         if (!r) return '<p>Não encontrado.</p>';
-        return `<div class="card"><h1>${esc(r[0])}</h1><table>${c.map((k, i) => `<tr><th>${esc(k.replace('_', ' '))}</th><td>${esc(r[i])}</td></tr>`).join('')}</table>
-          <p><a class="bt" style="display:inline-block;text-decoration:none" target="_blank" rel="noopener" href="${linkBulario(r[0])}">📄 Abrir bula oficial (ANVISA)</a></p></div>
-          <p class="aviso">${esc(DB.anvisa_registros.fonte)}</p>`;
+        const ms = monosDe(r[1]);
+        const ficha = ms.length ? ms.map(m => (ms.length > 1 ? `<h2 class="sep">${esc(m.nome)}</h2>` : '') + fichaMed(m)).join('')
+          : `<div class="card"><p class="mut" style="margin:0">A ficha clínica deste princípio ativo ainda não está na base do aplicativo. Abaixo estão os dados oficiais do registro.</p></div>`;
+        return `<div class="card prod">${botaoFav('#/m/bulas/' + sub[0], r[0])}<h1>${esc(r[0])}</h1>
+          <p class="pa">${esc(r[1])}</p>
+          <div>${r[4] ? `<span class="tag">${esc(r[4])}</span>` : ''}${r[5] ? `<span class="tag">${esc(r[5])}</span>` : ''}</div>
+          <p class="mut" style="font-size:13px;margin:8px 0 0">${esc(r[2])}</p></div>
+          ${ficha}
+          ${precosHtml(r[1])}
+          <div class="card"><h3 style="margin-top:0">Registro ANVISA</h3><table>${[['Registro', r[3]], ['Empresa', r[2]], ['Categoria', r[4]], ['Classe terapêutica', r[5]], ['Vencimento do registro', r[6]]].filter(x => x[1]).map(([k, v]) => `<tr><th>${k}</th><td>${esc(v)}</td></tr>`).join('')}</table></div>
+          <p class="aviso">${esc(DB.anvisa_registros.fonte)}. ${ms.length ? esc(DB.medicamentos.fonte) : ''} <a target="_blank" rel="noopener" href="${linkBulario(r[0])}">Bula completa no site da ANVISA</a></p>`;
       }
       const m = DB.medicamentos.itens[+sub[0]]; if (!m) return '<p>Não encontrado.</p>';
-      const L = (t, k) => m[k] ? `<h3>${t}</h3><p>${esc(m[k])}</p>` : '';
-      const pa = norm(m.nome.split(/[ (]/)[0]);
-      const regs = (DB.anvisa_registros.itens || []).filter(r => norm(r[1]).includes(pa)).slice(0, 15);
-      return `<div class="card">${botaoFav('#/m/bulas/' + sub[0], m.nome)}<h1>${esc(m.nome)}</h1><span class="tag">${esc(m.classe)}</span>
-        ${L('Apresentações', 'apresentacoes')}${L('Dose adulto', 'adulto')}${L('Dose pediátrica', 'pediatrico')}${L('Ajuste renal', 'renal')}${L('Gestação', 'gestacao')}${L('Contraindicações', 'contra')}${L('Observações', 'obs')}
-        <p style="margin-top:16px"><a class="bt" style="display:inline-block;text-decoration:none" target="_blank" rel="noopener" href="${linkBulario(m.nome)}">📄 Bula oficial (ANVISA)</a>
-        <a class="bt sec" style="display:inline-block;text-decoration:none" href="#/m/interacoes/${encodeURIComponent(m.nome)}">Ver interações</a></p></div>
+      const regs = regsDe(m).slice(0, 30);
+      return `<div class="card prod">${botaoFav('#/m/bulas/' + sub[0], m.nome)}<h1>${esc(m.nome)}</h1><span class="tag">${esc(m.classe)}</span></div>
+        ${fichaMed(m)}
+        <p><a class="bt sec" style="text-decoration:none" href="#/m/interacoes/${encodeURIComponent(m.nome)}">Ver interações</a></p>
         ${precosHtml(m.nome)}
-        ${regs.length ? `<h2>Produtos registrados na ANVISA</h2><ul class="lista card">${regs.map(r => `<li><a href="#/m/bulas/r${DB.anvisa_registros.itens.indexOf(r)}">${esc(r[0])}<br><small>${esc(r[2])} · ${esc(r[4])}</small></a></li>`).join('')}</ul>` : ''}
+        ${regs.length ? `<h2>Produtos registrados na ANVISA</h2><ul class="lista card">${regs.map(i => { const r = DB.anvisa_registros.itens[i]; return `<li><a href="#/m/bulas/r${i}">${esc(r[0])}<br><small>${esc(r[2])} · ${esc(r[4])}</small></a></li>`; }).join('')}</ul>` : ''}
         <p class="aviso">${esc(DB.medicamentos.fonte)}</p>`;
     }
     const nReg = (DB.anvisa_registros.itens || []).length;
@@ -524,22 +585,40 @@ registrar({
 registrar({
   id: 'atb', nome: 'Guia Antimicrobiano', icone: '🦠', cor: '#eef1ef',
   render(sub) {
-    const it = DB.antimicrobianos.itens || [];
-    if (sub[0] !== undefined) {
-      const a = it[+sub[0]]; if (!a) return '<p>Não encontrado.</p>';
-      return `<div class="card">${botaoFav('#/m/atb/' + sub[0], a.sindrome)}<span class="tag">${esc(a.grupo)}</span><h1>${esc(a.sindrome)}</h1>
-        <h3>1ª escolha</h3><p>${esc(a.primeira)}</p><h3>Alternativas</h3><p>${esc(a.alternativa)}</p><h3>Observações</h3><p>${esc(a.obs)}</p></div><p class="aviso">${esc(DB.antimicrobianos.fonte)}</p>`;
-    }
-    return `<h1>Guia antimicrobiano</h1><input id="qAtb" type="search" placeholder="Filtrar (ex.: pneumonia, ITU, sífilis)"><div id="lAtb"></div>`;
+    const A = DB.antimicrobianos, it = A.itens || [], pt = A.patogenos || [], dec = decodeURIComponent;
+    const CORP = {'Bactérias': '#3fb27f', 'Fungos': '#22915a', 'Parasitas': '#4f9a72', 'Vírus': '#2f6b4f'};
+    const ICOP = {'Bactérias': 'bacteria', 'Fungos': 'fungo', 'Parasitas': 'parasita', 'Vírus': 'virus'};
+    const det = (titulo, tags, a, fav) => `<div class="card">${botaoFav(fav, titulo)}${tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}<h1>${esc(titulo)}</h1>
+      <div class="ficha"><section><h3>1ª escolha</h3><p>${esc(a.primeira)}</p></section><section><h3>Alternativas</h3><p>${esc(a.alternativa)}</p></section>${a.obs ? `<section><h3>Observações</h3><p>${esc(a.obs)}</p></section>` : ''}</div></div>
+      <p class="aviso">${esc(A.fonte)} Doses de adulto com função renal normal — ajuste e detalhes em Bulas.</p>`;
+    if (sub[0] === 'pp') { const a = pt[+sub[1]]; if (!a) return '<p>Não encontrado.</p>';
+      return det(a.nome, [a.tipo, a.grupo], a, '#/m/atb/pp/' + sub[1]); }
+    if (sub[0] === 'p') { const t = dec(sub[1] || ''), g = {};
+      pt.forEach((a, i) => { if (a.tipo === t) (g[a.grupo] = g[a.grupo] || []).push([a, i]); });
+      return `<h1>${esc(t)}</h1>` + Object.entries(g).map(([k, l]) => `<h2>${esc(k)}</h2><ul class="lista card">${l.map(([a, i]) => `<li><a href="#/m/atb/pp/${i}">${esc(a.nome)}</a></li>`).join('')}</ul>`).join(''); }
+    if (sub[0] === 's') { const gr = dec(sub[1] || '');
+      return `<h1>${esc(gr)}</h1><ul class="lista card">${it.map((a, i) => [a, i]).filter(([a]) => a.grupo === gr).map(([a, i]) => `<li><a href="#/m/atb/${i}">${esc(a.sindrome)}</a></li>`).join('')}</ul>`; }
+    if (sub[0] !== undefined && sub[0] !== 'sistemas') { const a = it[+sub[0]]; if (!a) return '<p>Não encontrado.</p>';
+      return det(a.sindrome, [a.grupo], a, '#/m/atb/' + sub[0]); }
+    const sis = sub[0] === 'sistemas';
+    const ICOS = {'Respiratório': 'iot', 'Urinário': 'rim', 'Abdominal': 'estomago', 'Pele e partes moles': 'curativo', 'SNC': 'cerebro', 'Sepse': 'pcr', 'IST': 'utero', 'Tropicais': 'parasita', 'Profilaxia': 'atb'};
+    const grupos = [...new Set(it.map(a => a.grupo))];
+    const cards = sis ? grupos.map((g, k) => cartao('#/m/atb/s/' + encodeURIComponent(g), g, ['#3fb27f', '#22915a', '#4f9a72', '#2f6b4f'][k % 4], ICOS[g] || 'atb', it.filter(a => a.grupo === g).length + ' síndromes'))
+      : Object.keys(CORP).map(t => cartao('#/m/atb/p/' + encodeURIComponent(t), t, CORP[t], ICOP[t], pt.filter(a => a.tipo === t).length + ' agentes'));
+    return `<h1>Guia antimicrobiano</h1><div class="buscaMod">${ico('buscar')}<input id="qAtb" type="search" placeholder="Buscar patógenos ou síndromes"></div>
+      <nav class="abasInt"><a href="#/m/atb" class="${sis ? '' : 'on'}">Patógenos</a><a href="#/m/atb/sistemas" class="${sis ? 'on' : ''}">Sistemas</a></nav>
+      <div id="rAtb"></div><div class="cartoes" id="cAtb">${cards.join('')}</div>`;
   },
   depois(sub) {
-    if (sub[0] !== undefined) return;
-    const f = () => {
-      const q = norm($('#qAtb').value), g = {};
-      (DB.antimicrobianos.itens || []).forEach((a, i) => { if (!q || norm(a.sindrome + a.grupo + a.primeira).includes(q)) (g[a.grupo] = g[a.grupo] || []).push([a, i]); });
-      $('#lAtb').innerHTML = Object.entries(g).map(([k, l]) => `<h2>${esc(k)}</h2><ul class="lista card">${l.map(([a, i]) => `<li><a href="#/m/atb/${i}">${esc(a.sindrome)}</a></li>`).join('')}</ul>`).join('') || '<p class="mut">Nada encontrado.</p>';
+    if (sub[0] !== undefined && sub[0] !== 'sistemas') return;
+    $('#qAtb').oninput = e => {
+      const q = norm(e.target.value), A = DB.antimicrobianos;
+      $('#cAtb').hidden = !!q;
+      if (!q) return ($('#rAtb').innerHTML = '');
+      const l1 = (A.patogenos || []).map((a, i) => [a, i]).filter(([a]) => norm(a.nome + ' ' + a.grupo + ' ' + a.tipo + ' ' + a.primeira).includes(q)).map(([a, i]) => `<li><a href="#/m/atb/pp/${i}">${esc(a.nome)}<br><small>${esc(a.tipo)} · ${esc(a.grupo)}</small></a></li>`);
+      const l2 = (A.itens || []).map((a, i) => [a, i]).filter(([a]) => norm(a.sindrome + ' ' + a.grupo + ' ' + a.primeira).includes(q)).map(([a, i]) => `<li><a href="#/m/atb/${i}">${esc(a.sindrome)}<br><small>${esc(a.grupo)}</small></a></li>`);
+      $('#rAtb').innerHTML = (l1.length ? `<h2>Patógenos</h2><ul class="lista card">${l1.join('')}</ul>` : '') + (l2.length ? `<h2>Síndromes</h2><ul class="lista card">${l2.join('')}</ul>` : '') || '<p class="mut">Nada encontrado.</p>';
     };
-    $('#qAtb').oninput = f; f();
   }
 });
 

@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-02T20:47:22",
+ "gerado_em": "2026-12-02T22:47:16",
  "arquivos": {
   "antimicrobianos": {
    "arquivo": "antimicrobianos.json",
-   "versao": "2026.12.02",
-   "sha1": "96bea9ca3517",
-   "tamanho": 10730
+   "versao": "2026.12.03",
+   "sha1": "9741c2898a9d",
+   "tamanho": 30359
   },
   "anvisa_precos": {
    "arquivo": "anvisa_precos.json",
@@ -49,6 +49,12 @@
    "sha1": "76cff48919c8",
    "tamanho": 15740
   },
+  "diretrizes": {
+   "arquivo": "diretrizes.json",
+   "versao": "2026.12.02",
+   "sha1": "a1327f28aadc",
+   "tamanho": 71468
+  },
   "exames": {
    "arquivo": "exames.json",
    "versao": "2026.12.02",
@@ -69,9 +75,9 @@
   },
   "medicamentos": {
    "arquivo": "medicamentos.json",
-   "versao": "2026.12.02",
-   "sha1": "8682350160b1",
-   "tamanho": 29628
+   "versao": "2026.12.03",
+   "sha1": "989ac8758f84",
+   "tamanho": 194854
   },
   "noticias": {
    "arquivo": "noticias.json",
@@ -93,9 +99,9 @@
   },
   "protocolos": {
    "arquivo": "protocolos.json",
-   "versao": "2026.12.02",
-   "sha1": "f555fbdac5f5",
-   "tamanho": 19605
+   "versao": "2026.12.03",
+   "sha1": "332b5943d78c",
+   "tamanho": 59330
   },
   "vacinas": {
    "arquivo": "vacinas.json",

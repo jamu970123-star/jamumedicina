@@ -1,171 +1,590 @@
 {
-"versao": "2026.12.02",
+"versao": "2026.12.03",
 "fonte": "Resumos clínicos baseados em diretrizes (Ministério da Saúde, sociedades brasileiras, AHA/ILCOR, Surviving Sepsis, ADA, GINA). Material de apoio, não substitui avaliação clínica.",
 "itens": [
 {
-"esp": "Emergência",
 "titulo": "Sepse e choque séptico",
-"texto": "## Reconhecimento\n- qSOFA (≥ 2): FR ≥ 22, PAS ≤ 100, alteração do nível de consciência — triagem, não diagnóstico.\n- Choque séptico: vasopressor para PAM ≥ 65 + lactato > 2 mmol/L apesar de volume.\n\n## Pacote da 1ª hora\n1. Lactato (repetir se > 2).\n2. Hemoculturas antes do antibiótico (sem atrasá-lo).\n3. Antibiótico de amplo espectro (ver Guia Antimicrobiano).\n4. Cristaloide 30 mL/kg se hipotensão ou lactato ≥ 4 (preferir Ringer lactato), reavaliando responsividade.\n5. Noradrenalina se PAM < 65 durante/após volume.\n\n## Depois\n- Hidrocortisona 50 mg 6/6h se dose crescente de vasopressor.\n- Vasopressina 0,03 UI/min como 2º vasopressor.\n- Controle do foco em até 6–12h."
+"texto": "## Reconhecimento\n- qSOFA (≥ 2): FR ≥ 22, PAS ≤ 100, alteração do nível de consciência — triagem, não diagnóstico.\n- Choque séptico: vasopressor para PAM ≥ 65 + lactato > 2 mmol/L apesar de volume.\n\n## Pacote da 1ª hora\n1. Lactato (repetir se > 2).\n2. Hemoculturas antes do antibiótico (sem atrasá-lo).\n3. Antibiótico de amplo espectro (ver Guia Antimicrobiano).\n4. Cristaloide 30 mL/kg se hipotensão ou lactato ≥ 4 (preferir Ringer lactato), reavaliando responsividade.\n5. Noradrenalina se PAM < 65 durante/após volume.\n\n## Depois\n- Hidrocortisona 50 mg 6/6h se dose crescente de vasopressor.\n- Vasopressina 0,03 UI/min como 2º vasopressor.\n- Controle do foco em até 6–12h.",
+"bloco": "Emergência",
+"sistema": "Infecções graves",
+"busca": "sepsis septic shock guideline"
 },
 {
-"esp": "Cardiologia",
 "titulo": "Síndrome coronariana aguda",
-"texto": "## Primeiros 10 minutos\n- ECG em até 10 min da chegada; repetir se dor persistente.\n- Troponina (preferir alta sensibilidade; algoritmo 0/1h ou 0/2h).\n\n## Tratamento inicial\n- AAS 162–300 mg mastigado.\n- O2 apenas se SatO2 < 90%.\n- Nitrato SL se dor (evitar se PAS < 90, IAM de VD, uso de inibidor de PDE-5).\n- Morfina só se dor refratária.\n- Inibidor P2Y12 (clopidogrel 300–600 mg; ticagrelor 180 mg) conforme estratégia.\n- Anticoagulação: enoxaparina 1 mg/kg 12/12h (> 75 anos: 0,75 mg/kg, sem bolus).\n\n## IAM com supra de ST\n- Angioplastia primária se porta-balão < 90 min (ou < 120 min com transferência).\n- Se indisponível: fibrinólise em até 30 min (tenecteplase/alteplase/estreptoquinase) e transferência."
+"texto": "## Primeiros 10 minutos\n- ECG em até 10 min da chegada; repetir se dor persistente.\n- Troponina (preferir alta sensibilidade; algoritmo 0/1h ou 0/2h).\n\n## Tratamento inicial\n- AAS 162–300 mg mastigado.\n- O2 apenas se SatO2 < 90%.\n- Nitrato SL se dor (evitar se PAS < 90, IAM de VD, uso de inibidor de PDE-5).\n- Morfina só se dor refratária.\n- Inibidor P2Y12 (clopidogrel 300–600 mg; ticagrelor 180 mg) conforme estratégia.\n- Anticoagulação: enoxaparina 1 mg/kg 12/12h (> 75 anos: 0,75 mg/kg, sem bolus).\n\n## IAM com supra de ST\n- Angioplastia primária se porta-balão < 90 min (ou < 120 min com transferência).\n- Se indisponível: fibrinólise em até 30 min (tenecteplase/alteplase/estreptoquinase) e transferência.",
+"bloco": "Emergência",
+"sistema": "Cardiovascular",
+"busca": "acute coronary syndrome guideline"
 },
 {
-"esp": "Neurologia",
 "titulo": "AVC isquêmico agudo",
-"texto": "## Fase pré-hospitalar e chegada\n- Escala de Cincinnati/SAMU; hora do último momento visto bem.\n- Glicemia capilar imediata (excluir hipoglicemia).\n- TC de crânio sem contraste em até 25 min.\n\n## Trombólise (alteplase 0,9 mg/kg, máx. 90 mg; 10% bolus e restante em 60 min)\n- Até 4,5h do início.\n- PA < 185/110 antes e < 180/105 por 24h após.\n- Excluir hemorragia, cirurgia/trauma recentes, anticoagulação plena, plaquetas < 100.000, glicemia < 50.\n\n## Trombectomia\n- Oclusão de grande vaso até 6h (até 24h com critérios de imagem).\n\n## Sem trombólise\n- Tratar PA apenas se > 220/120.\n- AAS 160–300 mg em 24–48h."
+"texto": "## Fase pré-hospitalar e chegada\n- Escala de Cincinnati/SAMU; hora do último momento visto bem.\n- Glicemia capilar imediata (excluir hipoglicemia).\n- TC de crânio sem contraste em até 25 min.\n\n## Trombólise (alteplase 0,9 mg/kg, máx. 90 mg; 10% bolus e restante em 60 min)\n- Até 4,5h do início.\n- PA < 185/110 antes e < 180/105 por 24h após.\n- Excluir hemorragia, cirurgia/trauma recentes, anticoagulação plena, plaquetas < 100.000, glicemia < 50.\n\n## Trombectomia\n- Oclusão de grande vaso até 6h (até 24h com critérios de imagem).\n\n## Sem trombólise\n- Tratar PA apenas se > 220/120.\n- AAS 160–300 mg em 24–48h.",
+"bloco": "Emergência",
+"sistema": "Neurologia",
+"busca": "acute ischemic stroke guideline"
 },
 {
-"esp": "Endocrinologia",
 "titulo": "Cetoacidose diabética (adulto)",
-"texto": "## Diagnóstico\n- Glicemia > 250 (ou DM conhecido), pH < 7,3 e/ou HCO3 < 18, cetonemia/cetonúria.\n\n## Hidratação\n- SF 0,9% 15–20 mL/kg na 1ª hora (1–1,5 L).\n- Depois, 250–500 mL/h conforme estado volêmico; trocar por SF 0,45% se Na corrigido normal/alto.\n- Glicemia < 200–250: adicionar SG 5%.\n\n## Potássio (antes da insulina)\n- K < 3,3: repor 20–30 mEq/h e adiar insulina.\n- K 3,3–5,2: 20–30 mEq em cada litro de soro.\n- K > 5,2: não repor; dosar a cada 2h.\n\n## Insulina regular\n- 0,1 UI/kg bolus + 0,1 UI/kg/h (ou 0,14 UI/kg/h sem bolus).\n- Queda alvo 50–75 mg/dL/h.\n\n## Resolução\n- Glicemia < 200 + 2 de: HCO3 ≥ 15, pH > 7,3, AG ≤ 12.\n- Insulina SC 1–2h antes de suspender a IV."
+"texto": "## Diagnóstico\n- Glicemia > 250 (ou DM conhecido), pH < 7,3 e/ou HCO3 < 18, cetonemia/cetonúria.\n\n## Hidratação\n- SF 0,9% 15–20 mL/kg na 1ª hora (1–1,5 L).\n- Depois, 250–500 mL/h conforme estado volêmico; trocar por SF 0,45% se Na corrigido normal/alto.\n- Glicemia < 200–250: adicionar SG 5%.\n\n## Potássio (antes da insulina)\n- K < 3,3: repor 20–30 mEq/h e adiar insulina.\n- K 3,3–5,2: 20–30 mEq em cada litro de soro.\n- K > 5,2: não repor; dosar a cada 2h.\n\n## Insulina regular\n- 0,1 UI/kg bolus + 0,1 UI/kg/h (ou 0,14 UI/kg/h sem bolus).\n- Queda alvo 50–75 mg/dL/h.\n\n## Resolução\n- Glicemia < 200 + 2 de: HCO3 ≥ 15, pH > 7,3, AG ≤ 12.\n- Insulina SC 1–2h antes de suspender a IV.",
+"bloco": "Emergência",
+"sistema": "Metabólico",
+"busca": "diabetic ketoacidosis management"
 },
 {
-"esp": "Emergência",
 "titulo": "Anafilaxia",
-"texto": "## Tratamento imediato\n1. Adrenalina IM no vasto lateral: 0,01 mg/kg (máx. 0,5 mg adulto; 0,3 mg criança) — solução 1 mg/mL. Repetir a cada 5–15 min.\n2. Posição supina com pernas elevadas (sentado se dispneia; decúbito lateral se gestante).\n3. O2 alto fluxo; acesso venoso; SF 0,9% 20 mL/kg (adulto 1–2 L).\n\n## Adjuvantes\n- Salbutamol se broncoespasmo.\n- Anti-histamínicos e corticoides: apenas adjuvantes (não substituem a adrenalina).\n\n## Refratária\n- Adrenalina em infusão 0,05–0,1 mcg/kg/min.\n- Em uso de betabloqueador: glucagon 1–5 mg IV.\n\n## Alta\n- Observar ≥ 6–12h (risco de reação bifásica); orientar autoinjetor e encaminhar ao alergista."
+"texto": "## Tratamento imediato\n1. Adrenalina IM no vasto lateral: 0,01 mg/kg (máx. 0,5 mg adulto; 0,3 mg criança) — solução 1 mg/mL. Repetir a cada 5–15 min.\n2. Posição supina com pernas elevadas (sentado se dispneia; decúbito lateral se gestante).\n3. O2 alto fluxo; acesso venoso; SF 0,9% 20 mL/kg (adulto 1–2 L).\n\n## Adjuvantes\n- Salbutamol se broncoespasmo.\n- Anti-histamínicos e corticoides: apenas adjuvantes (não substituem a adrenalina).\n\n## Refratária\n- Adrenalina em infusão 0,05–0,1 mcg/kg/min.\n- Em uso de betabloqueador: glucagon 1–5 mg IV.\n\n## Alta\n- Observar ≥ 6–12h (risco de reação bifásica); orientar autoinjetor e encaminhar ao alergista.",
+"bloco": "Emergência",
+"sistema": "Alergia e choque",
+"busca": "anaphylaxis guideline"
 },
 {
-"esp": "Pneumologia",
 "titulo": "Crise de asma (adulto e criança)",
-"texto": "## Avaliação\n- Leve/moderada: fala frases, FC < 120, SatO2 90–95%.\n- Grave: fala palavras, uso de musculatura acessória, SatO2 < 90%, PFE < 50%.\n- Risco de vida: silêncio respiratório, cianose, confusão.\n\n## Tratamento\n- Salbutamol spray com espaçador 4–10 jatos (criança 1 jato/2–3 kg) a cada 20 min na 1ª hora.\n- Ipratrópio associado nas crises moderadas/graves.\n- Corticoide sistêmico na 1ª hora: prednisona 40–50 mg (criança prednisolona 1–2 mg/kg, máx. 40 mg).\n- O2 para SatO2 93–95% (criança 94–98%).\n- Grave: sulfato de magnésio 2 g IV (criança 25–50 mg/kg).\n\n## Alta\n- Corticoide 5–7 dias; iniciar/ajustar corticoide inalatório."
+"texto": "## Avaliação\n- Leve/moderada: fala frases, FC < 120, SatO2 90–95%.\n- Grave: fala palavras, uso de musculatura acessória, SatO2 < 90%, PFE < 50%.\n- Risco de vida: silêncio respiratório, cianose, confusão.\n\n## Tratamento\n- Salbutamol spray com espaçador 4–10 jatos (criança 1 jato/2–3 kg) a cada 20 min na 1ª hora.\n- Ipratrópio associado nas crises moderadas/graves.\n- Corticoide sistêmico na 1ª hora: prednisona 40–50 mg (criança prednisolona 1–2 mg/kg, máx. 40 mg).\n- O2 para SatO2 93–95% (criança 94–98%).\n- Grave: sulfato de magnésio 2 g IV (criança 25–50 mg/kg).\n\n## Alta\n- Corticoide 5–7 dias; iniciar/ajustar corticoide inalatório.",
+"bloco": "Emergência",
+"sistema": "Respiratório",
+"busca": "acute asthma exacerbation management"
 },
 {
-"esp": "Emergência",
 "titulo": "Hipercalemia",
-"texto": "## Estabilizar membrana (se alteração no ECG ou K ≥ 6,5)\n- Gluconato de cálcio 10% 10–30 mL IV em 5–10 min (repetir se ECG persistir).\n\n## Deslocar K para dentro da célula\n- Insulina regular 10 UI IV + glicose 25–50 g (SG 50% 50–100 mL); monitorar glicemia.\n- Salbutamol nebulização 10–20 mg.\n- Bicarbonato apenas se acidose metabólica.\n\n## Remover K\n- Furosemida (se volemia/diurese adequadas).\n- Resinas trocadoras (poliestirenossulfonato de cálcio).\n- Diálise se refratária, IRA oligúrica ou K muito alto."
+"texto": "## Estabilizar membrana (se alteração no ECG ou K ≥ 6,5)\n- Gluconato de cálcio 10% 10–30 mL IV em 5–10 min (repetir se ECG persistir).\n\n## Deslocar K para dentro da célula\n- Insulina regular 10 UI IV + glicose 25–50 g (SG 50% 50–100 mL); monitorar glicemia.\n- Salbutamol nebulização 10–20 mg.\n- Bicarbonato apenas se acidose metabólica.\n\n## Remover K\n- Furosemida (se volemia/diurese adequadas).\n- Resinas trocadoras (poliestirenossulfonato de cálcio).\n- Diálise se refratária, IRA oligúrica ou K muito alto.",
+"bloco": "Emergência",
+"sistema": "Metabólico",
+"busca": "hyperkalemia emergency management"
 },
 {
-"esp": "Neurologia",
 "titulo": "Estado de mal epiléptico",
-"texto": "## 0–5 min\n- ABC, O2, glicemia capilar (hipoglicemia: tiamina 100 mg + glicose 50%).\n\n## 5–20 min — benzodiazepínico\n- Diazepam 10 mg IV (criança 0,3 mg/kg, máx. 10 mg), repetir 1x; ou\n- Midazolam 10 mg IM (> 40 kg; 5 mg 13–40 kg) / 0,2 mg/kg IN.\n\n## 20–40 min — 2ª linha\n- Fenitoína 20 mg/kg IV (máx. 50 mg/min) em SF; ou\n- Ácido valproico 40 mg/kg IV (máx. 3 g); ou levetiracetam 60 mg/kg (máx. 4,5 g).\n\n## > 40 min — refratário\n- IOT e infusão contínua (midazolam, propofol ou tiopental) com EEG."
+"texto": "## 0–5 min\n- ABC, O2, glicemia capilar (hipoglicemia: tiamina 100 mg + glicose 50%).\n\n## 5–20 min — benzodiazepínico\n- Diazepam 10 mg IV (criança 0,3 mg/kg, máx. 10 mg), repetir 1x; ou\n- Midazolam 10 mg IM (> 40 kg; 5 mg 13–40 kg) / 0,2 mg/kg IN.\n\n## 20–40 min — 2ª linha\n- Fenitoína 20 mg/kg IV (máx. 50 mg/min) em SF; ou\n- Ácido valproico 40 mg/kg IV (máx. 3 g); ou levetiracetam 60 mg/kg (máx. 4,5 g).\n\n## > 40 min — refratário\n- IOT e infusão contínua (midazolam, propofol ou tiopental) com EEG.",
+"bloco": "Emergência",
+"sistema": "Neurologia",
+"busca": "status epilepticus guideline"
 },
 {
-"esp": "Obstetrícia",
 "titulo": "Pré-eclâmpsia grave e eclâmpsia",
-"texto": "## Critérios de gravidade\n- PA ≥ 160/110, sintomas neurológicos/visuais, dor epigástrica, plaquetas < 100.000, elevação de transaminases, creatinina > 1,1, edema pulmonar.\n\n## Sulfato de magnésio (Zuspan)\n- Ataque: 4 g IV em 15–20 min.\n- Manutenção: 1 g/h por 24h (após parto ou última crise).\n- Monitorar reflexo patelar, FR ≥ 16, diurese ≥ 25 mL/h. Antídoto: gluconato de cálcio 10% 10 mL.\n\n## Anti-hipertensivo (PA ≥ 160/110)\n- Hidralazina 5 mg IV a cada 20 min (máx. 30 mg); ou nifedipino 10 mg VO a cada 30 min.\n- Alvo: PAS 140–150 / PAD 90–100.\n\n## Resolução da gestação conforme IG e estabilidade."
+"texto": "## Critérios de gravidade\n- PA ≥ 160/110, sintomas neurológicos/visuais, dor epigástrica, plaquetas < 100.000, elevação de transaminases, creatinina > 1,1, edema pulmonar.\n\n## Sulfato de magnésio (Zuspan)\n- Ataque: 4 g IV em 15–20 min.\n- Manutenção: 1 g/h por 24h (após parto ou última crise).\n- Monitorar reflexo patelar, FR ≥ 16, diurese ≥ 25 mL/h. Antídoto: gluconato de cálcio 10% 10 mL.\n\n## Anti-hipertensivo (PA ≥ 160/110)\n- Hidralazina 5 mg IV a cada 20 min (máx. 30 mg); ou nifedipino 10 mg VO a cada 30 min.\n- Alvo: PAS 140–150 / PAD 90–100.\n\n## Resolução da gestação conforme IG e estabilidade.",
+"bloco": "Obstetrícia",
+"sistema": "Emergências obstétricas",
+"busca": "preeclampsia guideline"
 },
 {
-"esp": "Pediatria",
 "titulo": "Desidratação na criança (planos do MS)",
-"texto": "## Plano A — sem desidratação\n- Aumentar oferta de líquidos; SRO após cada evacuação: < 1 ano 50–100 mL; 1–10 anos 100–200 mL; > 10 anos à vontade.\n- Zinco 10 dias (< 6 meses 10 mg/dia; ≥ 6 meses 20 mg/dia).\n\n## Plano B — desidratação\n- SRO 50–100 mL/kg em 4–6h, na unidade de saúde. Reavaliar com frequência.\n\n## Plano C — desidratação grave\n- < 5 anos: fase rápida SF 0,9% 20 mL/kg em 30 min, repetir até hidratar; depois manutenção + reposição.\n- ≥ 5 anos: SF 0,9% 30 mL/kg em 30 min, depois Ringer lactato 70 mL/kg em 2h30.\n- Reavaliar a cada 15–30 min."
+"texto": "## Plano A — sem desidratação\n- Aumentar oferta de líquidos; SRO após cada evacuação: < 1 ano 50–100 mL; 1–10 anos 100–200 mL; > 10 anos à vontade.\n- Zinco 10 dias (< 6 meses 10 mg/dia; ≥ 6 meses 20 mg/dia).\n\n## Plano B — desidratação\n- SRO 50–100 mL/kg em 4–6h, na unidade de saúde. Reavaliar com frequência.\n\n## Plano C — desidratação grave\n- < 5 anos: fase rápida SF 0,9% 20 mL/kg em 30 min, repetir até hidratar; depois manutenção + reposição.\n- ≥ 5 anos: SF 0,9% 30 mL/kg em 30 min, depois Ringer lactato 70 mL/kg em 2h30.\n- Reavaliar a cada 15–30 min.",
+"bloco": "Pediatria",
+"sistema": "Gastroenterologia",
+"busca": "acute gastroenteritis dehydration children"
 },
 {
-"esp": "Infectologia",
 "titulo": "Dengue – classificação e hidratação",
-"texto": "## Grupo A (sem sinais de alarme, sem comorbidade)\n- Hidratação oral: adulto 60 mL/kg/dia (1/3 SRO). Retorno no fim da febre.\n\n## Grupo B (sangramento de pele ou condição especial/comorbidade)\n- Hemograma; hidratação oral; reavaliação.\n\n## Grupo C (sinal de alarme)\n- SF 0,9% 10 mL/kg na 1ª hora, reavaliar; até 3 fases. Internação.\n- Sinais de alarme: dor abdominal intensa, vômitos persistentes, acúmulo de líquidos, hipotensão postural, hepatomegalia > 2 cm, sangramento de mucosa, letargia, aumento do hematócrito.\n\n## Grupo D (choque)\n- SF 0,9% 20 mL/kg em 20 min, repetir até 3x. UTI.\n\n## Evitar\n- AAS e AINEs. Usar dipirona/paracetamol. Notificação compulsória."
+"texto": "## Grupo A (sem sinais de alarme, sem comorbidade)\n- Hidratação oral: adulto 60 mL/kg/dia (1/3 SRO). Retorno no fim da febre.\n\n## Grupo B (sangramento de pele ou condição especial/comorbidade)\n- Hemograma; hidratação oral; reavaliação.\n\n## Grupo C (sinal de alarme)\n- SF 0,9% 10 mL/kg na 1ª hora, reavaliar; até 3 fases. Internação.\n- Sinais de alarme: dor abdominal intensa, vômitos persistentes, acúmulo de líquidos, hipotensão postural, hepatomegalia > 2 cm, sangramento de mucosa, letargia, aumento do hematócrito.\n\n## Grupo D (choque)\n- SF 0,9% 20 mL/kg em 20 min, repetir até 3x. UTI.\n\n## Evitar\n- AAS e AINEs. Usar dipirona/paracetamol. Notificação compulsória.",
+"bloco": "Clínica",
+"sistema": "Infectologia",
+"busca": "dengue management guideline"
 },
 {
-"esp": "Cardiologia",
 "titulo": "Fibrilação atrial – manejo agudo",
-"texto": "## Instável (hipotensão, choque, EAP, dor isquêmica)\n- Cardioversão elétrica sincronizada 120–200 J bifásico.\n\n## Estável\n- Controle de FC: betabloqueador (metoprolol 2,5–5 mg IV) ou diltiazem; amiodarona se IC/FE reduzida.\n- Alvo FC < 110 em repouso.\n- Cardioversão se < 48h (ou ECO transesofágico/anticoagulação ≥ 3 semanas).\n\n## Anticoagulação\n- CHA2DS2-VASc ≥ 2 (homem) ou ≥ 3 (mulher): anticoagular (ver Calculadoras).\n- Avaliar risco de sangramento com HAS-BLED."
+"texto": "## Instável (hipotensão, choque, EAP, dor isquêmica)\n- Cardioversão elétrica sincronizada 120–200 J bifásico.\n\n## Estável\n- Controle de FC: betabloqueador (metoprolol 2,5–5 mg IV) ou diltiazem; amiodarona se IC/FE reduzida.\n- Alvo FC < 110 em repouso.\n- Cardioversão se < 48h (ou ECO transesofágico/anticoagulação ≥ 3 semanas).\n\n## Anticoagulação\n- CHA2DS2-VASc ≥ 2 (homem) ou ≥ 3 (mulher): anticoagular (ver Calculadoras).\n- Avaliar risco de sangramento com HAS-BLED.",
+"bloco": "Clínica",
+"sistema": "Cardiologia",
+"busca": "atrial fibrillation guideline"
 },
 {
-"esp": "Emergência",
 "titulo": "Intoxicação exógena – abordagem",
-"texto": "## Geral\n- ABC, glicemia capilar, ECG (QRS e QT), temperatura.\n- Identificar a toxíndrome: colinérgica, anticolinérgica, simpaticomimética, opioide, sedativo-hipnótica.\n- Carvão ativado 1 g/kg até 1–2h da ingestão se via aérea protegida.\n\n## Antídotos principais\n- Paracetamol: N-acetilcisteína.\n- Opioides: naloxona.\n- Benzodiazepínicos: flumazenil (com cautela).\n- Organofosforados/carbamatos: atropina (+ pralidoxima).\n- Tricíclicos (QRS > 100 ms): bicarbonato 1–2 mEq/kg.\n- Betabloqueador: glucagon. Bloqueador de canal de Ca: cálcio, insulina em altas doses.\n\n## CIATox / Disque-Intoxicação: 0800 722 6001"
+"texto": "## Geral\n- ABC, glicemia capilar, ECG (QRS e QT), temperatura.\n- Identificar a toxíndrome: colinérgica, anticolinérgica, simpaticomimética, opioide, sedativo-hipnótica.\n- Carvão ativado 1 g/kg até 1–2h da ingestão se via aérea protegida.\n\n## Antídotos principais\n- Paracetamol: N-acetilcisteína.\n- Opioides: naloxona.\n- Benzodiazepínicos: flumazenil (com cautela).\n- Organofosforados/carbamatos: atropina (+ pralidoxima).\n- Tricíclicos (QRS > 100 ms): bicarbonato 1–2 mEq/kg.\n- Betabloqueador: glucagon. Bloqueador de canal de Ca: cálcio, insulina em altas doses.\n\n## CIATox / Disque-Intoxicação: 0800 722 6001",
+"bloco": "Emergência",
+"sistema": "Toxicologia",
+"busca": "acute poisoning management"
 },
 {
-"esp": "Cardiologia",
 "titulo": "Hipertensão arterial sistêmica",
-"texto": "## Diagnóstico\n- PA de consultório ≥ 140/90 em 2 ou mais consultas, ou MAPA 24h ≥ 130/80, ou MRPA ≥ 130/80.\n\n## Avaliação inicial\n- Creatinina/TFG, K, glicemia, perfil lipídico, ácido úrico, urina 1, albuminúria, ECG.\n\n## Tratamento\n- Mudança de estilo de vida para todos.\n- Estágio 1 com baixo risco: pode iniciar com monoterapia.\n- Maioria: combinação de 2 fármacos em dose baixa (IECA/BRA + BCC ou tiazídico).\n- Meta geral < 130/80 se tolerado.\n- Resistente (3 fármacos incluindo diurético): associar espironolactona."
+"texto": "## Diagnóstico\n- PA de consultório ≥ 140/90 em 2 ou mais consultas, ou MAPA 24h ≥ 130/80, ou MRPA ≥ 130/80.\n\n## Avaliação inicial\n- Creatinina/TFG, K, glicemia, perfil lipídico, ácido úrico, urina 1, albuminúria, ECG.\n\n## Tratamento\n- Mudança de estilo de vida para todos.\n- Estágio 1 com baixo risco: pode iniciar com monoterapia.\n- Maioria: combinação de 2 fármacos em dose baixa (IECA/BRA + BCC ou tiazídico).\n- Meta geral < 130/80 se tolerado.\n- Resistente (3 fármacos incluindo diurético): associar espironolactona.",
+"bloco": "Clínica",
+"sistema": "Cardiologia",
+"busca": "hypertension guideline"
 },
 {
-"esp": "Endocrinologia",
 "titulo": "Diabetes mellitus tipo 2",
-"texto": "## Diagnóstico\n- Glicemia de jejum ≥ 126, HbA1c ≥ 6,5%, TOTG 2h ≥ 200 ou glicemia ao acaso ≥ 200 com sintomas.\n\n## Tratamento\n- Metformina é a base (se TFG ≥ 30).\n- Doença cardiovascular, IC ou DRC: iSGLT2 e/ou agonista GLP-1 independentemente da HbA1c.\n- HbA1c > 9% ou sintomas catabólicos: considerar insulina.\n- Meta individualizada de HbA1c (geral < 7%).\n\n## Rastreio de complicações (anual)\n- Fundo de olho, albuminúria/TFG, exame dos pés (monofilamento), perfil lipídico."
+"texto": "## Diagnóstico\n- Glicemia de jejum ≥ 126, HbA1c ≥ 6,5%, TOTG 2h ≥ 200 ou glicemia ao acaso ≥ 200 com sintomas.\n\n## Tratamento\n- Metformina é a base (se TFG ≥ 30).\n- Doença cardiovascular, IC ou DRC: iSGLT2 e/ou agonista GLP-1 independentemente da HbA1c.\n- HbA1c > 9% ou sintomas catabólicos: considerar insulina.\n- Meta individualizada de HbA1c (geral < 7%).\n\n## Rastreio de complicações (anual)\n- Fundo de olho, albuminúria/TFG, exame dos pés (monofilamento), perfil lipídico.",
+"bloco": "Clínica",
+"sistema": "Endocrinologia",
+"busca": "type 2 diabetes standards of care"
 },
 {
-"esp": "Endocrinologia",
 "titulo": "Estado hiperosmolar hiperglicêmico",
-"texto": "## Diagnóstico\n- Glicemia > 600, osmolaridade efetiva > 320, pH > 7,3, cetose ausente/leve, alteração do nível de consciência.\n\n## Tratamento\n- Hidratação vigorosa: SF 0,9% 1–1,5 L na 1ª hora; depois conforme Na corrigido.\n- Reposição de K como na CAD.\n- Insulina regular 0,05–0,1 UI/kg/h após iniciar hidratação.\n- Reduzir osmolaridade no máximo 3–8 mOsm/kg/h.\n- Profilaxia de TEV; investigar fator precipitante."
+"texto": "## Diagnóstico\n- Glicemia > 600, osmolaridade efetiva > 320, pH > 7,3, cetose ausente/leve, alteração do nível de consciência.\n\n## Tratamento\n- Hidratação vigorosa: SF 0,9% 1–1,5 L na 1ª hora; depois conforme Na corrigido.\n- Reposição de K como na CAD.\n- Insulina regular 0,05–0,1 UI/kg/h após iniciar hidratação.\n- Reduzir osmolaridade no máximo 3–8 mOsm/kg/h.\n- Profilaxia de TEV; investigar fator precipitante.",
+"bloco": "Emergência",
+"sistema": "Metabólico",
+"busca": "hyperosmolar hyperglycemic state"
 },
 {
-"esp": "Pneumologia",
 "titulo": "DPOC estável",
-"texto": "## Diagnóstico\n- Espirometria: VEF1/CVF < 0,70 pós-broncodilatador em paciente com sintomas e exposição.\n\n## Tratamento\n- Cessação do tabagismo, vacinação (influenza, pneumocócica, COVID).\n- Broncodilatador de longa ação (LAMA e/ou LABA).\n- Exacerbações frequentes com eosinófilos ≥ 300: associar corticoide inalatório.\n- Reabilitação pulmonar.\n- O2 domiciliar se PaO2 ≤ 55 ou SpO2 ≤ 88% em repouso."
+"texto": "## Diagnóstico\n- Espirometria: VEF1/CVF < 0,70 pós-broncodilatador em paciente com sintomas e exposição.\n\n## Tratamento\n- Cessação do tabagismo, vacinação (influenza, pneumocócica, COVID).\n- Broncodilatador de longa ação (LAMA e/ou LABA).\n- Exacerbações frequentes com eosinófilos ≥ 300: associar corticoide inalatório.\n- Reabilitação pulmonar.\n- O2 domiciliar se PaO2 ≤ 55 ou SpO2 ≤ 88% em repouso.",
+"bloco": "Clínica",
+"sistema": "Pneumologia",
+"busca": "COPD GOLD management"
 },
 {
-"esp": "Pneumologia",
 "titulo": "Tuberculose pulmonar",
-"texto": "## Diagnóstico\n- Teste rápido molecular (TRM-TB) no escarro; baciloscopia; cultura com teste de sensibilidade.\n\n## Tratamento (adultos – esquema básico)\n- Fase intensiva: RHZE por 2 meses.\n- Fase de manutenção: RH por 4 meses.\n- Dose pelo peso (comprimidos em dose fixa combinada).\n\n## Lembretes\n- Notificação compulsória; TDO (tratamento diretamente observado).\n- Testar HIV em todos.\n- Avaliar contatos."
+"texto": "## Diagnóstico\n- Teste rápido molecular (TRM-TB) no escarro; baciloscopia; cultura com teste de sensibilidade.\n\n## Tratamento (adultos – esquema básico)\n- Fase intensiva: RHZE por 2 meses.\n- Fase de manutenção: RH por 4 meses.\n- Dose pelo peso (comprimidos em dose fixa combinada).\n\n## Lembretes\n- Notificação compulsória; TDO (tratamento diretamente observado).\n- Testar HIV em todos.\n- Avaliar contatos.",
+"bloco": "Clínica",
+"sistema": "Infectologia",
+"busca": "pulmonary tuberculosis treatment guideline"
 },
 {
-"esp": "Gastroenterologia",
 "titulo": "Hemorragia digestiva alta",
-"texto": "## Avaliação inicial\n- ABC, 2 acessos calibrosos, tipagem, hemograma, coagulograma.\n- Escore de Glasgow-Blatchford (≤ 1: considerar alta precoce).\n\n## Tratamento\n- Transfundir se Hb < 7 (< 8 em coronariopatas).\n- IBP: omeprazol 80 mg IV e 40 mg 12/12h.\n- Suspeita de varizes: terlipressina 2 mg IV 4/4h + ceftriaxona 1 g/dia.\n- EDA em até 24h (até 12h se varicosa ou instável)."
+"texto": "## Avaliação inicial\n- ABC, 2 acessos calibrosos, tipagem, hemograma, coagulograma.\n- Escore de Glasgow-Blatchford (≤ 1: considerar alta precoce).\n\n## Tratamento\n- Transfundir se Hb < 7 (< 8 em coronariopatas).\n- IBP: omeprazol 80 mg IV e 40 mg 12/12h.\n- Suspeita de varizes: terlipressina 2 mg IV 4/4h + ceftriaxona 1 g/dia.\n- EDA em até 24h (até 12h se varicosa ou instável).",
+"bloco": "Emergência",
+"sistema": "Gastroenterologia",
+"busca": "upper gastrointestinal bleeding guideline"
 },
 {
-"esp": "Gastroenterologia",
 "titulo": "Cirrose descompensada – encefalopatia hepática",
-"texto": "## Avaliação\n- Graduar (West Haven) e buscar precipitante: infecção (PBE), HDA, constipação, distúrbio eletrolítico, sedativos.\n\n## Tratamento\n- Lactulose 20–30 mL VO 2 a 4x/dia (alvo 2–3 evacuações pastosas/dia).\n- Rifaximina 550 mg 12/12h em recorrência.\n- Proteger via aérea em grau III–IV.\n- Não restringir proteínas."
+"texto": "## Avaliação\n- Graduar (West Haven) e buscar precipitante: infecção (PBE), HDA, constipação, distúrbio eletrolítico, sedativos.\n\n## Tratamento\n- Lactulose 20–30 mL VO 2 a 4x/dia (alvo 2–3 evacuações pastosas/dia).\n- Rifaximina 550 mg 12/12h em recorrência.\n- Proteger via aérea em grau III–IV.\n- Não restringir proteínas.",
+"bloco": "Clínica",
+"sistema": "Gastroenterologia",
+"busca": "hepatic encephalopathy cirrhosis guideline"
 },
 {
-"esp": "Nefrologia",
 "titulo": "Lesão renal aguda",
-"texto": "## Definição (KDIGO)\n- Aumento de creatinina ≥ 0,3 mg/dL em 48h ou ≥ 1,5x a basal em 7 dias, ou diurese < 0,5 mL/kg/h por 6h.\n\n## Abordagem\n- Classificar: pré-renal, renal (NTA, GN, NIA) ou pós-renal (USG).\n- Suspender nefrotóxicos; ajustar doses.\n- Volume se hipovolemia; evitar hipervolemia.\n\n## Indicações de diálise (AEIOU)\n- Acidose refratária, distúrbio Eletrolítico (K) refratário, Intoxicação dialisável, sobrecarga de vOlume refratária, Uremia (pericardite, encefalopatia)."
+"texto": "## Definição (KDIGO)\n- Aumento de creatinina ≥ 0,3 mg/dL em 48h ou ≥ 1,5x a basal em 7 dias, ou diurese < 0,5 mL/kg/h por 6h.\n\n## Abordagem\n- Classificar: pré-renal, renal (NTA, GN, NIA) ou pós-renal (USG).\n- Suspender nefrotóxicos; ajustar doses.\n- Volume se hipovolemia; evitar hipervolemia.\n\n## Indicações de diálise (AEIOU)\n- Acidose refratária, distúrbio Eletrolítico (K) refratário, Intoxicação dialisável, sobrecarga de vOlume refratária, Uremia (pericardite, encefalopatia).",
+"bloco": "Clínica",
+"sistema": "Nefrologia",
+"busca": "acute kidney injury guideline"
 },
 {
-"esp": "Infectologia",
 "titulo": "Infecção pelo HIV – exposição (PEP)",
-"texto": "## Indicação\n- Exposição de risco até 72h (idealmente em até 2h).\n\n## Esquema preferencial (PCDT MS)\n- Tenofovir/lamivudina (TDF/3TC) 300/300 mg 1 comprimido/dia + dolutegravir 50 mg 1x/dia por 28 dias.\n\n## Seguimento\n- Testes rápidos para HIV, sífilis e hepatites na consulta inicial e em 30 e 90 dias.\n- Avaliar PrEP após a PEP."
+"texto": "## Indicação\n- Exposição de risco até 72h (idealmente em até 2h).\n\n## Esquema preferencial (PCDT MS)\n- Tenofovir/lamivudina (TDF/3TC) 300/300 mg 1 comprimido/dia + dolutegravir 50 mg 1x/dia por 28 dias.\n\n## Seguimento\n- Testes rápidos para HIV, sífilis e hepatites na consulta inicial e em 30 e 90 dias.\n- Avaliar PrEP após a PEP.",
+"bloco": "Clínica",
+"sistema": "Infectologia",
+"busca": "HIV post-exposure prophylaxis"
 },
 {
-"esp": "Infectologia",
 "titulo": "Acidente com animal – profilaxia da raiva",
-"texto": "## Avaliar\n- Tipo de exposição (leve × grave) e animal (cão/gato observável, morcego, silvestres).\n\n## Condutas gerais\n- Lavar a ferida com água e sabão abundantemente.\n- Cão/gato sem suspeita e observável: observar o animal 10 dias.\n- Morcegos e animais silvestres: sempre esquema completo (vacina ± soro/imunoglobulina antirrábica nas exposições graves).\n- Avaliar profilaxia antitetânica.\n\nConsulte o protocolo vigente do Ministério da Saúde para o esquema de doses."
+"texto": "## Avaliar\n- Tipo de exposição (leve × grave) e animal (cão/gato observável, morcego, silvestres).\n\n## Condutas gerais\n- Lavar a ferida com água e sabão abundantemente.\n- Cão/gato sem suspeita e observável: observar o animal 10 dias.\n- Morcegos e animais silvestres: sempre esquema completo (vacina ± soro/imunoglobulina antirrábica nas exposições graves).\n- Avaliar profilaxia antitetânica.\n\nConsulte o protocolo vigente do Ministério da Saúde para o esquema de doses.",
+"bloco": "Preventiva",
+"sistema": "Imunização",
+"busca": "rabies post-exposure prophylaxis"
 },
 {
-"esp": "Infectologia",
 "titulo": "Profilaxia do tétano em ferimentos",
-"texto": "## Ferimento limpo e superficial\n- Vacinação incerta ou < 3 doses: vacinar (dT).\n- ≥ 3 doses: reforço se última dose > 10 anos.\n\n## Ferimento com alto risco\n- Vacinação incerta ou < 3 doses: vacina + soro antitetânico ou imunoglobulina humana antitetânica.\n- ≥ 3 doses: reforço se última dose > 5 anos (considerar imunoglobulina em situações especiais)."
+"texto": "## Ferimento limpo e superficial\n- Vacinação incerta ou < 3 doses: vacinar (dT).\n- ≥ 3 doses: reforço se última dose > 10 anos.\n\n## Ferimento com alto risco\n- Vacinação incerta ou < 3 doses: vacina + soro antitetânico ou imunoglobulina humana antitetânica.\n- ≥ 3 doses: reforço se última dose > 5 anos (considerar imunoglobulina em situações especiais).",
+"bloco": "Preventiva",
+"sistema": "Imunização",
+"busca": "tetanus prophylaxis wound management"
 },
 {
-"esp": "Pediatria",
 "titulo": "Bronquiolite viral aguda",
-"texto": "## Quadro\n- Lactente < 2 anos com pródromo viral seguido de sibilância/estertores.\n\n## Tratamento\n- Suporte: lavagem nasal, hidratação, O2 se SpO2 < 90–92%.\n- NÃO usar rotineiramente broncodilatador, corticoide ou antibiótico.\n\n## Internar se\n- Desconforto respiratório importante, apneia, SpO2 baixa, recusa alimentar, < 3 meses ou prematuro com sinais de risco."
+"texto": "## Quadro\n- Lactente < 2 anos com pródromo viral seguido de sibilância/estertores.\n\n## Tratamento\n- Suporte: lavagem nasal, hidratação, O2 se SpO2 < 90–92%.\n- NÃO usar rotineiramente broncodilatador, corticoide ou antibiótico.\n\n## Internar se\n- Desconforto respiratório importante, apneia, SpO2 baixa, recusa alimentar, < 3 meses ou prematuro com sinais de risco.",
+"bloco": "Pediatria",
+"sistema": "Respiratório",
+"busca": "bronchiolitis guideline"
 },
 {
-"esp": "Pediatria",
 "titulo": "Febre sem sinais localizatórios (< 3 meses)",
-"texto": "## Abordagem\n- < 28 dias: internação, hemograma, PCR/procalcitonina, hemocultura, urina, líquor e antibiótico empírico.\n- 29–90 dias: estratificar risco (critérios de baixo risco); urina para todos.\n\n## Sinais de gravidade\n- Toxemia, hipoatividade, má perfusão, petéquias."
+"texto": "## Abordagem\n- < 28 dias: internação, hemograma, PCR/procalcitonina, hemocultura, urina, líquor e antibiótico empírico.\n- 29–90 dias: estratificar risco (critérios de baixo risco); urina para todos.\n\n## Sinais de gravidade\n- Toxemia, hipoatividade, má perfusão, petéquias.",
+"bloco": "Pediatria",
+"sistema": "Infectologia",
+"busca": "febrile infant guideline"
 },
 {
-"esp": "Obstetrícia",
 "titulo": "Hemorragia pós-parto",
-"texto": "## Prevenção\n- Ocitocina 10 UI IM logo após o nascimento.\n\n## Tratamento (4 Ts: tônus, trauma, tecido, trombina)\n- Massagem uterina; ocitocina 20 UI em 500 mL SF 250 mL/h.\n- Ácido tranexâmico 1 g IV em 10 min nas primeiras 3h (repetir 1x se necessário).\n- Metilergometrina 0,2 mg IM (contraindicada em hipertensas); misoprostol 800 mcg retal.\n- Balão de tamponamento; abordagem cirúrgica se refratária.\n- Índice de choque ≥ 1 indica gravidade."
+"texto": "## Prevenção\n- Ocitocina 10 UI IM logo após o nascimento.\n\n## Tratamento (4 Ts: tônus, trauma, tecido, trombina)\n- Massagem uterina; ocitocina 20 UI em 500 mL SF 250 mL/h.\n- Ácido tranexâmico 1 g IV em 10 min nas primeiras 3h (repetir 1x se necessário).\n- Metilergometrina 0,2 mg IM (contraindicada em hipertensas); misoprostol 800 mcg retal.\n- Balão de tamponamento; abordagem cirúrgica se refratária.\n- Índice de choque ≥ 1 indica gravidade.",
+"bloco": "Obstetrícia",
+"sistema": "Emergências obstétricas",
+"busca": "postpartum hemorrhage guideline"
 },
 {
-"esp": "Obstetrícia",
 "titulo": "Trabalho de parto prematuro",
-"texto": "## Conduta (24–34 semanas)\n- Corticoide: betametasona 12 mg IM 24/24h, 2 doses.\n- Tocólise por até 48h (nifedipino) se sem contraindicação.\n- Sulfato de magnésio para neuroproteção < 32 semanas.\n- Profilaxia para estreptococo do grupo B se status desconhecido."
+"texto": "## Conduta (24–34 semanas)\n- Corticoide: betametasona 12 mg IM 24/24h, 2 doses.\n- Tocólise por até 48h (nifedipino) se sem contraindicação.\n- Sulfato de magnésio para neuroproteção < 32 semanas.\n- Profilaxia para estreptococo do grupo B se status desconhecido.",
+"bloco": "Obstetrícia",
+"sistema": "Parto e puerpério",
+"busca": "preterm labor management"
 },
 {
-"esp": "Psiquiatria",
 "titulo": "Risco de suicídio – abordagem",
-"texto": "## Avaliar\n- Ideação, plano, meios, tentativas prévias, intencionalidade.\n- Fatores de risco e de proteção.\n\n## Conduta\n- Não deixar o paciente sozinho se risco alto; remover meios letais.\n- Internação/CAPS conforme risco.\n- Acionar rede de apoio.\n- CVV: 188 (24h, gratuito)."
+"texto": "## Avaliar\n- Ideação, plano, meios, tentativas prévias, intencionalidade.\n- Fatores de risco e de proteção.\n\n## Conduta\n- Não deixar o paciente sozinho se risco alto; remover meios letais.\n- Internação/CAPS conforme risco.\n- Acionar rede de apoio.\n- CVV: 188 (24h, gratuito).",
+"bloco": "Clínica",
+"sistema": "Psiquiatria",
+"busca": "suicide risk assessment guideline"
 },
 {
-"esp": "Neurologia",
 "titulo": "Cefaleia – sinais de alarme (SNOOP)",
-"texto": "- S: sintomas sistêmicos (febre, perda de peso), imunossupressão, câncer.\n- N: sinais/sintomas neurológicos focais, confusão.\n- O: início súbito (thunderclap) ou após os 50 anos.\n- O: outros: cefaleia posicional, desencadeada por Valsalva/esforço, papiledema.\n- P: padrão progressivo ou mudança de padrão; gestação/puerpério.\n\nPresença de sinal de alarme: investigar com neuroimagem e/ou punção lombar."
+"texto": "- S: sintomas sistêmicos (febre, perda de peso), imunossupressão, câncer.\n- N: sinais/sintomas neurológicos focais, confusão.\n- O: início súbito (thunderclap) ou após os 50 anos.\n- O: outros: cefaleia posicional, desencadeada por Valsalva/esforço, papiledema.\n- P: padrão progressivo ou mudança de padrão; gestação/puerpério.\n\nPresença de sinal de alarme: investigar com neuroimagem e/ou punção lombar.",
+"bloco": "Clínica",
+"sistema": "Neurologia",
+"busca": "headache red flags"
 },
 {
-"esp": "Emergência",
 "titulo": "Trauma cranioencefálico leve",
-"texto": "## Classificação\n- Glasgow 13–15.\n\n## TC de crânio (Regra Canadense) se\n- Glasgow < 15 após 2h, suspeita de fratura aberta/afundamento, sinais de fratura de base, ≥ 2 vômitos, idade ≥ 65 anos, amnésia > 30 min, mecanismo perigoso.\n- Uso de anticoagulante: TC sempre.\n\n## Alta\n- Com acompanhante e orientação de sinais de alarme (vômitos, sonolência, cefaleia progressiva)."
+"texto": "## Classificação\n- Glasgow 13–15.\n\n## TC de crânio (Regra Canadense) se\n- Glasgow < 15 após 2h, suspeita de fratura aberta/afundamento, sinais de fratura de base, ≥ 2 vômitos, idade ≥ 65 anos, amnésia > 30 min, mecanismo perigoso.\n- Uso de anticoagulante: TC sempre.\n\n## Alta\n- Com acompanhante e orientação de sinais de alarme (vômitos, sonolência, cefaleia progressiva).",
+"bloco": "Cirurgia",
+"sistema": "Trauma",
+"busca": "mild traumatic brain injury guideline"
 },
 {
-"esp": "Emergência",
 "titulo": "Queimaduras – atendimento inicial",
-"texto": "## Avaliação\n- Profundidade (1º, 2º superficial/profundo, 3º) e superfície corporal queimada (regra dos 9; palma da mão do paciente ≈ 1%).\n\n## Reposição volêmica (Parkland)\n- 2–4 mL × peso (kg) × %SCQ (2º e 3º graus) de Ringer lactato em 24h; metade nas primeiras 8h.\n- Meta de diurese: 0,5 mL/kg/h (adulto); 1 mL/kg/h (criança).\n\n## Outros\n- Via aérea (queimadura de face, rouquidão, fuligem: IOT precoce).\n- Analgesia, profilaxia antitetânica; não usar antibiótico profilático."
+"texto": "## Avaliação\n- Profundidade (1º, 2º superficial/profundo, 3º) e superfície corporal queimada (regra dos 9; palma da mão do paciente ≈ 1%).\n\n## Reposição volêmica (Parkland)\n- 2–4 mL × peso (kg) × %SCQ (2º e 3º graus) de Ringer lactato em 24h; metade nas primeiras 8h.\n- Meta de diurese: 0,5 mL/kg/h (adulto); 1 mL/kg/h (criança).\n\n## Outros\n- Via aérea (queimadura de face, rouquidão, fuligem: IOT precoce).\n- Analgesia, profilaxia antitetânica; não usar antibiótico profilático.",
+"bloco": "Cirurgia",
+"sistema": "Trauma",
+"busca": "burn initial management"
 },
 {
-"esp": "Emergência",
 "titulo": "Choque – abordagem inicial",
-"texto": "## Tipos\n- Hipovolêmico, distributivo (séptico, anafilático, neurogênico), cardiogênico, obstrutivo (TEP, tamponamento, pneumotórax).\n\n## Abordagem\n- Monitorização, 2 acessos, lactato, gasometria.\n- POCUS (RUSH) para identificar o tipo.\n- Volume em bolus de 500 mL com reavaliação (exceto cardiogênico).\n- Noradrenalina para PAM ≥ 65.\n- Tratar a causa."
+"texto": "## Tipos\n- Hipovolêmico, distributivo (séptico, anafilático, neurogênico), cardiogênico, obstrutivo (TEP, tamponamento, pneumotórax).\n\n## Abordagem\n- Monitorização, 2 acessos, lactato, gasometria.\n- POCUS (RUSH) para identificar o tipo.\n- Volume em bolus de 500 mL com reavaliação (exceto cardiogênico).\n- Noradrenalina para PAM ≥ 65.\n- Tratar a causa.",
+"bloco": "Emergência",
+"sistema": "Cardiovascular",
+"busca": "shock initial management"
+},
+{
+"bloco": "Clínica",
+"sistema": "Cardiologia",
+"titulo": "Insuficiência cardíaca com fração de ejeção reduzida",
+"busca": "heart failure reduced ejection fraction",
+"texto": "## Diagnóstico\n- Sintomas (dispneia, ortopneia, edema) + FEVE ≤ 40% no ecocardiograma; BNP > 35 pg/mL ou NT-proBNP > 125 pg/mL (ambulatorial).\n\n## Tratamento – 4 pilares (iniciar todos precocemente)\n1. INRA (sacubitril-valsartana) ou IECA/BRA.\n2. Betabloqueador: carvedilol, bisoprolol ou succinato de metoprolol.\n3. Antagonista mineralocorticoide: espironolactona 25–50 mg/dia (K < 5, TFG > 30).\n4. iSGLT2: dapagliflozina ou empagliflozina 10 mg/dia.\n- Diurético de alça para congestão (furosemida).\n\n## Outros\n- Ferro IV se ferritina < 100 ou 100–299 com saturação < 20%.\n- Ivabradina se FC ≥ 70 em ritmo sinusal apesar de betabloqueador.\n- CDI/ressincronização conforme FEVE, QRS e etiologia.\n\n## Descompensação aguda\n- Perfil quente-úmido: furosemida IV (1–2,5x a dose oral), vasodilatador se PA elevada.\n- Frio: inotrópico (dobutamina) e avaliar UTI."
+},
+{
+"bloco": "Clínica",
+"sistema": "Cardiologia",
+"titulo": "Dislipidemia – metas de LDL",
+"busca": "dyslipidemia guideline LDL",
+"texto": "## Estratificação (SBC)\n- Muito alto risco: doença aterosclerótica clínica ou placa significativa. Meta LDL < 50 mg/dL.\n- Alto risco: DM com fatores de risco, DRC, escore > 20%. Meta < 70.\n- Intermediário: meta < 100. Baixo: meta < 130.\n\n## Tratamento\n1. Mudança de estilo de vida.\n2. Estatina de alta intensidade (atorvastatina 40–80 mg ou rosuvastatina 20–40 mg) se alto/muito alto risco.\n3. Ezetimiba se meta não atingida.\n4. Inibidor de PCSK9 em muito alto risco fora da meta.\n\n## Triglicerídeos\n- > 500 mg/dL: fibrato para prevenir pancreatite; ômega-3 (EPA) em casos selecionados.\n\n## Monitorização\n- Perfil lipídico 4–12 semanas após início; CPK se sintomas musculares."
+},
+{
+"bloco": "Clínica",
+"sistema": "Cardiologia",
+"titulo": "Emergência e urgência hipertensiva",
+"busca": "hypertensive emergency management",
+"texto": "## Definição\n- Emergência: PA elevada (geralmente ≥ 180/120) com lesão aguda de órgão-alvo (encefalopatia, AVC, SCA, edema agudo de pulmão, dissecção, eclâmpsia, IRA).\n- Urgência: PA muito elevada sem lesão aguda — reduzir em 24–48h com medicação oral.\n\n## Emergência\n- Reduzir a PAM no máximo 25% na 1ª hora, depois 160/100 em 2–6h.\n- Exceções: dissecção de aorta (PAS < 120 e FC < 60 em 20 min – betabloqueador IV + nitroprussiato); AVC isquêmico (só tratar se > 220/120, ou > 185/110 se trombólise).\n- Drogas: nitroprussiato, nitroglicerina (SCA/EAP), esmolol/metoprolol, hidralazina ou sulfato de Mg (eclâmpsia).\n\n## Urgência\n- Captopril 25 mg VO, clonidina 0,1–0,2 mg; ajustar terapia de base e reavaliar em até 1 semana.\n- Não usar nifedipino sublingual."
+},
+{
+"bloco": "Clínica",
+"sistema": "Pneumologia",
+"titulo": "Pneumonia adquirida na comunidade",
+"busca": "community acquired pneumonia guideline",
+"texto": "## Gravidade – CURB-65\n- Confusão, Ureia > 50 mg/dL, FR ≥ 30, PAS < 90 ou PAD ≤ 60, idade ≥ 65.\n- 0–1: ambulatorial; 2: considerar internação; ≥ 3: internação (avaliar UTI).\n\n## Tratamento empírico\n- Ambulatorial sem comorbidades: amoxicilina 1 g 8/8h ou azitromicina/doxiciclina por 5 dias.\n- Com comorbidades: amoxicilina-clavulanato + macrolídeo ou quinolona respiratória.\n- Internado (enfermaria): ceftriaxona 1–2 g/dia + azitromicina (ou levofloxacino).\n- UTI: ceftriaxona + azitromicina ou quinolona; cobrir Pseudomonas/MRSA se fatores de risco.\n\n## Duração e seguimento\n- Mínimo 5 dias e 48–72h afebril e estável.\n- Corticoide (hidrocortisona) na PAC grave em UTI.\n- RX de controle em 6–8 semanas se > 50 anos ou tabagista."
+},
+{
+"bloco": "Clínica",
+"sistema": "Pneumologia",
+"titulo": "Tromboembolismo pulmonar",
+"busca": "pulmonary embolism guideline",
+"texto": "## Probabilidade clínica\n- Wells ou Genebra; PERC para descartar em baixo risco.\n- Baixa/intermediária: D-dímero (ajustado à idade). Alta: angiotomografia.\n\n## Estratificação\n- Alto risco: choque/hipotensão → trombólise (alteplase 100 mg em 2h) se sem contraindicação.\n- Intermediário: PESI/sPESI, disfunção de VD, troponina.\n- Baixo risco (sPESI 0): considerar tratamento ambulatorial.\n\n## Anticoagulação\n- DOAC (rivaroxabana ou apixabana) na maioria; enoxaparina 1 mg/kg 12/12h; HNF se possível trombólise ou IR grave.\n- Duração: 3 meses se fator transitório; prolongada se não provocado ou fator persistente; câncer: DOAC ou HBPM."
+},
+{
+"bloco": "Clínica",
+"sistema": "Pneumologia",
+"titulo": "Asma – tratamento de manutenção (GINA)",
+"busca": "asthma management GINA",
+"texto": "## Princípios\n- Evitar SABA isolado como única terapia.\n- Via preferencial: formoterol-budesonida em dose baixa como resgate (e manutenção – MART).\n\n## Etapas (adultos e ≥ 12 anos)\n1–2. Formoterol-budesonida sob demanda.\n3. Manutenção com dose baixa (MART).\n4. Dose média (MART).\n5. Adicionar LAMA (tiotrópio), avaliar fenótipo e imunobiológicos (anti-IgE, anti-IL5, anti-IL4R, anti-TSLP).\n\n## Controle\n- Avaliar sintomas, despertares, uso de resgate e limitação nas últimas 4 semanas.\n- Revisar técnica inalatória e adesão antes de aumentar etapa.\n- Plano de ação escrito; vacinação (influenza, pneumococo, COVID)."
+},
+{
+"bloco": "Clínica",
+"sistema": "Endocrinologia",
+"titulo": "Hipotireoidismo",
+"busca": "hypothyroidism guideline",
+"texto": "## Diagnóstico\n- TSH elevado + T4 livre baixo (primário). Subclínico: TSH alto com T4L normal.\n- Causa mais comum: tireoidite de Hashimoto (anti-TPO).\n\n## Tratamento\n- Levotiroxina 1,6 mcg/kg/dia em jejum; idosos/cardiopatas: 12,5–25 mcg/dia e titular.\n- Reavaliar TSH 6–8 semanas após cada ajuste. Meta: TSH normal (idosos: 4–6 aceitável).\n\n## Subclínico – tratar se\n- TSH ≥ 10, gestação ou desejo de gestar, sintomas com anti-TPO positivo (considerar).\n\n## Gestação\n- Aumentar a dose em 25–30% ao confirmar gravidez; metas de TSH por trimestre."
+},
+{
+"bloco": "Clínica",
+"sistema": "Endocrinologia",
+"titulo": "Hipoglicemia",
+"busca": "hypoglycemia management",
+"texto": "## Definição\n- Nível 1: < 70 mg/dL; nível 2: < 54; nível 3: evento grave com necessidade de ajuda.\n\n## Paciente consciente\n- Regra 15/15: 15 g de carboidrato simples, medir após 15 min, repetir se < 70.\n\n## Paciente inconsciente\n- Glicose 50% 40–60 mL IV (ou glicose 10% 150–250 mL).\n- Sem acesso: glucagon 1 mg IM/SC ou 3 mg nasal.\n- Crianças: glicose 10% 2–5 mL/kg.\n\n## Depois\n- Investigar causa (insulina, sulfonilureia — observar por 24h, álcool, sepse, insuficiência adrenal).\n- Tiamina antes de glicose em etilistas/desnutridos."
+},
+{
+"bloco": "Clínica",
+"sistema": "Nefrologia",
+"titulo": "Doença renal crônica",
+"busca": "chronic kidney disease KDIGO",
+"texto": "## Definição e estadiamento (KDIGO)\n- TFG < 60 ou marcador de lesão (albuminúria ≥ 30 mg/g) por > 3 meses.\n- Estágios G1–G5 e A1–A3.\n\n## Nefroproteção\n- IECA ou BRA (dose máxima tolerada) se albuminúria.\n- iSGLT2 (dapagliflozina/empagliflozina) se TFG ≥ 20.\n- Finerenona em DM2 com albuminúria.\n- PA < 120–130/80; controle glicêmico; estatina.\n\n## Complicações\n- Anemia (ferro e eritropoetina), distúrbio mineral ósseo (fósforo, PTH, vitamina D), acidose (bicarbonato se < 18–22), hipercalemia.\n\n## Encaminhar ao nefrologista\n- TFG < 30, albuminúria > 300 mg/g, queda rápida da TFG, hematúria glomerular."
+},
+{
+"bloco": "Clínica",
+"sistema": "Nefrologia",
+"titulo": "Infecção do trato urinário",
+"busca": "urinary tract infection guideline",
+"texto": "## Cistite não complicada (mulher)\n- Nitrofurantoína 100 mg 6/6h por 5 dias ou fosfomicina 3 g dose única.\n- Urocultura não obrigatória.\n\n## Pielonefrite\n- Urocultura antes. Ambulatorial: ciprofloxacino 500 mg 12/12h por 7 dias (se resistência local < 10%) ou ceftriaxona dose inicial.\n- Internação: ceftriaxona 1 g/dia; ajustar pela cultura (7–14 dias).\n\n## Gestante\n- Tratar bacteriúria assintomática. Opções: cefalexina, nitrofurantoína (até 36 semanas), fosfomicina, amoxicilina-clavulanato.\n\n## Homem\n- Considerar ITU complicada: 7 dias (prostatite 2–4 semanas)."
+},
+{
+"bloco": "Clínica",
+"sistema": "Gastroenterologia",
+"titulo": "Pancreatite aguda",
+"busca": "acute pancreatitis guideline",
+"texto": "## Diagnóstico (2 de 3)\n- Dor típica, lipase/amilase ≥ 3x o limite superior, imagem compatível.\n\n## Gravidade\n- Atlanta revisada: leve, moderadamente grave (falência transitória < 48h ou complicação local), grave (falência > 48h). BISAP nas Calculadoras.\n\n## Tratamento\n- Hidratação moderada guiada por metas (Ringer lactato), evitando hiper-hidratação.\n- Analgesia (opioides permitidos).\n- Dieta oral precoce assim que tolerada; enteral se necessário.\n- Sem antibiótico profilático; apenas se necrose infectada.\n- Biliar: colecistectomia na mesma internação (leve); CPRE se colangite.\n\n## Etiologia\n- USG para litíase; triglicerídeos, cálcio, álcool, medicamentos."
+},
+{
+"bloco": "Clínica",
+"sistema": "Gastroenterologia",
+"titulo": "Doença do refluxo gastroesofágico",
+"busca": "gastroesophageal reflux disease guideline",
+"texto": "## Diagnóstico\n- Clínico (pirose, regurgitação). Endoscopia se sinais de alarme: disfagia, perda de peso, anemia, sangramento, vômitos, > 40–45 anos com sintomas novos.\n\n## Tratamento\n- Medidas: perda de peso, elevar cabeceira, evitar refeições 3h antes de deitar.\n- IBP dose padrão 1x/dia em jejum por 8 semanas; dobrar se resposta parcial.\n- Desmame/menor dose eficaz ou sob demanda após controle.\n\n## Refratário\n- Revisar adesão e horário; pHmetria/impedanciometria; avaliar cirurgia (fundoplicatura)."
+},
+{
+"bloco": "Clínica",
+"sistema": "Infectologia",
+"titulo": "Sífilis adquirida e na gestação",
+"busca": "syphilis treatment guideline",
+"texto": "## Diagnóstico\n- Teste treponêmico (rápido) + não treponêmico (VDRL) para seguimento.\n\n## Tratamento (PCDT/MS)\n- Recente (primária, secundária, latente < 1 ano): penicilina benzatina 2,4 milhões UI IM dose única.\n- Tardia ou duração ignorada: 2,4 milhões UI semanal por 3 semanas.\n- Neurossífilis: penicilina cristalina 18–24 milhões UI/dia IV por 14 dias.\n\n## Gestação\n- Tratar com penicilina benzatina (única opção que trata o feto); tratamento iniciado até 30 dias antes do parto.\n- Tratar parcerias. VDRL mensal na gestante.\n\n## Seguimento\n- VDRL trimestral; resposta = queda de 2 diluições em 6 meses (recente)."
+},
+{
+"bloco": "Clínica",
+"sistema": "Infectologia",
+"titulo": "Meningite bacteriana",
+"busca": "bacterial meningitis guideline",
+"texto": "## Suspeita\n- Febre, cefaleia, rigidez de nuca, alteração do nível de consciência.\n\n## Conduta imediata\n1. Hemoculturas.\n2. Dexametasona 0,15 mg/kg 6/6h (10 mg em adultos) antes ou junto da 1ª dose do antibiótico.\n3. Antibiótico sem atrasar: ceftriaxona 2 g 12/12h (+ vancomicina se pneumococo resistente; + ampicilina se > 50 anos, gestante, imunossuprimido).\n4. TC antes da punção apenas se déficit focal, papiledema, convulsão, imunossupressão ou rebaixamento.\n\n## Líquor\n- Bacteriana: neutrófilos, proteína alta, glicose baixa.\n\n## Saúde pública\n- Notificação imediata; quimioprofilaxia de contactantes (meningococo/Hib)."
+},
+{
+"bloco": "Clínica",
+"sistema": "Neurologia",
+"titulo": "Crise convulsiva – primeira crise no adulto",
+"busca": "first seizure adult guideline",
+"texto": "## Abordagem\n- Glicemia capilar, eletrólitos (Na, Ca, Mg), função renal, toxicológico, β-hCG.\n- Neuroimagem (RM preferível); EEG.\n\n## Iniciar antiepiléptico após 1ª crise se\n- Lesão estrutural, EEG epileptiforme, crise noturna, déficit neurológico ou alto risco de recorrência.\n- Opções: levetiracetam, lamotrigina.\n\n## Orientações\n- Não dirigir conforme legislação; evitar privação de sono e álcool.\n- Crise > 5 min: ver Estado de mal epiléptico."
+},
+{
+"bloco": "Clínica",
+"sistema": "Neurologia",
+"titulo": "Enxaqueca – crise e profilaxia",
+"busca": "migraine treatment guideline",
+"texto": "## Crise\n- Leve/moderada: dipirona, paracetamol, AINE (ibuprofeno, naproxeno) ± metoclopramida.\n- Moderada/grave: triptano (sumatriptana 50–100 mg) ± AINE.\n- PS: dipirona IV, metoclopramida/clorpromazina IV, dexametasona 10 mg (reduz recorrência).\n\n## Profilaxia (≥ 4 crises/mês ou incapacitantes)\n- Propranolol, amitriptilina, topiramato, flunarizina, valproato, candesartana.\n- Refratários: anticorpos anti-CGRP, toxina botulínica (crônica).\n\n## Evitar\n- Uso de analgésico > 10–15 dias/mês (cefaleia por uso excessivo)."
+},
+{
+"bloco": "Clínica",
+"sistema": "Hematologia",
+"titulo": "Anemia ferropriva",
+"busca": "iron deficiency anemia guideline",
+"texto": "## Diagnóstico\n- Anemia microcítica, ferritina < 30 (ou < 100 com inflamação), saturação < 20%.\n- Investigar causa: perda menstrual, sangramento GI (endoscopia/colonoscopia em homens e mulheres pós-menopausa), má absorção (doença celíaca), dieta.\n\n## Tratamento\n- Ferro oral 60–120 mg de ferro elementar em dias alternados por 3 meses após normalizar Hb.\n- Ferro IV: intolerância, má absorção, DII, DRC, perdas maiores que reposição, gestação no 2º/3º trimestre.\n- Resposta esperada: reticulócitos em 7–10 dias, Hb ↑ 1–2 g/dL em 2–4 semanas."
+},
+{
+"bloco": "Clínica",
+"sistema": "Reumatologia",
+"titulo": "Gota – crise e tratamento crônico",
+"busca": "gout management guideline",
+"texto": "## Crise\n- Colchicina 1 mg + 0,5 mg após 1h; ou AINE; ou corticoide (prednisona 30–40 mg/dia por 5 dias ou intra-articular).\n- Não suspender alopurinol se já em uso.\n\n## Terapia redutora (alopurinol)\n- Indicações: ≥ 2 crises/ano, tofos, artropatia, litíase.\n- Iniciar 100 mg/dia (50 mg se DRC), aumentar até ácido úrico < 6 (< 5 se tofos).\n- Profilaxia com colchicina 0,5 mg/dia nos primeiros 3–6 meses.\n\n## Estilo de vida\n- Reduzir álcool (cerveja), carnes vermelhas, frutos do mar, bebidas com frutose."
+},
+{
+"bloco": "Clínica",
+"sistema": "Psiquiatria",
+"titulo": "Depressão – abordagem na atenção primária",
+"busca": "major depression treatment guideline",
+"texto": "## Rastreio e gravidade\n- PHQ-9 (nas Calculadoras): 10–14 moderada, 15–19 moderadamente grave, ≥ 20 grave.\n- Sempre avaliar risco de suicídio.\n\n## Tratamento\n- Leve: psicoterapia, atividade física.\n- Moderada/grave: ISRS (sertralina, escitalopram, fluoxetina) + psicoterapia.\n- Reavaliar em 2–4 semanas; resposta em 4–8 semanas; ajustar dose antes de trocar.\n- Manter por 6–12 meses após remissão (mais tempo se recorrente).\n\n## Encaminhar\n- Risco de suicídio, sintomas psicóticos, bipolaridade, refratariedade."
+},
+{
+"bloco": "Clínica",
+"sistema": "Psiquiatria",
+"titulo": "Transtorno de ansiedade generalizada",
+"busca": "generalized anxiety disorder treatment",
+"texto": "## Diagnóstico\n- Preocupação excessiva ≥ 6 meses com sintomas físicos. GAD-7 nas Calculadoras.\n\n## Tratamento\n- Terapia cognitivo-comportamental.\n- ISRS (escitalopram, sertralina) ou IRSN (venlafaxina, duloxetina).\n- Pregabalina como alternativa.\n- Benzodiazepínicos apenas por curto prazo (risco de dependência); evitar em idosos.\n- Manter tratamento 6–12 meses após resposta."
+},
+{
+"bloco": "Cirurgia",
+"sistema": "Abdome agudo",
+"titulo": "Apendicite aguda",
+"busca": "acute appendicitis guideline",
+"texto": "## Diagnóstico\n- Dor periumbilical migrando para fossa ilíaca direita, anorexia, náuseas, febre.\n- Escore de Alvarado (Calculadoras). Imagem: USG (crianças, gestantes) ou TC.\n\n## Tratamento\n- Apendicectomia (videolaparoscópica preferencial).\n- Antibioticoprofilaxia: cefazolina + metronidazol (ou ceftriaxona + metronidazol).\n- Complicada (perfurada/abscesso): antibiótico por 4 dias após controle do foco; abscesso > 3 cm: drenagem percutânea.\n- Tratamento não operatório com antibiótico é opção em casos selecionados não complicados."
+},
+{
+"bloco": "Cirurgia",
+"sistema": "Abdome agudo",
+"titulo": "Colecistite aguda",
+"busca": "acute cholecystitis Tokyo guidelines",
+"texto": "## Diagnóstico (Tóquio)\n- Sinais locais (Murphy, dor em hipocôndrio direito) + sistêmicos (febre, leucocitose, PCR) + imagem (USG: espessamento parietal, cálculo, líquido).\n\n## Gravidade\n- Grau I leve, II moderado, III com disfunção orgânica.\n\n## Tratamento\n- Jejum, hidratação, analgesia, antibiótico (ceftriaxona + metronidazol ou ampicilina-sulbactam).\n- Colecistectomia videolaparoscópica precoce (até 72h–7 dias) em grau I/II.\n- Grau III ou alto risco cirúrgico: colecistostomia percutânea.\n\n## Coledocolitíase/colangite\n- CPRE; colangite grave: drenagem biliar urgente."
+},
+{
+"bloco": "Cirurgia",
+"sistema": "Abdome agudo",
+"titulo": "Obstrução intestinal",
+"busca": "small bowel obstruction management",
+"texto": "## Diagnóstico\n- Dor em cólica, distensão, vômitos, parada de eliminação de gases/fezes.\n- RX: níveis hidroaéreos; TC define causa e sinais de sofrimento.\n\n## Tratamento inicial\n- Jejum, sonda nasogástrica, hidratação, correção de eletrólitos.\n- Bridas sem sinais de isquemia: conservador por 48–72h; contraste hidrossolúvel (diagnóstico e terapêutico).\n\n## Cirurgia de urgência\n- Sinais de estrangulamento (febre, taquicardia, dor contínua, peritonite, lactato alto), hérnia encarcerada, volvo, falha do conservador."
+},
+{
+"bloco": "Cirurgia",
+"sistema": "Trauma",
+"titulo": "Atendimento inicial ao politraumatizado",
+"busca": "trauma ATLS initial assessment",
+"texto": "## XABCDE\n- X: controle de hemorragia exsanguinante (torniquete, compressão).\n- A: via aérea com proteção cervical.\n- B: ventilação; tratar pneumotórax hipertensivo (descompressão no 4º/5º EIC na linha axilar média).\n- C: acessos calibrosos, ácido tranexâmico até 3h, transfusão 1:1:1 em hemorragia maciça, FAST/E-FAST.\n- D: Glasgow, pupilas.\n- E: exposição e prevenção de hipotermia.\n\n## Choque hemorrágico\n- Hipotensão permissiva (PAS 80–90) sem TCE; reanimação balanceada; controle cirúrgico precoce.\n\n## Avaliação secundária\n- História AMPLA, exame da cabeça aos pés, exames e imagens."
+},
+{
+"bloco": "Cirurgia",
+"sistema": "Perioperatório",
+"titulo": "Avaliação pré-operatória",
+"busca": "preoperative cardiac risk assessment guideline",
+"texto": "## Risco\n- Índice de Lee (Calculadoras); capacidade funcional (≥ 4 METs).\n- Cirurgias de baixo risco: geralmente sem exames adicionais.\n\n## Exames\n- Guiados pela clínica (não de rotina): hemograma, creatinina, eletrólitos, glicemia, ECG em cardiopatas/≥ 65 anos em cirurgia de risco intermediário/alto.\n\n## Medicações\n- Manter betabloqueador, estatina. Suspender IECA/BRA na manhã da cirurgia (considerar).\n- iSGLT2: suspender 3 dias antes. Agonistas GLP-1 semanais: considerar suspensão 1 semana antes (risco de aspiração).\n- Anticoagulantes/antiagregantes: conforme risco de sangramento e trombose.\n\n## Profilaxia\n- TEV (Caprini) e antibioticoprofilaxia (cefazolina 2 g 30–60 min antes)."
+},
+{
+"bloco": "Cirurgia",
+"sistema": "Urologia",
+"titulo": "Cólica renal / nefrolitíase",
+"busca": "renal colic management",
+"texto": "## Diagnóstico\n- Dor lombar em cólica irradiando para flanco/genitais, hematúria.\n- TC sem contraste (padrão-ouro); USG em gestantes e crianças.\n\n## Tratamento\n- Analgesia: AINE (cetorolaco, diclofenaco) 1ª linha; dipirona; opioide se refratária.\n- Terapia expulsiva: tansulosina 0,4 mg/dia para cálculos distais 5–10 mm.\n\n## Urgência urológica\n- Obstrução + infecção (febre): desobstrução urgente (duplo J ou nefrostomia) + antibiótico.\n- Rim único obstruído, IRA, dor refratária.\n\n## Prevenção\n- Hidratação > 2,5 L/dia de urina; reduzir sal e proteína animal; citrato de potássio se indicado."
+},
+{
+"bloco": "Emergência",
+"sistema": "Cardiovascular",
+"titulo": "Parada cardiorrespiratória (adulto)",
+"busca": "advanced cardiac life support guideline",
+"texto": "## SBV\n- Compressões 100–120/min, profundidade 5–6 cm, retorno total, mínimas interrupções; 30:2 sem via aérea avançada.\n\n## Ritmos chocáveis (FV/TVSP)\n- Choque (bifásico 120–200 J) → RCP 2 min → adrenalina 1 mg após o 2º choque, a cada 3–5 min → amiodarona 300 mg após o 3º choque (2ª dose 150 mg).\n\n## Não chocáveis (AESP/assistolia)\n- Adrenalina 1 mg assim que possível, a cada 3–5 min.\n\n## Causas reversíveis (5H e 5T)\n- Hipovolemia, hipóxia, H+ (acidose), hipo/hipercalemia, hipotermia; tensão (pneumotórax), tamponamento, toxinas, trombose pulmonar e coronária.\n\n## Pós-PCR\n- SpO2 92–98%, PAS > 90/PAM > 65, controle de temperatura, angiografia se IAMCSST.\n- Use o Assistente de Reanimação do app."
+},
+{
+"bloco": "Emergência",
+"sistema": "Cardiovascular",
+"titulo": "Bradicardia e taquicardia instáveis",
+"busca": "bradycardia tachycardia ACLS",
+"texto": "## Bradicardia sintomática\n- Atropina 1 mg IV a cada 3–5 min (máx. 3 mg).\n- Se falhar: marca-passo transcutâneo ou dopamina 5–20 mcg/kg/min ou adrenalina 2–10 mcg/min.\n\n## Taquicardia instável (hipotensão, dor torácica, rebaixamento, IC aguda)\n- Cardioversão elétrica sincronizada (sedação se possível).\n\n## Taquicardia estável\n- QRS estreito regular: manobra vagal → adenosina 6 mg → 12 mg.\n- QRS largo regular: amiodarona 150 mg em 10 min (ou procainamida).\n- FA: controle de FC (ver protocolo de Fibrilação atrial)."
+},
+{
+"bloco": "Emergência",
+"sistema": "Respiratório",
+"titulo": "Edema agudo de pulmão",
+"busca": "acute pulmonary edema management",
+"texto": "## Conduta\n- Sentar o paciente; O2 para SpO2 > 90%; VNI (CPAP/BiPAP) precoce.\n- Nitroglicerina IV se PAS > 110 (nitrato sublingual enquanto prepara).\n- Furosemida 40–80 mg IV (ou 1–2,5x a dose habitual).\n- Morfina não é rotina.\n- Hipotensão/choque cardiogênico: dobutamina/noradrenalina e investigar SCA.\n\n## Investigar\n- ECG, troponina, BNP, RX, ecocardiograma; causas: SCA, crise hipertensiva, arritmia, valvopatia, não adesão."
+},
+{
+"bloco": "Emergência",
+"sistema": "Metabólico",
+"titulo": "Hiponatremia",
+"busca": "hyponatremia management guideline",
+"texto": "## Classificação\n- Leve 130–134, moderada 125–129, grave < 125 mEq/L.\n- Avaliar volemia, osmolaridade sérica e urinária, sódio urinário.\n\n## Sintomas graves (convulsão, rebaixamento)\n- NaCl 3% 150 mL (ou 2 mL/kg) em 20 min, repetir até 2–3x conforme resposta (meta ↑ 4–6 mEq/L).\n\n## Limite de correção\n- Máx. 8–10 mEq/L em 24h (6–8 se alto risco: alcoolismo, desnutrição, hipocalemia) – risco de desmielinização osmótica.\n- Use a calculadora de Adrogué-Madias em Distúrbios Hidroeletrolíticos.\n\n## Causas\n- SIADH (restrição hídrica), hipovolemia (SF 0,9%), IC/cirrose (restrição + diurético), tiazídicos."
+},
+{
+"bloco": "Emergência",
+"sistema": "Neurologia",
+"titulo": "Rebaixamento do nível de consciência",
+"busca": "altered mental status emergency approach",
+"texto": "## Abordagem imediata\n- ABC, glicemia capilar (tratar se < 70), tiamina 100–500 mg IV antes de glicose em etilistas.\n- Glasgow e pupilas; IOT se Glasgow ≤ 8 sem causa rapidamente reversível.\n- Naloxona se suspeita de opioide; flumazenil apenas se benzodiazepínico isolado iatrogênico.\n\n## Investigação\n- Eletrólitos, função renal/hepática, gasometria, toxicológico, culturas.\n- TC de crânio; punção lombar se suspeita de infecção.\n\n## Lembrar\n- AVC, hemorragia, infecção do SNC, encefalopatias metabólicas, intoxicações, estado de mal não convulsivo (EEG)."
+},
+{
+"bloco": "Ginecologia",
+"sistema": "Ginecologia geral",
+"titulo": "Corrimento vaginal (vaginites)",
+"busca": "vaginitis treatment guideline",
+"texto": "## Vaginose bacteriana\n- Corrimento acinzentado, odor de peixe, pH > 4,5, teste das aminas +.\n- Metronidazol 500 mg 12/12h por 7 dias (ou gel vaginal 5 noites).\n\n## Candidíase\n- Prurido, corrimento grumoso, pH < 4,5.\n- Fluconazol 150 mg dose única ou miconazol creme 7 noites. Recorrente: fluconazol 150 mg a cada 72h (3 doses) e depois semanal por 6 meses.\n\n## Tricomoníase\n- Corrimento amarelo-esverdeado bolhoso, colo em framboesa.\n- Metronidazol 500 mg 12/12h por 7 dias; tratar parceria.\n\n## Cervicite\n- Ceftriaxona 500 mg IM + azitromicina 1 g VO (gonorreia/clamídia)."
+},
+{
+"bloco": "Ginecologia",
+"sistema": "Ginecologia geral",
+"titulo": "Sangramento uterino anormal",
+"busca": "abnormal uterine bleeding management",
+"texto": "## Classificação PALM-COEIN\n- Estruturais: pólipo, adenomiose, leiomioma, malignidade.\n- Não estruturais: coagulopatia, ovulatória, endometrial, iatrogênica, não classificada.\n\n## Avaliação\n- β-hCG, hemograma, ferritina, TSH; USG transvaginal; biópsia endometrial se > 45 anos ou fatores de risco.\n\n## Sangramento agudo\n- Estável: ácido tranexâmico 1 g 8/8h, ACO combinado em altas doses ou progestágeno.\n- Instável: estabilização, estrogênio IV, curetagem.\n\n## Crônico\n- DIU de levonorgestrel (mais eficaz), ACO, progestágeno contínuo, AINE, ácido tranexâmico.\n- Tratar anemia."
+},
+{
+"bloco": "Ginecologia",
+"sistema": "Ginecologia geral",
+"titulo": "Contracepção – critérios de escolha",
+"busca": "contraception medical eligibility criteria",
+"texto": "## Métodos mais eficazes (LARC)\n- DIU de cobre, DIU de levonorgestrel, implante de etonogestrel.\n\n## Combinados (pílula, anel, adesivo, injetável mensal)\n- Contraindicados: tabagismo ≥ 35 anos, enxaqueca com aura, HAS não controlada, TEV/trombofilia, < 6 semanas pós-parto com amamentação, câncer de mama, doença hepática grave, LES com anticorpo antifosfolipídeo.\n\n## Progestágeno isolado\n- Desogestrel, injetável trimestral, implante: seguros na maioria das condições, inclusive lactação.\n\n## Emergência\n- Levonorgestrel 1,5 mg até 72h (até 120h) ou DIU de cobre até 5 dias."
+},
+{
+"bloco": "Ginecologia",
+"sistema": "Mastologia e rastreio",
+"titulo": "Rastreio do câncer de colo e de mama",
+"busca": "cervical breast cancer screening guideline",
+"texto": "## Colo do útero (Brasil)\n- Teste de DNA-HPV oncogênico a cada 5 anos, 25–64 anos (implantação progressiva no SUS).\n- Onde ainda for citologia: 25–64 anos, a cada 3 anos após 2 exames anuais normais.\n- HPV positivo: genotipagem/citologia e colposcopia conforme diretriz.\n\n## Mama\n- MS: mamografia bienal 50–69 anos (discussão individual 40–49). Sociedades (SBM/CBR/FEBRASGO): anual a partir de 40 anos.\n- Alto risco (BRCA, irradiação torácica): RM + mamografia anual a partir de 25–30 anos."
+},
+{
+"bloco": "Obstetrícia",
+"sistema": "Pré-natal",
+"titulo": "Pré-natal de baixo risco – rotina",
+"busca": "prenatal care guideline",
+"texto": "## Consultas\n- Mínimo 6 (ideal mensal até 28 sem., quinzenal até 36, semanal depois).\n\n## Exames 1º trimestre\n- Hemograma, tipagem e Coombs indireto, glicemia de jejum, urina e urocultura, testes rápidos (HIV, sífilis, hepatites B/C), toxoplasmose, USG.\n\n## 2º e 3º trimestres\n- TOTG 75 g entre 24–28 semanas (se glicemia de jejum < 92).\n- Repetir sorologias no 3º trimestre; cultura para estreptococo B 35–37 semanas.\n\n## Suplementação e vacinas\n- Ácido fólico; ferro 40 mg/dia; cálcio se baixa ingestão (prevenção de pré-eclâmpsia).\n- AAS 100–150 mg/dia de 12 a 36 semanas se alto risco de pré-eclâmpsia.\n- Vacinas: dTpa (a partir de 20 sem.), influenza, hepatite B, COVID-19, VSR conforme disponibilidade."
+},
+{
+"bloco": "Obstetrícia",
+"sistema": "Pré-natal",
+"titulo": "Diabetes mellitus gestacional",
+"busca": "gestational diabetes guideline",
+"texto": "## Diagnóstico (MS/FEBRASGO/SBD)\n- Glicemia de jejum na 1ª consulta: 92–125 = DMG; ≥ 126 = diabetes prévio.\n- TOTG 75 g (24–28 sem.): jejum ≥ 92, 1h ≥ 180 ou 2h ≥ 153 = DMG.\n\n## Tratamento\n- Dieta e atividade física; automonitorização.\n- Metas: jejum < 95, 1h pós-prandial < 140, 2h < 120.\n- Insulina (NPH/regular) se metas não atingidas em 1–2 semanas; metformina como alternativa.\n\n## Pós-parto\n- TOTG 75 g 4–12 semanas após o parto; rastreio periódico de DM2."
+},
+{
+"bloco": "Obstetrícia",
+"sistema": "Parto e puerpério",
+"titulo": "Assistência ao parto e manejo ativo do 3º período",
+"busca": "intrapartum care guideline",
+"texto": "## Boas práticas\n- Acompanhante, liberdade de posição, dieta leve, métodos não farmacológicos de alívio da dor, analgesia quando desejada.\n- Partograma; evitar episiotomia de rotina e amniotomia precoce.\n\n## 3º período (prevenção de HPP)\n- Ocitocina 10 UI IM logo após o nascimento.\n- Clampeamento tardio do cordão (1–3 min) se RN estável.\n- Tração controlada do cordão e massagem uterina após a dequitação.\n\n## Puerpério\n- Vigilância de sangramento, PA, sinais de infecção; aleitamento na 1ª hora."
+},
+{
+"bloco": "Pediatria",
+"sistema": "Neonatologia",
+"titulo": "Icterícia neonatal",
+"busca": "neonatal hyperbilirubinemia guideline",
+"texto": "## Avaliação\n- Bilirrubina transcutânea/sérica em todo RN ictérico; icterícia < 24h é patológica.\n- Fatores de risco: IG < 38 sem., incompatibilidade ABO/Rh, deficiência de G6PD, hematomas, aleitamento insuficiente.\n\n## Tratamento\n- Fototerapia conforme curvas por idade em horas e fatores de risco (AAP 2022).\n- Exsanguineotransfusão se níveis muito elevados ou sinais de encefalopatia.\n\n## Prolongada (> 14 dias)\n- Dosar bilirrubina direta: colestase (> 1 mg/dL) exige investigação urgente (atresia biliar)."
+},
+{
+"bloco": "Pediatria",
+"sistema": "Respiratório",
+"titulo": "Pneumonia na criança",
+"busca": "pediatric community acquired pneumonia guideline",
+"texto": "## Diagnóstico\n- Taquipneia: < 2 meses ≥ 60; 2–11 meses ≥ 50; 1–4 anos ≥ 40 irpm.\n- Sinais de gravidade: tiragem subcostal, SpO2 < 92%, recusa alimentar, convulsão, letargia.\n\n## Tratamento ambulatorial\n- Amoxicilina 50 mg/kg/dia ÷ 12/12h (ou 8/8h) por 5 dias.\n\n## Internação\n- < 2 meses, gravidade, falha terapêutica: ampicilina ou penicilina cristalina; ceftriaxona se grave/não vacinado.\n- Derrame pleural: avaliar drenagem; cobertura para S. aureus se pneumatoceles."
+},
+{
+"bloco": "Pediatria",
+"sistema": "Infectologia",
+"titulo": "Otite média aguda",
+"busca": "acute otitis media guideline",
+"texto": "## Diagnóstico\n- Abaulamento da membrana timpânica ou otorreia recente + sintomas agudos.\n\n## Tratamento\n- Analgesia sempre (paracetamol/ibuprofeno).\n- Antibiótico: < 6 meses; 6–24 meses bilateral ou grave; otorreia; sintomas graves.\n- Observação vigilante 48–72h possível em > 2 anos não grave.\n- Amoxicilina 80–90 mg/kg/dia ÷ 12/12h por 10 dias (< 2 anos) ou 5–7 dias (≥ 2 anos).\n- Falha ou uso recente de amoxicilina: amoxicilina-clavulanato. Alergia: cefuroxima ou azitromicina."
+},
+{
+"bloco": "Pediatria",
+"sistema": "Infectologia",
+"titulo": "Faringoamigdalite estreptocócica",
+"busca": "streptococcal pharyngitis guideline",
+"texto": "## Suspeita\n- Febre, exsudato amigdaliano, adenomegalia cervical dolorosa, ausência de tosse; > 3 anos.\n- Teste rápido para estreptococo quando disponível.\n\n## Tratamento (prevenir febre reumática)\n- Penicilina benzatina: < 20 kg 600.000 UI; ≥ 20 kg 1.200.000 UI IM dose única.\n- Ou amoxicilina 50 mg/kg/dia (máx. 1 g) 1x/dia ou ÷ 12/12h por 10 dias.\n- Alergia: azitromicina 12 mg/kg/dia por 5 dias, clindamicina ou cefalexina (alergia não grave)."
+},
+{
+"bloco": "Pediatria",
+"sistema": "Emergência pediátrica",
+"titulo": "Crise convulsiva na criança e convulsão febril",
+"busca": "febrile seizure guideline",
+"texto": "## Convulsão em curso > 5 min\n- Midazolam 0,2–0,3 mg/kg IN/bucal/IM (máx. 10 mg) ou diazepam 0,3–0,5 mg/kg IV/retal.\n- Repetir benzodiazepínico 1x; se persistir: fenitoína/fosfenitoína 20 mg/kg, levetiracetam 60 mg/kg ou fenobarbital 20 mg/kg.\n\n## Convulsão febril simples\n- 6 meses–5 anos, generalizada, < 15 min, 1 episódio em 24h, sem déficit.\n- Investigar foco de febre; punção lombar se sinais meníngeos ou < 12 meses não vacinado/em uso de antibiótico.\n- Antitérmicos não previnem recorrência; orientar os pais."
+},
+{
+"bloco": "Pediatria",
+"sistema": "Puericultura",
+"titulo": "Aleitamento e alimentação no 1º ano",
+"busca": "infant feeding guideline breastfeeding",
+"texto": "## Aleitamento\n- Exclusivo até 6 meses, complementado até 2 anos ou mais.\n- Livre demanda; avaliar pega e posição.\n\n## Introdução alimentar (6 meses)\n- Alimentos in natura amassados, sem sal e açúcar até 2 anos; papa salgada com cereal/tubérculo, leguminosa, proteína animal e legumes.\n- Evitar mel < 1 ano, ultraprocessados e sucos.\n\n## Suplementos\n- Vitamina D 400 UI/dia até 1 ano (600 UI/dia 1–2 anos).\n- Ferro 1 mg/kg/dia dos 3 aos 24 meses (MS/SBP – conforme peso ao nascer).\n- Vitamina A nas regiões indicadas pelo MS."
+},
+{
+"bloco": "Preventiva",
+"sistema": "Rastreamento",
+"titulo": "Rastreamento em adultos (check-up)",
+"busca": "preventive services screening adults",
+"texto": "## Cardiovascular e metabólico\n- PA anualmente (≥ 18 anos).\n- Glicemia/HbA1c: ≥ 35 anos ou sobrepeso com fatores de risco.\n- Perfil lipídico: homens ≥ 35 e mulheres ≥ 45 (antes se risco).\n\n## Câncer\n- Colorretal: 45/50–75 anos (sangue oculto anual ou colonoscopia a cada 10 anos).\n- Colo e mama: ver protocolo específico em Ginecologia.\n- Pulmão: TC de baixa dose em 50–80 anos com ≥ 20 maços-ano (fumantes ou cessaram < 15 anos).\n- Próstata: decisão compartilhada 50–69 anos.\n\n## Infecções\n- HIV, sífilis e hepatites B e C ao menos uma vez na vida (repetir se risco).\n\n## Outros\n- Osteoporose: densitometria em mulheres ≥ 65 anos (antes se risco).\n- Depressão (PHQ-2/9), tabagismo, álcool (AUDIT-C)."
+},
+{
+"bloco": "Preventiva",
+"sistema": "Hábitos de vida",
+"titulo": "Cessação do tabagismo",
+"busca": "smoking cessation pharmacotherapy",
+"texto": "## Abordagem (5 As)\n- Perguntar, aconselhar, avaliar, ajudar, acompanhar. Teste de Fagerström.\n\n## Farmacoterapia\n- Terapia de reposição de nicotina: adesivo 21 mg/dia (> 20 cig/dia) com redução gradual + goma/pastilha para fissura.\n- Bupropiona 150 mg/dia por 3 dias, depois 150 mg 2x/dia por 12 semanas.\n- Vareniclina (quando disponível) 0,5 mg → 1 mg 2x/dia por 12 semanas.\n- Combinar adesivo + forma rápida aumenta o sucesso.\n\n## Seguimento\n- Data de parada; consultas semanais no 1º mês; manejo de recaída."
+},
+{
+"bloco": "Preventiva",
+"sistema": "Imunização",
+"titulo": "Vacinação do adulto e do idoso",
+"busca": "adult immunization schedule",
+"texto": "## Rotina\n- dT a cada 10 anos (dTpa na gestação).\n- Hepatite B: 3 doses se não vacinado.\n- Tríplice viral: até 59 anos conforme situação vacinal.\n- Febre amarela: dose única (conferir faixa etária).\n- Influenza anual; COVID-19 conforme recomendação vigente.\n\n## Idoso (≥ 60 anos)\n- Pneumocócica (VPC20/VPC13+VPP23 na rede privada; VPP23 nos CRIE/institucionalizados no SUS).\n- Herpes-zóster recombinante (≥ 50 anos, rede privada).\n- VSR (≥ 60 anos, conforme disponibilidade).\n\n## Ver também\n- Calendário Vacinal no app."
+},
+{
+"bloco": "Odontologia",
+"sistema": "Odontologia clínica",
+"titulo": "Abscesso dentário e infecções odontogênicas",
+"busca": "odontogenic infection antibiotic guideline",
+"texto": "## Princípio\n- Tratamento é a drenagem/remoção do foco (pulpectomia, exodontia, incisão).\n\n## Antibiótico – somente se\n- Febre, celulite difusa, trismo, linfadenopatia, imunossupressão, disseminação.\n- Amoxicilina 500 mg 8/8h por 5–7 dias; falha ou grave: amoxicilina-clavulanato ou associar metronidazol.\n- Alergia: clindamicina 300 mg 6/6h (ou azitromicina).\n\n## Encaminhar urgente\n- Dificuldade de deglutir/respirar, edema de assoalho bucal (angina de Ludwig), comprometimento ocular."
+},
+{
+"bloco": "Odontologia",
+"sistema": "Odontologia clínica",
+"titulo": "Profilaxia antibiótica e anestesia em odontologia",
+"busca": "antibiotic prophylaxis dental procedures endocarditis",
+"texto": "## Profilaxia de endocardite (AHA)\n- Indicada apenas em alto risco (prótese valvar, endocardite prévia, cardiopatia congênita cianótica não corrigida, transplante cardíaco com valvopatia) em procedimentos com manipulação gengival.\n- Amoxicilina 2 g VO (crianças 50 mg/kg) 30–60 min antes. Alergia: azitromicina 500 mg ou doxiciclina 100 mg.\n\n## Anestésicos locais\n- Lidocaína 2% com epinefrina 1:100.000: máx. 7 mg/kg (até 500 mg).\n- Cardiopatas: limitar epinefrina a 0,04 mg (≈ 2 tubetes 1:100.000).\n- Gestantes: lidocaína com epinefrina é a mais segura.\n\n## Anticoagulados\n- Em geral não suspender varfarina (INR < 3,5) ou DOAC para exodontias simples; hemostasia local com ácido tranexâmico."
 }
+],
+"blocos": [
+"Clínica",
+"Cirurgia",
+"Emergência",
+"Ginecologia",
+"Obstetrícia",
+"Pediatria",
+"Preventiva",
+"Odontologia"
 ]
 }

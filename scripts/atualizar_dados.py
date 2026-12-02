@@ -214,6 +214,39 @@ def cardiologia(anos=6, por_soc=40):
             "itens": itens}
 
 
+def diretrizes(anos=5, por_tema=4):
+    """Para cada condição de Especialidades, busca no PubMed as diretrizes/revisões mais recentes."""
+    with open(os.path.join(DADOS, "protocolos.json"), encoding="utf-8") as f:
+        prot = json.load(f)
+    inicio = datetime.date.today().year - anos
+    out = {}
+    for p in prot["itens"]:
+        q = p.get("busca")
+        if not q:
+            continue
+        termo = (f"({q}) AND (guideline[pt] OR practice guideline[pt] OR consensus[ti] OR guideline*[ti] OR recommendation*[ti] OR systematic review[pt]) "
+                 f"AND {inicio}:3000[dp] AND hasabstract NOT (erratum[pt] OR correction[ti])")
+        try:
+            ids = eutils("esearch.fcgi", db="pubmed", term=termo, retmax=por_tema, sort="relevance")["esearchresult"]["idlist"]
+            if not ids:
+                continue
+            res = eutils("esummary.fcgi", db="pubmed", id=",".join(ids))["result"]
+        except Exception as e:
+            print("  aviso:", p["titulo"], e)
+            continue
+        l = []
+        for pmid in res.get("uids", []):
+            r = res[pmid]
+            doi = next((a["value"] for a in r.get("articleids", []) if a.get("idtype") == "doi"), "")
+            l.append({"t": r.get("title", "").rstrip("."), "j": r.get("source", ""), "d": r.get("sortpubdate", "")[:10].replace("/", "-"), "pmid": pmid, "doi": doi})
+        l.sort(key=lambda x: x["d"], reverse=True)
+        out[p["titulo"]] = l
+    print(f"  {len(out)} condições com referências")
+    if not out:
+        return None
+    return {"versao": hoje(), "fonte": "PubMed (NCBI/NLM) – diretrizes, consensos e revisões sistemáticas recentes por condição.", "itens": out}
+
+
 # ---------------- Manifest ----------------
 def gerar_manifest():
     m = {"gerado_em": datetime.datetime.now().isoformat(timespec="seconds"), "arquivos": {}}
@@ -237,6 +270,7 @@ TAREFAS = {
     "precos": ("anvisa_precos.json", anvisa_precos),
     "noticias": ("noticias.json", noticias),
     "cardiologia": ("cardiologia.json", cardiologia),
+    "diretrizes": ("diretrizes.json", diretrizes),
 }
 
 
