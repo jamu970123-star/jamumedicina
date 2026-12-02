@@ -1,8 +1,9 @@
 :root{
-  --bg:#121a1f; --bg2:#1c262d; --bg3:#26323a; --tx:#eef2f4; --tx2:#9fb0ba; --ac:#f28c1b; --ok:#2fb36b; --warn:#e8b318; --bad:#e2453c; --link:#5bb6ef;
-  --r:16px; --sh:0 2px 10px rgba(0,0,0,.25);
+  --bg:#0e1116; --bg2:#171b22; --bg3:#232832; --bd:#262c36; --tx:#eef1f5; --tx2:#8f99a8; --ac:#7c8cff; --ac-tx:#0e1116; --ok:#34d399; --warn:#fbbf24; --bad:#f87171; --link:#8ea2ff;
+  --r:18px; --sh:none; color-scheme:dark;
 }
-body.claro{ --bg:#f4f6f8; --bg2:#ffffff; --bg3:#e7ecf0; --tx:#18232b; --tx2:#5b6b76; --link:#0b6fb3; --sh:0 2px 10px rgba(0,0,0,.08); }
+body.claro{ --bg:#f6f7f9; --bg2:#ffffff; --bg3:#eef0f3; --bd:#e5e7eb; --tx:#111418; --tx2:#667085; --ac:#4f5bd5; --ac-tx:#fff; --ok:#059669; --warn:#b45309; --bad:#dc2626; --link:#3b49c9; --sh:0 1px 2px rgba(16,24,40,.04); color-scheme:light; }
+body{transition:background .25s,color .25s}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
 a{color:var(--link)}
@@ -55,7 +56,7 @@ td,th{padding:8px 6px;border-bottom:1px solid var(--bg3);text-align:left;vertica
 .botoesPcr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .botoesPcr .bt{padding:16px 8px;font-size:16px}
 .estrela{float:right;background:none;border:0;font-size:24px;cursor:pointer}
-#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#000c;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:.3s;pointer-events:none;max-width:90%;z-index:9}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:11px 18px;border-radius:14px;font-weight:500;font-size:14px;opacity:0;transition:.3s;pointer-events:none;max-width:90%;z-index:9}
 #toast.on{opacity:1}
 svg.curva{width:100%;height:auto;background:var(--bg2);border-radius:12px}
 .md p{margin:6px 0}.md ul,.md ol{padding-left:22px;margin:6px 0}
@@ -76,3 +77,29 @@ svg.curva{width:100%;height:auto;background:var(--bg2);border-radius:12px}
 @keyframes abEcg{to{stroke-dashoffset:0}}
 @keyframes abTexto{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#abertura *{animation-duration:.01s!important;animation-delay:0s!important}}
+
+/* ---- Visual minimalista ---- */
+.svgi{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tile i{background:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent);color:var(--c);box-shadow:none;border-radius:20px;font-size:30px;width:62px;height:62px}
+body:not(.claro) .tile i{background:color-mix(in srgb,var(--c) 17%,transparent);color:color-mix(in srgb,var(--c) 72%,#fff)}
+.tile:active i{transform:scale(.94)}
+.tile i{transition:transform .12s}
+.card{border:1px solid var(--bd)}
+.banner{background:var(--bg2);color:var(--tx);border:1px solid var(--bd);box-shadow:none}
+.banner small{color:var(--tx2);opacity:1}
+.bt{background:var(--ac);color:var(--ac-tx);display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:12px}
+.bt .svgi{font-size:17px}
+.logo{box-shadow:none;border:1px solid var(--bd)}
+.busca{border:1px solid var(--bd);background:var(--bg2)}
+.lupa{display:flex;color:var(--tx2);font-size:19px}
+.icone{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;color:var(--tx);font-size:22px;border:1px solid var(--bd);background:var(--bg2)}
+.abas{background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--bd)}
+.abas a span{filter:none;opacity:1;font-size:23px;display:flex;margin-bottom:2px}
+.abas a.ativa{color:var(--ac)}
+.estrela{color:var(--tx2);display:flex}
+.estrela.on{color:#f5b301}
+.estrela.on .svgi{fill:currentColor}
+.segm{display:flex;background:var(--bg3);border-radius:12px;padding:4px;gap:4px}
+.segm button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:0;background:none;color:var(--tx2);padding:9px 4px;border-radius:9px;font-size:14px;cursor:pointer}
+.segm button .svgi{font-size:17px}
+.segm button.on{background:var(--bg2);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}

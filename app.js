@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.0.0';
+const APP_VERSAO = '2.2.0';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -80,11 +80,11 @@ async function atualizarDados(cb, silencioso = false) {
     cfg.set('ultimaAtualizacao', new Date().toISOString());
     cfg.set('manifestData', man.gerado_em || '');
     log(baixados ? baixados + ' base(s) atualizada(s).' : 'Tudo já estava atualizado.');
-    if (!silencioso || baixados) toast(baixados ? '✅ ' + baixados + ' base(s) atualizada(s)' : '✅ Dados já atualizados');
+    if (!silencioso || baixados) toast(baixados ? baixados + ' base(s) atualizada(s)' : 'Dados já atualizados');
     return baixados;
   } catch (e) {
     log('Erro: ' + e.message);
-    if (!silencioso) toast('⚠️ Não foi possível atualizar: ' + e.message, 4000);
+    if (!silencioso) toast('Não foi possível atualizar: ' + e.message, 4000);
   } finally { atualizando = false; }
 }
 function textoUltimaAtualizacao() {
@@ -113,11 +113,11 @@ const fav = {
   }
 };
 function botaoFav(rota, titulo) {
-  return `<button class="estrela" data-fav="${esc(rota)}" data-titulo="${esc(titulo)}" aria-label="Favoritar">${fav.tem(rota) ? '⭐' : '☆'}</button>`;
+  return `<button class="estrela" data-fav="${esc(rota)}" data-titulo="${esc(titulo)}" aria-label="Favoritar">${ico('favoritos')}</button>`.replace('class="estrela"', `class="estrela${fav.tem(rota) ? ' on' : ''}"`);
 }
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-fav]');
-  if (b) { b.textContent = fav.alternar(b.dataset.fav, b.dataset.titulo) ? '⭐' : '☆'; }
+  if (b) { b.classList.toggle('on', fav.alternar(b.dataset.fav, b.dataset.titulo)); }
 });
 
 /* ---------- Módulos (preenchidos em modulos.js) ---------- */
@@ -129,10 +129,10 @@ function telaInicio() {
   return `
   <div class="banner">
     <div><b>JAMUMEDICINA</b><small id="txtAtual">${esc(textoUltimaAtualizacao())}</small></div>
-    <button class="bt" id="btAtualizarHome">⟳ Atualizar</button>
+    <button class="bt" id="btAtualizarHome">${ico('atualizar')} Atualizar</button>
   </div>
   <div class="grade">
-    ${MODULOS.map(m => `<a class="tile" href="#/m/${m.id}"><i style="background:${m.cor}">${m.icone}</i>${esc(m.nome)}</a>`).join('')}
+    ${MODULOS.map(m => `<a class="tile" href="#/m/${m.id}"><i style="--c:${m.cor}">${ico(m.id) || m.icone}</i>${esc(m.nome)}</a>`).join('')}
   </div>
   <p class="aviso">Ferramenta de apoio para profissionais de saúde. Confira sempre doses e condutas na bula oficial e nos protocolos da sua instituição.</p>`;
 }
@@ -184,8 +184,8 @@ function posBuscar() {
 }
 function telaFavoritos() {
   const l = fav.lista();
-  return `<h1>Meus itens</h1>` + (l.length ? `<ul class="lista card">${l.map(f => `<li><a href="${esc(f.rota)}">⭐ ${esc(f.titulo)}</a></li>`).join('')}</ul>`
-    : `<div class="card mut">Nenhum favorito ainda. Toque em ☆ em qualquer bula, protocolo ou ferramenta para salvá-lo aqui.</div>`);
+  return `<h1>Meus itens</h1>` + (l.length ? `<ul class="lista card">${l.map(f => `<li><a href="${esc(f.rota)}">${esc(f.titulo)}</a></li>`).join('')}</ul>`
+    : `<div class="card mut">Nenhum favorito ainda. Toque na estrela em qualquer bula, protocolo ou ferramenta para salvá-lo aqui.</div>`);
 }
 function telaAjustes() {
   const vers = DATASETS.map(n => `<tr><td>${esc(n)}</td><td>${esc(DB[n]?.versao || '—')}</td><td>${(DB[n]?.itens?.length ?? Object.keys(DB[n]?.dados || {}).length)}</td></tr>`).join('');
@@ -213,7 +213,8 @@ function telaAjustes() {
   <div class="card"><h2 style="margin-top:0">Bases instaladas</h2><table><tr><th>Base</th><th>Versão</th><th>Itens</th></tr>${vers}</table>
     <button class="bt sec" id="btLimpar" style="margin-top:12px">Restaurar dados originais</button></div>
   <div class="card"><h2 style="margin-top:0">Aparência</h2>
-    <label class="chk"><input type="checkbox" id="temaClaro" ${cfg.get('tema') === 'claro' ? 'checked' : ''}> Tema claro</label></div>
+    <div class="segm" id="segTema">${Object.entries(TEMAS).map(([k, t]) => `<button data-tema="${k}" class="${temaAtual() === k ? 'on' : ''}">${ico(k)}${t}</button>`).join('')}</div>
+    <p class="mut" style="font-size:13px;margin-bottom:0">Automático segue o tema claro/escuro do sistema do celular.</p></div>
   <div class="card"><h2 style="margin-top:0">Sobre</h2>
     <p>JAMUMEDICINA v${APP_VERSAO}. Fontes: ANVISA (Dados Abertos e Bulário Eletrônico), Ministério da Saúde, OMS (curvas de crescimento) e diretrizes clínicas citadas em cada seção.</p>
     <p class="aviso">Conteúdo de apoio à decisão para profissionais de saúde. Não substitui o julgamento clínico, a bula oficial nem os protocolos institucionais.</p></div>`;
@@ -226,7 +227,7 @@ function posAjustes() {
   };
   $('#urlDados').onchange = e => { cfg.set('urlDados', e.target.value.trim()); toast('Servidor salvo'); };
   $('#autoAtual').onchange = e => cfg.set('autoAtual', e.target.checked);
-  $('#temaClaro').onchange = e => { cfg.set('tema', e.target.checked ? 'claro' : 'escuro'); aplicarTema(); };
+  $$('#segTema button').forEach(b => b.onclick = () => { cfg.set('tema', b.dataset.tema); aplicarTema(); $$('#segTema button').forEach(x => x.classList.toggle('on', x === b)); });
   confirmarToque($('#btLimpar'), async () => {
     await idb.limpar(); cfg.set('hashes', {}); cfg.set('ultimaAtualizacao', null);
     await carregarBases(); rotear(); toast('Dados originais restaurados');
@@ -257,12 +258,16 @@ function rotear() {
 }
 
 /* ---------- Tema ---------- */
+const TEMAS = {auto: 'Automático', claro: 'Claro', escuro: 'Escuro'};
+const mqEscuro = window.matchMedia('(prefers-color-scheme: dark)');
+const temaAtual = () => TEMAS[cfg.get('tema')] ? cfg.get('tema') : 'auto';
 function aplicarTema() {
-  const claro = cfg.get('tema') === 'claro';
+  const t = temaAtual(), claro = t === 'claro' || (t === 'auto' && !mqEscuro.matches);
   document.body.classList.toggle('claro', claro);
-  $('#btTema').textContent = claro ? '☀️' : '🌙';
-  $('meta[name=theme-color]').content = claro ? '#f4f6f8' : '#121a1f';
+  $('#btTema').innerHTML = ico(t); $('#btTema').title = 'Tema: ' + TEMAS[t];
+  $('meta[name=theme-color]').content = claro ? '#f6f7f9' : '#0e1116';
 }
+if (mqEscuro.addEventListener) mqEscuro.addEventListener('change', () => { if (temaAtual() === 'auto') aplicarTema(); });
 
 /* ---------- Markdown simples (protocolos) ---------- */
 function md(txt) {
@@ -282,7 +287,9 @@ function md(txt) {
 async function iniciar() {
   const ab = $('#abertura'); if (ab) setTimeout(() => { ab.classList.add('fim'); setTimeout(() => ab.remove(), 500); }, 2300);
   aplicarTema();
-  $('#btTema').onclick = () => { cfg.set('tema', cfg.get('tema') === 'claro' ? 'escuro' : 'claro'); aplicarTema(); };
+  $$('.abas span[data-i]').forEach(s => s.innerHTML = ico(s.dataset.i));
+  MODULOS.forEach(m => { if (CORES[m.id]) m.cor = CORES[m.id]; });
+  $('#btTema').onclick = () => { const o = Object.keys(TEMAS), t = o[(o.indexOf(temaAtual()) + 1) % 3]; cfg.set('tema', t); aplicarTema(); toast('Tema: ' + TEMAS[t]); if (location.hash === '#/ajustes') rotear(); };
   $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') location.hash = '#/buscar/' + encodeURIComponent(e.target.value); });
   $('#q').addEventListener('focus', () => { if (!location.hash.startsWith('#/buscar')) location.hash = '#/buscar'; setTimeout(() => $('#qBusca')?.focus(), 50); });
   const ORDEM = ['especialidades','flashcards','diagnapp','bulas','doses','hidro','iot','pcr','infusoes','crescimento','gaso','atb','proced','noticias','interacoes','calc','prescricoes','exames','cid','cardio','precos','vacinas','checklists','notas'];
