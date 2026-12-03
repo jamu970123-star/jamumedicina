@@ -442,15 +442,239 @@ const HE = {
   k: {t: 'Reposição de potássio (referência)', h: campo('a', 'Potássio sérico (mEq/L)'),
     c: () => { const k = v('a'); if (!k) return; let s = ''; if (k >= 3.5) s = 'Potássio normal ou alto: não repor.'; else if (k >= 3) s = 'Hipocalemia leve: preferir via oral (KCl 6% xarope ou comprimidos), 40–100 mEq/dia divididos.'; else if (k >= 2.5) s = 'Hipocalemia moderada: KCl IV 10–20 mEq/h em veia periférica (concentração ≤ 40–60 mEq/L), dosar a cada 4–6h.'; else s = 'Hipocalemia grave: KCl IV até 20 mEq/h periférico ou até 40 mEq/h em acesso central com monitorização cardíaca; corrigir magnésio.'; return s + '<br><small class="mut">1 ampola KCl 19,1% (10 mL) = 25,6 mEq. Cada 10 mEq eleva K em ~0,1 mEq/L. Nunca em bolus.</small>'; }}
 };
+/* ===================== Distúrbios hidroeletrolíticos: eletrólitos → avaliação, cálculo e conduta ===================== */
+const ELX_REF = ['Adrogué HJ, Madias NE. Hyponatremia / Hypernatremia. N Engl J Med 2000;342:1581-9 e 1493-9.',
+  'Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1-47.',
+  'Sterns RH. Disorders of plasma sodium. N Engl J Med 2015;372:55-65.',
+  'Palmer BF, Clegg DJ. Physiology and pathophysiology of potassium homeostasis / Hyperkalemia. N Engl J Med 2015; KDIGO Controversies Conference on potassium, 2020.',
+  'Kraft MD et al. Treatment of electrolyte disorders in adult patients in the intensive care unit. Am J Health Syst Pharm 2005;62:1663-82.',
+  'Cooper MS, Gittoes NJ. Diagnosis and management of hypocalcaemia. BMJ 2008;336:1298-302; Minisola S et al. Hypercalcemia. BMJ 2015;350:h2723.',
+  'Kliegman RM et al. Nelson Textbook of Pediatrics, 22ª ed.; The Harriet Lane Handbook, 23ª ed. (seção de fluidos e eletrólitos).',
+  'Berend K, de Vries AP, Gans RO. Physiological approach to assessment of acid-base disturbances. N Engl J Med 2014;371:1434-45.'];
+const ELX = {
+  na: {s: 'Na', q: '+', nome: 'Sódio', cor: '#6366f1', desc: 'Hipo e hipernatremia · NaCl 3% · água livre'},
+  k: {s: 'K', q: '+', nome: 'Potássio', cor: '#f59e0b', desc: 'Reposição de KCl · hipercalemia'},
+  ca: {s: 'Ca', q: '2+', nome: 'Cálcio', cor: '#ef4444', desc: 'Correção pela albumina · gluconato'},
+  mg: {s: 'Mg', q: '2+', nome: 'Magnésio', cor: '#10b981', desc: 'Sulfato de magnésio · torsades'},
+  p: {s: 'PO', sub: '4', q: '3−', nome: 'Fosfato', cor: '#06b6d4', desc: 'Reposição em mmol · quelantes'},
+  hco3: {s: 'HCO', sub: '3', q: '−', nome: 'Bicarbonato', cor: '#94a3b8', desc: 'Ânion gap · Winter · déficit de HCO₃'}
+};
+const elxBadge = (k, cls = '') => { const e = ELX[k]; return `<span class="elx-b ${cls}" style="--e:${e.cor}">${e.s}${e.sub ? `<sub>${e.sub}</sub>` : ''}<sup>${e.q}</sup></span>`; };
+const elxCampo = (id, rot, ph, chips = []) => `<label class="elx-f"><span>${rot}</span><input id="${id}" type="text" inputmode="decimal" placeholder="${ph}" autocomplete="off">${chips.length ? `<span class="elx-chips">${chips.map(([t, v, c]) => `<i class="${c || ''}">${t} <b>${v}</b></i>`).join('')}</span>` : ''}</label>`;
+const elxSeg = (id, opts) => `<div class="elx-seg" id="${id}">${opts.map(([v, t], i) => `<button type="button" data-v="${v}" class="${i ? '' : 'on'}">${t}</button>`).join('')}</div>`;
+const elxChk = (id, t) => `<label class="chk elx-chk"><input type="checkbox" id="${id}"> ${t}</label>`;
+const elxPI = () => elxCampo('ePeso', 'Peso (kg)', '70') + elxCampo('eIdade', 'Idade (anos)', '35', [['&lt;16 anos', '= pediátrico', 'ped']]);
+const ELX_FORM = {
+  na: () => elxCampo('eNa', 'Sódio sérico (mEq/L)', '128', [['Adulto', '135–145'], ['Ped', '135–145', 'ped']]) + elxCampo('eGl', 'Glicemia (mg/dL) — opcional', '100', [['Corrige se', '&gt; 100', 'av']]) + elxPI() +
+    `<span class="elx-rot">Sexo</span>${elxSeg('eSx', [['M', 'Masculino'], ['F', 'Feminino']])}<span class="elx-rot">Instalação</span>${elxSeg('eTp', [['c', 'Crônica / desconhecida'], ['a', 'Aguda (&lt; 48 h)']])}` +
+    elxChk('eSg', 'Sintomas graves (convulsão, rebaixamento, vômitos, desconforto respiratório)') + elxChk('eRisco', 'Alto risco de desmielinização (etilismo, desnutrição, hipocalemia, hepatopatia, Na ≤ 105)'),
+  k: () => elxCampo('eK', 'Potássio sérico (mEq/L)', '3,1', [['Adulto', '3,5–5,0'], ['Ped', '3,5–5,0', 'ped']]) + elxPI() + `<span class="elx-rot">Acesso venoso</span>${elxSeg('eAc', [['p', 'Periférico'], ['c', 'Central']])}` +
+    elxChk('eEcg', 'Alteração no ECG (onda T apiculada, QRS largo, arritmia / onda U)') + elxChk('eVo', 'Aceita via oral') + elxChk('eGlh', 'Glicemia &gt; 250 mg/dL'),
+  ca: () => `<span class="elx-rot">Tipo de cálcio</span>${elxSeg('eTc', [['t', 'Cálcio total'], ['i', 'Cálcio ionizado']])}<div id="eCaT">` + elxCampo('eCa', 'Cálcio total (mg/dL)', '9,5', [['Adulto', '8,5–10,5'], ['Ped', '8,8–10,8', 'ped']]) + elxCampo('eAlb', 'Albumina (g/dL)', '3,5', [['Corrigir se', '&lt; 4', 'av']]) + `</div><div id="eCaI" hidden>` + elxCampo('eCai', 'Cálcio ionizado (mmol/L)', '1,20', [['Normal', '1,12–1,32']]) + '</div>' + elxPI() +
+    elxChk('eSg', 'Sintomas (tetania, espasmo carpopedal, convulsão, QT longo) ou alteração do sensório'),
+  mg: () => elxCampo('eMg', 'Magnésio sérico (mg/dL)', '1,4', [['Adulto', '1,7–2,4'], ['Ped', '1,7–2,3', 'ped']]) + elxPI() + elxChk('eSg', 'Arritmia / torsades de pointes, convulsão ou tetania') + elxChk('eIr', 'Insuficiência renal (TFG &lt; 30)'),
+  p: () => elxCampo('eP', 'Fósforo sérico (mg/dL)', '1,8', [['Adulto', '2,5–4,5'], ['Criança', '4,0–6,5', 'ped']]) + elxPI() + elxChk('eSg', 'Sintomas / grave (fraqueza, insuficiência respiratória, rabdomiólise, hemólise)') + elxChk('eKb', 'Potássio &lt; 4 mEq/L (preferir fosfato de potássio)') + elxChk('eIr', 'Insuficiência renal'),
+  hco3: () => elxCampo('eHc', 'Bicarbonato (mEq/L)', '14', [['Normal', '22–26']]) + elxCampo('ePh', 'pH arterial', '7,25', [['Normal', '7,35–7,45']]) + elxCampo('ePc', 'pCO₂ (mmHg) — opcional', '30', [['Normal', '35–45']]) +
+    elxCampo('eNa', 'Sódio (mEq/L) — para ânion gap', '140') + elxCampo('eCl', 'Cloro (mEq/L) — para ânion gap', '105') + elxCampo('eAlb', 'Albumina (g/dL) — opcional', '4') + elxPI()
+};
+const ELX_REQ = {na: ['eNa', 'ePeso', 'eIdade'], k: ['eK', 'ePeso', 'eIdade'], ca: ['ePeso', 'eIdade'], mg: ['eMg', 'ePeso', 'eIdade'], p: ['eP', 'ePeso', 'eIdade'], hco3: ['eHc', 'ePeso', 'eIdade']};
+const eN = id => { const el = $('#' + id); if (!el) return NaN; const x = parseFloat(String(el.value).replace(',', '.')); return isFinite(x) ? x : NaN; };
+const eS = id => $('#' + id + ' .on')?.dataset.v;
+const eC = id => !!$('#' + id)?.checked;
+const f1 = (x, d = 1) => fmt(x, d);
+const mL = x => x < 10 ? fmt(x, 1) : fmt(Math.round(x), 0);
+function elxCalc(k) {
+  const p = eN('ePeso'), id = eN('eIdade'), ped = id < 16, R = {cls: '', niv: 'ok', calc: [], cond: [], alerta: []};
+  const nv = (t, n) => { R.cls = t; R.niv = n; };
+  if (k === 'na') {
+    const na = eN('eNa'), gl = eN('eGl'), fem = eS('eSx') === 'F', aguda = eS('eTp') === 'a', sg = eC('eSg'), risco = eC('eRisco');
+    const f = ped ? 0.6 : fem ? (id > 65 ? 0.45 : 0.5) : (id > 65 ? 0.5 : 0.6), act = p * f;
+    R.calc.push(`Água corporal total: ${f1(act)} L (${fmt(f, 2)} × ${f1(p)} kg)`);
+    let nac = na;
+    if (gl > 100) { nac = na + 1.6 * (gl - 100) / 100; R.calc.push(`Sódio corrigido pela glicemia: ${f1(nac)} (Katz) · ${f1(na + 2.4 * (gl - 100) / 100)} mEq/L (Hillier)`); }
+    if (na < 135 && nac >= 135) { nv('Pseudo-hiponatremia / hiponatremia hipertônica (hiperglicemia)', 'leve'); R.cond.push('Tratar a hiperglicemia; o sódio sobe com a correção da glicemia. Não usar salina hipertônica.'); return R; }
+    if (nac < 135) {
+      nv(`Hiponatremia ${nac < 125 ? 'grave' : nac < 130 ? 'moderada' : 'leve'}`, nac < 125 || sg ? 'grave' : nac < 130 ? 'mod' : 'leve');
+      const d3 = (513 - na) / (act + 1), dsf = (154 - na) / (act + 1), lim = risco ? 6 : 8;
+      R.calc.push(`1 L de NaCl 3% eleva o Na em ≈ ${f1(d3)} mEq/L · 1 L de SF 0,9% em ≈ ${f1(dsf)} mEq/L (Adrogué-Madias)`);
+      R.calc.push(`Volume de NaCl 3% para subir ${lim} mEq/L em 24 h: ≈ ${mL(lim / d3 * 1000)} mL (${mL(lim / d3 * 1000 / 24)} mL/h)`);
+      if (sg) R.cond.push(ped ? `Emergência: NaCl 3% ${mL(Math.min(2 * p, 100))} mL (2 mL/kg, máx. 100 mL) IV em 10–20 min; repetir até 2 vezes até melhora dos sintomas ou aumento de 5 mEq/L.` : 'Emergência: NaCl 3% 150 mL IV em 20 min; dosar Na e repetir até 2–3 vezes até melhora dos sintomas ou aumento de 5 mEq/L.');
+      R.cond.push('Preparo do NaCl 3%: SF 0,9% 890 mL + NaCl 20% 110 mL (ou SF 0,9% 445 mL + NaCl 20% 55 mL).');
+      if (!sg) R.cond.push('Sem sintomas graves: avaliar volemia, osmolalidade sérica e urinária e Na urinário antes de tratar.', 'Hipovolêmica (Na urinário &lt; 30): SF 0,9% e tratar perdas. Euvolêmica (SIADH): restrição hídrica 800–1.000 mL/dia, sal oral, ureia 15–30 g/dia. Hipervolêmica (IC, cirrose, nefrótica): restrição hídrica e de sal + diurético de alça.');
+      R.alerta.push(`Não ultrapassar ${lim} mEq/L em 24 h${aguda ? ' (hiponatremia aguda tolera correção mais rápida)' : ''}. Dosar Na a cada 2–4 h. Se ultrapassar: SG 5% ± desmopressina 2 mcg IV para relowering.`);
+    } else if (nac > 145) {
+      nv(`Hipernatremia ${nac >= 160 ? 'grave' : nac >= 150 ? 'moderada' : 'leve'}`, nac >= 160 ? 'grave' : nac >= 150 ? 'mod' : 'leve');
+      const def = act * (na / 140 - 1), dsg = (0 - na) / (act + 1), d045 = (77 - na) / (act + 1), alvo = aguda ? 12 : 10;
+      R.calc.push(`Déficit de água livre: ${f1(def, 2)} L`, `1 L de SG 5% reduz o Na em ≈ ${f1(-dsg)} mEq/L · 1 L de NaCl 0,45% em ≈ ${f1(-d045)} mEq/L`);
+      R.calc.push(`SG 5% para reduzir ${alvo} mEq/L em 24 h: ≈ ${mL(alvo / -dsg * 1000)} mL (${mL(alvo / -dsg * 1000 / 24)} mL/h) + perdas insensíveis${ped ? '' : ' (≈ 30–50 mL/h)'} e perdas urinárias`);
+      R.cond.push('Choque ou hipovolemia: primeiro restaurar volume com SF 0,9% (ou Ringer).', 'Preferir água livre por via oral ou sonda quando possível; senão SG 5% IV.', 'Investigar diabetes insípido (poliúria com urina diluída): desmopressina.');
+      R.alerta.push(aguda ? 'Hipernatremia aguda (&lt; 48 h): pode corrigir ≈ 1 mEq/L/h.' : `Crônica: reduzir no máximo 10 mEq/L em 24 h (≈ 0,5 mEq/L/h)${ped ? '; se Na &gt; 160, corrigir em 48–72 h' : ''}. Dosar Na a cada 4–6 h.`);
+    } else { nv('Sódio normal', 'ok'); R.cond.push('Sem necessidade de correção.'); }
+  }
+  if (k === 'k') {
+    const kk = eN('eK'), ecg = eC('eEcg'), vo = eC('eVo'), cen = eS('eAc') === 'c', glh = eC('eGlh');
+    if (kk < 3.5) {
+      nv(`Hipocalemia ${kk < 2.5 ? 'grave' : kk < 3 ? 'moderada' : 'leve'}`, kk < 2.5 || ecg ? 'grave' : kk < 3 ? 'mod' : 'leve');
+      if (!ped) R.calc.push(`Déficit corporal estimado: ≈ ${fmt((4 - kk) * 200, 0)}–${fmt((4 - kk) * 400, 0)} mEq (repor em etapas e dosar)`);
+      if (ped) {
+        const a = Math.min(0.5 * p, 40), b = Math.min(1 * p, 40);
+        R.calc.push(`Dose IV: ${f1(a)}–${f1(b)} mEq (0,5–1 mEq/kg, máx. 40 mEq) = ${f1(a / 2.56)}–${f1(b / 2.56)} mL de KCl 19,1% (2,56 mEq/mL)`);
+        R.cond.push(vo && kk >= 3 && !ecg ? `Via oral: ${f1(1 * p)}–${f1(2 * p)} mEq/dia divididos em 2–4 tomadas (KCl xarope 6% = 0,8 mEq/mL → ${mL(p / 0.8)}–${mL(2 * p / 0.8)} mL/dia).` : `IV em 1–2 h (máx. 0,5 mEq/kg/h, com monitor), diluído a no máximo ${cen ? '150–200' : '80'} mEq/L: volume mínimo de ${mL(b / (cen ? 150 : 80) * 1000)} mL.`);
+      } else {
+        if (vo && kk >= 3 && !ecg) R.cond.push('Via oral: KCl 40–80 mEq/dia divididos (KCl xarope 6%: 15 mL = 12 mEq; comprimido 600 mg = 8 mEq).');
+        else {
+          R.cond.push(cen ? 'IV em acesso central: até 20 mEq/h (até 40 mEq/h só com monitor em UTI). Ex.: SF 0,9% 100 mL + KCl 19,1% 8 mL (20 mEq) em 1 h.' : 'IV em acesso periférico: até 10 mEq/h, concentração ≤ 40–60 mEq/L. Ex.: SF 0,9% 1.000 mL + KCl 19,1% 15 mL (38 mEq) a 250 mL/h (≈ 10 mEq/h).');
+          R.cond.push('Repor 40–60 mEq por etapa e dosar K a cada 2–4 h. Diluir em SF (evitar SG, que reduz o K).');
+        }
+      }
+      R.cond.push('Dosar e corrigir magnésio (hipocalemia refratária se Mg baixo). Tratar a causa (diuréticos, diarreia, vômitos, insulina).');
+      R.alerta.push('Nunca administrar KCl em bolus ou sem diluição. Monitor cardíaco se &gt; 10 mEq/h ou alteração no ECG.');
+    } else if (kk > 5) {
+      const em = kk >= 6.5 || ecg;
+      nv(`Hipercalemia ${kk >= 6.5 ? 'grave' : kk >= 6 ? 'moderada' : 'leve'}${ecg ? ' com alteração no ECG' : ''}`, em ? 'grave' : kk >= 6 ? 'mod' : 'leve');
+      if (ped) {
+        if (em || kk >= 6) R.cond.push(`1) Estabilizar membrana: gluconato de cálcio 10% ${mL(Math.min(1 * p, 20))} mL (0,5–1 mL/kg, máx. 20 mL) IV em 5–10 min, com monitor.`);
+        R.cond.push(`2) Insulina regular ${f1(Math.min(0.1 * p, 10))} UI (0,1 UI/kg) + glicose ${f1(0.5 * p)} g (SG 10% ${mL(5 * p)} mL)${glh ? ' — com glicemia &gt; 250, glicose pode ser dispensada' : ''}.`,
+          `3) Salbutamol nebulização ${p < 25 ? '2,5 mg (10 gotas)' : '5 mg (20 gotas)'} da solução 5 mg/mL.`, `4) Se acidose: bicarbonato de sódio 1–2 mEq/kg = ${f1(p)}–${f1(2 * p)} mL de NaHCO₃ 8,4% (diluir 1:1).`,
+          `5) Remover K: furosemida 1 mg/kg (${f1(p)} mg) IV; poliestirenossulfonato de cálcio 1 g/kg (${f1(Math.min(p, 30))} g) VO/retal; diálise se refratária.`);
+      } else {
+        if (em || kk >= 6) R.cond.push('1) Estabilizar membrana: gluconato de cálcio 10% 10–30 mL IV em 2–5 min; repetir em 5 min se o ECG persistir alterado.');
+        R.cond.push(`2) Insulina regular 10 UI IV${glh ? '' : ' + glicose 25 g (SG 50% 50 mL)'}; glicemia capilar de 1/1 h por 6 h.`, '3) Salbutamol 10–20 mg nebulizado (5 mg/mL: 2–4 mL = 40–80 gotas).',
+          '4) Bicarbonato de sódio 8,4% 50–100 mL apenas se acidose metabólica.', '5) Remover K: furosemida 40–80 mg IV (se volemia adequada); poliestirenossulfonato de cálcio 30 g VO 8/8 h; hemodiálise se refratária, oligúria ou IRA grave.');
+      }
+      R.cond.push('Suspender IECA/BRA, espironolactona, AINE, suplementos de K, heparina e trimetoprima. Descartar pseudo-hipercalemia (hemólise, coleta).');
+      R.alerta.push('ECG imediato e monitorização contínua. Dosar K a cada 1–2 h nas primeiras horas.');
+    } else { nv('Potássio normal', 'ok'); R.cond.push('Sem necessidade de correção.'); }
+  }
+  if (k === 'ca') {
+    const ion = eS('eTc') === 'i', sg = eC('eSg');
+    let baixo, alto, grave, txt;
+    if (ion) { const ci = eN('eCai'); if (!(ci > 0)) return null; txt = `Cálcio ionizado: ${fmt(ci, 2)} mmol/L (${fmt(ci * 4, 1)} mg/dL)`; baixo = ci < 1.12; alto = ci > 1.32; grave = ci < 0.9 || ci > 1.6; R.calc.push(txt); }
+    else {
+      const ca = eN('eCa'), alb = eN('eAlb'); if (!(ca > 0)) return null;
+      const cc = alb > 0 && alb < 4 ? ca + 0.8 * (4 - alb) : ca;
+      R.calc.push(alb > 0 && alb < 4 ? `Cálcio corrigido pela albumina: ${f1(cc)} mg/dL (Ca + 0,8 × (4 − albumina))` : `Cálcio total: ${f1(ca)} mg/dL`);
+      const lo = ped ? 8.8 : 8.5, hi = ped ? 10.8 : 10.5; baixo = cc < lo; alto = cc > hi; grave = cc < 7.5 || cc >= 14;
+      if (alto) nv(`Hipercalcemia ${cc >= 14 ? 'grave' : cc >= 12 ? 'moderada' : 'leve'}`, cc >= 14 ? 'grave' : cc >= 12 ? 'mod' : 'leve');
+    }
+    if (baixo) {
+      nv(`Hipocalcemia ${grave || sg ? 'grave / sintomática' : 'leve'}`, grave || sg ? 'grave' : 'leve');
+      if (grave || sg) {
+        if (ped) R.cond.push(`Gluconato de cálcio 10% ${mL(Math.min(p, 20))} mL (1 mL/kg = 100 mg/kg, máx. 20 mL) diluído 1:1 em SG 5% IV em 10–20 min, com monitor cardíaco.`, `Manutenção: gluconato de cálcio 10% 2–5 mL/kg/dia (${mL(2 * p)}–${mL(Math.min(5 * p, 100))} mL/dia) em infusão contínua.`);
+        else R.cond.push('Gluconato de cálcio 10% 10–20 mL (1–2 g) em 50–100 mL de SG 5% IV em 10–20 min, com monitor.', `Manutenção: gluconato de cálcio 10% 100 mL + SG 5% 900 mL (≈ 0,93 mg/mL de Ca elementar) a ${mL(0.5 * p / 0.93)}–${mL(1.5 * p / 0.93)} mL/h (0,5–1,5 mg/kg/h).`);
+        R.alerta.push('Não misturar com bicarbonato ou fosfato (precipita). Extravasamento causa necrose: preferir veia calibrosa.');
+      } else R.cond.push(ped ? 'Cálcio elementar VO 30–75 mg/kg/dia dividido + vitamina D conforme a causa.' : 'Carbonato de cálcio VO 1–2 g de cálcio elementar/dia dividido (1.250 mg de carbonato = 500 mg de Ca) + vitamina D (colecalciferol) ou calcitriol se hipoparatireoidismo/DRC.');
+      R.cond.push('Dosar e corrigir magnésio (repor se &lt; 1,6 mg/dL). Solicitar PTH, fósforo, 25-OH-vitamina D e creatinina.');
+    } else if (alto) {
+      if (ion) nv(`Hipercalcemia${grave ? ' grave' : ''}`, grave ? 'grave' : 'mod');
+      if (ped) R.cond.push(`Hidratação: SF 0,9% ${mL(10 * p)}–${mL(20 * p)} mL (10–20 mL/kg) e depois 2–3 vezes a manutenção.`, `Calcitonina 4 UI/kg = ${fmt(4 * p, 0)} UI SC/IM 12/12 h.`, `Pamidronato 0,5–1 mg/kg (${f1(0.5 * p)}–${f1(Math.min(p, 90))} mg) IV em 4–6 h.`);
+      else R.cond.push('Hidratação vigorosa: SF 0,9% 200–300 mL/h ajustando para diurese de 100–150 mL/h (cautela em IC/DRC).', `Calcitonina 4 UI/kg = ${fmt(4 * p, 0)} UI SC/IM 12/12 h (efeito rápido, por 48 h).`, 'Ácido zoledrônico 4 mg IV em 15 min (ou pamidronato 60–90 mg em 2–4 h); denosumabe 120 mg SC se insuficiência renal.', 'Corticoide (prednisona 40–60 mg/dia) se linfoma, doença granulomatosa ou intoxicação por vitamina D. Furosemida só após volume e se congestão.', 'Hemodiálise se Ca &gt; 18 mg/dL, alteração neurológica ou insuficiência renal.');
+      R.cond.push('Investigar: PTH, PTHrP, 25-OH e 1,25-OH-vitamina D, eletroforese de proteínas, fósforo. Suspender tiazídicos, lítio, cálcio e vitamina D.');
+    } else if (!R.cls) { nv('Cálcio normal', 'ok'); R.cond.push('Sem necessidade de correção.'); }
+  }
+  if (k === 'mg') {
+    const mg = eN('eMg'), sg = eC('eSg'), ir = eC('eIr');
+    if (mg < 1.7) {
+      nv(`Hipomagnesemia ${mg < 1.2 ? 'grave' : 'leve a moderada'}`, mg < 1.2 || sg ? 'grave' : 'mod');
+      if (ped) { const a = Math.min(25 * p, 2000), b = Math.min(50 * p, 2000); R.cond.push(`Sulfato de magnésio ${fmt(a, 0)}–${fmt(b, 0)} mg (25–50 mg/kg, máx. 2 g) IV em 20–60 min${sg ? ' (torsades: em 1–2 min)' : ''} = ${f1(a / 500)}–${f1(b / 500)} mL de MgSO₄ 50% ou ${f1(a / 100)}–${f1(b / 100)} mL de MgSO₄ 10%.`); }
+      else if (sg) R.cond.push('Torsades / instabilidade: MgSO₄ 2 g IV em 1–2 min (4 mL de MgSO₄ 50% diluídos em 10 mL).', 'Depois: MgSO₄ 4–6 g em 12–24 h (ex.: MgSO₄ 50% 12 mL = 6 g em SF 0,9% 500 mL em 24 h).');
+      else if (mg < 1.2) R.cond.push('MgSO₄ 1–2 g IV em 15–60 min e depois 4–6 g/dia em infusão contínua por 3–5 dias.');
+      else R.cond.push('MgSO₄ 2–4 g IV em 4–12 h ou reposição oral (cloreto/óxido de magnésio 400–800 mg/dia) se assintomático.');
+      R.cond.push('MgSO₄ 50% = 500 mg/mL (4 mEq/mL); MgSO₄ 10% = 100 mg/mL. Repor também K e Ca, que só corrigem após o Mg.');
+      if (ir) R.alerta.push('Insuficiência renal: reduzir a dose pela metade e dosar Mg a cada 6–12 h (risco de hipermagnesemia).');
+      R.alerta.push('Monitorar reflexos patelares, frequência respiratória e PA durante a infusão.');
+    } else if (mg > 2.6) {
+      nv(`Hipermagnesemia ${mg > 7.2 ? 'grave (risco de parada)' : mg >= 4.8 ? 'moderada (sintomática)' : 'leve'}`, mg > 7.2 ? 'grave' : mg >= 4.8 ? 'mod' : 'leve');
+      R.cond.push('Suspender toda fonte de magnésio (antiácidos, laxantes, MgSO₄).');
+      if (mg >= 4.8) R.cond.push(ped ? `Gluconato de cálcio 10% ${mL(Math.min(p, 20))} mL (1 mL/kg, máx. 20 mL) IV em 10 min.` : 'Gluconato de cálcio 10% 10–20 mL IV em 10 min (antagonista imediato).', ped ? `SF 0,9% + furosemida 1 mg/kg (${f1(p)} mg) se função renal preservada.` : 'SF 0,9% + furosemida 40–80 mg IV se função renal preservada.', 'Hemodiálise se insuficiência renal ou sintomas graves (hiporreflexia, bradicardia, depressão respiratória).');
+      R.alerta.push('Faixa terapêutica na pré-eclâmpsia: 4,8–8,4 mg/dL. Arreflexia ≈ 8–12 mg/dL; parada respiratória/cardíaca &gt; 12 mg/dL.');
+    } else { nv('Magnésio normal', 'ok'); R.cond.push('Sem necessidade de correção.'); }
+  }
+  if (k === 'p') {
+    const ph = eN('eP'), sg = eC('eSg'), kb = eC('eKb'), ir = eC('eIr'), crian = id < 12, lo = crian ? 4 : 2.5, hi = crian ? 6.5 : 4.5;
+    if (ph < lo) {
+      const grave = ph < 1 || sg, mod = ph < (crian ? 3 : 2);
+      nv(`Hipofosfatemia ${grave ? 'grave' : mod ? 'moderada' : 'leve'}`, grave ? 'grave' : mod ? 'mod' : 'leve');
+      if (!grave && !mod) R.cond.push(ped ? 'Reposição oral: 1–2 mmol/kg/dia de fósforo dividido em 3–4 tomadas.' : 'Reposição oral: 1–2 g/dia de fósforo (32–64 mmol) dividido em 3–4 tomadas; leite é boa fonte.');
+      else {
+        const [a, b, mx] = ped ? (grave ? [0.15, 0.3, 15] : [0.08, 0.15, 15]) : (grave ? [0.32, 0.64, 45] : [0.16, 0.32, 30]);
+        let x = a * p, y = b * p; if (ir) { x /= 2; y /= 2; } x = Math.min(x, mx); y = Math.min(y, mx);
+        R.calc.push(`Dose IV: ${f1(x)}–${f1(y)} mmol de fósforo (${a}–${b} mmol/kg${ir ? ', reduzida 50% pela IR' : ''}, máx. ${mx} mmol por dose)`);
+        R.cond.push(`Infundir em ${grave ? '6–12' : '4–6'} h (máx. 7,5 mmol/h no adulto). Glicerofosfato de sódio (1 mmol de P/mL): ${f1(x)}–${f1(y)} mL diluídos em SF 0,9% ou SG 5% 250 mL.`);
+        if (kb) R.cond.push('Com K &lt; 4: preferir fosfato de potássio (confirmar mmol de P e mEq de K por mL na apresentação) e contar o K na reposição.');
+      }
+      R.cond.push('Dosar P, Ca, K e Mg a cada 6–12 h. Investigar síndrome de realimentação, cetoacidose, etilismo, hiperparatireoidismo.');
+      R.alerta.push('Reposição IV rápida pode causar hipocalcemia e precipitação de fosfato de cálcio. Não infundir com soluções que contêm cálcio.');
+    } else if (ph > hi) {
+      nv(`Hiperfosfatemia${ph > 7 ? ' grave' : ''}`, ph > 7 ? 'grave' : 'mod');
+      R.cond.push('Restringir fósforo na dieta (800–1.000 mg/dia).', ped ? 'Quelante às refeições: carbonato de cálcio 30–50 mg/kg/dose com as refeições.' : 'Quelantes às refeições: carbonato de cálcio 500–1.000 mg ou sevelâmer 800–1.600 mg 3x/dia.', 'Função renal normal (ex.: lise tumoral): hidratação com SF 0,9%. Hemodiálise se insuficiência renal com hipocalcemia sintomática.');
+      R.alerta.push('Produto Ca × P &gt; 70 aumenta o risco de calcificação metastática.');
+    } else { nv('Fósforo normal', 'ok'); R.cond.push('Sem necessidade de correção.'); }
+  }
+  if (k === 'hco3') {
+    const hc = eN('eHc'), ph = eN('ePh'), pc = eN('ePc'), na = eN('eNa'), cl = eN('eCl'), alb = eN('eAlb');
+    let ag = NaN;
+    if (na > 0 && cl > 0) { ag = na - (cl + hc); const agc = alb > 0 ? ag + 2.5 * (4 - alb) : ag; R.calc.push(`Ânion gap: ${f1(ag)}${alb > 0 ? ` · corrigido pela albumina: ${f1(agc)}` : ''} (normal 8–12)`); ag = agc; }
+    if (hc < 22 && !(ph > 7.45)) {
+      nv(`Acidose metabólica${ph < 7.1 ? ' grave' : ''}${isFinite(ag) ? (ag > 12 ? ' com ânion gap elevado' : ' com ânion gap normal (hiperclorêmica)') : ''}`, ph < 7.1 ? 'grave' : ph < 7.25 ? 'mod' : 'leve');
+      const e = 1.5 * hc + 8; R.calc.push(`pCO₂ esperada (Winter): ${f1(e - 2)}–${f1(e + 2)} mmHg${pc > 0 ? (pc > e + 2 ? ' → acidose respiratória associada' : pc < e - 2 ? ' → alcalose respiratória associada' : ' → compensação adequada') : ''}`);
+      if (isFinite(ag) && ag > 12) { const dd = (ag - 12) / (24 - hc); R.calc.push(`Delta/delta: ${fmt(dd, 2)}${dd < 1 ? ' → acidose de ânion gap normal associada' : dd > 2 ? ' → alcalose metabólica associada' : ''}`); R.cond.push('Causas de ânion gap elevado: cetoacidose (diabética, alcoólica, jejum), acidose lática (choque, sepse), insuficiência renal, intoxicações (metanol, etilenoglicol, salicilatos). Tratar a causa.'); }
+      else if (isFinite(ag)) R.cond.push('Ânion gap normal: diarreia, fístulas, acidose tubular renal, excesso de SF 0,9%. Calcular ânion gap urinário.');
+      const def = 0.5 * p * Math.max(0, 15 - hc);
+      if (def > 0) R.calc.push(`Déficit de bicarbonato (alvo 15 mEq/L): ${fmt(def, 0)} mEq = ${fmt(def, 0)} mL de NaHCO₃ 8,4% (0,5 × peso × (15 − HCO₃))`);
+      if (ph < 7.1 || (!(ph > 0) && hc < 10)) R.cond.push(`Reposição indicada (pH &lt; 7,1 ou HCO₃ &lt; 8–10 com perda de bicarbonato): repor metade do déficit (${fmt(def / 2, 0)} mL de NaHCO₃ 8,4%) em 4–6 h e repetir a gasometria.${ped ? ' Em menores de 2 anos usar a solução 4,2% (diluir 1:1).' : ''}`);
+      else R.cond.push('Bicarbonato em geral não indicado com pH ≥ 7,1 (especialmente na cetoacidose e acidose lática): tratar a causa.');
+      R.alerta.push('Riscos do bicarbonato: hipocalemia, hipocalcemia ionizada, sobrecarga de sódio/volume e hipercapnia. Na cetoacidose, só se pH &lt; 6,9.');
+    } else if (hc > 26 && !(ph < 7.35)) {
+      nv('Alcalose metabólica', ph > 7.55 ? 'grave' : 'mod');
+      const e = 0.7 * hc + 21; R.calc.push(`pCO₂ esperada: ${f1(e - 2)}–${f1(e + 2)} mmHg${pc > 0 ? (pc > e + 2 ? ' → acidose respiratória associada' : pc < e - 2 ? ' → alcalose respiratória associada' : ' → compensação adequada') : ''}`);
+      R.cond.push('Cloro urinário &lt; 20 mEq/L (responsiva a volume: vômitos, sonda, diuréticos prévios): SF 0,9% + repor KCl.', 'Cloro urinário &gt; 20 mEq/L (resistente: hiperaldosteronismo, hipocalemia grave, uso atual de diurético): tratar a causa, repor K, considerar espironolactona.', ped ? `Hipervolêmico: acetazolamida 5 mg/kg (${f1(5 * p)} mg).` : 'Hipervolêmico: acetazolamida 250–500 mg VO/IV.');
+    } else { nv(ph > 0 && (ph < 7.35 || ph > 7.45) ? 'Distúrbio primariamente respiratório' : 'Bicarbonato normal', ph > 0 && (ph < 7.35 || ph > 7.45) ? 'leve' : 'ok'); R.cond.push(ph > 0 && (ph < 7.35 || ph > 7.45) ? 'Avaliar ventilação (pCO₂) e a causa respiratória.' : 'Sem necessidade de correção.'); }
+  }
+  return R;
+}
 registrar({
   id: 'hidro', nome: 'Distúrbios Hidroeletrolíticos', icone: '⚗️', cor: '#1f5e7a',
-  subitens: Object.entries(HE).map(([k, x]) => ({t: x.t, rota: '#/m/hidro/' + k})),
+  subitens: [...Object.entries(ELX).map(([k, e]) => ({t: e.nome + ' – distúrbio e reposição', rota: '#/m/hidro/e/' + k})), ...Object.entries(HE).map(([k, x]) => ({t: x.t, rota: '#/m/hidro/' + k}))],
   render(sub) {
+    if (sub[0] === 'e' && ELX[sub[1]]) {
+      const k = sub[1], e = ELX[k];
+      return `<div class="card elx-form" style="--e:${e.cor}"><div class="elx-cab">${elxBadge(k, 'g')}<div><h1>${e.nome}</h1><small>${e.desc}</small></div>${botaoFav('#/m/hidro/e/' + k, e.nome + ' – eletrólitos')}</div>
+        ${ELX_FORM[k]()}<button class="bt elx-calc" id="eCalc" disabled>${ico('calc')} Calcular conduta</button></div><div id="eRes"></div>
+        <p class="aviso">Apoio à decisão baseado em diretrizes e literatura (ver Referências). Confirme as concentrações disponíveis no seu serviço e individualize a conduta.</p>`;
+    }
+    if (sub[0] === 'ref') return `<h1>Referências bibliográficas</h1><ol class="card elx-refs">${ELX_REF.map(r => `<li>${esc(r)}</li>`).join('')}</ol>`;
     const x = HE[sub[0]];
-    if (!x) return `<h1>Distúrbios hidroeletrolíticos</h1><ul class="lista card">${Object.entries(HE).map(([k, x]) => `<li><a href="#/m/hidro/${k}">${esc(x.t)}</a></li>`).join('')}</ul>`;
-    return `<div class="card">${botaoFav('#/m/hidro/' + sub[0], x.t)}<h1>${esc(x.t)}</h1>${x.h}<div class="res" id="r">Preencha os campos.</div></div>`;
+    if (x) return `<div class="card">${botaoFav('#/m/hidro/' + sub[0], x.t)}<h1>${esc(x.t)}</h1>${x.h}<div class="res" id="r">Preencha os campos.</div></div>`;
+    return `<div class="elx-topo"><h1>Distúrbios hidroeletrolíticos</h1><p>Avaliação, cálculo e conduta · adulto e pediatria</p></div>
+      <div class="elx-grade">${Object.entries(ELX).map(([k, e]) => `<a class="elx-t" href="#/m/hidro/e/${k}" style="--e:${e.cor}">${elxBadge(k)}<b>${e.nome}</b></a>`).join('')}</div>
+      <h2 class="elx-h2">Outras calculadoras</h2><ul class="lista card elx-out">${Object.entries(HE).map(([k, x]) => `<li><a href="#/m/hidro/${k}">${esc(x.t)}</a></li>`).join('')}</ul>
+      <a class="elx-refbt" href="#/m/hidro/ref">${ico('bulas')} Referências bibliográficas</a>`;
   },
-  depois(sub) { const x = HE[sub[0]]; if (x) ligar(['a', 'b', 'c', 'd', 'e'], () => { $('#r').innerHTML = x.c() || 'Preencha os campos.'; }); }
+  depois(sub) {
+    if (sub[0] === 'e' && ELX[sub[1]]) {
+      const k = sub[1], bt = $('#eCalc');
+      const pr = pesoGlobal.get(); if (pr && $('#ePeso')) $('#ePeso').value = String(pr).replace('.', ',');
+      $$('.elx-seg').forEach(s => s.onclick = ev => { const b = ev.target.closest('button'); if (!b) return; $$('button', s).forEach(x => x.classList.toggle('on', x === b)); if (s.id === 'eTc') { $('#eCaT').hidden = b.dataset.v === 'i'; $('#eCaI').hidden = b.dataset.v !== 'i'; } verif(); if ($('#eRes').innerHTML) mostrar(); });
+      const reqOk = () => ELX_REQ[k].every(id => eN(id) > 0) && (k !== 'ca' || (eS('eTc') === 'i' ? eN('eCai') > 0 : eN('eCa') > 0));
+      const verif = () => { bt.disabled = !reqOk(); };
+      const NV = {ok: ['Normal', 'var(--ok)'], leve: ['Leve', 'var(--warn)'], mod: ['Moderado', '#f97316'], grave: ['Grave', 'var(--bad)']};
+      const mostrar = () => {
+        if (!reqOk()) return;
+        const p = eN('ePeso'); if (p > 0) pesoGlobal.set(p);
+        const R = elxCalc(k); if (!R) return;
+        const n = NV[R.niv], ped = eN('eIdade') < 16;
+        $('#eRes').innerHTML = `<div class="card elx-res" style="--n:${n[1]}"><div class="elx-rcab"><span class="elx-niv">${n[0]}</span><span class="elx-pub">${ped ? 'Pediátrico' : 'Adulto'} · ${fmt(p, 1)} kg</span></div><h2>${R.cls}</h2>
+          ${R.calc.length ? `<h3>Cálculos</h3><ul>${R.calc.map(t => `<li>${t}</li>`).join('')}</ul>` : ''}
+          ${R.cond.length ? `<h3>Conduta</h3><ul class="elx-cond">${R.cond.map(t => `<li>${t}</li>`).join('')}</ul>` : ''}
+          ${R.alerta.length ? `<div class="elx-al">${R.alerta.map(t => `<p>⚠️ ${t}</p>`).join('')}</div>` : ''}</div>`;
+      };
+      $$('.elx-form input').forEach(i => { i.oninput = i.onchange = () => { verif(); if ($('#eRes').innerHTML) mostrar(); }; });
+      bt.onclick = () => { mostrar(); $('#eRes').scrollIntoView({behavior: 'smooth', block: 'start'}); };
+      verif(); return;
+    }
+    const x = HE[sub[0]]; if (x) ligar(['a', 'b', 'c', 'd', 'e'], () => { $('#r').innerHTML = x.c() || 'Preencha os campos.'; });
+  }
 });
 
 /* ===================== 6. Intubação ===================== */

@@ -281,3 +281,44 @@ h3.letra{margin:18px 0 6px;color:var(--ac)}
 
 /* Cor de destaque de cada ferramenta = cor do seu ícone */
 #app.mod{--ac:var(--mod-d);--link:var(--mod-d)} body.claro #app.mod{--ac:var(--mod);--link:var(--mod)}
+
+/* ===== Distúrbios hidroeletrolíticos (eletrólitos) ===== */
+.elx-topo h1{margin:4px 0 2px}.elx-topo p{margin:0 0 14px;color:var(--tx2);font-size:13px}
+.elx-grade{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:560px){.elx-grade{grid-template-columns:repeat(3,1fr)}}
+.elx-t{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 8px 14px;background:var(--bg2);border:1px solid var(--bd);border-radius:18px;color:var(--tx);text-decoration:none;transition:transform .12s,border-color .12s}
+.elx-t:active{transform:scale(.97)}.elx-t:hover{border-color:var(--e)}
+.elx-t b{font-size:14px;font-weight:600}
+.elx-b{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;flex:none;border-radius:17px;background:color-mix(in srgb,var(--e) 15%,transparent);color:var(--e);font-weight:700;font-size:19px;letter-spacing:-.3px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--e) 28%,transparent)}
+.elx-b sup{font-size:.55em;margin-left:1px;align-self:flex-start;margin-top:12px}.elx-b sub{font-size:.55em;align-self:flex-end;margin-bottom:13px}
+.elx-b.g{width:52px;height:52px;font-size:17px;border-radius:15px}
+.elx-h2{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--tx2);margin:24px 2px 4px}
+.elx-out a{color:var(--tx)}
+.elx-refbt{display:flex;align-items:center;justify-content:center;gap:8px;margin:16px 0;padding:12px;border:1px solid var(--bd);border-radius:14px;color:var(--tx2);text-decoration:none;font-size:14px}
+.elx-refbt svg{width:18px;height:18px}
+.elx-refs{padding-left:34px}.elx-refs li{font-size:13px;margin:8px 0;color:var(--tx2)}
+.elx-form{border-top:3px solid var(--e)}
+.elx-cab{display:flex;align-items:center;gap:12px;margin-bottom:10px}.elx-cab>div{flex:1;min-width:0}
+.elx-cab h1{margin:0;font-size:20px}.elx-cab small{color:var(--tx2);font-size:12px}
+.elx-f{display:block;margin:12px 0}.elx-f>span{display:block;font-size:13px;color:var(--tx2);margin-bottom:5px;font-weight:500}
+.elx-f input:focus{border-color:var(--e)}
+.elx-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.elx-chips i{font-style:normal;font-size:11.5px;padding:3px 9px;border-radius:999px;background:var(--bg3);color:var(--tx2)}
+.elx-chips i b{color:var(--tx);font-weight:600}
+.elx-chips i.ped{background:color-mix(in srgb,#3b82f6 14%,transparent);color:#3b82f6}.elx-chips i.ped b{color:inherit}
+.elx-chips i.av{background:color-mix(in srgb,#f59e0b 15%,transparent);color:#d97706}.elx-chips i.av b{color:inherit}
+.elx-rot{display:block;font-size:13px;color:var(--tx2);margin:14px 0 6px;font-weight:500}
+.elx-seg{display:flex;gap:4px;padding:4px;background:var(--bg3);border-radius:12px}
+.elx-seg button{flex:1;border:0;background:none;color:var(--tx2);padding:9px 6px;border-radius:9px;font-size:13.5px;font-weight:500;cursor:pointer}
+.elx-seg button.on{background:var(--bg2);color:var(--e);box-shadow:0 1px 3px rgba(0,0,0,.18),inset 0 0 0 1px color-mix(in srgb,var(--e) 45%,transparent);font-weight:600}
+.elx-chk{font-size:14px;color:var(--tx);padding:6px 0}.elx-chk input{accent-color:var(--e)}
+.elx-calc{width:100%;margin-top:16px;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--e);color:#fff;font-weight:600;border-radius:12px;padding:13px}
+.elx-calc svg{width:18px;height:18px}.elx-calc:disabled{opacity:.4}
+.elx-res{border-left:4px solid var(--n)}
+.elx-rcab{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.elx-niv{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--n) 18%,transparent);color:var(--n);text-transform:uppercase;letter-spacing:.4px}
+.elx-pub{font-size:12px;color:var(--tx2)}
+.elx-res h2{margin:10px 0 4px;font-size:18px}
+.elx-res h3{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--tx2);margin:14px 0 4px}
+.elx-res ul{margin:0;padding-left:18px}.elx-res li{margin:5px 0;font-size:14.5px;line-height:1.45}
+.elx-al{margin-top:12px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,var(--warn) 13%,transparent)}.elx-al p{margin:4px 0;font-size:13.5px}
