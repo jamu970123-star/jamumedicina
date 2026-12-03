@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-03T02:41:52",
+ "gerado_em": "2026-12-03T21:48:04",
  "arquivos": {
   "antimicrobianos": {
    "arquivo": "antimicrobianos.json",
    "versao": "2026.12.03",
-   "sha1": "9741c2898a9d",
-   "tamanho": 30359
+   "sha1": "dd14dc832581",
+   "tamanho": 147413
   },
   "anvisa_precos": {
    "arquivo": "anvisa_precos.json",

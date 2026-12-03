@@ -1122,7 +1122,7 @@ registrar({
     const CORP = {'Bactérias': '#3fb27f', 'Fungos': '#22915a', 'Parasitas': '#4f9a72', 'Vírus': '#2f6b4f'};
     const ICOP = {'Bactérias': 'bacteria', 'Fungos': 'fungo', 'Parasitas': 'parasita', 'Vírus': 'virus'};
     const det = (titulo, tags, a, fav) => `<div class="card">${botaoFav(fav, titulo)}${tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}<h1>${esc(titulo)}</h1>
-      <div class="ficha"><section><h3>1ª escolha</h3><p>${esc(a.primeira)}</p></section><section><h3>Alternativas</h3><p>${esc(a.alternativa)}</p></section>${a.obs ? `<section><h3>Observações</h3><p>${esc(a.obs)}</p></section>` : ''}</div></div>
+      <div class="ficha">${a.resumo ? `<section class="atb-res"><h3>Resumo clínico</h3><p>${esc(a.resumo)}</p></section>` : ''}<section><h3>1ª escolha</h3><p>${esc(a.primeira)}</p></section>${a.alternativa ? `<section><h3>Alternativas</h3><p>${esc(a.alternativa)}</p></section>` : ''}${a.obs ? `<section><h3>Observações</h3><p>${esc(a.obs)}</p></section>` : ''}</div></div>
       <p class="aviso">${esc(A.fonte)} Doses de adulto com função renal normal — ajuste e detalhes em Bulas.</p>`;
     if (sub[0] === 'pp') { const a = pt[+sub[1]]; if (!a) return '<p>Não encontrado.</p>';
       return det(a.nome, [a.tipo, a.grupo], a, '#/m/atb/pp/' + sub[1]); }
@@ -1134,11 +1134,12 @@ registrar({
     if (sub[0] !== undefined && sub[0] !== 'sistemas') { const a = it[+sub[0]]; if (!a) return '<p>Não encontrado.</p>';
       return det(a.sindrome, [a.grupo], a, '#/m/atb/' + sub[0]); }
     const sis = sub[0] === 'sistemas';
-    const ICOS = {'Respiratório': 'iot', 'Urinário': 'rim', 'Abdominal': 'estomago', 'Pele e partes moles': 'curativo', 'SNC': 'cerebro', 'Sepse': 'pcr', 'IST': 'utero', 'Tropicais': 'parasita', 'Profilaxia': 'atb'};
-    const grupos = [...new Set(it.map(a => a.grupo))];
-    const cards = sis ? grupos.map((g, k) => cartao('#/m/atb/s/' + encodeURIComponent(g), g, ['#3fb27f', '#22915a', '#4f9a72', '#2f6b4f'][k % 4], ICOS[g] || 'atb', it.filter(a => a.grupo === g).length + ' síndromes'))
+    const ICOS = {'Respiratório': 'iot', 'Cardiovascular': 'cardio', 'Urinário': 'rim', 'Gastrointestinal': 'estomago', 'Abdominal': 'estomago', 'Pele e partes moles': 'curativo', 'Osteoarticular': 'osso', 'SNC': 'cerebro', 'Cabeça e pescoço': 'dente', 'Olhos': 'diagnapp', 'IST': 'utero', 'Obstetrícia': 'bebe', 'Pediatria e neonatal': 'bebe', 'Sepse': 'pcr', 'Hospitalar': 'sirene', 'Tropicais': 'parasita', 'Profilaxia': 'atb'};
+    const ORD = Object.keys(ICOS);
+    const grupos = [...new Set(it.map(a => a.grupo))].sort((x, y) => (ORD.indexOf(x) + 1 || 99) - (ORD.indexOf(y) + 1 || 99));
+    const cards = sis ? grupos.map((g, k) => cartao('#/m/atb/s/' + encodeURIComponent(g), g, ['#3fb27f', '#22915a', '#4f9a72', '#2f6b4f'][k % 4], ICOS[g] || 'atb', it.filter(a => a.grupo === g).length + (it.filter(a => a.grupo === g).length > 1 ? ' síndromes' : ' síndrome')))
       : Object.keys(CORP).map(t => cartao('#/m/atb/p/' + encodeURIComponent(t), t, CORP[t], ICOP[t], pt.filter(a => a.tipo === t).length + ' agentes'));
-    return `<h1>Guia antimicrobiano</h1><div class="buscaMod">${ico('buscar')}<input id="qAtb" type="search" placeholder="Buscar patógenos ou síndromes"></div>
+    return `<h1>Guia antimicrobiano</h1><p class="mut" style="font-size:12.5px;margin:-4px 2px 8px">${pt.length} agentes · ${it.length} síndromes por sistema · com resumo clínico</p><div class="buscaMod">${ico('buscar')}<input id="qAtb" type="search" placeholder="Buscar patógenos ou síndromes"></div>
       <nav class="abasInt"><a href="#/m/atb" class="${sis ? '' : 'on'}">Patógenos</a><a href="#/m/atb/sistemas" class="${sis ? 'on' : ''}">Sistemas</a></nav>
       <div id="rAtb"></div><div class="cartoes" id="cAtb">${cards.join('')}</div>`;
   },
@@ -1148,8 +1149,8 @@ registrar({
       const q = norm(e.target.value), A = DB.antimicrobianos;
       $('#cAtb').hidden = !!q;
       if (!q) return ($('#rAtb').innerHTML = '');
-      const l1 = (A.patogenos || []).map((a, i) => [a, i]).filter(([a]) => norm(a.nome + ' ' + a.grupo + ' ' + a.tipo + ' ' + a.primeira).includes(q)).map(([a, i]) => `<li><a href="#/m/atb/pp/${i}">${esc(a.nome)}<br><small>${esc(a.tipo)} · ${esc(a.grupo)}</small></a></li>`);
-      const l2 = (A.itens || []).map((a, i) => [a, i]).filter(([a]) => norm(a.sindrome + ' ' + a.grupo + ' ' + a.primeira).includes(q)).map(([a, i]) => `<li><a href="#/m/atb/${i}">${esc(a.sindrome)}<br><small>${esc(a.grupo)}</small></a></li>`);
+      const l1 = (A.patogenos || []).map((a, i) => [a, i]).filter(([a]) => norm(a.nome + ' ' + a.grupo + ' ' + a.tipo + ' ' + a.primeira + ' ' + (a.resumo || '')).includes(q)).map(([a, i]) => `<li><a href="#/m/atb/pp/${i}">${esc(a.nome)}<br><small>${esc(a.tipo)} · ${esc(a.grupo)}</small></a></li>`);
+      const l2 = (A.itens || []).map((a, i) => [a, i]).filter(([a]) => norm(a.sindrome + ' ' + a.grupo + ' ' + a.primeira + ' ' + (a.resumo || '')).includes(q)).map(([a, i]) => `<li><a href="#/m/atb/${i}">${esc(a.sindrome)}<br><small>${esc(a.grupo)}</small></a></li>`);
       $('#rAtb').innerHTML = (l1.length ? `<h2>Patógenos</h2><ul class="lista card">${l1.join('')}</ul>` : '') + (l2.length ? `<h2>Síndromes</h2><ul class="lista card">${l2.join('')}</ul>` : '') || '<p class="mut">Nada encontrado.</p>';
     };
   }

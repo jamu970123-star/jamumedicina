@@ -440,3 +440,4 @@ h3.letra{margin:18px 0 6px;color:var(--ac)}
 .gs-passo>span{width:28px;height:28px;flex:none;border-radius:9px;background:color-mix(in srgb,var(--ac) 16%,transparent);color:var(--ac);font-weight:700;display:flex;align-items:center;justify-content:center}
 .gs-passo b{font-size:15px}.gs-passo p{margin:4px 0 0;font-size:14px;color:var(--tx2);line-height:1.45}
 .gs-ref{width:100%;border-collapse:collapse;font-size:14px}.gs-ref td{padding:7px 4px;border-top:1px solid var(--bd)}.gs-ref td+td{text-align:right;font-weight:600}
+.atb-res p{color:var(--tx);font-size:14.5px}
