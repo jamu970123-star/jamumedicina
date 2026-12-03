@@ -1,0 +1,353 @@
+## Pré-natal — suplementação habitual
+cen: MULHER
+grp: Pré-natal
+cid: Z34.9
+tipo: Simples
+rec:
+- Ácido fólico 5 mg comprimido (ou 0,4 mg quando disponível) | Tomar 1 comprimido ao dia até a 12ª semana (idealmente desde 30 dias antes da concepção) | 30 comprimidos
+- Sulfato ferroso 40 mg de ferro elementar comprimido | Tomar 1 comprimido ao dia, 30 min antes do almoço, a partir da 20ª semana até 3 meses pós-parto | 30 comprimidos
+ori:
+- Alimentação variada; evitar álcool, tabaco e automedicação; vacinas (dTpa a partir de 20 semanas, influenza, hepatite B, COVID-19).
+obs:
+- Ácido fólico 0,4 mg é a dose de prevenção; 5 mg (RENAME) para alto risco (filho anterior com defeito de tubo neural, uso de anticonvulsivantes, obesidade, diabetes).
+- Carbonato de cálcio 1–1,5 g/dia de cálcio a partir de 12 semanas para gestantes com baixa ingestão (prevenção de pré-eclâmpsia — MS 2022).
+- AAS 100–150 mg à noite de 12 a 36 semanas se alto risco de pré-eclâmpsia.
+alarme:
+- Sangramento, perda de líquido, dor de cabeça forte, visão turva, inchaço súbito, redução dos movimentos do bebê.
+ref: Caderno de Atenção Básica 32 — Pré-natal de baixo risco; Manual de Gestação de Alto Risco — MS 2022.
+
+## Náuseas e vômitos da gestação
+cen: MULHER
+grp: Pré-natal
+cid: O21.0
+tipo: Simples
+rec:
+- Dimenidrinato 50 mg + piridoxina 10 mg comprimido | Tomar 1 comprimido de 6/6 h se náuseas | 20 comprimidos
+- (Alternativa) Metoclopramida 10 mg comprimido | Tomar 1 comprimido 30 min antes das refeições, se necessário, por até 5 dias | 15 comprimidos
+ori:
+- Refeições pequenas e frequentes; alimentos secos ao acordar; evitar jejum prolongado, frituras e odores fortes; gengibre.
+obs:
+- Ondansetrona é opção se refratário (preferencialmente após 10 semanas).
+- Hiperêmese (perda > 5% do peso, cetonúria, desidratação): internação, hidratação IV, tiamina.
+alarme:
+- Vômitos que impedem beber, urina escura/escassa, emagrecimento, tontura.
+ref: FEBRASGO — Hiperêmese 2021; ACOG 2018.
+
+## Infecção urinária na gestação (cistite e bacteriúria assintomática)
+cen: MULHER
+grp: Pré-natal
+cid: O23.4
+tipo: Antimicrobiano (2 vias)
+rec:
+- Cefalexina 500 mg cápsula | Tomar 1 cápsula de 6/6 h por 7 dias | 28 cápsulas
+- (Alternativa) Nitrofurantoína 100 mg cápsula | Tomar 1 cápsula de 6/6 h por 7 dias (evitar no termo/após 36 semanas) | 28 cápsulas
+- (Alternativa) Fosfomicina trometamol 3 g envelope | Dose única à noite | 1 envelope
+ori:
+- Hidratação; urinar com frequência; urocultura de controle 7–10 dias após o término.
+obs:
+- Bacteriúria assintomática deve SEMPRE ser tratada na gestação (urocultura de rotina no 1º e 3º trimestres).
+- Guiar pelo antibiograma; evitar quinolonas e tetraciclinas.
+- Pielonefrite na gestação: internar (ceftriaxona IV).
+- 2 ou mais episódios: profilaxia com nitrofurantoína 100 mg ou cefalexina 500 mg à noite até o parto.
+alarme:
+- Febre, dor lombar, calafrios, contrações.
+ref: Manual de Gestação de Alto Risco — MS 2022; FEBRASGO.
+
+## Pré-eclâmpsia com sinais de gravidade e eclâmpsia
+cen: MULHER
+grp: Obstetrícia de urgência
+cid: O14.1
+tipo: Simples
+uni:
+- Sulfato de magnésio (esquema de Zuspan): dose de ataque 4 g IV em 15–20 min (8 mL de MgSO₄ 50% + 12 mL de água destilada); manutenção 1 g/h IV em bomba (10 mL de MgSO₄ 50% + 490 mL de SF 0,9% a 100 mL/h) por 24 h após o parto ou a última crise.
+- Alternativa (Pritchard, sem bomba): 4 g IV + 10 g IM (5 g em cada glúteo); manutenção 5 g IM a cada 4 h.
+- Monitorar: reflexo patelar, FR ≥ 16, diurese ≥ 25 mL/h; sinais de intoxicação → suspender e dar gluconato de cálcio 10% 10 mL IV em 3 min.
+- PA ≥ 160/110: hidralazina 5 mg IV a cada 20 min (máx. 30 mg) ou nifedipino 10 mg VO a cada 30 min (máx. 30 mg); alvo PAS 140–150 e PAD 90–100.
+- Corticoide para maturação pulmonar se 24–34 semanas: betametasona 12 mg IM, 2 doses com 24 h de intervalo.
+- Programar a resolução da gestação (regulação para referência).
+rec:
+- Pós-parto: Nifedipino retard 20 mg comprimido | Tomar 1 comprimido de 12/12 h (ajustar conforme PA) | 60 comprimidos
+ori:
+- Medir a PA diariamente por 2 semanas após a alta; consulta em até 7 dias.
+obs:
+- Exames: hemograma/plaquetas, TGO/TGP, LDH, creatinina, ácido úrico, proteinúria (relação P/C).
+- Síndrome HELLP: plaquetas < 100.000, TGO > 70, LDH > 600.
+alarme:
+- Dor de cabeça forte, alteração visual, dor na boca do estômago, falta de ar, convulsão.
+ref: Manual de Gestação de Alto Risco — MS 2022; FEBRASGO/RBEHG 2023.
+
+## Hipertensão crônica na gestação
+cen: MULHER
+grp: Pré-natal
+cid: O10.0
+tipo: Simples
+rec:
+- Metildopa 250 mg comprimido | Tomar 1 comprimido de 8/8 h (ajustar até 500 mg 6/6 h; máx. 2 g/dia) | 90 comprimidos
+- (Alternativa/associação) Nifedipino retard 20 mg comprimido | Tomar 1 comprimido de 12/12 h | 60 comprimidos
+- Ácido acetilsalicílico 100 mg comprimido | Tomar 1 comprimido à noite de 12 a 36 semanas | 30 comprimidos
+- Carbonato de cálcio 1.250 mg (500 mg de cálcio) comprimido | Tomar 1 comprimido 2x/dia, longe do ferro | 60 comprimidos
+ori:
+- Medir a PA em casa; pré-natal de alto risco.
+obs:
+- Alvo PA ≤ 135/85 (CHAP trial). IECA, BRA e espironolactona são CONTRAINDICADOS na gestação — suspender ao planejar/confirmar a gravidez.
+alarme:
+- Dor de cabeça forte, visão turva, dor epigástrica, inchaço súbito, PA ≥ 160/110.
+ref: Manual de Gestação de Alto Risco — MS 2022.
+
+## Anemia na gestação
+cen: MULHER
+grp: Pré-natal
+cid: O99.0
+tipo: Simples
+rec:
+- Sulfato ferroso 40 mg de ferro elementar comprimido | Tomar 1 comprimido 3x/dia (120 mg de ferro), 30 min antes das refeições, com suco de laranja | 90 comprimidos
+ori:
+- Não tomar com leite, café ou cálcio; alimentos ricos em ferro.
+obs:
+- Hb < 11 g/dL: tratamento (120–240 mg de ferro elementar/dia); controlar Hb em 30–60 dias.
+- Hb < 8 g/dL ou intolerância: ferro IV (sacarato de hidróxido férrico) e pré-natal de alto risco.
+- Parasitológico de fezes e tratamento de parasitoses após o 1º trimestre.
+alarme:
+- Cansaço intenso, falta de ar, palpitações, sangramentos.
+ref: Caderno de Atenção Básica 32 — Pré-natal; MS 2022.
+
+## Contracepção de emergência
+cen: MULHER
+grp: Planejamento reprodutivo
+cid: Z30.0
+tipo: Simples
+rec:
+- Levonorgestrel 1,5 mg comprimido | Tomar 1 comprimido em dose única o mais rápido possível (até 5 dias após a relação; mais eficaz nas primeiras 72 h) | 1 comprimido
+ori:
+- Se vomitar em até 3 h, repetir a dose.
+- Usar preservativo até a próxima menstruação; teste de gravidez se atraso > 7 dias.
+- Oferecer método contraceptivo regular e testagem para IST (HIV, sífilis, hepatites).
+obs:
+- Sem contraindicações absolutas; não é abortivo; pode ser usado mais de uma vez.
+- Violência sexual: seguir protocolo (PEP para HIV, profilaxia de IST, notificação).
+- DIU de cobre até 5 dias é o método mais eficaz.
+alarme:
+- Dor abdominal intensa (gestação ectópica), sangramento intenso.
+ref: Caderno de Atenção Básica 26 — Saúde Sexual e Reprodutiva; FEBRASGO.
+
+## Contracepção oral combinada — início
+cen: MULHER
+grp: Planejamento reprodutivo
+cid: Z30.0
+tipo: Simples
+rec:
+- Levonorgestrel 0,15 mg + etinilestradiol 0,03 mg comprimido | Tomar 1 comprimido ao dia no mesmo horário por 21 dias, pausa de 7 dias e reiniciar a nova cartela | 3 cartelas
+ori:
+- Iniciar no 1º dia da menstruação (ou em qualquer dia com preservativo por 7 dias).
+- Esquecimento < 24 h: tomar assim que lembrar. > 24 h: tomar e usar preservativo por 7 dias.
+- Vômitos/diarreia em até 4 h: considerar como esquecimento.
+- Preservativo continua necessário para prevenir IST.
+obs:
+- Critérios de elegibilidade OMS: contraindicado em enxaqueca com aura, > 35 anos fumante de ≥ 15 cigarros/dia, HAS não controlada, TEV prévio, trombofilia, < 21 dias pós-parto, LES com anticorpos antifosfolípides, câncer de mama.
+- Interações: rifampicina, carbamazepina, fenitoína, fenobarbital, efavirenz, erva-de-são-joão reduzem a eficácia.
+- Alternativas no SUS: noretisterona 0,35 mg (amamentação), medroxiprogesterona 150 mg IM trimestral, enantato de noretisterona + valerato de estradiol mensal, DIU de cobre, implante (grupos prioritários).
+alarme:
+- Dor e inchaço em uma perna, falta de ar, dor no peito, dor de cabeça intensa súbita, alteração visual.
+ref: Critérios de Elegibilidade OMS 2015; Caderno de Atenção Básica 26.
+
+## Dismenorreia primária
+cen: MULHER
+grp: Ginecologia
+cid: N94.6
+tipo: Simples
+rec:
+- Ibuprofeno 400 mg comprimido | Tomar 1 a 2 comprimidos de 8/8 h, iniciando 1 dia antes ou no início da menstruação, por 2–3 dias | 18 comprimidos
+- Butilbrometo de escopolamina 10 mg comprimido | Tomar 1 comprimido de 8/8 h se cólica | 15 comprimidos
+ori:
+- Calor local, atividade física regular.
+obs:
+- Ácido mefenâmico 500 mg 8/8 h é alternativa. Refratária: contraceptivo hormonal combinado ou progestágeno.
+- Dismenorreia secundária (início após 25 anos, dor progressiva, dispareunia): investigar endometriose/adenomiose.
+alarme:
+- Dor intensa com febre, sangramento muito aumentado, atraso menstrual com dor.
+ref: FEBRASGO — Dismenorreia 2021.
+
+## Candidíase vulvovaginal
+cen: MULHER
+grp: IST e corrimentos
+cid: B37.3
+tipo: Simples
+rec:
+- Fluconazol 150 mg cápsula | Tomar 1 cápsula em dose única | 1 cápsula
+- (Alternativa / gestantes) Miconazol creme vaginal 2% | Aplicar 1 aplicador à noite por 7 dias (gestante: 14 dias) | 1 bisnaga
+ori:
+- Roupas íntimas de algodão; evitar duchas vaginais; secar bem a região.
+obs:
+- Parceiro não precisa ser tratado, exceto se sintomático (balanopostite).
+- Recorrente (≥ 4/ano): fluconazol 150 mg nos dias 1, 4 e 7, depois 150 mg/semana por 6 meses; investigar diabetes.
+- Gestantes: apenas tratamento tópico.
+alarme:
+- Febre, dor pélvica, corrimento com mau cheiro, feridas.
+ref: PCDT IST — Ministério da Saúde 2022.
+
+## Vaginose bacteriana
+cen: MULHER
+grp: IST e corrimentos
+cid: N76.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Metronidazol 250 mg comprimido | Tomar 2 comprimidos (500 mg) de 12/12 h por 7 dias | 28 comprimidos
+- (Alternativa) Metronidazol gel vaginal 100 mg/g | Aplicar 1 aplicador à noite por 5 dias | 1 bisnaga
+ori:
+- NÃO ingerir bebida alcoólica durante o tratamento e até 48 h após (efeito antabuse).
+- Evitar duchas vaginais.
+obs:
+- Não é IST: parceiro não precisa de tratamento.
+- Gestantes sintomáticas: tratar com metronidazol oral ou vaginal (pode no 1º trimestre segundo PCDT; preferir após).
+- Alternativa: clindamicina 300 mg 12/12 h por 7 dias.
+alarme:
+- Febre, dor pélvica.
+ref: PCDT IST — Ministério da Saúde 2022.
+
+## Tricomoníase
+cen: MULHER
+grp: IST e corrimentos
+cid: A59.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Metronidazol 250 mg comprimido | Tomar 2 comprimidos (500 mg) de 12/12 h por 7 dias | 28 comprimidos
+ori:
+- Tratar a(s) parceria(s) sexual(is) e abster-se de relações até o fim do tratamento de ambos.
+- Não ingerir álcool durante e até 48 h após.
+obs:
+- É uma IST: oferecer testagem para HIV, sífilis e hepatites B e C.
+- Parceria: metronidazol 2 g VO dose única (homens) é aceitável.
+alarme:
+- Dor pélvica, febre.
+ref: PCDT IST — Ministério da Saúde 2022.
+
+## Mastite lactacional
+cen: MULHER
+grp: Puerpério
+cid: O91.2
+tipo: Antimicrobiano (2 vias)
+rec:
+- Cefalexina 500 mg cápsula | Tomar 1 cápsula de 6/6 h por 10 dias | 40 cápsulas
+- Ibuprofeno 400 mg comprimido | Tomar 1 comprimido de 6/6 h se dor | 20 comprimidos
+ori:
+- NÃO interromper a amamentação: esvaziar bem a mama afetada (amamentar ou ordenhar), começando pela mama sadia se dor.
+- Compressas frias após as mamadas; repouso, hidratação; corrigir a pega.
+obs:
+- Antibiótico se sintomas > 24 h sem melhora com esvaziamento, febre alta ou fissura infectada.
+- Alergia: clindamicina 300 mg 6/6 h. Abscesso: USG e drenagem/punção.
+alarme:
+- Nódulo endurecido e doloroso que não melhora, pus, febre persistente após 48 h de antibiótico.
+ref: Caderno de Atenção Básica 23 — Aleitamento materno; ABM Protocol #36 2022.
+
+## Hemorragia pós-parto (abordagem inicial)
+cen: MULHER
+grp: Obstetrícia de urgência
+cid: O72.1
+tipo: Simples
+uni:
+- Pedir ajuda; 2 acessos calibrosos; O₂; cateter vesical; índice de choque (FC/PAS ≥ 0,9 = alerta).
+- Massagem uterina bimanual.
+- Ocitocina 5 UI IV lento em 3 min + 20 UI em 500 mL de SF 0,9% a 250 mL/h (manutenção 125 mL/h por 4 h).
+- Ácido tranexâmico 1 g IV em 10 min (até 3 h do parto); repetir se sangramento persistir após 30 min.
+- Sem resposta: metilergometrina 0,2 mg IM (contraindicada na hipertensão) e/ou misoprostol 800 mcg via retal.
+- Investigar os 4 T: Tônus, Trauma (lacerações), Tecido (restos placentários), Trombina (coagulopatia).
+- Refratária: balão de tamponamento intrauterino, traje antichoque não pneumático, transfusão (protocolo de transfusão maciça) e abordagem cirúrgica.
+rec:
+- Sulfato ferroso 40 mg de ferro elementar comprimido | Tomar 1 comprimido 2x/dia por 3 meses | 60 comprimidos
+ori:
+- Retorno precoce para revisão de puerpério.
+obs:
+- Prevenção: ocitocina 10 UI IM logo após o nascimento em TODOS os partos.
+alarme:
+- Sangramento que enche 1 absorvente por hora, tontura, desmaio, febre.
+ref: Estratégia Zero Morte Materna por Hemorragia — OPAS/MS 2018; FIGO 2022.
+
+## Depressão — início com ISRS
+cen: MENTAL
+grp: Saúde mental
+cid: F32.1
+tipo: Controle especial (C1)
+rec:
+- Fluoxetina 20 mg cápsula | Tomar 1 cápsula pela manhã (ajustar após 4 semanas até 40–60 mg) | 30 cápsulas
+- (Alternativa) Sertralina 50 mg comprimido | Tomar 1 comprimido pela manhã (ajustar até 100–200 mg) | 30 comprimidos
+ori:
+- O efeito começa em 2 a 4 semanas; efeitos colaterais iniciais (náusea, insônia, ansiedade) costumam passar.
+- Não suspender por conta própria; manter por pelo menos 6–12 meses após a melhora.
+- Psicoterapia, atividade física, rede de apoio, CAPS se grave.
+obs:
+- Receita de Controle Especial (C1) em 2 vias, validade 30 dias, quantidade para até 60 dias.
+- Avaliar risco de suicídio em toda consulta; perguntar sobre episódios de mania (bipolaridade).
+- Amitriptilina 25–150 mg à noite e nortriptilina são alternativas RENAME (cuidado em cardiopatas e risco de overdose).
+- Interações: tramadol, triptanos, linezolida (serotoninérgica); varfarina/AAS (sangramento).
+alarme:
+- Pensamentos de morte ou suicídio, agitação intensa, euforia, ideias de grandeza.
+ref: Caderno de Atenção Básica 34 — Saúde Mental; CANMAT 2023.
+
+## Transtorno de ansiedade generalizada
+cen: MENTAL
+grp: Saúde mental
+cid: F41.1
+tipo: Controle especial (C1)
+rec:
+- Sertralina 50 mg comprimido | Tomar meio comprimido (25 mg) pela manhã por 1 semana; depois 1 comprimido (ajustar até 150–200 mg) | 30 comprimidos
+ori:
+- Psicoterapia (TCC), técnicas de relaxamento e respiração, atividade física, higiene do sono, reduzir cafeína e álcool.
+obs:
+- ISRS/IRSN são 1ª linha (escitalopram, sertralina, venlafaxina); resposta em 4–6 semanas; manter ≥ 12 meses.
+- Benzodiazepínico apenas por curto período (2–4 semanas) no início, com Notificação B.
+alarme:
+- Ideação suicida, uso abusivo de álcool ou calmantes.
+ref: Caderno de Atenção Básica 34; NICE CG113.
+
+## Benzodiazepínico — desmame em usuário crônico
+cen: MENTAL
+grp: Saúde mental
+cid: F13.2
+tipo: Notificação B (azul)
+rec:
+- Diazepam 5 mg comprimido | Substituir o benzodiazepínico atual pela dose equivalente de diazepam e reduzir 10–25% a cada 2 semanas, conforme tolerância | conforme cronograma
+ori:
+- O desmame é lento (semanas a meses); sintomas leves de ansiedade e insônia são esperados e transitórios.
+- Higiene do sono e psicoterapia durante o processo.
+obs:
+- Equivalências aproximadas a diazepam 10 mg: clonazepam 0,5 mg, alprazolam 0,5 mg, lorazepam 1 mg, bromazepam 3–6 mg.
+- Notificação de Receita B (azul): validade 30 dias, até 60 dias de tratamento.
+- Nunca suspender abruptamente em uso prolongado (risco de convulsão).
+alarme:
+- Convulsão, confusão, alucinações.
+ref: Manual Ashton; Caderno de Atenção Básica 34.
+
+## Transtorno afetivo bipolar — manutenção com lítio
+cen: MENTAL
+grp: Saúde mental
+cid: F31.9
+tipo: Controle especial (C1)
+rec:
+- Carbonato de lítio 300 mg comprimido | Tomar 1 comprimido de 12/12 h (titular conforme litemia: 0,6–1,0 mEq/L) | 60 comprimidos
+ori:
+- Hidratação regular (2 L/dia); evitar desidratação, dietas sem sal e anti-inflamatórios; não suspender abruptamente.
+obs:
+- Litemia 5–7 dias após cada ajuste (12 h após a última dose) e depois a cada 3–6 meses; TSH, creatinina e cálcio a cada 6–12 meses.
+- Interações graves: AINE, IECA/BRA, tiazídicos, metronidazol.
+- Receita de Controle Especial (C1).
+alarme:
+- Tremor grosseiro, vômitos, diarreia, confusão, desequilíbrio (intoxicação).
+ref: CANMAT/ISBD 2018; Caderno de Atenção Básica 34.
+
+## Esquizofrenia — antipsicótico de manutenção
+cen: MENTAL
+grp: Saúde mental
+cid: F20.9
+tipo: Controle especial (C1)
+rec:
+- Risperidona 2 mg comprimido | Tomar 1 comprimido de 12/12 h (ajustar 2–6 mg/dia) | 60 comprimidos
+- (Alternativa) Haloperidol 5 mg comprimido | Tomar 1 comprimido de 12/12 h | 60 comprimidos
+ori:
+- Acompanhamento no CAPS; não suspender; evitar álcool e drogas.
+obs:
+- Monitorar peso, glicemia, perfil lipídico e PA (síndrome metabólica); sintomas extrapiramidais (biperideno 2 mg se necessário).
+- Má adesão: decanoato de haloperidol 50–200 mg IM a cada 4 semanas.
+- Risperidona, olanzapina, quetiapina e clozapina estão no PCDT Esquizofrenia (CEAF).
+alarme:
+- Febre com rigidez muscular e confusão (síndrome neuroléptica maligna), ideação suicida.
+ref: PCDT Esquizofrenia — MS 2013/2021.

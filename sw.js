@@ -1,5 +1,5 @@
 /* JAMUMEDICINA – service worker: funciona offline */
-const CACHE = 'jamumedicina-v26';
+const CACHE = 'jamumedicina-v27';
 const ARQS = ['./', 'index.html', 'style.css', 'icones.js', 'app.js', 'modulos.js', 'modulos2.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png',
   ...['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes','doses_ped','manifest'].map(n => 'data/' + n + '.json')];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQS)).then(() => self.skipWaiting())); });

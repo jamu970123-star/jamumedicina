@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T23:08:24",
+ "gerado_em": "2026-12-03T23:27:40",
  "arquivos": {
   "antimicrobianos": {
    "arquivo": "antimicrobianos.json",
@@ -93,9 +93,9 @@
   },
   "prescricoes": {
    "arquivo": "prescricoes.json",
-   "versao": "2026.12.02",
-   "sha1": "14da40e6c543",
-   "tamanho": 10809
+   "versao": "2026.12.03",
+   "sha1": "35c02aeb7103",
+   "tamanho": 181167
   },
   "procedimentos": {
    "arquivo": "procedimentos.json",

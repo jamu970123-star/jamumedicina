@@ -161,22 +161,141 @@ registrar({
 });
 
 /* ===================== Prescrições ===================== */
+const RX_TIPO = { 'Simples': ['#64748b', 'Receita simples'], 'Antimicrobiano (2 vias)': ['#0f766e', 'Antimicrobiano · 2 vias'],
+  'Controle especial (C1)': ['#b45309', 'Controle especial · 2 vias'], 'Notificação B (azul)': ['#1d4ed8', 'Notificação B'],
+  'Notificação A (amarela)': ['#ca8a04', 'Notificação A'] };
+const RX_ICO = { UPA: '🚑', UBS: '🏥', PED: '🧸', MULHER: '🤰', MENTAL: '🧠', PROG: '🛡️' };
+let rxPeso = '', rxUlt = -1;
+const rxBase = () => DB.prescricoes || { itens: [], cenarios: {}, receituario: [] };
+const rxCen = c => rxBase().cenarios?.[c] || [c, '#3a6fd8'];
+const rxFmt = (v, d) => typeof v === 'number' ? (isFinite(v) ? Number(v.toFixed(d)).toLocaleString('pt-BR', { maximumFractionDigits: d }) : null) : String(v);
+/* Avalia {{expr ; casas ; texto sem peso}} com o peso p. Só aceita números, p, operadores, min/max/Math.round e textos entre aspas. */
+function rxCalc(expr, p) {
+  const sem = expr.replace(/'[^'\\]*'/g, '0');
+  if (!/^(?:[\d\s.p+\-*/()<>=?:,]|min|max|Math\.(?:round|min|max|floor|ceil))*$/.test(sem)) return null;
+  try { return Function('p', 'min', 'max', `"use strict";return (${expr})`)(p, Math.min, Math.max); } catch { return null; }
+}
+function rxTxt(t, html) {
+  const p = parseFloat(String(rxPeso).replace(',', '.'));
+  const ok = p > 0 && p < 250;
+  return t.split(/(\{\{.*?\}\})/).map(s => {
+    const m = s.match(/^\{\{(.*)\}\}$/);
+    if (!m) return html ? esc(s) : s;
+    const [e, d, f] = (a => [a[0], a[1], a.slice(2).join(';')])(m[1].split(';'));
+    const v = ok ? rxFmt(rxCalc(e, p), +d || 0) : null;
+    if (v === null || v === undefined || v === 'NaN' || v === 'undefined') return html ? `<i class="rx-f">${esc(f.trim())}</i>` : f.trim();
+    return html ? `<b class="rx-d">${esc(v)}</b>` : v;
+  }).join('');
+}
+const rxRecL = r => Array.isArray(r) ? r : [r];
+function rxReceita(p) {
+  const med = cfg.get('rxMed', {}), pac = ($('#rxPac')?.value || '').trim();
+  const L = [];
+  L.push('RECEITUÁRIO' + (p.tipo !== 'Simples' ? ' — ' + RX_TIPO[p.tipo]?.[1] : ''));
+  if (pac) L.push('Paciente: ' + pac);
+  if (p.ped && rxPeso) L.push('Peso: ' + String(rxPeso).replace('.', ',') + ' kg');
+  L.push('');
+  (p.rec || []).forEach((r, k) => { const [a, b, c] = rxRecL(r); L.push(`${k + 1}. ${rxTxt(a)}${c ? ' ——— ' + rxTxt(c) : ''}`); if (b) L.push('   ' + rxTxt(b)); });
+  if (p.ori?.length) { L.push('', 'Orientações:'); p.ori.forEach(o => L.push('• ' + rxTxt(o))); }
+  if (p.alarme?.length) { L.push('', 'Procure atendimento imediato se:'); p.alarme.forEach(o => L.push('• ' + rxTxt(o))); }
+  L.push('', new Date().toLocaleDateString('pt-BR'));
+  if (med.n || med.c) L.push([med.n, med.c && 'CRM ' + med.c].filter(Boolean).join(' — '));
+  return L.join('\n');
+}
+function rxUnidade(p) { return [p.titulo, '', ...(p.uni || []).map((u, k) => `${k + 1}. ${rxTxt(u)}`)].join('\n'); }
+function rxLi(p, i) {
+  const [cor] = RX_TIPO[p.tipo] || ['#64748b'];
+  return `<li data-t="${esc(norm(p.titulo + ' ' + p.grupo + ' ' + (p.cid || '') + ' ' + (p.rec || []).map(r => rxRecL(r)[0]).join(' ')))}" data-c="${p.cen}">
+    <a href="#/m/prescricoes/${i}" style="--c:${rxCen(p.cen)[1]};--t:${cor}"><span class="rx-tp" title="${esc(p.tipo)}"></span>
+    <span class="rx-lt"><b>${esc(p.titulo)}</b><small>${esc(p.grupo)}${p.cid ? ' · ' + esc(p.cid) : ''}${p.ped ? ' · ⚖️ por peso' : ''}</small></span><i>›</i></a></li>`;
+}
 registrar({
   id: 'prescricoes', nome: 'Prescrições', icone: '📝', cor: '#3a6fd8',
   render(sub) {
-    const it = DB.prescricoes?.itens || [];
-    if (sub[0] !== undefined) {
-      const p = it[+sub[0]]; if (!p) return '<p>Não encontrado.</p>';
-      return `<div class="card">${botaoFav('#/m/prescricoes/' + sub[0], p.titulo)}<span class="tag">${esc(p.grupo)}</span><h1>${esc(p.titulo)}</h1>
-        <pre style="white-space:pre-wrap;font:inherit;line-height:1.6">${esc(p.texto)}</pre>
-        <button class="bt" id="prCopiar">📋 Copiar prescrição</button></div><p class="aviso">${esc(DB.prescricoes.fonte)}</p>`;
+    const B = rxBase(), it = B.itens || [];
+    if (sub[0] === 'receituario') {
+      return `<h1>Guia do receituário</h1>
+        <p class="mut">Qual receita usar, validade e o que não pode faltar — Portaria SVS/MS 344/1998, RDC 471/2021 e normas da Anvisa.</p>
+        ${(B.receituario || []).map(r => `<section class="rx-guia" style="--c:${r.cor}"><h2>${esc(r.t)}</h2><p><b>Para:</b> ${esc(r.q)}</p><p><b>Validade:</b> ${esc(r.v)}</p><ul>${r.d.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>`).join('')}
+        <section class="rx-guia" style="--c:#3a6fd8"><h2>Em toda receita</h2><ul><li>Letra legível ou impressa, sem rasuras; nome do paciente.</li><li>Medicamento pela denominação genérica (DCB), concentração, forma farmacêutica, via, dose, frequência, duração e quantidade total.</li><li>Data, assinatura e identificação do prescritor (nome, CRM e UF, endereço).</li><li>No SUS, prescrever pela DCB é obrigatório (Lei 9.787/1999).</li></ul></section>`;
     }
-    const g = {}; it.forEach((p, i) => (g[p.grupo] = g[p.grupo] || []).push([p, i]));
-    return `<h1>Prescrições</h1><input id="psQ" type="search" placeholder="Filtrar"><div id="psL">${Object.entries(g).map(([k, l]) => `<h2>${esc(k)}</h2><ul class="lista card">${l.map(([p, i]) => `<li data-t="${esc(norm(p.titulo))}"><a href="#/m/prescricoes/${i}">${esc(p.titulo)}</a></li>`).join('')}</ul>`).join('')}</div>`;
+    if (sub[0] !== undefined && sub[0] !== 'c') {
+      const i = +sub[0], p = it[i]; if (!p) return '<p>Prescrição não encontrada.</p>';
+      if (i !== rxUlt) { rxPeso = ''; rxUlt = i; }
+      const [cn, cc] = rxCen(p.cen), [tc, tl] = RX_TIPO[p.tipo] || ['#64748b', p.tipo];
+      const med = cfg.get('rxMed', {});
+      return `<div class="rx-cab" style="--c:${cc}">${botaoFav('#/m/prescricoes/' + i, p.titulo)}
+          <a class="rx-cn" href="#/m/prescricoes/c/${p.cen}">${RX_ICO[p.cen] || ''} ${esc(cn)}</a>
+          <h1>${esc(p.titulo)}</h1>
+          <div class="rx-bd">${p.cid ? `<button class="rx-cid" data-cp="${esc(p.cid)}">CID ${esc(p.cid)}</button>` : ''}<a class="rx-tb" style="--t:${tc}" href="#/m/prescricoes/receituario">${esc(tl)}</a><span class="rx-g">${esc(p.grupo)}</span></div></div>
+        <div id="rxV">
+        ${p.ped ? `<div class="rx-peso"><label for="rxPeso">⚖️ Peso do paciente</label><div><input id="rxPeso" type="number" inputmode="decimal" min="1" max="250" step="0.1" placeholder="kg" value="${esc(rxPeso)}"><span>kg</span></div><small>As doses marcadas são calculadas pelo peso; confira o máximo por dose.</small></div>` : ''}
+        ${p.uni?.length ? `<section class="rx-sec"><h2><span>1</span>Na unidade</h2><ol class="rx-ord" id="rxUni">${p.uni.map(u => `<li>${rxTxt(u, 1)}</li>`).join('')}</ol>
+          <button class="bt sec rx-mini" data-a="uni">Copiar prescrição da unidade</button></section>` : ''}
+        ${p.rec?.length ? `<section class="rx-sec"><h2><span>${p.uni?.length ? 2 : 1}</span>Receita para casa</h2>
+          <div class="rx-papel" style="--t:${tc}"><div class="rx-ph"><b>Receituário</b><em>${esc(tl)}</em></div>
+            <input id="rxPac" placeholder="Nome do paciente (opcional)" autocomplete="off">
+            <ol class="rx-rec" id="rxRec">${p.rec.map(r => { const [a, b, c] = rxRecL(r); return `<li><div class="rx-m"><b>${rxTxt(a, 1)}</b>${c ? `<span>${rxTxt(c, 1)}</span>` : ''}</div>${b ? `<p>${rxTxt(b, 1)}</p>` : ''}</li>`; }).join('')}</ol>
+            <div class="rx-ass"><span>${new Date().toLocaleDateString('pt-BR')}</span><span id="rxAss">${esc([med.n, med.c && 'CRM ' + med.c].filter(Boolean).join(' — ')) || '<button class="rx-lk" data-a="med">Adicionar nome e CRM</button>'}</span></div>
+          </div>
+          <div class="rx-acts"><button class="bt" data-a="copiar">Copiar</button><button class="bt sec" data-a="partilhar">Compartilhar</button>${location.hostname === 'appassets.androidplatform.net' ? '' : '<button class="bt sec" data-a="imprimir">Imprimir</button>'}</div>
+          <details class="rx-cfg" id="rxCfg"><summary>Dados do prescritor</summary><input id="rxMn" placeholder="Nome do médico" value="${esc(med.n || '')}"><input id="rxMc" placeholder="CRM/UF" value="${esc(med.c || '')}"><button class="bt sec rx-mini" data-a="salvar">Salvar</button></details></section>` : ''}
+        ${p.ori?.length ? `<section class="rx-sec rx-ori"><h2>Orientações ao paciente</h2><ul>${p.ori.map(o => `<li>${rxTxt(o, 1)}</li>`).join('')}</ul></section>` : ''}
+        ${p.alarme?.length ? `<section class="rx-sec rx-al"><h2>Sinais de alarme — retornar</h2><ul>${p.alarme.map(o => `<li>${rxTxt(o, 1)}</li>`).join('')}</ul></section>` : ''}
+        ${p.obs?.length ? `<section class="rx-sec rx-obs"><h2>Notas para o médico</h2><ul>${p.obs.map(o => `<li>${rxTxt(o, 1)}</li>`).join('')}</ul></section>` : ''}
+        </div>
+        <p class="rx-ref"><b>Referência:</b> ${esc(p.ref)}</p><p class="aviso">${esc(B.fonte || '')}</p>`;
+    }
+    const cen = sub[0] === 'c' && B.cenarios?.[sub[1]] ? sub[1] : '';
+    const lista = it.map((p, i) => [p, i]).filter(([p]) => !cen || p.cen === cen);
+    const g = {}; lista.forEach(([p, i]) => (g[p.grupo] = g[p.grupo] || []).push([p, i]));
+    const rec = cfg.get('rxRec', []).filter(i => it[i]).slice(0, 4);
+    const cont = c => it.filter(p => p.cen === c).length;
+    return `<div class="rx-top"><h1>Prescrições</h1><span>${it.length} modelos</span></div>
+      <div class="rx-busca"><input id="rxQ" type="search" placeholder="Doença, medicamento ou CID" autocomplete="off"></div>
+      <nav class="rx-cens"><a href="#/m/prescricoes" class="${cen ? '' : 'on'}" style="--c:#3a6fd8">Todos <small>${it.length}</small></a>${Object.entries(B.cenarios || {}).map(([k, [n, c]]) => `<a href="#/m/prescricoes/c/${k}" class="${cen === k ? 'on' : ''}" style="--c:${c}">${RX_ICO[k] || ''} ${esc(n.split(' / ')[0].replace(' e pronto-socorro', '').replace('Programas do Ministério da Saúde', 'Programas MS'))} <small>${cont(k)}</small></a>`).join('')}</nav>
+      <a class="rx-guiab" href="#/m/prescricoes/receituario"><span>📄</span><span><b>Guia do receituário</b><small>Receita simples, antimicrobiano, controle especial, notificações A e B</small></span><i>›</i></a>
+      ${cen ? `<h2 class="rx-ct" style="--c:${rxCen(cen)[1]}">${RX_ICO[cen] || ''} ${esc(rxCen(cen)[0])}</h2>` : ''}
+      ${!cen && rec.length ? `<div class="rx-rc"><small>Recentes</small>${rec.map(i => `<a href="#/m/prescricoes/${i}">${esc(it[i].titulo)}</a>`).join('')}</div>` : ''}
+      <div class="rx-leg"><span style="--t:#64748b">Simples</span><span style="--t:#0f766e">Antimicrobiano</span><span style="--t:#b45309">Controle especial</span><span style="--t:#1d4ed8">Notificação B</span></div>
+      <div id="rxL">${Object.entries(g).sort(([a], [b]) => a.localeCompare(b, 'pt')).map(([k, l]) => `<section class="rx-gr"><h3>${esc(k)}</h3><ul class="rx-lst">${l.map(([p, i]) => rxLi(p, i)).join('')}</ul></section>`).join('')}</div>
+      <p class="rx-nada" id="rxN" hidden>Nenhum modelo encontrado.</p>`;
   },
   depois(sub) {
-    if (sub[0] !== undefined) { const p = DB.prescricoes.itens[+sub[0]]; if (p) $('#prCopiar').onclick = () => copiarTexto(p.titulo + '\n\n' + p.texto, 'Prescrição copiada'); return; }
-    $('#psQ').oninput = e => { const q = norm(e.target.value); $$('#psL li').forEach(l => l.hidden = q && !l.dataset.t.includes(q)); };
+    const it = rxBase().itens || [];
+    if (sub[0] === 'receituario') return;
+    if (sub[0] !== undefined && sub[0] !== 'c') {
+      const i = +sub[0], p = it[i]; if (!p) return;
+      cfg.set('rxRec', [i, ...cfg.get('rxRec', []).filter(x => x !== i)].slice(0, 8));
+      const atual = () => {
+        $$('#rxUni li').forEach((li, k) => li.innerHTML = rxTxt(p.uni[k], 1));
+        $$('#rxRec li').forEach((li, k) => { const [a, b, c] = rxRecL(p.rec[k]); li.innerHTML = `<div class="rx-m"><b>${rxTxt(a, 1)}</b>${c ? `<span>${rxTxt(c, 1)}</span>` : ''}</div>${b ? `<p>${rxTxt(b, 1)}</p>` : ''}`; });
+        [['.rx-ori li', p.ori], ['.rx-al li', p.alarme], ['.rx-obs li', p.obs]].forEach(([s, l]) => $$(s).forEach((li, k) => li.innerHTML = rxTxt(l[k], 1)));
+      };
+      const ps = $('#rxPeso'); if (ps) ps.oninput = () => { rxPeso = ps.value; atual(); };
+      $('#app').querySelector('.rx-cab').onclick = e => { const c = e.target.closest('[data-cp]'); if (c) copiarTexto(c.dataset.cp, 'CID copiado'); };
+      $('#rxV').onclick = async e => {
+        const b = e.target.closest('[data-a]'); if (!b) return;
+        const a = b.dataset.a;
+        if (a === 'uni') copiarTexto(rxUnidade(p), 'Prescrição da unidade copiada');
+        else if (a === 'copiar') copiarTexto(rxReceita(p), 'Receita copiada');
+        else if (a === 'partilhar') { const t = rxReceita(p); if (navigator.share) { try { await navigator.share({ title: p.titulo, text: t }); } catch {} } else copiarTexto(t, 'Receita copiada'); }
+        else if (a === 'imprimir') { document.body.classList.add('rx-imp'); window.print(); setTimeout(() => document.body.classList.remove('rx-imp'), 500); }
+        else if (a === 'med') { $('#rxCfg').open = true; $('#rxMn').focus(); }
+        else if (a === 'salvar') {
+          const m = { n: $('#rxMn').value.trim(), c: $('#rxMc').value.trim() }; cfg.set('rxMed', m);
+          $('#rxAss').textContent = [m.n, m.c && 'CRM ' + m.c].filter(Boolean).join(' — ') || '—'; $('#rxCfg').open = false; toast('Dados do prescritor salvos');
+        }
+      };
+      return;
+    }
+    const q = $('#rxQ');
+    q.oninput = () => {
+      const t = norm(q.value).trim().split(/\s+/).filter(Boolean); let n = 0;
+      $$('#rxL li').forEach(li => { const v = t.every(x => li.dataset.t.includes(x)); li.hidden = !v; n += v; });
+      $$('#rxL .rx-gr').forEach(s => s.hidden = !$$('li', s).some(li => !li.hidden));
+      $('#rxN').hidden = n > 0;
+    };
   }
 });
 

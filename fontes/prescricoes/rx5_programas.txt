@@ -1,0 +1,342 @@
+## Tuberculose pulmonar — esquema básico (adulto)
+cen: PROG
+grp: Tuberculose
+cid: A15.0
+tipo: Simples
+ped: 1
+rec:
+- Rifampicina 150 mg + isoniazida 75 mg + pirazinamida 400 mg + etambutol 275 mg (RHZE) comprimido | Tomar {{p<=35?'2':(p<=50?'3':(p<=70?'4':'5')) ; 0 ; 2 (20–35 kg), 3 (36–50 kg), 4 (51–70 kg) ou 5 (> 70 kg)}} comprimidos juntos, em jejum, 1x/dia por 2 meses (fase intensiva) | conforme o peso
+- Rifampicina 300 mg + isoniazida 150 mg (RH) comprimido | Tomar {{p<=35?'1 comprimido de 300/150':(p<=50?'1 comprimido de 300/150 + 1 de 150/75':(p<=70?'2 comprimidos de 300/150':'2 comprimidos de 300/150 + 1 de 150/75')) ; 0 ; 1 comprimido 300/150 (20–35 kg), 1 de 300/150 + 1 de 150/75 (36–50 kg), 2 de 300/150 (51–70 kg) ou 2 de 300/150 + 1 de 150/75 (> 70 kg)}} em jejum, 1x/dia por 4 meses (fase de manutenção) | conforme o peso
+ori:
+- Tomar todos os dias, em jejum (ou com refeição leve se intolerância); tratamento diretamente observado (TDO) na UBS.
+- Urina e lágrimas ficam alaranjadas (rifampicina). Não interromper: risco de resistência.
+- Examinar todos os contactantes; isolamento respiratório nos primeiros 15 dias.
+obs:
+- Notificação compulsória (SINAN); baciloscopia mensal de controle; teste rápido molecular e cultura no diagnóstico; testagem para HIV.
+- Rifampicina reduz a eficácia de anticoncepcionais, varfarina, anticoagulantes diretos e antirretrovirais.
+- Piridoxina 50 mg/dia para prevenir neuropatia pela isoniazida em diabéticos, etilistas, desnutridos, gestantes e pessoas com HIV.
+- Menores de 10 anos: esquema RHZ com doses por peso (Manual de Recomendações).
+alarme:
+- Pele ou olhos amarelos, vômitos persistentes, manchas na pele, alteração da visão, falta de ar.
+ref: Manual de Recomendações para o Controle da Tuberculose no Brasil — MS 2019 (2ª ed. atualizada).
+
+## Infecção latente pela tuberculose (ILTB)
+cen: PROG
+grp: Tuberculose
+cid: R76.1
+tipo: Simples
+ped: 1
+rec:
+- Rifapentina 150 mg comprimido + isoniazida 300 mg/100 mg comprimido (3HP) | Tomar {{p<=15?'isoniazida 300 mg + rifapentina 300 mg':(p<=23?'isoniazida 500 mg + rifapentina 450 mg':(p<=30?'isoniazida 600 mg + rifapentina 600 mg':(p<50?'isoniazida 700 mg + rifapentina 750 mg':'isoniazida 900 mg + rifapentina 900 mg'))) ; 0 ; isoniazida 900 mg + rifapentina 900 mg (adulto ≥ 50 kg; menor peso conforme tabela)}}, juntos, 1x por semana, por 12 semanas (12 doses) | conforme o peso
+ori:
+- Tomar a dose semanal sempre no mesmo dia; tratamento supervisionado.
+obs:
+- Alternativas: isoniazida 5–10 mg/kg/dia (máx. 300 mg) por 6 a 9 meses (180–270 doses) ou rifampicina 10 mg/kg/dia (máx. 600 mg) por 4 meses.
+- Indicações: contatos com PT ≥ 5 mm ou IGRA positivo, pessoas com HIV, uso de imunobiológicos, etc. Excluir TB ativa (RX de tórax) antes.
+- Notificação da ILTB no sistema IL-TB.
+alarme:
+- Pele amarela, vômitos, sintomas gripais intensos após a dose (3HP).
+ref: Protocolo de vigilância da ILTB — MS 2022.
+
+## Hanseníase — poliquimioterapia única (PQT-U adulto)
+cen: PROG
+grp: Hanseníase
+cid: A30.9
+tipo: Simples
+rec:
+- PQT-U adulto — dose mensal supervisionada | Rifampicina 600 mg + clofazimina 300 mg + dapsona 100 mg, 1x/mês na UBS | 1 cartela/mês
+- PQT-U adulto — doses diárias autoadministradas | Clofazimina 50 mg + dapsona 100 mg ao dia | 1 cartela/mês
+ori:
+- Paucibacilar: 6 cartelas em até 9 meses. Multibacilar: 12 cartelas em até 18 meses.
+- A pele pode escurecer (clofazimina) e voltar ao normal após o tratamento.
+- Examinar todos os contatos domiciliares; vacina BCG para contatos conforme indicação.
+obs:
+- Notificação compulsória; avaliação neurológica simplificada e grau de incapacidade no início e na alta.
+- Reações hansênicas: tipo 1 — prednisona 1 mg/kg/dia; tipo 2 (eritema nodoso) — talidomida 100–400 mg/dia (vedada em mulheres em idade fértil sem contracepção dupla) ou prednisona.
+- Dapsona: anemia hemolítica (G6PD), metemoglobinemia, síndrome sulfona.
+alarme:
+- Dor ou perda de força nos nervos, manchas que inflamam, nódulos dolorosos, febre, olhos vermelhos.
+ref: Diretrizes para Vigilância, Atenção e Eliminação da Hanseníase — MS 2016; Nota Técnica PQT-U 2021.
+
+## Sífilis adquirida (recente: primária, secundária, latente recente)
+cen: PROG
+grp: IST
+cid: A51.9
+tipo: Simples
+uni:
+- Benzilpenicilina benzatina 2.400.000 UI IM, dose única (1.200.000 UI em cada glúteo).
+rec:
+- (Alergia à penicilina, fora da gestação) Doxiciclina 100 mg comprimido | Tomar 1 comprimido de 12/12 h por 15 dias | 30 comprimidos
+ori:
+- Tratar a(s) parceria(s) sexual(is); preservativo; não ter relações até completar o tratamento de ambos.
+- VDRL de controle a cada 3 meses no 1º ano (gestantes: mensal).
+obs:
+- Notificação compulsória. Testagem para HIV, hepatites B e C.
+- Reação de Jarisch-Herxheimer (febre, mal-estar nas primeiras 24 h) é esperada e não é alergia.
+- Sucesso: queda de 2 diluições do VDRL em 6 meses (recente) ou 12 meses (tardia).
+alarme:
+- Alterações visuais, auditivas ou neurológicas (neurossífilis).
+ref: PCDT para Atenção Integral às Pessoas com IST — Ministério da Saúde 2022.
+
+## Sífilis latente tardia ou de duração ignorada
+cen: PROG
+grp: IST
+cid: A52.8
+tipo: Simples
+uni:
+- Benzilpenicilina benzatina 2.400.000 UI IM (1.200.000 UI em cada glúteo), 1x/semana por 3 semanas (dose total 7.200.000 UI).
+rec:
+- (Alergia à penicilina, fora da gestação) Doxiciclina 100 mg comprimido | Tomar 1 comprimido de 12/12 h por 30 dias | 60 comprimidos
+ori:
+- Não faltar às doses semanais; tratar parcerias.
+obs:
+- Intervalo > 7 dias entre doses na gestante (ou > 14 dias fora da gestação): reiniciar o esquema.
+- Neurossífilis: benzilpenicilina cristalina 18–24 milhões UI/dia IV (3–4 milhões UI 4/4 h) por 14 dias.
+alarme:
+- Alterações neurológicas, visuais ou auditivas.
+ref: PCDT IST — Ministério da Saúde 2022.
+
+## Sífilis na gestação
+cen: PROG
+grp: IST
+cid: O98.1
+tipo: Simples
+uni:
+- Benzilpenicilina benzatina 2.400.000 UI IM (1.200.000 UI em cada glúteo): dose única (sífilis recente) ou 1x/semana por 3 semanas (latente tardia ou duração ignorada).
+rec:
+- A única opção que trata o feto é a penicilina benzatina: em caso de alergia, dessensibilização em serviço de referência.
+ori:
+- Tratar a parceria sexual; VDRL mensal até o parto; registrar no cartão da gestante o tratamento completo.
+obs:
+- Tratamento considerado adequado: penicilina benzatina, esquema completo conforme estágio, iniciado ≥ 30 dias antes do parto.
+- Testar sífilis na 1ª consulta, no 3º trimestre, no parto e em caso de exposição de risco.
+- O recém-nascido deve ser avaliado conforme o protocolo de sífilis congênita.
+alarme:
+- Febre e contrações após a dose (reação de Jarisch-Herxheimer pode desencadear trabalho de parto).
+ref: PCDT para Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais — MS 2022.
+
+## Uretrite e cervicite (gonococo e clamídia)
+cen: PROG
+grp: IST
+cid: A54.0
+tipo: Antimicrobiano (2 vias)
+uni:
+- Ceftriaxona 500 mg IM, dose única.
+rec:
+- Azitromicina 500 mg comprimido | Tomar 2 comprimidos (1 g) em dose única | 2 comprimidos
+ori:
+- Tratar a(s) parceria(s) dos últimos 60 dias; abstinência sexual por 7 dias após o tratamento de ambos.
+obs:
+- Clamídia isolada: azitromicina 1 g dose única ou doxiciclina 100 mg 12/12 h por 7 dias (exceto gestantes).
+- Testagem para HIV, sífilis e hepatites; oferecer PrEP se elegível.
+- Persistência: pesquisar Mycoplasma genitalium e Trichomonas (metronidazol 2 g dose única).
+alarme:
+- Dor testicular, dor pélvica, febre, lesões de pele com artrite (gonococcemia).
+ref: PCDT IST — Ministério da Saúde 2022.
+
+## Doença inflamatória pélvica (ambulatorial)
+cen: PROG
+grp: IST
+cid: N73.9
+tipo: Antimicrobiano (2 vias)
+uni:
+- Ceftriaxona 500 mg IM, dose única.
+rec:
+- Doxiciclina 100 mg comprimido | Tomar 1 comprimido de 12/12 h por 14 dias | 28 comprimidos
+- Metronidazol 250 mg comprimido | Tomar 2 comprimidos (500 mg) de 12/12 h por 14 dias | 56 comprimidos
+ori:
+- Reavaliação em 72 h obrigatória; tratar parcerias; não ingerir álcool (metronidazol).
+obs:
+- Internar: abscesso tubo-ovariano, gestação, ausência de melhora em 72 h, intolerância oral, quadro grave ou dúvida diagnóstica (apendicite, ectópica).
+- DIU pode ser mantido se houver melhora em 72 h.
+alarme:
+- Dor intensa, febre persistente, vômitos.
+ref: PCDT IST — Ministério da Saúde 2022.
+
+## Herpes genital
+cen: PROG
+grp: IST
+cid: A60.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Aciclovir 200 mg comprimido | 1º episódio: tomar 2 comprimidos (400 mg) de 8/8 h por 7 a 10 dias; recorrência: 2 comprimidos de 8/8 h por 5 dias | 60 comprimidos
+ori:
+- Higiene com água e sabão; evitar relações durante as lesões; preservativo.
+obs:
+- Supressão (≥ 6 recorrências/ano): aciclovir 400 mg 12/12 h por até 6 meses.
+- Gestantes com herpes ativo no termo: cesariana; supressão a partir de 36 semanas.
+alarme:
+- Retenção urinária, dor de cabeça intensa com rigidez de nuca.
+ref: PCDT IST — Ministério da Saúde 2022.
+
+## Profilaxia pós-exposição ao HIV (PEP)
+cen: PROG
+grp: IST
+cid: Z20.6
+tipo: Simples
+rec:
+- Tenofovir 300 mg + lamivudina 300 mg comprimido | Tomar 1 comprimido 1x/dia por 28 dias | 28 comprimidos
+- Dolutegravir 50 mg comprimido | Tomar 1 comprimido 1x/dia por 28 dias | 28 comprimidos
+ori:
+- Iniciar o mais rápido possível, idealmente nas primeiras 2 h e no máximo em 72 h após a exposição.
+- Tomar todos os dias no mesmo horário; usar preservativo; retornar para testagem em 30 e 90 dias.
+obs:
+- Teste rápido de HIV da pessoa exposta antes de iniciar (se positivo, não é PEP — encaminhar).
+- Avaliar também sífilis, hepatites B e C, gravidez; contracepção de emergência e profilaxia de IST em violência sexual.
+- Dolutegravir: separar 2 h de antiácidos, cálcio e ferro. TFG < 50: ajustar o tenofovir/lamivudina (esquema alternativo).
+- Oferecer PrEP ao término se exposição recorrente.
+alarme:
+- Febre, manchas pelo corpo, dor de garganta e ínguas nas semanas seguintes (infecção aguda).
+ref: PCDT para Profilaxia Pós-Exposição de Risco à Infecção pelo HIV, IST e Hepatites Virais — MS 2021/2024.
+
+## Profilaxia pré-exposição ao HIV (PrEP oral diária)
+cen: PROG
+grp: IST
+cid: Z29.8
+tipo: Simples
+rec:
+- Tenofovir 300 mg + entricitabina 200 mg comprimido | Tomar 1 comprimido 1x/dia, todos os dias | 30 comprimidos
+ori:
+- Proteção a partir de 7 dias (relação anal) ou 20 dias (vaginal) de uso diário; PrEP não previne outras IST — usar preservativo.
+- Retornos a cada 120 dias com testagem para HIV, sífilis e hepatites.
+obs:
+- Exames iniciais: teste de HIV (negativo), creatinina/TFG, HBsAg, sífilis, hepatite C, gravidez.
+- PrEP sob demanda (2-1-1) é opção para homens cis e pessoas não binárias designadas homem ao nascer sem hepatite B.
+alarme:
+- Sintomas de infecção aguda (febre, manchas, ínguas).
+ref: PCDT PrEP — Ministério da Saúde 2022/2025.
+
+## Malária por Plasmodium vivax
+cen: PROG
+grp: Doenças tropicais
+cid: B51.9
+tipo: Simples
+ped: 1
+rec:
+- Cloroquina 150 mg comprimido | D1: {{Math.round(p*10/150) ; 0 ; 10 mg/kg}} comprimidos; D2 e D3: {{Math.round(p*7.5/150) ; 0 ; 7,5 mg/kg}} comprimidos (adulto ≥ 70 kg: 4 + 3 + 3) | 10 comprimidos
+- Primaquina 15 mg comprimido | Tomar {{Math.round(p*0.5/15*2)/2 ; 1 ; 0,5 mg/kg/dia}} comprimido(s) 1x/dia por 7 dias (após teste de G6PD normal) | 14 comprimidos
+ori:
+- Tomar com alimentos; completar todo o tratamento; lâmina de verificação de cura (LVC) nos dias 3, 7, 14, 28, 42 e 63.
+obs:
+- Notificação compulsória; tratamento gratuito e supervisionado.
+- Primaquina contraindicada em gestantes, < 6 meses e deficiência de G6PD (tafenoquina conforme protocolo em ≥ 16 anos com G6PD normal).
+- Gestantes: cloroquina e depois profilaxia semanal com cloroquina até o fim da amamentação.
+- Malária grave ou P. falciparum: seguir esquemas específicos (artesunato IV; artemeter + lumefantrina).
+alarme:
+- Febre persistente, sonolência, convulsões, icterícia, urina escura, sangramentos, falta de ar.
+ref: Guia de Tratamento da Malária no Brasil — MS 2021.
+
+## Leptospirose (forma leve, ambulatorial)
+cen: PROG
+grp: Doenças tropicais
+cid: A27.9
+tipo: Antimicrobiano (2 vias)
+rec:
+- Doxiciclina 100 mg comprimido | Tomar 1 comprimido de 12/12 h por 7 dias | 14 comprimidos
+- (Gestantes/crianças/alergia) Amoxicilina 500 mg cápsula | Tomar 1 cápsula de 8/8 h por 7 dias | 21 cápsulas
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor ou febre | 20 comprimidos
+ori:
+- Hidratação; evitar AAS e anti-inflamatórios; retorno em 24–48 h.
+obs:
+- Notificação compulsória. Criança: amoxicilina 50 mg/kg/dia ÷ 8/8 h.
+- Formas graves (icterícia, oligúria, hemorragia pulmonar): internar — penicilina cristalina 1,5 milhão UI 6/6 h ou ceftriaxona 1–2 g/dia.
+alarme:
+- Pele amarela, diminuição da urina, tosse com sangue, falta de ar, sangramentos.
+ref: Guia de Vigilância em Saúde — MS 2023; Leptospirose: diagnóstico e manejo clínico — MS 2014.
+
+## Chikungunya — fase aguda
+cen: PROG
+grp: Arboviroses
+cid: A92.0
+tipo: Controle especial (C1)
+rec:
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h | 30 comprimidos
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 6/6 h, intercalado com a dipirona se dor persistente | 30 comprimidos
+- Codeína 30 mg + paracetamol 500 mg comprimido | Tomar 1 comprimido de 6/6 h se dor intensa (escala ≥ 7) | 20 comprimidos
+ori:
+- Repouso das articulações, compressas frias, hidratação.
+- Não usar AAS nem anti-inflamatórios até excluir dengue (e não usar corticoide na fase aguda).
+obs:
+- Notificação compulsória. Codeína em associação (≤ 100 mg por unidade): Receita de Controle Especial em 2 vias.
+- Fase subaguda (> 14 dias): AINE ou prednisona 5–20 mg/dia por curto período; fase crônica (> 3 meses): reumatologia (hidroxicloroquina/metotrexato).
+alarme:
+- Sinais de alarme de dengue, febre por mais de 5 dias, alterações neurológicas, sangramentos.
+ref: Chikungunya: manejo clínico — Ministério da Saúde 2017.
+
+## Esquistossomose mansônica
+cen: PROG
+grp: Doenças tropicais
+cid: B65.1
+tipo: Simples
+ped: 1
+rec:
+- Praziquantel 600 mg comprimido | Tomar {{Math.round(p*(p<30?60:50)/300)/2 ; 1 ; 50 mg/kg (adulto) ou 60 mg/kg (criança)}} comprimidos em dose única, após uma refeição | conforme o peso
+ori:
+- Evitar contato com águas de rios, lagos e açudes em áreas endêmicas; saneamento.
+obs:
+- Contraindicado em gestantes e lactantes (adiar), < 2 anos e cisticercose ocular.
+- Controle de cura: parasitológico de fezes 4 meses após.
+alarme:
+- Vômitos com sangue, aumento do abdome, fezes pretas.
+ref: Vigilância da Esquistossomose Mansoni — MS 2014.
+
+## Profilaxia de contatos de doença meningocócica
+cen: PROG
+grp: Imunização e profilaxias
+cid: Z20.8
+tipo: Antimicrobiano (2 vias)
+rec:
+- Rifampicina 300 mg cápsula | Adulto: tomar 2 cápsulas (600 mg) de 12/12 h por 2 dias | 8 cápsulas
+- (Alternativa/gestantes) Ceftriaxona 250 mg | Aplicar IM dose única (< 12 anos: 125 mg) | 1 frasco-ampola
+ori:
+- Iniciar idealmente nas primeiras 24 h; urina e lágrimas alaranjadas com rifampicina.
+obs:
+- Indicada para contatos íntimos (domiciliares, creche, exposição direta a secreções) até 10 dias do caso.
+- Criança: rifampicina 10 mg/kg (máx. 600 mg) 12/12 h por 2 dias; < 1 mês: 5 mg/kg.
+- Alternativa adulto: ciprofloxacino 500 mg VO dose única.
+- Notificação imediata.
+alarme:
+- Febre, dor de cabeça, vômitos, rigidez de nuca, manchas roxas.
+ref: Guia de Vigilância em Saúde — MS 2023.
+
+## Coqueluche — tratamento e quimioprofilaxia
+cen: PROG
+grp: Imunização e profilaxias
+cid: A37.9
+tipo: Antimicrobiano (2 vias)
+ped: 1
+rec:
+- Azitromicina 500 mg comprimido (adulto) | D1: 1 comprimido (500 mg); D2 a D5: meio comprimido (250 mg) 1x/dia | 3 comprimidos
+- Azitromicina 200 mg/5 mL suspensão (criança) | D1: {{min(p*10,500)/40 ; 1 ; 10 mg/kg}} mL; D2 a D5: {{min(p*5,250)/40 ; 1 ; 5 mg/kg}} mL 1x/dia | 1 frasco
+ori:
+- Afastamento da escola/trabalho por 5 dias após início do antibiótico.
+obs:
+- < 6 meses: azitromicina 10 mg/kg/dia por 5 dias.
+- Quimioprofilaxia: comunicantes íntimos (especialmente < 1 ano, gestantes, profissionais de saúde, imunodeprimidos) com o mesmo esquema.
+- Notificação compulsória; atualizar vacinação (DTP, dTpa na gestante).
+alarme:
+- Pausas respiratórias, cianose durante a tosse, convulsões (lactentes).
+ref: Guia de Vigilância em Saúde — MS 2023.
+
+## Violência sexual — profilaxias
+cen: PROG
+grp: IST
+cid: T74.2
+tipo: Antimicrobiano (2 vias)
+uni:
+- Ceftriaxona 500 mg IM dose única (gonorreia).
+- Benzilpenicilina benzatina 2.400.000 UI IM dose única (sífilis).
+rec:
+- Azitromicina 500 mg comprimido | Tomar 2 comprimidos (1 g) em dose única (clamídia) | 2 comprimidos
+- Metronidazol 250 mg comprimido | Tomar 8 comprimidos (2 g) em dose única, após as outras medicações (tricomoníase) | 8 comprimidos
+- Levonorgestrel 1,5 mg comprimido | Tomar 1 comprimido em dose única (contracepção de emergência) | 1 comprimido
+- Tenofovir 300 mg + lamivudina 300 mg + dolutegravir 50 mg | PEP por 28 dias (ver protocolo PEP) | 28 + 28 comprimidos
+ori:
+- Acolhimento, apoio psicológico, rede de proteção; não é obrigatório registrar boletim de ocorrência para receber atendimento.
+obs:
+- Vacina e imunoglobulina para hepatite B conforme a situação vacinal; vacina HPV (9–45 anos).
+- Notificação compulsória (SINAN) e comunicação ao Conselho Tutelar se < 18 anos.
+- Metronidazol pode ser postergado se houver náuseas com a PEP.
+alarme:
+- Sangramento, dor pélvica, febre; ideação suicida.
+ref: Norma Técnica Prevenção e Tratamento dos Agravos Resultantes da Violência Sexual — MS 2012; PCDT PEP 2021.

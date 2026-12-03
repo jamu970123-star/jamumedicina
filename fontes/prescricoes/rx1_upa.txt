@@ -1,0 +1,869 @@
+## Dor e febre (adulto)
+cen: UPA
+grp: Sintomáticos
+cid: R50.9
+tipo: Simples
+uni:
+- Dipirona 1 g/2 mL — 1 g IV diluída em 10 mL de SF 0,9%, lento, agora (alternativa VO: 1 g).
+- Se dor moderada persistente e sem contraindicação a AINE: cetoprofeno 100 mg IV em 100 mL de SF 0,9% em 20–30 min.
+- Se dor intensa refratária: tramadol 50–100 mg IV em 100 mL de SF 0,9% em 30 min (associar antiemético).
+- Reavaliar dor (escala 0–10) e sinais vitais em 30–60 min.
+rec:
+- Dipirona 500 mg comprimido | Tomar 1 a 2 comprimidos de 6/6 h se dor ou febre | 20 comprimidos
+- Ibuprofeno 600 mg comprimido | Tomar 1 comprimido de 8/8 h após as refeições, por até 5 dias, se dor | 15 comprimidos
+ori:
+- Hidratação oral abundante e repouso.
+- Não exceder 4 g de dipirona por dia.
+obs:
+- Evitar AINE em doença renal, úlcera péptica, anticoagulação, gestação (3º trimestre), insuficiência cardíaca e dengue.
+- Paracetamol 500–750 mg 6/6 h é alternativa (máx. 3–4 g/dia; 2 g/dia em hepatopatas e etilistas).
+alarme:
+- Febre por mais de 3 dias, rigidez de nuca, manchas na pele, falta de ar, confusão mental.
+ref: RENAME 2024; Formulário Terapêutico Nacional.
+
+## Náuseas e vômitos (adulto)
+cen: UPA
+grp: Gastrointestinal
+cid: R11
+tipo: Simples
+uni:
+- Ondansetrona 4–8 mg IV lento (2–5 min) ou dimenidrinato 30 mg + piridoxina IV em 100 mL de SF 0,9%.
+- Alternativa: metoclopramida 10 mg IV lento (evitar < 18 anos, Parkinson e uso com antipsicóticos).
+- Hidratação: SF 0,9% ou Ringer lactato 500–1.000 mL IV se sinais de desidratação.
+- Prova de tolerância oral após 1 h.
+rec:
+- Ondansetrona 8 mg comprimido orodispersível | Dissolver 1 comprimido na língua de 8/8 h se náuseas, por até 3 dias | 9 comprimidos
+- Sais para reidratação oral (envelope) | Diluir 1 envelope em 1 L de água filtrada e beber aos poucos ao longo do dia | 4 envelopes
+ori:
+- Ingerir líquidos em pequenos volumes e com frequência; dieta leve fracionada.
+obs:
+- Ondansetrona prolonga o QT: cautela com outros fármacos que prolongam QT e distúrbios eletrolíticos.
+- Investigar gestação em mulheres em idade fértil; descartar abdome agudo, IAM inferior, cetoacidose e hipertensão intracraniana.
+alarme:
+- Vômitos persistentes, sangue no vômito, dor abdominal forte, sonolência, urina muito escassa.
+ref: RENAME 2024.
+
+## Cólica renal
+cen: UPA
+grp: Urologia
+cid: N23
+tipo: Simples
+uni:
+- Cetoprofeno 100 mg IV em 100 mL de SF 0,9% em 20–30 min (ou diclofenaco 75 mg IM profundo) — AINE é a 1ª escolha.
+- Dipirona 1 g IV associada.
+- Dor refratária: morfina 2–4 mg IV a cada 10–15 min (máx. 10 mg) ou tramadol 100 mg IV lento.
+- Antiemético se necessário (ondansetrona 4 mg IV).
+- Não hiper-hidratar (não acelera a eliminação do cálculo).
+- Urina tipo I; creatinina; USG ou TC sem contraste se 1º episódio, febre ou dúvida diagnóstica.
+rec:
+- Diclofenaco de sódio 50 mg comprimido | Tomar 1 comprimido de 8/8 h por 5 dias | 15 comprimidos
+- Tansulosina 0,4 mg cápsula | Tomar 1 cápsula à noite até a eliminação do cálculo (até 4 semanas) | 30 cápsulas
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor | 20 comprimidos
+ori:
+- Coar a urina para recolher o cálculo e levar à consulta.
+- Ingerir 2–3 L de líquidos por dia após a crise.
+obs:
+- Terapia expulsiva (tansulosina) para cálculos distais de 5–10 mm.
+- Encaminhar à urologia: cálculo > 10 mm, rim único, dor refratária, sem eliminação em 4 semanas.
+alarme:
+- Febre ou calafrios (pielonefrite obstrutiva = urgência urológica), vômitos incoercíveis, parada da urina.
+ref: EAU Guidelines on Urolithiasis 2024; SBU.
+
+## Crise de asma (adulto)
+cen: UPA
+grp: Respiratório
+cid: J45.9
+tipo: Simples
+uni:
+- O₂ para manter SpO₂ 93–95%.
+- Salbutamol spray 100 mcg/jato — 4 a 10 jatos com espaçador a cada 20 min na 1ª hora (ou nebulização com 2,5–5 mg + SF 3 mL).
+- Brometo de ipratrópio 20 mcg/jato — 4 a 8 jatos (ou 0,5 mg em nebulização) a cada 20 min na 1ª hora nas crises moderadas/graves.
+- Prednisona 40–50 mg VO (ou metilprednisolona 40–80 mg IV / hidrocortisona 200 mg IV se não tolerar VO).
+- Crise grave sem resposta: sulfato de magnésio 2 g IV em 100 mL de SF 0,9% em 20 min.
+- Reavaliar PFE/sintomas após 1 h.
+rec:
+- Prednisona 20 mg comprimido | Tomar 2 comprimidos pela manhã por 5 dias | 10 comprimidos
+- Budesonida + formoterol 200/6 mcg cápsula inalatória ou spray | Inalar 1 dose de 12/12 h e 1 dose extra se falta de ar (máx. 12 doses/dia) | 1 frasco/caixa
+- Salbutamol 100 mcg/jato spray com espaçador | Inalar 2 a 4 jatos se falta de ar, até de 4/4 h | 1 frasco
+ori:
+- Usar o espaçador; enxaguar a boca após o corticoide inalatório.
+- Evitar fumaça, poeira e mofo; retornar à UBS em até 7 dias.
+obs:
+- GINA recomenda corticoide inalatório para todo asmático; não dar alta apenas com salbutamol.
+- Na rede pública: beclometasona 250 mcg + salbutamol, ou budesonida/formoterol (CEAF/PCDT Asma).
+alarme:
+- Falta de ar em repouso, dificuldade para falar, lábios roxos, uso do salbutamol mais de 4/4 h.
+ref: GINA 2024; PCDT Asma — Ministério da Saúde 2023.
+
+## Exacerbação de DPOC
+cen: UPA
+grp: Respiratório
+cid: J44.1
+tipo: Antimicrobiano (2 vias)
+uni:
+- O₂ controlado para SpO₂ 88–92% (cateter 1–2 L/min ou Venturi 24–28%); gasometria arterial.
+- Salbutamol 2,5–5 mg + ipratrópio 0,5 mg em nebulização com ar comprimido a cada 20 min (até 3x), depois 4/4–6/6 h.
+- Prednisona 40 mg VO 1x/dia por 5 dias (ou metilprednisolona 40 mg IV).
+- Antibiótico se escarro purulento ou ventilação: amoxicilina-clavulanato 875/125 mg 12/12 h ou azitromicina 500 mg/dia.
+- VNI se pH < 7,35 e PaCO₂ > 45 mmHg.
+rec:
+- Prednisona 20 mg comprimido | Tomar 2 comprimidos pela manhã por 5 dias | 10 comprimidos
+- Amoxicilina + clavulanato de potássio 875/125 mg comprimido | Tomar 1 comprimido de 12/12 h por 5 a 7 dias | 14 comprimidos
+- Salbutamol 100 mcg/jato spray | Inalar 2 a 4 jatos com espaçador de 4/4 h se falta de ar | 1 frasco
+- Brometo de ipratrópio 20 mcg/jato spray | Inalar 2 jatos de 6/6 h | 1 frasco
+ori:
+- Cessar o tabagismo; vacinas (influenza, pneumocócica).
+obs:
+- Retorno em até 7 dias para otimizar broncodilatador de longa ação (PCDT DPOC: formoterol + tiotrópio/glicopirrônio).
+alarme:
+- Piora da falta de ar, sonolência ou confusão, febre alta, lábios roxos.
+ref: GOLD 2024; PCDT DPOC — Ministério da Saúde 2021.
+
+## Anafilaxia
+cen: UPA
+grp: Alergia
+cid: T78.2
+tipo: Simples
+uni:
+- ADRENALINA 1 mg/mL (1:1.000) 0,5 mg IM (0,5 mL) no vasto lateral da coxa — repetir a cada 5–15 min se necessário.
+- Decúbito dorsal com membros elevados (sentado se dispneia; decúbito lateral esquerdo na gestante); O₂ 10–15 L/min.
+- SF 0,9% 1–2 L IV rápido se hipotensão (20 mL/kg).
+- Refratária a 2 doses IM: adrenalina em infusão 0,05–0,1 mcg/kg/min.
+- Adjuvantes (após adrenalina): difenidramina 50 mg IV ou prometazina 25 mg IM; hidrocortisona 200 mg IV ou metilprednisolona 125 mg IV; salbutamol se broncoespasmo.
+- Em uso de betabloqueador e refratário: glucagon 1–5 mg IV em 5 min.
+- Observar no mínimo 6 h (12–24 h se grave ou reação bifásica prévia).
+rec:
+- Prednisona 20 mg comprimido | Tomar 2 comprimidos pela manhã por 3 dias | 6 comprimidos
+- Loratadina 10 mg comprimido | Tomar 1 comprimido 1x/dia por 5 dias | 5 comprimidos
+ori:
+- Evitar o desencadeante; usar identificação de alergia.
+- Encaminhar ao alergista; prescrever autoinjetor de adrenalina quando disponível.
+obs:
+- Não atrasar a adrenalina por anti-histamínico ou corticoide: só a adrenalina trata a anafilaxia.
+alarme:
+- Retorno imediato se falta de ar, inchaço de lábios/língua, tontura ou desmaio.
+ref: WAO Anaphylaxis Guidance 2020; ASBAI 2022.
+
+## Urticária aguda e angioedema histaminérgico
+cen: UPA
+grp: Alergia
+cid: L50.9
+tipo: Simples
+uni:
+- Prometazina 25 mg IM ou difenidramina 50 mg IV (alívio rápido).
+- Prednisona 40 mg VO ou hidrocortisona 100–200 mg IV se lesões extensas/angioedema.
+- Sinais de anafilaxia: adrenalina 0,5 mg IM (ver protocolo de anafilaxia).
+rec:
+- Loratadina 10 mg comprimido | Tomar 1 comprimido 1x/dia por 7 a 14 dias (pode-se usar 2x/dia se refratário) | 14 comprimidos
+- Prednisona 20 mg comprimido | Tomar 2 comprimidos pela manhã por 3 a 5 dias (se extenso) | 10 comprimidos
+ori:
+- Evitar AINE, álcool, calor e o provável desencadeante (alimentos, medicamentos).
+obs:
+- Angioedema sem urticária em uso de IECA: suspeitar de angioedema por bradicinina (não responde a anti-histamínico) — suspender IECA definitivamente.
+- Preferir anti-histamínicos de 2ª geração (cetirizina, desloratadina, fexofenadina).
+alarme:
+- Falta de ar, rouquidão, inchaço de língua ou garganta, tontura.
+ref: EAACI/GA²LEN Urticaria Guideline 2022.
+
+## Urgência hipertensiva (sem lesão de órgão-alvo)
+cen: UPA
+grp: Cardiovascular
+cid: I10
+tipo: Simples
+uni:
+- Repouso em ambiente calmo por 30 min e nova aferição (muitas elevações são reativas à dor/ansiedade).
+- Tratar dor e ansiedade se presentes.
+- Se persistir PA ≥ 180/110 mmHg: captopril 25 mg VO (repetir em 1 h se necessário) ou clonidina 0,1–0,2 mg VO.
+- Objetivo: reduzir gradualmente em 24–48 h; não usar nifedipino sublingual.
+rec:
+- Losartana potássica 50 mg comprimido | Tomar 1 comprimido 1x/dia (ou ajustar o anti-hipertensivo já em uso) | 30 comprimidos
+- Hidroclorotiazida 25 mg comprimido | Tomar 1 comprimido pela manhã | 30 comprimidos
+ori:
+- Reduzir sal (< 5 g/dia), atividade física, perda de peso, evitar álcool.
+- Medir a PA e levar os valores à consulta na UBS em até 7 dias.
+obs:
+- Emergência hipertensiva (lesão aguda: EAP, SCA, AVC, dissecção, encefalopatia, eclâmpsia) exige tratamento IV e internação.
+- Avaliar adesão: a causa mais comum é a suspensão dos remédios.
+alarme:
+- Dor no peito, falta de ar, fraqueza ou formigamento de um lado do corpo, dor de cabeça intensa com vômitos, alteração da visão.
+ref: Diretrizes Brasileiras de Hipertensão Arterial 2020 (SBC).
+
+## Síndrome coronariana aguda (prescrição inicial)
+cen: UPA
+grp: Cardiovascular
+cid: I21.9
+tipo: Simples
+uni:
+- Monitorização, ECG em até 10 min, acesso venoso, troponina.
+- AAS 300 mg VO mastigado (dose de ataque).
+- Clopidogrel 300 mg VO (600 mg se angioplastia primária; 75 mg se > 75 anos e trombólise).
+- Anticoagulação: enoxaparina 1 mg/kg SC 12/12 h (> 75 anos: 0,75 mg/kg; ClCr < 30: 1 mg/kg 1x/dia) ou heparina não fracionada.
+- Nitrato SL (isossorbida 5 mg) se dor e PAS > 90, sem uso de sildenafila/tadalafila, sem IAM de VD.
+- Morfina 2–4 mg IV apenas se dor refratária.
+- O₂ apenas se SpO₂ < 90%.
+- Atorvastatina 80 mg VO.
+- IAM com supra: angioplastia primária (porta-balão < 90 min) ou trombólise em até 30 min (tenecteplase/alteplase) se transferência > 120 min.
+rec:
+- Seguimento conforme alta hospitalar (AAS, inibidor P2Y12, estatina, betabloqueador, IECA).
+ori:
+- Transferência imediata para hospital com hemodinâmica (regulação/SAMU).
+obs:
+- Betabloqueador oral nas primeiras 24 h se sem sinais de IC, choque ou bloqueio.
+alarme:
+- Dor que retorna, falta de ar, desmaio, palpitações.
+ref: Diretriz SBC de IAM com supra de ST 2015/2021; ESC ACS Guidelines 2023.
+
+## Edema agudo de pulmão
+cen: UPA
+grp: Cardiovascular
+cid: I50.1
+tipo: Simples
+uni:
+- Sentar o paciente com pernas pendentes; O₂ e VNI (CPAP 5–10 cmH₂O) se desconforto/SpO₂ < 90%.
+- Furosemida 40–80 mg IV em bolus (ou 1–2,5 vezes a dose oral habitual); repetir conforme diurese.
+- Nitrato: isossorbida 5 mg SL a cada 5–10 min (até 3x) se PAS > 110; nitroglicerina IV 10–200 mcg/min se hipertensivo.
+- Hipertensão grave: nitroprussiato de sódio 0,3–3 mcg/kg/min.
+- Choque cardiogênico (PAS < 90): noradrenalina/dobutamina; não usar nitrato.
+- ECG, troponina, BNP, RX tórax, eletrólitos, função renal; sonda vesical para controle de diurese.
+rec:
+- Conforme alta: IECA/BRA ou sacubitril-valsartana, betabloqueador, espironolactona, iSGLT2, diurético de alça.
+ori:
+- Restrição de sal; pesar diariamente.
+obs:
+- Morfina não é recomendada de rotina (aumenta mortalidade e intubação).
+alarme:
+- Ganho de peso > 2 kg em 3 dias, piora da falta de ar, inchaço.
+ref: Diretriz Brasileira de Insuficiência Cardíaca Crônica e Aguda (SBC 2018/2021); ESC HF 2021/2023.
+
+## Fibrilação atrial com resposta ventricular rápida (estável)
+cen: UPA
+grp: Cardiovascular
+cid: I48
+tipo: Simples
+uni:
+- ECG, eletrólitos, TSH, função renal; avaliar instabilidade (se instável: cardioversão elétrica sincronizada 120–200 J).
+- Controle de frequência: metoprolol 5 mg IV lento (até 3 doses a cada 5 min) ou diltiazem 0,25 mg/kg IV em 2 min (evitar na IC com FE reduzida).
+- IC com FE reduzida/hipotensão limítrofe: amiodarona 150 mg IV em 10 min, depois 1 mg/min por 6 h; ou digoxina 0,25–0,5 mg IV.
+- Alvo: FC < 110 bpm em repouso.
+- Anticoagular conforme CHA₂DS₂-VASc (homem ≥ 2, mulher ≥ 3): enoxaparina 1 mg/kg SC 12/12 h na unidade.
+- Cardioversão química/elétrica apenas se < 48 h de início claro ou após anticoagulação 3 semanas/ecocardiograma transesofágico.
+rec:
+- Metoprolol (succinato) 50 mg comprimido | Tomar 1 comprimido 1x/dia | 30 comprimidos
+- Varfarina 5 mg comprimido | Tomar conforme orientação (RNI alvo 2–3), controle de RNI em 5–7 dias | 30 comprimidos
+ori:
+- Retornar com RNI; evitar álcool em excesso; não usar AINE com anticoagulante.
+obs:
+- Anticoagulantes diretos (rivaroxabana, apixabana, dabigatrana) são alternativas sem RNI (não disponíveis na RENAME para FA).
+alarme:
+- Desmaio, dor no peito, falta de ar, fraqueza súbita de um lado do corpo, sangramentos.
+ref: Diretrizes Brasileiras de Fibrilação Atrial (SBC 2016/atualização); ESC AF 2024.
+
+## Taquicardia supraventricular paroxística (estável)
+cen: UPA
+grp: Cardiovascular
+cid: I47.1
+tipo: Simples
+uni:
+- ECG de 12 derivações; monitorização e acesso venoso calibroso em veia antecubital.
+- Manobra vagal modificada (Valsalva com elevação passiva das pernas após 15 s de sopro em seringa de 10 mL).
+- Adenosina 6 mg IV em bolus rápido seguido de flush de 20 mL de SF e elevação do braço; se não reverter, 12 mg (pode repetir 12 mg).
+- Alternativas: verapamil 5 mg IV em 2–3 min ou metoprolol 5 mg IV.
+- Instável: cardioversão sincronizada 50–100 J.
+rec:
+- Encaminhar ao cardiologista (avaliar ablação). Se crises frequentes: metoprolol 25–50 mg 12/12 h.
+ori:
+- Ensinar manobra vagal ao paciente.
+obs:
+- Avisar o paciente sobre a sensação transitória de mal-estar/aperto torácico com adenosina.
+- Adenosina é contraindicada em asma grave (preferir verapamil) e pré-excitação com FA.
+alarme:
+- Palpitações que não cedem com a manobra, desmaio, dor torácica.
+ref: AHA/ACLS 2020; ESC SVT Guidelines 2019.
+
+## Hipoglicemia
+cen: UPA
+grp: Endócrino
+cid: E16.2
+tipo: Simples
+uni:
+- Glicemia capilar < 70 mg/dL.
+- Consciente e capaz de engolir: 15–20 g de carboidrato simples VO (1 copo de suco ou 1 colher de sopa de açúcar); repetir glicemia em 15 min.
+- Inconsciente: glicose 50% 40–60 mL IV (ou glicose 25% 80–100 mL); sem acesso: glucagon 1 mg IM/SC.
+- Etilista/desnutrido: tiamina 100–300 mg IV antes ou junto da glicose.
+- Após correção: refeição; manter SG 5–10% se causada por sulfonilureia ou insulina de ação longa (observar 12–24 h).
+rec:
+- Revisar o esquema hipoglicemiante (reduzir/suspender sulfonilureia, ajustar insulina).
+ori:
+- Ensinar a regra dos 15 (15 g de açúcar, reavaliar em 15 min); andar com balas/açúcar.
+obs:
+- Hipoglicemia por glibenclamida pode recorrer por até 72 h: considerar internação.
+alarme:
+- Suor frio, tremor, confusão, sonolência; medir a glicemia e procurar atendimento.
+ref: Diretriz SBD 2024.
+
+## Cetoacidose diabética (adulto)
+cen: UPA
+grp: Endócrino
+cid: E10.1
+tipo: Simples
+uni:
+- Glicemia > 250 mg/dL, pH < 7,3 e/ou HCO₃ < 18, cetonemia/cetonúria. Exames: gasometria, eletrólitos, ureia/creatinina, hemograma, ECG, urina, fator precipitante.
+- Hidratação: SF 0,9% 1.000–1.500 mL na 1ª hora; depois 250–500 mL/h conforme estado hídrico (NaCl 0,45% se sódio corrigido normal/alto).
+- Potássio ANTES da insulina: K < 3,3 → repor 20–30 mEq/h e adiar insulina; K 3,3–5,2 → 20–30 mEq em cada litro de soro; K > 5,2 → não repor, dosar em 2 h.
+- Insulina regular 0,1 U/kg/h IV em bomba (opcional bolus 0,1 U/kg), alvo de queda glicêmica 50–75 mg/dL/h.
+- Glicemia ≤ 200–250 mg/dL: SG 5% + NaCl 0,45% 150–250 mL/h e reduzir insulina para 0,02–0,05 U/kg/h.
+- Bicarbonato apenas se pH < 6,9.
+- Resolução: glicemia < 200 + 2 de (HCO₃ ≥ 15, pH > 7,3, ânion gap ≤ 12) → insulina SC basal 2 h antes de desligar a bomba.
+rec:
+- Esquema basal-bolus conforme o caso; insumos (glicosímetro, fitas, seringas) pelo SUS.
+ori:
+- Nunca suspender a insulina nos dias de doença; hidratação; monitorar glicemia 4x/dia.
+obs:
+- Glicemia capilar 1/1 h e potássio a cada 2–4 h.
+alarme:
+- Vômitos, dor abdominal, respiração rápida, sonolência, glicemia > 300 persistente.
+ref: Diretriz SBD 2024; ADA Hyperglycemic Crises Consensus 2024.
+
+## Crise convulsiva e estado de mal epiléptico
+cen: UPA
+grp: Neurologia
+cid: G41.9
+tipo: Controle especial (C1)
+uni:
+- ABC, O₂, decúbito lateral, glicemia capilar (glicose 50% 50 mL + tiamina se hipoglicemia).
+- 5 min de crise: diazepam 10 mg IV lento (0,15–0,2 mg/kg, máx. 10 mg/dose; repetir 1x em 5 min) OU midazolam 10 mg IM (> 40 kg; 5 mg se 13–40 kg).
+- 20 min (persistência): fenitoína 20 mg/kg IV em SF 0,9% a no máx. 50 mg/min (monitorizar ECG/PA) — ou levetiracetam 60 mg/kg (máx. 4.500 mg) / ácido valproico 40 mg/kg (máx. 3.000 mg).
+- 40 min (refratário): intubação e infusão contínua de midazolam (0,2 mg/kg bolus, 0,05–2 mg/kg/h) ou propofol; EEG.
+- Investigar: eletrólitos, Ca, Mg, função renal/hepática, toxicológico, TC de crânio, punção lombar se febre.
+rec:
+- Manter o anticonvulsivante de base; se 1ª crise não provocada, encaminhar à neurologia.
+ori:
+- Não dirigir até liberação médica; evitar privação de sono e álcool.
+obs:
+- Eclâmpsia: sulfato de magnésio (ver protocolo obstétrico).
+alarme:
+- Nova crise, crise > 5 min, não recuperar a consciência entre as crises.
+ref: AES Guideline 2016; Protocolo Clínico de Epilepsia — MS 2018.
+
+## Agitação psicomotora
+cen: UPA
+grp: Saúde mental
+cid: R45.1
+tipo: Controle especial (C1)
+uni:
+- Abordagem verbal (desescalonamento), ambiente seguro, equipe treinada.
+- Descartar causas orgânicas: glicemia, SpO₂, intoxicação, abstinência, infecção, TCE, delirium.
+- Via oral se aceitar: haloperidol 5 mg VO ± lorazepam 2 mg ou risperidona 2 mg.
+- IM: haloperidol 5 mg + prometazina 25–50 mg IM (pode repetir em 30–60 min) — ou midazolam 5–15 mg IM (agitação intensa ou intoxicação por estimulantes).
+- Abstinência alcoólica: preferir benzodiazepínico (diazepam 10–20 mg VO/IV).
+- Contenção mecânica apenas se necessário, com registro, monitorização e reavaliação a cada 15–30 min.
+- Idoso/delirium: haloperidol 0,5–1 mg; evitar benzodiazepínico.
+rec:
+- Conforme diagnóstico de base (encaminhar ao CAPS/psiquiatria).
+ori:
+- Acompanhante orientado; retorno ao CAPS de referência.
+obs:
+- ECG se doses repetidas de haloperidol (QT); monitorar sinais de distonia (tratar com biperideno 2–5 mg IM).
+alarme:
+- Ideação suicida, recusa alimentar, heteroagressividade.
+ref: Consenso Brasileiro de Agitação Psicomotora (ABP 2019).
+
+## Síndrome de abstinência alcoólica
+cen: UPA
+grp: Saúde mental
+cid: F10.3
+tipo: Controle especial (C1)
+uni:
+- Avaliar CIWA-Ar; glicemia; eletrólitos (Mg, K, P).
+- Tiamina 300 mg IV ou IM antes de glicose, depois 300 mg/dia por 3–5 dias (Wernicke: 500 mg IV 8/8 h).
+- Diazepam 10–20 mg VO a cada 1–2 h até sedação leve (CIWA ≥ 10) — idosos/hepatopatas: lorazepam 1–2 mg.
+- Hidratação; repor magnésio e potássio.
+- Delirium tremens: diazepam IV 10 mg a cada 5–10 min até controle; UTI.
+rec:
+- Diazepam 10 mg comprimido | Tomar 1 comprimido de 8/8 h por 3 dias, depois de 12/12 h por 3 dias, depois à noite por 3 dias | 21 comprimidos
+- Tiamina 300 mg comprimido | Tomar 1 comprimido ao dia | 30 comprimidos
+ori:
+- Abstinência total de álcool; acompanhamento no CAPS AD.
+obs:
+- Receita do diazepam em Notificação de Receita B (azul).
+alarme:
+- Tremores intensos, alucinações, confusão, convulsões, febre.
+ref: Diretrizes da ABEAD; Caderno de Atenção Básica 34 (Saúde Mental).
+
+## Crise de enxaqueca
+cen: UPA
+grp: Neurologia
+cid: G43.9
+tipo: Simples
+uni:
+- Dipirona 1 g IV + metoclopramida 10 mg IV (ou ondansetrona) — em ambiente escuro e silencioso.
+- Cetoprofeno 100 mg IV ou diclofenaco 75 mg IM.
+- Refratária: dexametasona 10 mg IV (reduz recorrência) e/ou clorpromazina 0,1 mg/kg IV em 250 mL (com hidratação; risco de hipotensão).
+- Evitar opioides.
+rec:
+- Naproxeno 500 mg comprimido | Tomar 1 comprimido no início da dor; pode repetir em 12 h | 10 comprimidos
+- Sumatriptana 50 mg comprimido | Tomar 1 comprimido no início da crise; pode repetir em 2 h (máx. 200 mg/dia) | 6 comprimidos
+ori:
+- Diário de cefaleia; evitar uso de analgésicos mais de 10 dias por mês (cefaleia por abuso).
+obs:
+- Triptanos contraindicados em doença coronariana, AVC, HAS não controlada e gestação.
+- Profilaxia se ≥ 4 crises/mês: amitriptilina 25 mg, propranolol 40–80 mg ou topiramato.
+alarme:
+- Pior dor de cabeça da vida, súbita, com febre, rigidez de nuca, déficit neurológico ou após os 50 anos.
+ref: Consenso da Sociedade Brasileira de Cefaleia 2022.
+
+## Vertigem periférica aguda
+cen: UPA
+grp: Neurologia
+cid: H81.1
+tipo: Simples
+uni:
+- Exame HINTS (impulso cefálico, nistagmo, skew) para diferenciar de AVC de fossa posterior.
+- VPPB: manobra de Epley (canal posterior) — sem necessidade de medicação.
+- Neurite vestibular/crise aguda: dimenidrinato 50 mg IV + hidratação; ou prometazina 25 mg IM.
+- Neurite vestibular: prednisona 1 mg/kg/dia por 5 dias, com redução.
+rec:
+- Dimenidrinato 50 mg comprimido | Tomar 1 comprimido de 8/8 h se tontura, por no máximo 3 dias | 9 comprimidos
+ori:
+- Levantar devagar; após 2–3 dias, retomar movimentos de cabeça (reabilitação vestibular acelera a melhora).
+obs:
+- Sintomáticos (dimenidrinato, betaistina, flunarizina) não devem ser usados de forma prolongada.
+alarme:
+- Dificuldade para falar, andar ou engolir, visão dupla, fraqueza, dor de cabeça intensa.
+ref: AAO-HNS Clinical Practice Guideline BPPV 2017.
+
+## Lombalgia aguda e lombociatalgia
+cen: UPA
+grp: Musculoesquelético
+cid: M54.5
+tipo: Simples
+uni:
+- Dipirona 1 g IV + cetoprofeno 100 mg IV (ou diclofenaco 75 mg IM).
+- Ciatalgia intensa: dexametasona 10 mg IV (benefício modesto).
+- Evitar opioides de rotina e repouso no leito.
+rec:
+- Ibuprofeno 600 mg comprimido | Tomar 1 comprimido de 8/8 h após as refeições por 5 a 7 dias | 21 comprimidos
+- Ciclobenzaprina 5 mg comprimido | Tomar 1 comprimido à noite por até 7 dias | 7 comprimidos
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor | 20 comprimidos
+ori:
+- Manter-se ativo; calor local; retorno gradual às atividades.
+obs:
+- Sinais de alerta: trauma, febre, perda de peso, câncer, déficit neurológico progressivo, síndrome da cauda equina.
+alarme:
+- Perda de força nas pernas, dormência na região genital, perda do controle da urina ou fezes.
+ref: Diretriz da SBOT; NICE NG59 2020.
+
+## Crise aguda de gota
+cen: UPA
+grp: Musculoesquelético
+cid: M10.9
+tipo: Simples
+uni:
+- Artrocentese se dúvida diagnóstica ou suspeita de artrite séptica.
+- AINE (naproxeno 500 mg VO) ou prednisona 30–40 mg VO.
+rec:
+- Colchicina 0,5 mg comprimido | Tomar 2 comprimidos agora e 1 após 1 h; depois 1 comprimido de 12/12 h até a resolução | 20 comprimidos
+- Naproxeno 500 mg comprimido | Tomar 1 comprimido de 12/12 h por 5 a 7 dias (alternativa à colchicina) | 14 comprimidos
+ori:
+- Gelo local, repouso da articulação; evitar álcool, carnes vermelhas, frutos do mar e refrigerantes.
+obs:
+- Não iniciar nem suspender o alopurinol durante a crise (manter se já em uso).
+- Colchicina: evitar com claritromicina, ciclosporina e na insuficiência renal grave.
+alarme:
+- Febre alta, várias articulações acometidas.
+ref: Recomendações SBR para Gota 2021; ACR 2020.
+
+## Gastroenterite aguda com desidratação (adulto)
+cen: UPA
+grp: Gastrointestinal
+cid: A09
+tipo: Simples
+uni:
+- Ringer lactato ou SF 0,9% 20–30 mL/kg IV na 1ª hora se desidratação moderada/grave; reavaliar.
+- Ondansetrona 4–8 mg IV se vômitos.
+- Escopolamina 20 mg IV se cólica.
+rec:
+- Sais para reidratação oral | Diluir 1 envelope em 1 L de água e beber após cada evacuação líquida | 6 envelopes
+- Ondansetrona 8 mg comprimido orodispersível | 1 comprimido de 8/8 h se náuseas por até 3 dias | 9 comprimidos
+- Racecadotrila 100 mg cápsula | Tomar 1 cápsula de 8/8 h até cessar a diarreia (máx. 7 dias) | 15 cápsulas
+ori:
+- Dieta habitual leve, evitar lácteos em excesso, gordura e refrigerantes; lavagem das mãos.
+obs:
+- Antibiótico só se disenteria febril, sepse ou imunossupressão: azitromicina 500 mg/dia por 3 dias (ou ciprofloxacino 500 mg 12/12 h por 3 dias).
+- Evitar loperamida se febre ou sangue nas fezes.
+alarme:
+- Sangue nas fezes, febre alta, urina escassa, tontura ao levantar, vômitos que impedem beber.
+ref: Manual de Manejo da Diarreia — Ministério da Saúde; WGO 2012.
+
+## Dispepsia, gastrite aguda e DRGE
+cen: UPA
+grp: Gastrointestinal
+cid: K29.7
+tipo: Simples
+uni:
+- Omeprazol 40 mg IV (ou VO) + hidróxido de alumínio/magnésio 10 mL VO.
+- Escopolamina 20 mg IV se cólica.
+- ECG e troponina se fatores de risco cardiovascular (dor epigástrica pode ser IAM).
+rec:
+- Omeprazol 20 mg cápsula | Tomar 1 cápsula em jejum, 30 min antes do café, por 4 a 8 semanas | 30 cápsulas
+- Hidróxido de alumínio + magnésio suspensão | Tomar 10 mL 1 h após as refeições e ao deitar, se queimação | 1 frasco
+ori:
+- Evitar álcool, tabaco, AINE, refeições volumosas e deitar após comer; elevar a cabeceira.
+obs:
+- Investigar H. pylori; endoscopia se ≥ 40 anos (região de alta prevalência de câncer gástrico), sinais de alarme ou falha terapêutica.
+alarme:
+- Vômitos com sangue, fezes pretas, emagrecimento, dificuldade para engolir.
+ref: IV Consenso Brasileiro sobre H. pylori; Caderno de Atenção Básica.
+
+## Hemorragia digestiva alta (abordagem inicial)
+cen: UPA
+grp: Gastrointestinal
+cid: K92.2
+tipo: Simples
+uni:
+- 2 acessos calibrosos; tipagem, hemograma, coagulograma, ureia/creatinina.
+- Cristaloide para estabilizar; transfundir se Hb < 7 g/dL (< 8 se coronariopata) — evitar hipervolemia.
+- Omeprazol 80 mg IV em bolus, depois 40 mg IV 12/12 h.
+- Suspeita de varizes (cirrose): terlipressina 2 mg IV 4/4 h (1 mg se < 50 kg) ou octreotida 50 mcg bolus + 50 mcg/h; ceftriaxona 1 g IV/dia (profilaxia de PBE).
+- Eritromicina 250 mg IV 30–120 min antes da endoscopia (melhora a visualização).
+- Endoscopia em até 24 h (12 h se varicosa ou instável); escore Glasgow-Blatchford.
+- Suspender AAS/AINE; avaliar reversão de anticoagulação.
+rec:
+- Conforme achado endoscópico.
+ori:
+- Jejum até endoscopia.
+obs:
+- Glasgow-Blatchford 0–1: pode ter alta com endoscopia ambulatorial.
+alarme:
+- Novo sangramento, tontura, desmaio.
+ref: Consenso Baveno VII 2022; ACG 2021.
+
+## Sepse — pacote da primeira hora
+cen: UPA
+grp: Infectologia
+cid: A41.9
+tipo: Antimicrobiano (2 vias)
+uni:
+- Lactato; hemoculturas (2 pares) e culturas do foco antes do antibiótico (sem atrasá-lo).
+- Antibiótico de amplo espectro em até 1 h. Comunitária sem foco: ceftriaxona 2 g IV 1x/dia (+ azitromicina 500 mg se pulmonar). Abdominal: ceftriaxona 2 g + metronidazol 500 mg 8/8 h. Hospitalar/risco de MDR: piperacilina-tazobactam 4,5 g 6/6 h ou meropenem 1 g 8/8 h (+ vancomicina se risco de MRSA).
+- Hipotensão ou lactato ≥ 4: cristaloide 30 mL/kg em até 3 h (reavaliação dinâmica).
+- PAM < 65 após volume: noradrenalina (pode iniciar em veia periférica calibrosa) — 0,05–0,5 mcg/kg/min.
+- Choque refratário: hidrocortisona 50 mg IV 6/6 h; vasopressina 0,03 U/min.
+- Repetir lactato em 2–4 h se > 2.
+rec:
+- Conforme foco e culturas (descalonar em 48–72 h).
+ori:
+- Internação/transferência via regulação.
+obs:
+- Ajustar doses à função renal após a 1ª dose (a 1ª dose é sempre plena).
+alarme:
+- Não se aplica (paciente internado).
+ref: Surviving Sepsis Campaign 2021; ILAS — Protocolo de Sepse 2022.
+
+## Pielonefrite aguda (adulto)
+cen: UPA
+grp: Infectologia
+cid: N10
+tipo: Antimicrobiano (2 vias)
+uni:
+- Urocultura antes do antibiótico; hemograma, creatinina; USG se não melhorar em 48–72 h, suspeita de obstrução ou sepse.
+- Ceftriaxona 1 g IV (dose inicial) + hidratação + dipirona.
+- Grave/sepse: internar com ceftriaxona 1–2 g IV/dia (ou conforme protocolo local).
+rec:
+- Ciprofloxacino 500 mg comprimido | Tomar 1 comprimido de 12/12 h por 7 dias | 14 comprimidos
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor ou febre | 20 comprimidos
+ori:
+- Hidratação abundante; retorno em 48–72 h ou com o resultado da urocultura.
+obs:
+- Alternativa: cefuroxima 500 mg 12/12 h por 10 dias ou amoxicilina-clavulanato 875/125 mg 12/12 h por 10–14 dias (ajustar pela urocultura).
+- Resistência local a quinolona > 10%: dose inicial de ceftriaxona IV.
+- Gestantes: sempre internar.
+alarme:
+- Febre persistente após 72 h, vômitos que impedem a medicação, queda da pressão, confusão.
+ref: Diretriz SBU/SBI de ITU; IDSA 2011/2024.
+
+## Celulite e erisipela
+cen: UPA
+grp: Pele e partes moles
+cid: A46
+tipo: Antimicrobiano (2 vias)
+uni:
+- Demarcar a borda da lesão com caneta.
+- Erisipela/celulite sem abscesso, leve a moderada: tratamento oral.
+- Moderada-grave/sinais sistêmicos: cefazolina 1–2 g IV 8/8 h ou oxacilina 2 g IV 4/4 h (MRSA: vancomicina).
+- Analgesia; elevação do membro.
+rec:
+- Cefalexina 500 mg cápsula | Tomar 1 cápsula de 6/6 h por 5 a 10 dias | 40 cápsulas
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor ou febre | 20 comprimidos
+ori:
+- Repouso com o membro elevado; tratar micose entre os dedos (porta de entrada); retorno em 48–72 h.
+obs:
+- Erisipela típica: penicilina benzatina 1.200.000 UI IM dose única (ou amoxicilina 500 mg 8/8 h por 10 dias) é opção.
+- Alérgicos à penicilina: clindamicina 300 mg 6/6 h.
+- Recorrência: penicilina benzatina 1.200.000 UI IM a cada 21–28 dias (profilaxia).
+alarme:
+- Bolhas escuras, dor desproporcional, crepitação, febre alta, piora após 48 h (fasciíte necrosante?).
+ref: IDSA Skin and Soft Tissue Infections 2014; RENAME 2024.
+
+## Profilaxia da raiva humana (agressão por animal)
+cen: UPA
+grp: Infectologia
+cid: W54
+tipo: Simples
+uni:
+- Lavar o ferimento abundantemente com água e sabão por 15 min; antisséptico (PVPI/clorexidina).
+- Evitar sutura (se necessária, aproximar com poucos pontos e infiltrar soro/imunoglobulina antes).
+- Classificar a exposição e o animal conforme a Nota Técnica do MS e preencher a ficha do SINAN.
+- Exposição LEVE com cão/gato observável: observar o animal por 10 dias (sem vacina enquanto sadio). Não observável/suspeito: vacina antirrábica nos dias 0, 3, 7 e 14 (IM) ou esquema ID.
+- Exposição GRAVE (cabeça, mãos, pés, mucosa, múltipla ou profunda; morcego e animais silvestres): vacina (dias 0, 3, 7, 14) + soro antirrábico (40 UI/kg) ou imunoglobulina (20 UI/kg), infiltrando o máximo possível no ferimento.
+- Profilaxia antitetânica conforme o histórico vacinal.
+rec:
+- Amoxicilina + clavulanato de potássio 875/125 mg comprimido | Tomar 1 comprimido de 12/12 h por 3 a 5 dias (mordeduras de alto risco: mãos, face, gato, profundas, imunossuprimidos) | 10 comprimidos
+ori:
+- Comparecer às doses da vacina nas datas marcadas; observar o animal por 10 dias e avisar se adoecer, sumir ou morrer.
+obs:
+- Agressão por morcego é SEMPRE grave (soro + vacina).
+alarme:
+- Febre, vermelhidão ou pus no ferimento.
+ref: Nota Técnica nº 8/2022-CGZV/DEIDT/SVS/MS — Profilaxia da raiva humana.
+
+## Ferimentos — profilaxia do tétano
+cen: UPA
+grp: Infectologia
+cid: Z23.5
+tipo: Simples
+uni:
+- Limpeza e desbridamento do ferimento.
+- Ferimento LIMPO/superficial: vacina dT se < 3 doses ou última dose há > 10 anos.
+- Ferimento de ALTO RISCO (profundo, sujo, com terra/fezes, necrose, corpo estranho, queimadura, mordedura): dT se < 3 doses ou última dose há > 5 anos; + imunoglobulina antitetânica 250 UI IM (ou soro antitetânico 5.000 UI) se vacinação incerta ou < 3 doses.
+- Gestantes: usar dTpa (a partir de 20 semanas) quando indicada.
+rec:
+- Completar o esquema de dT na UBS (3 doses: 0, 60 e 120 dias) se incompleto.
+ori:
+- Manter o ferimento limpo e seco; retorno se sinais de infecção.
+obs:
+- Imunoglobulina e vacina em locais anatômicos diferentes.
+alarme:
+- Rigidez da mandíbula, espasmos musculares, dificuldade para engolir.
+ref: Guia de Vigilância em Saúde — MS 2023; Manual de Normas e Procedimentos para Vacinação.
+
+## Hipercalemia
+cen: UPA
+grp: Distúrbios hidroeletrolíticos
+cid: E87.5
+tipo: Simples
+uni:
+- ECG imediato; confirmar o resultado (excluir hemólise); monitorização.
+- Alterações no ECG ou K ≥ 6,5: gluconato de cálcio 10% 10–30 mL IV em 5–10 min (repetir se ECG não normalizar).
+- Insulina regular 10 U IV + glicose 50% 50 mL (se glicemia < 250) — efeito em 15–30 min; glicemia horária por 6 h.
+- Salbutamol 10–20 mg em nebulização (adjuvante).
+- Bicarbonato de sódio 8,4% 50–100 mL apenas se acidose metabólica.
+- Remover K: furosemida 40–80 mg IV (se diurese), poliestirenossulfonato de cálcio 30 g VO; hemodiálise se refratária/anúria.
+- Suspender IECA/BRA, espironolactona, AINE, suplementos de K, trimetoprima.
+rec:
+- Conforme causa; revisar medicações.
+ori:
+- Dieta pobre em potássio (orientação nutricional) se doença renal.
+obs:
+- Repetir K em 1–2 h e após 4–6 h.
+alarme:
+- Fraqueza muscular, palpitações.
+ref: KDIGO 2020; UK Kidney Association 2023.
+
+## Hipocalemia
+cen: UPA
+grp: Distúrbios hidroeletrolíticos
+cid: E87.6
+tipo: Simples
+uni:
+- ECG; dosar Mg (repor se baixo: sulfato de magnésio 2 g IV).
+- K 3,0–3,5 sem sintomas: reposição oral.
+- K < 3,0 ou sintomas/ECG: KCl 19,1% (2,5 mEq/mL) 20–40 mEq diluídos em 500–1.000 mL de SF 0,9%, até 10–20 mEq/h em veia periférica (concentração ≤ 40–60 mEq/L); acesso central e monitorização se > 20 mEq/h.
+- Nunca administrar KCl em bolus.
+rec:
+- Cloreto de potássio xarope 6% (12 mL = 10 mEq) | Tomar 15 mL diluídos em água ou suco, de 8/8 h após as refeições, por 5 dias | 1 frasco
+ori:
+- Alimentos ricos em potássio (banana, laranja, feijão, tomate).
+obs:
+- Cada 10 mEq de KCl eleva o K sérico em ~0,1 mEq/L (perdas grandes exigem reposição prolongada).
+alarme:
+- Fraqueza, câimbras, palpitações.
+ref: Formulário Terapêutico Nacional; UpToDate (revisão).
+
+## Dengue — Grupo B
+cen: UPA
+grp: Arboviroses
+cid: A90
+tipo: Simples
+uni:
+- Grupo B: sem sinais de alarme, com sangramento de pele espontâneo/prova do laço positiva ou condição especial (gestante, < 2 anos, > 65 anos, comorbidades, risco social).
+- Hemograma completo obrigatório (resultado em até 2–4 h); manter em observação até o resultado.
+- Hidratação oral supervisionada: 60 mL/kg/dia (1/3 com SRO).
+- Hematócrito normal: tratamento ambulatorial como grupo A com reavaliação diária. Hemoconcentração (Ht > 10% do basal) ou sinais de alarme: conduzir como grupo C.
+rec:
+- Sais para reidratação oral | Tomar 1/3 da hidratação diária em soro de reidratação oral | 6 envelopes
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor ou febre | 20 comprimidos
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 6/6 h se dor ou febre, alternando com dipirona se necessário (máx. 3 g/dia) | 20 comprimidos
+ori:
+- Hidratação: 60 mL/kg/dia (adulto ~ 4 L/dia): 1/3 de SRO e 2/3 de água, sucos, chás.
+- NÃO usar AAS, anti-inflamatórios (ibuprofeno, diclofenaco, nimesulida) nem corticoides.
+- Retorno diário para reavaliação até 48 h após a febre ceder (fase crítica).
+obs:
+- Notificação compulsória (SINAN).
+alarme:
+- Dor abdominal intensa, vômitos persistentes, sangramento de mucosas, tontura/desmaio, sonolência ou irritabilidade, diminuição da urina, queda brusca da febre com mal-estar.
+ref: Dengue: diagnóstico e manejo clínico — adulto e criança, Ministério da Saúde, 6ª ed. 2024.
+
+## Dengue — Grupo C (com sinal de alarme)
+cen: UPA
+grp: Arboviroses
+cid: A91
+tipo: Simples
+uni:
+- Leito de observação/internação; hemograma, albumina, transaminases, função renal, imagem (USG/RX) para derrames.
+- Expansão volêmica: SF 0,9% ou Ringer lactato 10 mL/kg na 1ª hora; reavaliar (clínica, diurese ≥ 1 mL/kg/h, Ht).
+- Pode repetir até 3 vezes; se melhora, manutenção: 25 mL/kg em 6 h, depois 25 mL/kg em 8 h.
+- Sem melhora após 3 fases: conduzir como grupo D (choque: 20 mL/kg em 20 min; UTI).
+- Sintomáticos: dipirona/paracetamol; evitar AINE e procedimentos invasivos desnecessários.
+rec:
+- Após alta, conforme Grupo A/B com retorno diário.
+ori:
+- Hidratação oral rigorosa após a alta.
+obs:
+- Sinais de alarme: dor abdominal intensa, vômitos persistentes, acúmulo de líquidos, hipotensão postural, hepatomegalia > 2 cm, sangramento de mucosa, letargia, aumento progressivo do Ht.
+alarme:
+- Como na dengue Grupo B.
+ref: Dengue: diagnóstico e manejo clínico — Ministério da Saúde 2024.
+
+## Crise de ansiedade / ataque de pânico
+cen: UPA
+grp: Saúde mental
+cid: F41.0
+tipo: Controle especial (C1)
+uni:
+- Excluir causas orgânicas (ECG, glicemia, SpO₂; SCA, TEP, arritmia, hipertireoidismo, intoxicação).
+- Acolhimento, técnicas de respiração lenta e diafragmática.
+- Se necessário: clonazepam 0,5 mg VO ou diazepam 5–10 mg VO (dose única).
+rec:
+- Sertralina 50 mg comprimido | Tomar meio comprimido (25 mg) pela manhã por 7 dias, depois 1 comprimido ao dia | 30 comprimidos
+ori:
+- Encaminhar à UBS/CAPS para psicoterapia (TCC) e acompanhamento.
+obs:
+- Evitar prescrever benzodiazepínicos de uso contínuo pela urgência; se indispensável, por poucos dias, em Notificação B.
+alarme:
+- Pensamentos de morte ou suicídio, crises cada vez mais frequentes.
+ref: Caderno de Atenção Básica 34 — Saúde Mental; NICE CG113.
+
+## Cólica biliar
+cen: UPA
+grp: Gastrointestinal
+cid: K80.2
+tipo: Simples
+uni:
+- Cetoprofeno 100 mg IV (AINE é 1ª escolha) ou diclofenaco 75 mg IM + escopolamina 20 mg IV.
+- Dor refratária: tramadol 50–100 mg IV ou morfina 2–4 mg IV.
+- USG de abdome; hemograma, bilirrubinas, enzimas hepáticas, amilase/lipase.
+- Febre/leucocitose/sinal de Murphy: colecistite → internação, ceftriaxona 1 g + metronidazol 500 mg IV e avaliação cirúrgica.
+rec:
+- Butilbrometo de escopolamina 10 mg + dipirona 250 mg comprimido | Tomar 1 a 2 comprimidos de 8/8 h se dor | 20 comprimidos
+ori:
+- Dieta pobre em gordura; encaminhar à cirurgia para colecistectomia eletiva.
+obs:
+- Icterícia + febre + dor (tríade de Charcot) = colangite: urgência.
+alarme:
+- Febre, pele ou olhos amarelos, dor que não passa em 6 h, vômitos persistentes.
+ref: Tokyo Guidelines 2018.
+
+## TVP e TEP — início da anticoagulação
+cen: UPA
+grp: Cardiovascular
+cid: I80.2
+tipo: Simples
+uni:
+- Confirmar com Doppler (TVP) ou angiotomografia (TEP); escores de Wells/PERC; D-dímero se baixa probabilidade.
+- Enoxaparina 1 mg/kg SC 12/12 h (ClCr < 30: 1 mg/kg 1x/dia ou heparina não fracionada).
+- TEP de alto risco (choque): trombólise com alteplase 100 mg IV em 2 h, se sem contraindicação.
+- Estratificar TEP (sPESI, troponina, BNP, eco/VD).
+rec:
+- Rivaroxabana 15 mg comprimido | Tomar 1 comprimido de 12/12 h com alimento por 21 dias; depois rivaroxabana 20 mg 1x/dia | 42 comprimidos
+- (Alternativa SUS) Varfarina 5 mg comprimido | Iniciar junto com a enoxaparina; manter a enoxaparina por ≥ 5 dias e até RNI 2–3 por 24 h | 30 comprimidos
+ori:
+- Duração mínima de 3 meses; controle de RNI (se varfarina); evitar AINE e traumas.
+obs:
+- Câncer ativo, gestação e SAF: preferir heparina de baixo peso molecular (ou varfarina na SAF).
+alarme:
+- Sangramento, fezes pretas, falta de ar súbita, dor no peito, desmaio.
+ref: CHEST Guideline 2021; ESC PE 2019; Diretriz SBC/SBACV.
+
+## Insuficiência cardíaca descompensada (perfil B — quente e úmido)
+cen: UPA
+grp: Cardiovascular
+cid: I50.0
+tipo: Simples
+uni:
+- Furosemida IV: 1 a 2,5 vezes a dose oral diária habitual (ex.: 40–80 mg IV 12/12 h); avaliar diurese em 2 h e natriurese em 6 h.
+- Manter betabloqueador (reduzir dose se baixo débito); suspender AINE.
+- VNI se desconforto; vasodilatador se hipertensivo.
+- Restrição hídrica 1–1,5 L/dia se hiponatremia; dieta hipossódica; controle de peso diário.
+rec:
+- Furosemida 40 mg comprimido | Tomar 1 comprimido pela manhã (ajustar conforme peso e inchaço) | 30 comprimidos
+- Enalapril 10 mg comprimido | Tomar 1 comprimido de 12/12 h | 60 comprimidos
+- Carvedilol 6,25 mg comprimido | Tomar 1 comprimido de 12/12 h | 60 comprimidos
+- Espironolactona 25 mg comprimido | Tomar 1 comprimido ao dia | 30 comprimidos
+- Dapagliflozina 10 mg comprimido | Tomar 1 comprimido ao dia | 30 comprimidos
+ori:
+- Pesar diariamente; reduzir sal; procurar a UBS em até 7 dias após a alta.
+obs:
+- FE reduzida: 4 pilares (IECA/BRA ou sacubitril-valsartana, betabloqueador, antagonista mineralocorticoide e iSGLT2), titulados.
+- Dapagliflozina disponível no SUS para IC com FE ≤ 40% (PCDT).
+alarme:
+- Ganho de peso > 2 kg em 3 dias, falta de ar ao deitar, inchaço nas pernas.
+ref: Diretriz Brasileira de IC (SBC) 2018 e atualização 2021.
+
+## Dengue — Grupo A
+cen: UPA
+grp: Arboviroses
+cid: A90
+tipo: Simples
+ped: 1
+uni:
+- Grupo A: sem sinais de alarme, sem sangramento espontâneo, prova do laço negativa, sem condição especial nem risco social.
+- Hemograma a critério médico (obrigatório se condição especial); tratamento ambulatorial.
+rec:
+- Sais para reidratação oral | Diluir 1 envelope em 1 L de água filtrada; tomar 1/3 da hidratação diária em SRO | 6 envelopes
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor ou febre (criança: {{min(p,40) ; 0 ; 1 gota/kg}} gotas de 500 mg/mL) | 20 comprimidos
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 6/6 h se dor ou febre (máx. 3 g/dia; criança: {{min(p,35) ; 0 ; 1 gota/kg}} gotas de 200 mg/mL) | 20 comprimidos
+ori:
+- Hidratação adulto: 60 mL/kg/dia ({{Math.round(p*60/100)/10 ; 1 ; cerca de 4}} L/dia): 1/3 de SRO e 2/3 de água, sucos, água de coco; volume maior nas primeiras horas.
+- Criança (Holliday-Segar): até 10 kg 130 mL/kg/dia; 10–20 kg 100 mL/kg/dia; > 20 kg 80 mL/kg/dia.
+- NÃO usar AAS, anti-inflamatórios (ibuprofeno, diclofenaco, nimesulida) nem corticoides; repouso.
+- Retornar para reavaliação no dia em que a febre ceder (início da fase crítica) ou imediatamente se sinal de alarme.
+obs:
+- Notificação compulsória (SINAN). Entregar o cartão de acompanhamento da dengue.
+alarme:
+- Dor abdominal intensa, vômitos persistentes, sangramento de gengiva ou nariz, tontura ao levantar, sonolência ou irritabilidade, diminuição da urina, queda brusca da febre com mal-estar.
+ref: Dengue: diagnóstico e manejo clínico — adulto e criança, Ministério da Saúde, 6ª ed. 2024.
+
+## Intoxicação alcoólica aguda
+cen: UPA
+grp: Toxicologia
+cid: F10.0
+tipo: Simples
+uni:
+- Monitorar via aérea, decúbito lateral (risco de aspiração), oximetria; glicemia capilar imediata.
+- Tiamina 100 mg IM ou IV ANTES de qualquer solução glicosada.
+- Se hipoglicemia: glicose 50% 40–60 mL IV (após tiamina).
+- Soro fisiológico 0,9% 1.000 mL IV se desidratação ou hipotensão (álcool não é eliminado mais rápido com hidratação).
+- Ondansetrona 8 mg IV ou metoclopramida 10 mg IV se vômitos.
+- Agitação grave com risco: haloperidol 5 mg IM (evitar benzodiazepínico na intoxicação — depressão respiratória).
+rec:
+- Tiamina 300 mg comprimido | Tomar 1 comprimido 1x/dia por 30 dias | 30 comprimidos
+ori:
+- Não dirigir; retornar acompanhado; hidratação oral; procurar CAPS AD ou UBS para acompanhamento do uso de álcool.
+obs:
+- Rebaixamento desproporcional, trauma craniano, sinais focais ou sem melhora em 4–6 h: TC de crânio e investigar outras causas (hipoglicemia, intoxicação mista, AVC, infecção).
+- Aplicar AUDIT/intervenção breve; avaliar risco de abstinência nas 6–24 h seguintes.
+- Glasgow ≤ 8 ou sem proteção de via aérea: intubação.
+alarme:
+- Sonolência que não melhora, vômitos com sangue, convulsão, tremores intensos, confusão ou alucinações nos dias seguintes.
+ref: Abordagem do paciente intoxicado — MS/Linha de cuidado; Formulário Terapêutico Nacional 2010.

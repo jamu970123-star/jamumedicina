@@ -1,0 +1,379 @@
+## Febre e dor (criança)
+cen: PED
+grp: Sintomáticos
+cid: R50.9
+tipo: Simples
+ped: 1
+rec:
+- Dipirona 500 mg/mL solução oral (gotas) | Dar {{min(p,40) ; 0 ; 1 gota/kg (máx. 40)}} gotas VO de 6/6 h se febre ≥ 37,8 °C ou dor | 1 frasco
+- Paracetamol 200 mg/mL solução oral (gotas) | Dar {{min(p,35) ; 0 ; 1 gota/kg (máx. 35)}} gotas VO de 6/6 h se febre ou dor (alternativa) | 1 frasco
+- Ibuprofeno 100 mg/5 mL suspensão oral (> 6 meses) | Dar {{min(p*0.5,20) ; 1 ; 0,5 mL/kg (máx. 20 mL)}} mL VO de 8/8 h se febre ou dor | 1 frasco
+ori:
+- Oferecer líquidos com frequência; roupas leves; banho morno se desconforto (não usar álcool nem água fria).
+- Febre é defesa do organismo: o objetivo é o conforto, não zerar a temperatura.
+obs:
+- Dipirona: evitar < 3 meses ou < 5 kg. Paracetamol: máx. 75 mg/kg/dia. Ibuprofeno: evitar se desidratação, dengue ou varicela.
+- Não alternar antitérmicos de rotina.
+- < 3 meses com febre: avaliação médica imediata.
+alarme:
+- Febre em menor de 3 meses, manchas roxas na pele, sonolência ou irritabilidade extremas, gemência, respiração rápida, convulsão, recusa de líquidos.
+ref: SBP — Documento científico Febre 2021.
+
+## Otite média aguda (criança)
+cen: PED
+grp: Infecções respiratórias
+cid: H66.9
+tipo: Antimicrobiano (2 vias)
+ped: 1
+rec:
+- Amoxicilina 400 mg/5 mL suspensão oral | Dar {{min(p*45/80,12.5) ; 1 ; 45 mg/kg/dose}} mL VO de 12/12 h por 10 dias (< 2 anos) ou 7 dias (≥ 2 anos) | 2 frascos
+- Paracetamol 200 mg/mL gotas | Dar {{min(p,35) ; 0 ; 1 gota/kg}} gotas de 6/6 h se dor | 1 frasco
+ori:
+- Completar o tratamento; analgesia é prioridade; retorno em 48–72 h se não melhorar.
+obs:
+- Dose alta: 80–90 mg/kg/dia de amoxicilina dividida 12/12 h.
+- Observação sem antibiótico (48–72 h) é possível em ≥ 2 anos com quadro leve unilateral sem otorreia.
+- Falha em 72 h, conjuntivite associada ou amoxicilina nos últimos 30 dias: amoxicilina-clavulanato (90 mg/kg/dia de amoxicilina).
+- Alergia não anafilática: cefuroxima; anafilática: azitromicina 10 mg/kg/dia por 3 dias.
+alarme:
+- Inchaço/vermelhidão atrás da orelha, rigidez de nuca, sonolência, febre persistente.
+ref: SBP/ABORL — OMA 2023; AAP 2013.
+
+## Faringoamigdalite estreptocócica (criança)
+cen: PED
+grp: Infecções respiratórias
+cid: J03.0
+tipo: Antimicrobiano (2 vias)
+ped: 1
+rec:
+- Amoxicilina 250 mg/5 mL suspensão oral | Dar {{min(p*0.5,10) ; 1 ; 25 mg/kg/dose (máx. 10 mL)}} mL VO de 12/12 h por 10 dias | 2 frascos
+- (Alternativa) Penicilina G benzatina | Aplicar {{p<27?'600.000':'1.200.000' ; 0 ; 600.000 UI (< 27 kg) ou 1.200.000 UI (≥ 27 kg)}} UI IM dose única | 1 frasco-ampola
+ori:
+- Completar 10 dias; alimentos frios e pastosos; volta à escola após 24 h de antibiótico.
+obs:
+- Amoxicilina 50 mg/kg/dia (máx. 1 g/dia) em 1–2 doses por 10 dias.
+- < 3 anos raramente é estreptocócica (geralmente viral).
+- Alergia: azitromicina 12 mg/kg/dia por 5 dias.
+alarme:
+- Dificuldade para respirar ou engolir saliva, voz abafada, pescoço inchado.
+ref: SBP — Faringoamigdalites 2022.
+
+## Laringotraqueíte viral (crupe)
+cen: PED
+grp: Infecções respiratórias
+cid: J05.0
+tipo: Simples
+ped: 1
+uni:
+- Manter a criança calma no colo dos pais; O₂ se SpO₂ < 92%.
+- Dexametasona {{min(p*0.6,16) ; 1 ; 0,6 mg/kg (máx. 16 mg)}} mg VO ou IM dose única (leve: 0,15 mg/kg é suficiente).
+- Moderado/grave (estridor em repouso): adrenalina 1 mg/mL — {{min(p*0.5,5) ; 1 ; 0,5 mL/kg (máx. 5 mL)}} mL puros em nebulização; observar 2–4 h (efeito rebote).
+rec:
+- Paracetamol 200 mg/mL gotas | Dar {{min(p,35) ; 0 ; 1 gota/kg}} gotas de 6/6 h se febre | 1 frasco
+ori:
+- Ar fresco/úmido; manter a criança calma; retorno se estridor em repouso.
+obs:
+- Escala de Westley para gravidade (ver Calculadoras).
+alarme:
+- Ruído ao respirar em repouso, afundamento entre as costelas, lábios roxos, salivação, agitação ou sonolência.
+ref: SBP — Laringite aguda 2021.
+
+## Crise de asma (criança)
+cen: PED
+grp: Respiratório
+cid: J45.9
+tipo: Simples
+ped: 1
+uni:
+- Salbutamol 100 mcg/jato com espaçador: {{p<20?'4 a 6':'6 a 10' ; 0 ; 1 jato/2 kg (máx. 10)}} jatos a cada 20 min na 1ª hora.
+- Ipratrópio 20 mcg/jato: 4 a 8 jatos associados nas crises moderadas/graves (1ª hora).
+- Prednisolona {{min(p*2,40) ; 0 ; 1–2 mg/kg (máx. 40 mg)}} mg VO na unidade.
+- O₂ para SpO₂ 94–98%; grave: sulfato de magnésio 40 mg/kg IV em 20 min (máx. 2 g).
+rec:
+- Prednisolona 3 mg/mL solução oral | Dar {{min(p*1,40)/3 ; 1 ; 1 mg/kg/dia ÷ 3}} mL VO 1x/dia pela manhã por 3 a 5 dias | 1 frasco
+- Salbutamol 100 mcg/jato spray + espaçador | Inalar {{p<20?'2 a 4':'4 a 6' ; 0 ; 2 a 6}} jatos com espaçador de 4/4 h por 48 h, depois se necessário | 1 frasco
+- Beclometasona 50 mcg/jato spray | Inalar 2 jatos de 12/12 h com espaçador (manutenção) | 1 frasco
+ori:
+- Espaçador com máscara em < 4 anos; plano de ação por escrito; retorno à UBS em 1 semana.
+obs:
+- Corticoide inalatório de manutenção se crises frequentes.
+alarme:
+- Respiração rápida com afundamento das costelas, dificuldade para falar ou mamar, lábios roxos, salbutamol necessário antes de 4 h.
+ref: GINA 2024; SBP — Asma 2021.
+
+## Bronquiolite viral aguda
+cen: PED
+grp: Respiratório
+cid: J21.9
+tipo: Simples
+ped: 1
+rec:
+- Soro fisiológico 0,9% solução nasal | Pingar 2 a 5 gotas em cada narina e aspirar antes das mamadas e de dormir | 1 frasco
+- Paracetamol 200 mg/mL gotas | Dar {{min(p,35) ; 0 ; 1 gota/kg}} gotas de 6/6 h se febre | 1 frasco
+ori:
+- Lavagem e aspiração nasal; mamadas menores e mais frequentes; cabeceira elevada; não expor à fumaça.
+obs:
+- Tratamento é de suporte: broncodilatador, corticoide, nebulização com SF e antibiótico NÃO são recomendados de rotina.
+- Internar: < 3 meses com dificuldade, SpO₂ < 92%, apneia, desidratação, recusa alimentar, prematuro/cardiopata.
+alarme:
+- Pausas na respiração, afundamento das costelas, gemido, lábios roxos, mamando menos da metade.
+ref: SBP — Bronquiolite 2022; AAP 2014.
+
+## Pneumonia comunitária (criança)
+cen: PED
+grp: Infecções respiratórias
+cid: J18.9
+tipo: Antimicrobiano (2 vias)
+ped: 1
+rec:
+- Amoxicilina 400 mg/5 mL suspensão oral | Dar {{min(p*25/80,12.5) ; 1 ; 25 mg/kg/dose}} mL VO de 12/12 h por 7 dias | 2 frascos
+- Paracetamol 200 mg/mL gotas | Dar {{min(p,35) ; 0 ; 1 gota/kg}} gotas de 6/6 h se febre | 1 frasco
+ori:
+- Retorno obrigatório em 48–72 h; hidratação; manter alimentação.
+obs:
+- Amoxicilina 50 mg/kg/dia (até 90 mg/kg/dia em áreas de pneumococo resistente) — OMS/SBP.
+- > 5 anos com suspeita de atípica: azitromicina 10 mg/kg no D1 e 5 mg/kg D2–D5.
+- Internar: < 2 meses, tiragem subcostal, SpO₂ < 92%, recusa alimentar, sonolência, complicações.
+alarme:
+- Respiração rápida, afundamento das costelas, gemido, febre persistente, sonolência.
+ref: SBP — Pneumonia adquirida na comunidade 2022; OMS/AIDPI.
+
+## Infecção urinária (criança — cistite/pielonefrite leve)
+cen: PED
+grp: Infecções urinárias
+cid: N39.0
+tipo: Antimicrobiano (2 vias)
+ped: 1
+rec:
+- Cefalexina 250 mg/5 mL suspensão oral | Dar {{min(p*12.5/50,10) ; 1 ; 12,5 mg/kg/dose}} mL VO de 6/6 h por 7 a 10 dias | 2 frascos
+ori:
+- Hidratação; corrigir constipação; higiene de frente para trás.
+obs:
+- Coletar urocultura ANTES (sondagem ou punção suprapúbica em lactentes; jato médio em quem controla esfíncter).
+- Febril/pielonefrite: amoxicilina-clavulanato 40–50 mg/kg/dia ou cefuroxima 30 mg/kg/dia por 10 dias; < 2 meses ou toxemiado: internar (ceftriaxona).
+- USG de rins e vias urinárias após o 1º episódio febril.
+alarme:
+- Febre persistente após 48 h, vômitos, prostração.
+ref: SBP — Infecção do trato urinário 2021; AAP 2016.
+
+## Diarreia aguda — Plano A (criança)
+cen: PED
+grp: Gastrointestinal
+cid: A09
+tipo: Simples
+ped: 1
+rec:
+- Sais para reidratação oral | Oferecer após cada evacuação: < 1 ano 50–100 mL; 1 a 10 anos 100–200 mL; > 10 anos à vontade | 6 envelopes
+- Sulfato de zinco 4 mg/mL solução oral | Dar 1x/dia por 10 a 14 dias: < 6 meses 2,5 mL (10 mg); ≥ 6 meses 5 mL (20 mg) | 1 frasco
+ori:
+- Continuar o aleitamento e a alimentação habitual; oferecer mais líquidos; lavar as mãos.
+obs:
+- Antibiótico apenas na disenteria (sangue nas fezes) com comprometimento: azitromicina 10 mg/kg/dia por 3 dias (ou ciprofloxacino 15 mg/kg 12/12 h por 3 dias).
+- Não usar antieméticos e antidiarreicos de rotina (ondansetrona dose única pode ser usada se vômitos impedem a TRO).
+alarme:
+- Sangue nas fezes, sede intensa, olhos fundos, boca seca, urina escassa, vômitos persistentes, sonolência — retornar imediatamente.
+ref: Manejo do Paciente com Diarreia — Ministério da Saúde 2023; OMS.
+
+## Desidratação — Plano B (terapia de reidratação oral na unidade)
+cen: PED
+grp: Gastrointestinal
+cid: E86
+tipo: Simples
+ped: 1
+uni:
+- SRO {{p*50 ; 0 ; 50 mL/kg}} a {{p*100 ; 0 ; 100 mL/kg}} mL em 4 a 6 h, em pequenas quantidades e com frequência (colher, copo ou seringa).
+- Vômitos: aguardar 10 min e reiniciar mais devagar; considerar ondansetrona {{p<15?'2':(p<30?'4':'8') ; 0 ; 0,15 mg/kg}} mg VO dose única.
+- Reavaliar a cada hora; ao final, se hidratada → Plano A; se piorar ou não aceitar → sonda nasogástrica (20–30 mL/kg/h) ou Plano C.
+rec:
+- Seguir Plano A após a reidratação.
+ori:
+- Manter o aleitamento materno durante a TRO.
+obs:
+- Plano C (desidratação grave/choque): SF 0,9% ou Ringer 20 mL/kg em 15–30 min, repetir até 3x; depois fase de manutenção/reposição.
+alarme:
+- Sonolência, olhos muito fundos, incapacidade de beber, pulso fraco.
+ref: Manejo do Paciente com Diarreia — Ministério da Saúde 2023.
+
+## Anemia ferropriva (criança)
+cen: PED
+grp: Hematologia
+cid: D50.9
+tipo: Simples
+ped: 1
+rec:
+- Sulfato ferroso 25 mg/mL de ferro elementar solução oral (1 gota = 1,25 mg) | Dar {{min(p*3/1.25,48) ; 0 ; 3 mg/kg/dia (≈ 2,4 gotas/kg)}} gotas VO 1x/dia, 30 min antes do almoço, por 3 a 6 meses | 2 frascos
+ori:
+- Dar com suco de laranja; não dar junto com leite; pode escurecer os dentes (escovar) e as fezes.
+obs:
+- Dose terapêutica 3–5 mg/kg/dia de ferro elementar (máx. 60 mg/dia); manter 2–3 meses após normalizar Hb.
+- Controle de Hb/reticulócitos em 30 dias.
+alarme:
+- Palidez intensa, cansaço, falta de ar, sangramentos.
+ref: SBP — Consenso sobre anemia ferropriva 2021.
+
+## Suplementação profilática de ferro e vitaminas (lactente)
+cen: PED
+grp: Prevenção
+cid: Z29.8
+tipo: Simples
+ped: 1
+rec:
+- Sulfato ferroso 25 mg/mL de ferro elementar solução oral | Dar {{p*1/1.25 ; 0 ; 1 mg/kg/dia (≈ 1 gota/kg)}} gotas 1x/dia dos 6 aos 24 meses (programa do MS) | 1 frasco
+- Colecalciferol (vitamina D) 200 UI/gota | Dar 2 gotas (400 UI) ao dia do nascimento até 12 meses; 600 UI/dia de 12 a 24 meses | 1 frasco
+ori:
+- Aleitamento materno exclusivo até 6 meses; alimentação complementar rica em ferro.
+obs:
+- Programa Nacional de Suplementação de Ferro: 1 mg/kg/dia dos 6 aos 24 meses (prematuros/baixo peso: 2 mg/kg/dia a partir de 30 dias de vida — SBP).
+- Vitamina A (megadoses do MS): 100.000 UI aos 6–11 meses e 200.000 UI a cada 6 meses dos 12 aos 59 meses nas regiões do programa.
+alarme:
+- Recusa alimentar, baixo ganho de peso.
+ref: Programa Nacional de Suplementação de Ferro — MS 2022; SBP 2021.
+
+## Escabiose (criança)
+cen: PED
+grp: Dermatologia e infecções
+cid: B86
+tipo: Simples
+ped: 1
+rec:
+- Permetrina 5% loção | Aplicar em todo o corpo (em < 2 anos incluir couro cabeludo e face, poupando olhos e boca) à noite e retirar no banho após 8–12 h; repetir em 7 dias | 1 frasco
+- Dexclorfeniramina 2 mg/5 mL xarope (> 2 anos) | Dar {{p<12?'1,25':(p<25?'2,5':'5') ; 1 ; 0,15 mg/kg/dia ÷ 3}} mL de 8/8 h se coceira | 1 frasco
+ori:
+- Tratar toda a família ao mesmo tempo; lavar roupas de cama e pessoais em água quente.
+obs:
+- Permetrina liberada a partir de 2 meses de idade. Ivermectina apenas > 15 kg.
+alarme:
+- Lesões com pus ou crostas extensas, febre.
+ref: SBP; RENAME 2024.
+
+## Parasitose intestinal (criança)
+cen: PED
+grp: Gastrointestinal
+cid: B82.9
+tipo: Simples
+ped: 1
+rec:
+- Albendazol 400 mg/10 mL suspensão oral | Dar 10 mL (400 mg) em dose única (1 a 2 anos: 5 mL); repetir em 15 dias | 1 frasco
+ori:
+- Lavar as mãos e os alimentos; unhas curtas; água filtrada/fervida; calçados.
+obs:
+- Giardíase: metronidazol 15 mg/kg/dia ÷ 3 por 5–7 dias (suspensão 40 mg/mL) ou secnidazol 30 mg/kg dose única.
+- Oxiuríase: albendazol 400 mg dose única, repetir em 2 semanas; tratar a família.
+alarme:
+- Dor abdominal intensa, vômitos, eliminação de vermes pela boca/nariz.
+ref: SBP; Guia de Vigilância em Saúde.
+
+## Candidíase oral (sapinho)
+cen: PED
+grp: Dermatologia e infecções
+cid: B37.0
+tipo: Simples
+ped: 1
+rec:
+- Nistatina 100.000 UI/mL suspensão oral | Aplicar 1 mL em cada lado da boca (com gaze ou conta-gotas) 4x/dia, após as mamadas, por 7 a 14 dias (manter 48 h após o desaparecimento) | 1 frasco
+ori:
+- Ferver bicos e mamadeiras; mãe que amamenta: aplicar nistatina ou miconazol nos mamilos se houver lesão.
+obs:
+- Alternativa: miconazol gel oral 2% (> 4 meses).
+alarme:
+- Recusa alimentar, lesões que não melhoram (investigar imunodeficiência).
+ref: SBP; RENAME 2024.
+
+## Dermatite de fraldas
+cen: PED
+grp: Dermatologia e infecções
+cid: L22
+tipo: Simples
+ped: 1
+rec:
+- Óxido de zinco + vitaminas A e D pomada | Aplicar camada espessa a cada troca de fralda | 1 bisnaga
+- Nistatina + óxido de zinco creme (se candidíase: lesões vermelho-vivas com pontos satélites) | Aplicar a cada troca de fralda por 7–10 dias | 1 bisnaga
+ori:
+- Trocar as fraldas com frequência; limpar com água morna e algodão; deixar a pele exposta ao ar alguns períodos.
+obs:
+- Evitar lenços com perfume/álcool e talco.
+alarme:
+- Bolhas, pus, febre.
+ref: SBP — Dermatologia pediátrica.
+
+## Convulsão febril e crise convulsiva (criança)
+cen: PED
+grp: Neurologia
+cid: R56.0
+tipo: Controle especial (C1)
+ped: 1
+uni:
+- Posição lateral, aspiração, O₂, glicemia capilar.
+- Crise > 5 min: diazepam {{min(p*0.3,10) ; 1 ; 0,3 mg/kg (máx. 10 mg)}} mg IV lento OU diazepam retal {{min(p*0.5,10) ; 1 ; 0,5 mg/kg (máx. 10 mg)}} mg OU midazolam {{min(p*0.3,10) ; 1 ; 0,3 mg/kg (máx. 10 mg)}} mg intranasal/bucal (ou 0,2 mg/kg IM).
+- Pode repetir 1 vez após 5–10 min; persistência: fenitoína {{min(p*20,1500) ; 0 ; 20 mg/kg}} mg IV (máx. 1 mg/kg/min) ou levetiracetam {{min(p*60,4500) ; 0 ; 60 mg/kg}} mg IV.
+- Antitérmico após a crise.
+rec:
+- Dipirona 500 mg/mL gotas | Dar {{min(p,40) ; 0 ; 1 gota/kg}} gotas de 6/6 h se febre | 1 frasco
+ori:
+- Durante uma crise: deitar de lado, não colocar nada na boca, cronometrar; buscar atendimento se > 5 min.
+- Convulsão febril simples não causa dano cerebral; antitérmicos não previnem a recorrência.
+obs:
+- Febril simples (6 meses–5 anos, generalizada, < 15 min, 1x em 24 h): sem exames de rotina.
+- Punção lombar se sinais meníngeos, < 12 meses não vacinado ou uso prévio de antibiótico.
+alarme:
+- Crise > 5 min, crises repetidas, sonolência prolongada, rigidez de nuca, manchas na pele.
+ref: SBP — Crise febril 2021; AAP 2011.
+
+## Anafilaxia (criança)
+cen: PED
+grp: Alergia
+cid: T78.2
+tipo: Simples
+ped: 1
+uni:
+- ADRENALINA 1 mg/mL IM no vasto lateral: {{min(p*0.01,0.5) ; 2 ; 0,01 mL/kg (máx. 0,3 mL pré-púbere / 0,5 mL adolescente)}} mL; repetir a cada 5–15 min se necessário.
+- Decúbito com pernas elevadas; O₂; SF 0,9% {{p*20 ; 0 ; 20 mL/kg}} mL em bolus se hipotensão.
+- Adjuvantes: difenidramina 1 mg/kg IV (máx. 50 mg); metilprednisolona 1–2 mg/kg IV (máx. 125 mg); salbutamol se broncoespasmo.
+rec:
+- Prednisolona 3 mg/mL solução oral | Dar {{min(p,40)/3 ; 1 ; 1 mg/kg/dia ÷ 3}} mL 1x/dia por 3 dias | 1 frasco
+- Desloratadina 0,5 mg/mL xarope | Dar {{p<12?'2,5':'5' ; 1 ; 2,5–5 mL}} mL 1x/dia por 5 dias | 1 frasco
+ori:
+- Evitar o desencadeante; plano de ação por escrito; encaminhar ao alergista.
+obs:
+- Observação mínima de 6 h.
+alarme:
+- Falta de ar, chiado, inchaço da boca, vômitos repetidos, desmaio.
+ref: ASBAI — Anafilaxia 2022; WAO 2020.
+
+## Varicela (catapora)
+cen: PED
+grp: Dermatologia e infecções
+cid: B01.9
+tipo: Simples
+ped: 1
+rec:
+- Paracetamol 200 mg/mL gotas | Dar {{min(p,35) ; 0 ; 1 gota/kg}} gotas de 6/6 h se febre | 1 frasco
+- Dexclorfeniramina 2 mg/5 mL xarope (> 2 anos) | Dar {{p<12?'1,25':(p<25?'2,5':'5') ; 1 ; 0,15 mg/kg/dia ÷ 3}} mL de 8/8 h se coceira | 1 frasco
+- Pasta d'água | Aplicar nas lesões 2 a 3x/dia | 1 frasco
+ori:
+- Unhas curtas, banhos frequentes; afastamento da escola até todas as lesões virarem crosta.
+- NÃO usar AAS (síndrome de Reye) nem ibuprofeno (infecção grave de pele).
+obs:
+- Aciclovir (20 mg/kg/dose 4x/dia por 5 dias, máx. 800 mg/dose) em > 12 anos, doença crônica de pele/pulmão, uso de corticoide, casos secundários domiciliares; IV em imunossuprimidos.
+- Notificar surtos; vacina para contactantes suscetíveis em até 5 dias.
+alarme:
+- Lesões com pus/vermelhidão extensa, febre que volta, falta de ar, sonolência, dificuldade para andar.
+ref: SBP — Varicela 2021; Guia de Vigilância em Saúde.
+
+## Constipação intestinal funcional (criança)
+cen: PED
+grp: Gastrointestinal
+cid: K59.0
+tipo: Simples
+ped: 1
+rec:
+- Polietilenoglicol 4000 (macrogol) pó | Dar {{min(p*0.6,17) ; 1 ; 0,4–0,8 g/kg/dia}} g diluídos em água ou suco 1x/dia, ajustando para fezes pastosas diárias | 1 frasco
+- (Alternativa) Lactulose 667 mg/mL xarope | Dar {{min(p*1,30) ; 0 ; 1 mL/kg/dia}} mL ao dia | 1 frasco
+ori:
+- Fibras (frutas, verduras, feijão), água; sentar no vaso 5–10 min após as refeições; diário de evacuações.
+obs:
+- Fecaloma: desimpactação com PEG 1–1,5 g/kg/dia por 3–6 dias.
+- Tratamento de manutenção por meses; desmame gradual.
+alarme:
+- Distensão abdominal, vômitos, sangue nas fezes, constipação desde o nascimento (Hirschsprung).
+ref: ESPGHAN/NASPGHAN 2014; SBP.

@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.17.0';
+const APP_VERSAO = '2.18.0';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes','doses_ped'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -149,6 +149,7 @@ function indiceBusca() {
   (DB.antimicrobianos.itens || []).forEach((x, i) => r.push({t: x.sindrome, s: 'Antimicrobiano · ' + x.grupo, rota: '#/m/atb/' + i}));
   (DB.antimicrobianos.patogenos || []).forEach((x, i) => r.push({t: x.nome, s: 'Patógeno · ' + x.tipo, rota: '#/m/atb/pp/' + i}));
   (DB.procedimentos.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Procedimento', rota: '#/m/proced/' + i}));
+  (DB.prescricoes?.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Prescrição · ' + x.grupo, rota: '#/m/prescricoes/' + i, extra: (x.cid || '') + ' prescricao receita'}));
   (DB.cardiologia.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Diretriz · ' + x.soc + ' · ' + x.data.slice(0, 4), rota: '#/m/cardio/' + i}));
   MODULOS.forEach(m => (m.subitens || []).forEach(s => r.push({t: s.t, s: m.nome, rota: s.rota})));
   return r;

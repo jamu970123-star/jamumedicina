@@ -1,0 +1,684 @@
+## Hipertensão arterial — início do tratamento
+cen: UBS
+grp: Doenças crônicas
+cid: I10
+tipo: Simples
+rec:
+- Losartana potássica 50 mg comprimido | Tomar 1 comprimido 1x/dia | 30 comprimidos
+- Hidroclorotiazida 25 mg comprimido | Tomar 1 comprimido pela manhã (associar se PA ≥ 160/100 ou não controlada) | 30 comprimidos
+ori:
+- Sal < 5 g/dia (1 colher de chá), dieta DASH, atividade física 150 min/semana, perda de peso, limitar álcool, cessar tabagismo.
+- Medir a PA em casa e trazer os registros.
+obs:
+- Monoterapia em estágio 1 de baixo risco; associação (IECA/BRA + tiazídico ou anlodipino) desde o início em estágio ≥ 2 ou alto risco.
+- Alternativas RENAME/Farmácia Popular: enalapril 10–20 mg 12/12 h, captopril, anlodipino 5–10 mg, atenolol, propranolol.
+- Exames iniciais: creatinina, K, glicemia, perfil lipídico, ácido úrico, urina tipo I, ECG.
+- Não associar IECA com BRA. Mulheres em idade fértil: evitar IECA/BRA sem contracepção.
+alarme:
+- Dor no peito, falta de ar, fraqueza de um lado do corpo, dor de cabeça intensa.
+ref: Diretrizes Brasileiras de Hipertensão Arterial 2020; Caderno de Atenção Básica 37.
+
+## Diabetes tipo 2 — início do tratamento
+cen: UBS
+grp: Doenças crônicas
+cid: E11.9
+tipo: Simples
+rec:
+- Metformina 850 mg comprimido | Tomar 1 comprimido após o almoço por 1 semana; depois 1 comprimido após o café e 1 após o jantar | 60 comprimidos
+ori:
+- Alimentação saudável (reduzir açúcar e farinhas), atividade física, perda de 5–10% do peso.
+- Exame dos pés em toda consulta; fundo de olho anual.
+obs:
+- Iniciar com 500 mg/dia e titular para reduzir efeitos GI (máx. 2.550 mg/dia). Ajuste renal: TFG 30–45 → máx. 1.000 mg/dia; < 30 → suspender.
+- HbA1c ≥ 7,5% ou alto risco: associar 2º fármaco. Doença cardiovascular, IC ou DRC: iSGLT2 (dapagliflozina — SUS para > 65 anos com DCV).
+- Sintomático com HbA1c > 10% ou glicemia ≥ 300: considerar insulina desde o início.
+- Exames: HbA1c a cada 3–6 meses, creatinina, albuminúria, perfil lipídico.
+alarme:
+- Sede e urina excessivas, emagrecimento rápido, vômitos, sonolência; feridas nos pés.
+ref: Diretriz SBD 2024; PCDT Diabetes Mellitus tipo 2 — MS 2024.
+
+## Diabetes tipo 2 — insulinização basal (NPH)
+cen: UBS
+grp: Doenças crônicas
+cid: E11.9
+tipo: Simples
+rec:
+- Insulina humana NPH 100 UI/mL frasco ou caneta | Aplicar 10 UI (ou 0,1–0,2 UI/kg) por via subcutânea às 22 h; ajustar conforme glicemia de jejum | 1 frasco/mês
+- Metformina 850 mg comprimido | Manter 1 comprimido após o café e 1 após o jantar | 60 comprimidos
+- Seringa de insulina 100 UI com agulha 6 mm ou 8 mm | Uso conforme aplicações | 30 unidades
+- Tiras reagentes para glicemia capilar | Medir em jejum diariamente durante a titulação | 50 unidades
+ori:
+- Ajuste: se 3 glicemias de jejum seguidas > 130 mg/dL, aumentar 2 UI a cada 3 dias; se < 80 mg/dL, reduzir 2–4 UI.
+- Rodízio dos locais (abdome, coxa, braço); conservar na geladeira (não no congelador); em uso, até 30 dias em temperatura ambiente.
+- Reconhecer e tratar hipoglicemia (regra dos 15).
+obs:
+- Suspender sulfonilureia ao intensificar com insulina prandial. NPH > 0,5 UI/kg sem controle: dividir em 2 doses (2/3 manhã, 1/3 noite) ou acrescentar insulina regular prandial.
+alarme:
+- Hipoglicemias repetidas, glicemias > 300 mg/dL persistentes.
+ref: Diretriz SBD 2024; Caderno de Atenção Básica 36.
+
+## Dislipidemia — prevenção cardiovascular
+cen: UBS
+grp: Doenças crônicas
+cid: E78.5
+tipo: Simples
+rec:
+- Sinvastatina 40 mg comprimido | Tomar 1 comprimido à noite | 30 comprimidos
+ori:
+- Dieta pobre em gorduras saturadas e trans, rica em fibras; atividade física; cessar tabagismo.
+obs:
+- Alto/muito alto risco (DCV estabelecida, diabetes com lesão de órgão-alvo, LDL ≥ 190): estatina de alta intensidade — atorvastatina 40–80 mg (Farmácia Popular/CEAF) ou rosuvastatina 20–40 mg.
+- Sinvastatina: não exceder 20 mg com amiodarona/anlodipino; evitar com claritromicina, itraconazol, genfibrozila.
+- Controle: perfil lipídico e TGP em 6–12 semanas; CK apenas se sintomas musculares.
+alarme:
+- Dor muscular intensa ou urina escura.
+ref: Atualização da Diretriz Brasileira de Dislipidemias SBC 2017/2025.
+
+## Hipotireoidismo
+cen: UBS
+grp: Endócrino
+cid: E03.9
+tipo: Simples
+rec:
+- Levotiroxina sódica 50 mcg comprimido | Tomar 1 comprimido em jejum, 30–60 min antes do café da manhã, sempre no mesmo horário | 30 comprimidos
+ori:
+- Não tomar junto com café, leite, cálcio, ferro ou antiácidos (separar 4 h).
+obs:
+- Dose plena: 1,6 mcg/kg/dia. Idosos e coronariopatas: iniciar com 12,5–25 mcg e aumentar 12,5–25 mcg a cada 4–6 semanas.
+- Repetir TSH em 6–8 semanas após cada ajuste; alvo TSH 0,5–4 (idosos até 6–7).
+- Gestação: aumentar a dose em ~30% ao confirmar a gravidez.
+alarme:
+- Palpitações, dor no peito, tremores (excesso de dose).
+ref: Consenso SBEM de Hipotireoidismo 2013/2023.
+
+## Asma — tratamento de manutenção (adulto)
+cen: UBS
+grp: Respiratório
+cid: J45.0
+tipo: Simples
+rec:
+- Budesonida + formoterol 200/6 mcg cápsula inalatória | Inalar 1 cápsula de 12/12 h e 1 cápsula extra se falta de ar (máx. 12/dia) | 60 cápsulas
+- (Alternativa) Beclometasona 250 mcg/dose spray | Inalar 1 jato de 12/12 h com espaçador | 1 frasco
+- (Alternativa) Salbutamol 100 mcg/dose spray | Inalar 2 jatos se falta de ar (sempre associado ao corticoide inalatório) | 1 frasco
+ori:
+- Técnica inalatória revisada a cada consulta; enxaguar a boca após o uso; plano de ação por escrito.
+- Evitar fumaça, poeira, mofo; vacina da gripe anual.
+obs:
+- GINA: evitar salbutamol isolado; preferir corticoide inalatório + formoterol como manutenção e resgate (MART).
+- Budesonida/formoterol e beclometasona disponíveis via PCDT Asma/Farmácia Popular.
+alarme:
+- Uso do resgate > 2x/semana, despertares noturnos, falta de ar que não melhora.
+ref: GINA 2024; PCDT Asma — MS 2023.
+
+## DPOC — tratamento de manutenção
+cen: UBS
+grp: Respiratório
+cid: J44.9
+tipo: Simples
+rec:
+- Brometo de tiotrópio 2,5 mcg + olodaterol 2,5 mcg (ou formoterol 12 mcg + LAMA conforme disponibilidade) | Inalar 2 jatos 1x/dia | 1 frasco
+- Salbutamol 100 mcg/dose spray | Inalar 2 a 4 jatos com espaçador se falta de ar | 1 frasco
+ori:
+- Cessar o tabagismo (oferecer programa da UBS), reabilitação pulmonar, atividade física.
+- Vacinas: influenza anual, pneumocócica, COVID-19.
+obs:
+- PCDT DPOC (CEAF): formoterol, formoterol + budesonida, tiotrópio; associação LABA + LAMA se dispneia persistente.
+- Corticoide inalatório apenas se exacerbações frequentes com eosinófilos ≥ 300/µL ou asma associada.
+- Oxigenoterapia domiciliar se PaO₂ ≤ 55 mmHg ou SpO₂ ≤ 88% em repouso.
+alarme:
+- Piora da falta de ar, mudança da cor do escarro, febre.
+ref: GOLD 2024; PCDT DPOC — MS 2021.
+
+## Insuficiência cardíaca crônica com fração de ejeção reduzida
+cen: UBS
+grp: Doenças crônicas
+cid: I50.0
+tipo: Simples
+rec:
+- Enalapril 5 mg comprimido | Tomar 1 comprimido de 12/12 h (titular até 10–20 mg 12/12 h) | 60 comprimidos
+- Carvedilol 3,125 mg comprimido | Tomar 1 comprimido de 12/12 h (dobrar a cada 2 semanas até 25 mg 12/12 h, conforme FC e PA) | 60 comprimidos
+- Espironolactona 25 mg comprimido | Tomar 1 comprimido ao dia | 30 comprimidos
+- Dapagliflozina 10 mg comprimido | Tomar 1 comprimido ao dia | 30 comprimidos
+- Furosemida 40 mg comprimido | Tomar 1 comprimido pela manhã se inchaço/falta de ar (dose mínima necessária) | 30 comprimidos
+ori:
+- Pesar diariamente; restrição de sal; vacinas (influenza, pneumococo); atividade física supervisionada.
+obs:
+- K e creatinina 1–2 semanas após iniciar/ajustar IECA e espironolactona (suspender espironolactona se K > 5,5).
+- Sacubitril-valsartana (CEAF) se sintomático apesar de IECA (suspender IECA 36 h antes).
+- Evitar AINE, diltiazem/verapamil e glitazonas.
+alarme:
+- Ganho de peso > 2 kg em 3 dias, falta de ar ao deitar, desmaio.
+ref: Diretriz Brasileira de IC (SBC) 2018/2021; PCDT IC — MS.
+
+## Cessação do tabagismo
+cen: UBS
+grp: Prevenção
+cid: F17.2
+tipo: Controle especial (C1)
+rec:
+- Adesivo transdérmico de nicotina 21 mg | Aplicar 1 adesivo ao dia, trocando o local (semanas 1–4) | 28 adesivos
+- Adesivo transdérmico de nicotina 14 mg | Aplicar 1 adesivo ao dia (semanas 5–8) | 28 adesivos
+- Adesivo transdérmico de nicotina 7 mg | Aplicar 1 adesivo ao dia (semanas 9–12) | 28 adesivos
+- Goma de mascar de nicotina 2 mg | Mascar 1 goma se fissura (técnica mascar-parar), máx. 15/dia | 30 gomas
+- Cloridrato de bupropiona 150 mg comprimido de liberação prolongada | Tomar 1 comprimido pela manhã por 3 dias; depois 1 de manhã e 1 às 16 h, por 12 semanas | 120 comprimidos
+ori:
+- Marcar a data de parada (D) 1–2 semanas após iniciar a bupropiona; participar dos grupos de abordagem intensiva (PNCT).
+obs:
+- Dose do adesivo: > 20 cigarros/dia → 21 mg; 10–20 → 14 mg; < 10 → 7 mg.
+- Bupropiona: receita de Controle Especial (C1) em 2 vias. Contraindicada em epilepsia, bulimia/anorexia, uso de IMAO, abstinência alcoólica/benzodiazepínicos.
+- Medicamentos do Programa Nacional de Controle do Tabagismo (SUS).
+alarme:
+- Alterações de humor graves, ideação suicida, convulsão.
+ref: PCDT Tabagismo — MS 2020; INCA.
+
+## Faringoamigdalite bacteriana (adulto)
+cen: UBS
+grp: Infecções respiratórias
+cid: J03.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Amoxicilina 500 mg cápsula | Tomar 1 cápsula de 8/8 h por 10 dias | 30 cápsulas
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor ou febre | 20 comprimidos
+ori:
+- Completar os 10 dias mesmo com melhora; gargarejos com água morna e sal; hidratação.
+obs:
+- Antibiótico apenas se critérios clínicos (Centor/McIsaac ≥ 3–4) ou teste rápido positivo.
+- Alternativa: penicilina G benzatina 1.200.000 UI IM dose única (garante adesão; previne febre reumática).
+- Alergia à penicilina: azitromicina 500 mg 1x/dia por 5 dias ou cefalexina 500 mg 12/12 h por 10 dias (alergia não anafilática).
+alarme:
+- Dificuldade para abrir a boca, engolir ou respirar, voz abafada, inchaço do pescoço (abscesso).
+ref: RENAME 2024; IDSA Pharyngitis 2012.
+
+## Rinossinusite bacteriana aguda
+cen: UBS
+grp: Infecções respiratórias
+cid: J01.9
+tipo: Antimicrobiano (2 vias)
+rec:
+- Amoxicilina 500 mg cápsula | Tomar 1 cápsula de 8/8 h por 7 dias | 21 cápsulas
+- Soro fisiológico 0,9% solução nasal | Lavar as narinas com 10–20 mL em cada lado 3 a 4x/dia | 1 frasco
+- Budesonida 64 mcg spray nasal | Aplicar 2 jatos em cada narina 1x/dia por 14 dias | 1 frasco
+ori:
+- Lavagem nasal abundante; hidratação; analgésico se dor.
+obs:
+- Bacteriana se: sintomas > 10 dias sem melhora, febre alta + secreção purulenta por 3–4 dias, ou piora após melhora inicial ("dupla piora").
+- Falha em 72 h, uso recente de antibiótico ou fatores de risco: amoxicilina-clavulanato 875/125 mg 12/12 h por 7 dias.
+- Alergia: doxiciclina 100 mg 12/12 h por 5–7 dias.
+alarme:
+- Inchaço ou vermelhidão ao redor dos olhos, alteração da visão, dor de cabeça intensa, confusão.
+ref: Diretrizes Brasileiras de Rinossinusites (ABORL-CCF 2015); EPOS 2020.
+
+## Otite média aguda (adulto)
+cen: UBS
+grp: Infecções respiratórias
+cid: H66.9
+tipo: Antimicrobiano (2 vias)
+rec:
+- Amoxicilina 500 mg cápsula | Tomar 1 cápsula de 8/8 h por 7 dias | 21 cápsulas
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 6/6 h se dor | 20 comprimidos
+ori:
+- Não introduzir objetos nem gotas sem orientação médica no ouvido com secreção.
+obs:
+- Alergia: azitromicina 500 mg/dia por 3 dias ou doxiciclina.
+alarme:
+- Dor e inchaço atrás da orelha, rigidez de nuca, febre persistente, paralisia facial.
+ref: RENAME 2024.
+
+## Resfriado comum e síndrome gripal (sem risco)
+cen: UBS
+grp: Infecções respiratórias
+cid: J06.9
+tipo: Simples
+rec:
+- Dipirona 500 mg comprimido | Tomar 1 a 2 comprimidos de 6/6 h se dor ou febre | 20 comprimidos
+- Soro fisiológico 0,9% solução nasal | Aplicar nas narinas várias vezes ao dia | 1 frasco
+ori:
+- Hidratação, repouso, mel (> 1 ano) para tosse; isolamento respiratório enquanto houver febre; lavar as mãos.
+obs:
+- Antibiótico não é indicado (doença viral, 7–10 dias).
+- Síndrome gripal com fator de risco (gestante, puérpera, > 60 anos, < 5 anos, comorbidades, imunossupressão) ou SRAG: oseltamivir (ver protocolo de influenza).
+- Evitar AAS em < 18 anos (síndrome de Reye).
+alarme:
+- Falta de ar, dor no peito, febre que persiste > 3 dias, piora após melhora inicial, lábios roxos.
+ref: Protocolo de Tratamento de Influenza — MS 2023.
+
+## Influenza com fator de risco (oseltamivir)
+cen: UBS
+grp: Infecções respiratórias
+cid: J11.1
+tipo: Antimicrobiano (2 vias)
+rec:
+- Fosfato de oseltamivir 75 mg cápsula | Tomar 1 cápsula de 12/12 h por 5 dias | 10 cápsulas
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 6/6 h se febre ou dor | 20 comprimidos
+ori:
+- Iniciar o mais cedo possível (idealmente < 48 h, mas indicado mesmo após); isolamento e etiqueta respiratória.
+obs:
+- Indicado para síndrome gripal em grupos de risco e para todos com SRAG, independentemente da vacinação.
+- Ajuste renal: ClCr 30–60 → 30 mg 12/12 h; 10–30 → 30 mg 1x/dia.
+- Crianças: < 15 kg 30 mg 12/12 h; 15–23 kg 45 mg; 23–40 kg 60 mg; > 40 kg 75 mg (≥ 1 ano). Lactentes < 1 ano: 3 mg/kg 12/12 h.
+- Distribuição gratuita pelo SUS mediante receita.
+alarme:
+- Falta de ar, SpO₂ < 95%, desconforto respiratório, hipotensão, piora clínica.
+ref: Protocolo de Tratamento de Influenza — Ministério da Saúde 2023.
+
+## Pneumonia comunitária ambulatorial (adulto)
+cen: UBS
+grp: Infecções respiratórias
+cid: J18.9
+tipo: Antimicrobiano (2 vias)
+rec:
+- Amoxicilina 500 mg cápsula | Tomar 2 cápsulas (1 g) de 8/8 h por 5 a 7 dias | 42 cápsulas
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 6/6 h se febre ou dor | 20 comprimidos
+ori:
+- Retorno em 48–72 h para reavaliação; hidratação; repouso.
+obs:
+- CURB-65 0–1 e sem comorbidades: amoxicilina (ou azitromicina 500 mg/dia por 3–5 dias se alergia).
+- Comorbidades (DPOC, diabetes, IC, etilismo) ou antibiótico recente: amoxicilina-clavulanato 875/125 mg 12/12 h + azitromicina 500 mg/dia, ou levofloxacino 750 mg/dia por 5 dias.
+- CURB-65 ≥ 2, SpO₂ < 92% ou incapacidade de VO: encaminhar para internação.
+alarme:
+- Falta de ar, confusão mental, febre persistente após 72 h, dor torácica.
+ref: Diretrizes Brasileiras de PAC (SBPT 2018); ATS/IDSA 2019.
+
+## Cistite não complicada (mulher)
+cen: UBS
+grp: Infecções urinárias
+cid: N30.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Nitrofurantoína 100 mg cápsula | Tomar 1 cápsula de 6/6 h por 5 dias | 20 cápsulas
+- Fosfomicina trometamol 3 g envelope (alternativa) | Diluir 1 envelope em meio copo de água e tomar à noite, com a bexiga vazia, dose única | 1 envelope
+- Fenazopiridina 200 mg comprimido | Tomar 1 comprimido de 8/8 h por 2 dias se ardor (deixa a urina alaranjada) | 6 comprimidos
+ori:
+- Aumentar a ingestão de água; urinar após relação sexual; não segurar a urina.
+obs:
+- Urocultura não necessária em cistite típica não complicada (fazer se recorrência, falha ou gestante).
+- Nitrofurantoína: evitar se ClCr < 30. Evitar quinolonas para cistite simples.
+- Recorrente (≥ 3/ano): considerar profilaxia (nitrofurantoína 100 mg à noite ou pós-coito).
+alarme:
+- Febre, dor lombar, vômitos (pielonefrite).
+ref: Diretriz SBU/FEBRASGO; IDSA 2011.
+
+## Herpes-zóster
+cen: UBS
+grp: Dermatologia e infecções
+cid: B02.9
+tipo: Antimicrobiano (2 vias)
+rec:
+- Aciclovir 200 mg comprimido | Tomar 4 comprimidos (800 mg) 5 vezes ao dia (de 4/4 h, pulando a madrugada) por 7 dias | 140 comprimidos
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor | 20 comprimidos
+- Amitriptilina 25 mg comprimido | Tomar 1 comprimido à noite se dor neuropática intensa | 30 comprimidos
+ori:
+- Manter as lesões limpas e secas; evitar contato com gestantes, recém-nascidos e imunossuprimidos até formarem crostas.
+obs:
+- Iniciar antiviral em até 72 h do aparecimento das lesões (ou depois, se novas lesões, imunossupressão ou zóster oftálmico).
+- Valaciclovir 1 g 8/8 h por 7 dias é alternativa com menos comprimidos.
+- Zóster oftálmico (lesão na ponta do nariz — sinal de Hutchinson): encaminhar à oftalmologia.
+- Ajuste renal do aciclovir.
+alarme:
+- Lesões no olho, disseminação pelo corpo, fraqueza facial, confusão.
+ref: RENAME 2024; Protocolo de Herpes-Zóster — SBD.
+
+## Herpes labial recorrente
+cen: UBS
+grp: Dermatologia e infecções
+cid: B00.1
+tipo: Simples
+rec:
+- Aciclovir creme 5% | Aplicar nas lesões 5 vezes ao dia por 5 dias, desde os primeiros sintomas | 1 bisnaga
+ori:
+- Iniciar ao primeiro formigamento; protetor labial com filtro solar.
+obs:
+- Crises frequentes/extensas: aciclovir 400 mg VO 5x/dia por 5 dias (ou supressão 400 mg 12/12 h).
+alarme:
+- Lesões próximas aos olhos.
+ref: RENAME 2024.
+
+## Escabiose
+cen: UBS
+grp: Dermatologia e infecções
+cid: B86
+tipo: Simples
+rec:
+- Permetrina 5% loção | Aplicar do pescoço aos pés à noite (inclusive entre os dedos, unhas e genitais) e retirar no banho após 8–12 h; repetir em 7 dias | 1 frasco
+- Loratadina 10 mg comprimido | Tomar 1 comprimido ao dia se coceira | 10 comprimidos
+ori:
+- Tratar todos os contactantes ao mesmo tempo.
+- Lavar roupas de cama e de uso pessoal em água quente; o que não puder ser lavado, guardar em saco fechado por 3 dias.
+obs:
+- Alternativa: ivermectina 200 mcg/kg VO (dose única, repetir em 7–14 dias) — não usar < 15 kg, gestantes e lactantes.
+- Coceira pode persistir 2–4 semanas após a cura.
+alarme:
+- Lesões com pus, crostas extensas (sarna crostosa).
+ref: RENAME 2024; Caderno de Atenção Básica — Dermatologia.
+
+## Pediculose do couro cabeludo
+cen: UBS
+grp: Dermatologia e infecções
+cid: B85.0
+tipo: Simples
+rec:
+- Permetrina 1% loção | Aplicar no cabelo seco até encharcar o couro cabeludo, deixar 10 min e enxaguar; repetir em 7–10 dias | 1 frasco
+ori:
+- Pentear com pente fino diariamente por 2 semanas; tratar contactantes; lavar pentes e roupas de cama.
+obs:
+- Alternativa: ivermectina 200 mcg/kg VO, repetir em 7 dias (> 15 kg).
+alarme:
+- Infecção do couro cabeludo (feridas com pus).
+ref: RENAME 2024.
+
+## Parasitoses intestinais (tratamento empírico)
+cen: UBS
+grp: Gastrointestinal
+cid: B82.9
+tipo: Simples
+rec:
+- Albendazol 400 mg comprimido mastigável | Mastigar 1 comprimido em dose única (repetir em 15 dias) | 2 comprimidos
+ori:
+- Lavar as mãos antes das refeições e após o banheiro; lavar alimentos; tratar a água; unhas curtas.
+obs:
+- Estrongiloidíase: albendazol 400 mg/dia por 3 dias ou ivermectina 200 mcg/kg dose única (repetir em 14 dias).
+- Teníase: praziquantel 5–10 mg/kg dose única.
+- Giardíase: metronidazol 250 mg 8/8 h por 5–7 dias ou secnidazol 2 g dose única.
+- Amebíase intestinal: metronidazol 500 mg 8/8 h por 7–10 dias.
+- Gestantes: evitar no 1º trimestre.
+alarme:
+- Sangue nas fezes, dor abdominal intensa, vômitos.
+ref: RENAME 2024; Guia de Vigilância em Saúde.
+
+## Micoses superficiais da pele (tinhas)
+cen: UBS
+grp: Dermatologia e infecções
+cid: B35.4
+tipo: Simples
+rec:
+- Cetoconazol creme 2% (ou miconazol 2%) | Aplicar nas lesões e 2 cm ao redor 2x/dia por 3 a 4 semanas (manter 1 semana após a cura) | 1 bisnaga
+ori:
+- Secar bem as dobras e entre os dedos; evitar calçados fechados úmidos; não compartilhar toalhas.
+obs:
+- Lesões extensas, couro cabeludo (tinea capitis) ou unhas: tratamento oral — terbinafina 250 mg/dia (pés: 2 semanas; unhas: 12 semanas) ou griseofulvina em crianças.
+- Pitiríase versicolor: cetoconazol xampu 2% no corpo por 5 min, 1x/dia por 5–7 dias; ou fluconazol 300 mg/semana por 2 semanas.
+alarme:
+- Lesões com pus, celulite associada.
+ref: RENAME 2024; SBD.
+
+## Impetigo
+cen: UBS
+grp: Dermatologia e infecções
+cid: L01.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Mupirocina 2% pomada | Remover crostas com água e sabão e aplicar 3x/dia por 5 a 7 dias | 1 bisnaga
+ori:
+- Lavar com água e sabão, unhas curtas, não compartilhar toalhas.
+obs:
+- Lesões extensas ou múltiplas: cefalexina 500 mg 6/6 h por 7 dias (criança 50 mg/kg/dia).
+- Neomicina + bacitracina é alternativa tópica disponível na RENAME.
+alarme:
+- Febre, lesões que se espalham rapidamente, urina escura (glomerulonefrite).
+ref: RENAME 2024; IDSA SSTI 2014.
+
+## Conjuntivite bacteriana aguda
+cen: UBS
+grp: Oftalmologia
+cid: H10.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Tobramicina 0,3% colírio | Pingar 1 gota no(s) olho(s) afetado(s) de 4/4 h por 7 dias | 1 frasco
+ori:
+- Limpar a secreção com gaze e soro fisiológico; lavar as mãos; não compartilhar toalhas; compressas frias.
+obs:
+- Conjuntivite viral (secreção aquosa, linfonodo pré-auricular): apenas compressas frias e lágrimas artificiais.
+- Usuários de lente de contato: suspender a lente e usar quinolona (ciprofloxacino colírio).
+- Nunca prescrever colírio com corticoide sem avaliação oftalmológica.
+alarme:
+- Dor ocular intensa, baixa da visão, fotofobia, olho muito vermelho ao redor da córnea.
+ref: RENAME 2024; AAO Preferred Practice Pattern.
+
+## Rinite alérgica
+cen: UBS
+grp: Alergia
+cid: J30.4
+tipo: Simples
+rec:
+- Budesonida 32 mcg ou 64 mcg spray nasal | Aplicar 2 jatos em cada narina 1x/dia (uso contínuo na estação de sintomas) | 1 frasco
+- Loratadina 10 mg comprimido | Tomar 1 comprimido 1x/dia se coceira/espirros | 30 comprimidos
+- Soro fisiológico 0,9% solução nasal | Lavar as narinas 2–3x/dia | 1 frasco
+ori:
+- Controle ambiental: reduzir poeira, ácaros, mofo, pelos de animais; capas antiácaro.
+obs:
+- Corticoide nasal é o tratamento mais eficaz; resposta plena em 1–2 semanas.
+- Evitar descongestionantes nasais (vasoconstritores) por mais de 5 dias (rinite medicamentosa).
+alarme:
+- Falta de ar, chiado (asma associada).
+ref: IV Consenso Brasileiro sobre Rinites 2017; ARIA 2020.
+
+## Doença do refluxo gastroesofágico e dispepsia funcional
+cen: UBS
+grp: Gastrointestinal
+cid: K21.9
+tipo: Simples
+rec:
+- Omeprazol 20 mg cápsula | Tomar 1 cápsula em jejum, 30 min antes do café, por 8 semanas | 60 cápsulas
+ori:
+- Elevar a cabeceira 15–20 cm; evitar deitar 2–3 h após comer; perder peso; reduzir álcool, café, chocolate, refeições gordurosas.
+obs:
+- Após 8 semanas, tentar reduzir à menor dose eficaz ou uso sob demanda.
+- Pesquisar H. pylori na dispepsia (teste respiratório, antígeno fecal ou endoscopia).
+- Endoscopia se ≥ 40 anos, sinais de alarme ou falha terapêutica.
+alarme:
+- Dificuldade para engolir, emagrecimento, vômitos com sangue, fezes pretas, anemia.
+ref: Consenso Brasileiro de DRGE; Caderno de Atenção Básica.
+
+## Erradicação do Helicobacter pylori
+cen: UBS
+grp: Gastrointestinal
+cid: B98.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Omeprazol 20 mg cápsula | Tomar 2 cápsulas (40 mg) de 12/12 h, 30 min antes do café e do jantar, por 14 dias | 56 cápsulas
+- Amoxicilina 500 mg cápsula | Tomar 2 cápsulas (1 g) de 12/12 h por 14 dias | 56 cápsulas
+- Claritromicina 500 mg comprimido | Tomar 1 comprimido de 12/12 h por 14 dias | 28 comprimidos
+ori:
+- Completar os 14 dias; evitar álcool; efeitos comuns: gosto metálico, diarreia leve.
+obs:
+- Confirmar erradicação 4 semanas após o fim (sem IBP por 2 semanas): teste respiratório ou antígeno fecal.
+- Alergia à penicilina ou falha: esquema quádruplo com bismuto (IBP + subcitrato de bismuto + tetraciclina + metronidazol, 14 dias) ou levofloxacino + amoxicilina + IBP.
+- Claritromicina: atenção a interações (sinvastatina, colchicina, varfarina, QT).
+alarme:
+- Fezes pretas, vômitos com sangue.
+ref: IV Consenso Brasileiro sobre H. pylori (FBG 2018); Maastricht VI 2022.
+
+## Constipação intestinal
+cen: UBS
+grp: Gastrointestinal
+cid: K59.0
+tipo: Simples
+rec:
+- Lactulose 667 mg/mL xarope | Tomar 15 a 30 mL ao dia, ajustando para 1–2 evacuações pastosas | 1 frasco
+- Psyllium (fibra) 5,85 g envelope | Diluir 1 envelope em 240 mL de água 1 a 2x/dia | 30 envelopes
+ori:
+- Fibras (frutas, verduras, integrais), 2 L de água por dia, atividade física, não adiar a evacuação.
+obs:
+- Alternativas: bisacodil 5–10 mg à noite (curto prazo), polietilenoglicol 4000 17 g/dia, óleo mineral (evitar em idosos acamados — aspiração).
+- Investigar se ≥ 50 anos, sangue, anemia, emagrecimento ou mudança recente do hábito.
+alarme:
+- Sangue nas fezes, emagrecimento, dor abdominal intensa, vômitos, parada de gases.
+ref: RENAME 2024; WGO Constipation 2010.
+
+## Doença hemorroidária
+cen: UBS
+grp: Gastrointestinal
+cid: K64.9
+tipo: Simples
+rec:
+- Policresuleno + cinchocaína pomada (ou lidocaína 2% gel) | Aplicar 2 a 3x/dia e após evacuar, por até 7 dias | 1 bisnaga
+- Psyllium 5,85 g envelope | Diluir 1 envelope em 240 mL de água 1 a 2x/dia | 30 envelopes
+ori:
+- Banhos de assento com água morna 3x/dia; fibras e água; evitar esforço e permanecer muito tempo no vaso.
+obs:
+- Trombose hemorroidária < 72 h com dor intensa: considerar excisão (ver Procedimentos).
+- Sangramento retal em ≥ 45 anos ou com anemia: colonoscopia.
+alarme:
+- Sangramento volumoso, dor intensa, febre.
+ref: ASCRS 2018.
+
+## Anemia ferropriva (adulto)
+cen: UBS
+grp: Hematologia
+cid: D50.9
+tipo: Simples
+rec:
+- Sulfato ferroso 40 mg de ferro elementar comprimido | Tomar 1 comprimido 1x/dia (ou em dias alternados), 30–60 min antes do almoço, com suco de laranja | 30 comprimidos
+ori:
+- Não tomar com leite, café, chá ou antiácidos; fezes escurecem; pode causar desconforto gástrico (tomar após refeição se necessário).
+obs:
+- Dose: 40–120 mg de ferro elementar/dia; doses em dias alternados aumentam a absorção e a tolerância.
+- Manter por 3 meses após normalizar a Hb (repor estoques: ferritina > 50).
+- Investigar a causa: sangramento menstrual, digestivo (endoscopia/colonoscopia em homens e mulheres pós-menopausa), dieta, parasitoses.
+- Ferro IV (sacarato de hidróxido férrico) se intolerância, má absorção ou necessidade rápida.
+alarme:
+- Falta de ar aos esforços, palpitações, desmaio, sangramento.
+ref: RENAME 2024; Caderno de Atenção Básica.
+
+## Osteoartrite (artrose)
+cen: UBS
+grp: Musculoesquelético
+cid: M19.9
+tipo: Simples
+rec:
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 8/8 h se dor (máx. 3 g/dia) | 30 comprimidos
+- Diclofenaco dietilamônio 1% gel | Aplicar na articulação dolorosa 3 a 4x/dia | 1 bisnaga
+- Ibuprofeno 400 mg comprimido | Tomar 1 comprimido de 8/8 h por até 7 dias nas crises | 21 comprimidos
+ori:
+- Exercícios de fortalecimento (quadríceps), perda de peso, fisioterapia, calçados adequados, bengala se necessário.
+obs:
+- AINE tópico é preferível em idosos; AINE oral na menor dose e tempo, com IBP se risco GI.
+- Infiltração intra-articular de corticoide nas crises de joelho.
+alarme:
+- Articulação quente e vermelha com febre (artrite séptica).
+ref: SBR Osteoartrite; OARSI 2019.
+
+## Osteoporose
+cen: UBS
+grp: Musculoesquelético
+cid: M81.0
+tipo: Simples
+rec:
+- Alendronato de sódio 70 mg comprimido | Tomar 1 comprimido 1x/semana, em jejum, com 1 copo cheio de água; permanecer em pé ou sentado e sem comer por 30 min | 4 comprimidos
+- Carbonato de cálcio 1.250 mg (500 mg de cálcio) + colecalciferol 400 UI comprimido | Tomar 1 comprimido ao dia após o almoço (se ingestão alimentar de cálcio insuficiente) | 30 comprimidos
+- Colecalciferol 7.000 UI cápsula | Tomar 1 cápsula por semana | 4 cápsulas
+ori:
+- Exercícios com carga e de equilíbrio; prevenção de quedas; sol 15 min/dia; não fumar.
+obs:
+- Corrigir vitamina D e cálcio antes de iniciar bifosfonato; avaliar função renal (evitar se ClCr < 35).
+- Duração: reavaliar após 5 anos (drug holiday se baixo risco).
+- Disponível no PCDT Osteoporose (CEAF).
+alarme:
+- Dor na coxa (fratura atípica), dor ao engolir.
+ref: PCDT Osteoporose — MS 2022; ABRASSO.
+
+## Hiperplasia prostática benigna
+cen: UBS
+grp: Urologia
+cid: N40
+tipo: Simples
+rec:
+- Doxazosina 2 mg comprimido | Tomar 1 comprimido à noite (iniciar com 1 mg; ajustar até 4–8 mg) | 30 comprimidos
+- Finasterida 5 mg comprimido | Tomar 1 comprimido ao dia (próstata > 40 g) | 30 comprimidos
+ori:
+- Reduzir líquidos à noite, cafeína e álcool; urinar em 2 tempos.
+obs:
+- Tansulosina 0,4 mg à noite causa menos hipotensão (alternativa).
+- Finasterida reduz o PSA à metade (multiplicar por 2 para interpretar); efeito pleno em 6 meses.
+- Encaminhar à urologia: retenção urinária, hematúria, ITU de repetição, litíase vesical, insuficiência renal, PSA alterado.
+alarme:
+- Não conseguir urinar, sangue na urina, febre.
+ref: SBU — Diretriz de HPB; EAU 2024.
+
+## Enxaqueca — profilaxia
+cen: UBS
+grp: Neurologia
+cid: G43.9
+tipo: Simples
+rec:
+- Amitriptilina 25 mg comprimido | Tomar meio comprimido (12,5 mg) à noite por 1 semana; depois 1 comprimido à noite | 30 comprimidos
+- (Alternativa) Propranolol 40 mg comprimido | Tomar 1 comprimido de 12/12 h | 60 comprimidos
+ori:
+- Diário de cefaleia; sono regular, refeições regulares, hidratação, atividade física; evitar desencadeantes.
+obs:
+- Indicação: ≥ 4 dias de cefaleia/mês ou crises incapacitantes. Avaliar resposta após 2–3 meses; manter 6–12 meses.
+- Topiramato 25–100 mg/dia é alternativa (evitar em gestantes).
+- Propranolol contraindicado em asma; amitriptilina com cautela em idosos e cardiopatas.
+alarme:
+- Mudança do padrão da dor, déficit neurológico, dor que acorda à noite.
+ref: Consenso da Sociedade Brasileira de Cefaleia 2022.
+
+## Insônia (adulto)
+cen: UBS
+grp: Saúde mental
+cid: G47.0
+tipo: Simples
+rec:
+- Higiene do sono e terapia cognitivo-comportamental para insônia (1ª linha).
+ori:
+- Horários regulares para deitar e levantar; cama apenas para dormir; evitar telas 1 h antes; evitar café após as 14 h, álcool e cochilos longos; sair da cama se não dormir em 20 min.
+obs:
+- Se medicação necessária a curto prazo: trazodona 50 mg à noite (receita de Controle Especial C1) ou amitriptilina 10–25 mg à noite.
+- Evitar benzodiazepínicos e zolpidem de uso prolongado (dependência, quedas e déficit cognitivo em idosos); zolpidem exige Notificação de Receita B.
+- Investigar depressão, ansiedade, apneia do sono, dor crônica e uso de substâncias.
+alarme:
+- Sonolência excessiva ao dirigir, roncos com pausas respiratórias.
+ref: Consenso Brasileiro de Insônia (ABS 2019).
+
+## Dermatite atópica e eczema
+cen: UBS
+grp: Dermatologia e infecções
+cid: L20.9
+tipo: Simples
+rec:
+- Hidratante corporal sem perfume (ureia 5–10% ou emoliente) | Aplicar em todo o corpo 2x/dia, logo após o banho | 1 frasco
+- Dexametasona 0,1% creme | Aplicar fina camada nas lesões 1 a 2x/dia por até 7 dias (não usar na face) | 1 bisnaga
+- Loratadina 10 mg comprimido | Tomar 1 comprimido à noite se coceira | 30 comprimidos
+ori:
+- Banhos mornos e curtos; sabonete suave; roupas de algodão; evitar amaciantes.
+obs:
+- Face e dobras: corticoide de baixa potência (hidrocortisona 1%) por curto prazo.
+- Sinais de infecção secundária: tratar (cefalexina).
+alarme:
+- Lesões com pus, crostas amareladas, febre, vesículas agrupadas (eczema herpético).
+ref: Consenso Brasileiro de Dermatite Atópica (SBD/ASBAI 2019).
+
+## Acne leve a moderada
+cen: UBS
+grp: Dermatologia e infecções
+cid: L70.0
+tipo: Antimicrobiano (2 vias)
+rec:
+- Peróxido de benzoíla 5% gel | Aplicar fina camada no rosto à noite | 1 bisnaga
+- Adapaleno 0,1% gel | Aplicar à noite em dias alternados, depois diariamente (alternar com o peróxido se irritação) | 1 bisnaga
+- Doxiciclina 100 mg comprimido (acne inflamatória moderada) | Tomar 1 comprimido ao dia após o almoço, por 8 a 12 semanas | 30 comprimidos
+ori:
+- Lavar o rosto 2x/dia com sabonete suave; filtro solar oil-free; não espremer lesões.
+obs:
+- Não usar antibiótico isolado nem por mais de 3 meses (resistência); sempre associar peróxido de benzoíla.
+- Doxiciclina: fotossensibilidade, tomar com água e em pé; contraindicada em gestantes e < 8 anos.
+- Acne grave/nodular: encaminhar à dermatologia (isotretinoína).
+alarme:
+- Nódulos dolorosos, cicatrizes, sofrimento emocional importante.
+ref: Consenso Brasileiro de Acne (SBD); AAD 2024.
+
+## Vitamina B12 — deficiência
+cen: UBS
+grp: Hematologia
+cid: D51.9
+tipo: Simples
+rec:
+- Cianocobalamina 1.000 mcg/2 mL solução injetável | Aplicar 1.000 mcg IM em dias alternados por 2 semanas, depois 1x/semana por 1 mês e então 1x/mês | 10 ampolas
+ori:
+- Alimentos de origem animal; manter as aplicações mensais se causa não corrigível.
+obs:
+- Causas: metformina, IBP crônico, gastrectomia, dieta vegana, anemia perniciosa.
+- Alternativa oral em altas doses (1.000–2.000 mcg/dia) é eficaz mesmo na má absorção, exceto com sintomas neurológicos graves.
+alarme:
+- Formigamento, desequilíbrio, alteração de memória.
+ref: BSH Guidelines 2014; RENAME.

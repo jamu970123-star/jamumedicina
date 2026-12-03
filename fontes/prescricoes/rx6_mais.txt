@@ -1,0 +1,731 @@
+## Cefaleia tipo tensão (crise)
+cen: UPA
+grp: Neurologia
+cid: G44.2
+tipo: Simples
+uni:
+- Dipirona 1 g IV diluída em 10 mL de água destilada, lento (ou 1 g VO).
+- Alternativa: cetoprofeno 100 mg IV diluído em 100 mL de SF 0,9% em 20 min.
+rec:
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor | 12 comprimidos
+- Ibuprofeno 400 mg comprimido | Tomar 1 comprimido de 8/8 h, após as refeições, se dor (até 3 dias) | 9 comprimidos
+ori:
+- Sono regular, pausas no trabalho, alongamento cervical, atividade física, hidratação.
+- Analgésicos no máximo 2–3 dias por semana: o uso frequente causa cefaleia por abuso de medicação.
+obs:
+- Frequente (≥ 15 dias/mês): profilaxia com amitriptilina 10–25 mg à noite (receita de Controle Especial).
+- Sinais de alerta para investigação (SNOOP): início súbito, após os 50 anos, déficit focal, febre, piora progressiva, imunossupressão.
+alarme:
+- Pior dor de cabeça da vida, febre com rigidez de nuca, fraqueza ou dormência, confusão, vômitos em jato, alteração da visão.
+ref: Protocolo de Cefaleia — SBCe; Cadernos de Atenção Básica nº 28 (Acolhimento à demanda espontânea), MS.
+
+## Epistaxe anterior
+cen: UPA
+grp: Otorrino
+cid: R04.0
+tipo: Simples
+uni:
+- Sentar com a cabeça levemente inclinada para frente; compressão digital das asas nasais por 10–15 min sem soltar.
+- Algodão embebido em oximetazolina 0,05% (ou adrenalina 1:10.000) na fossa nasal por 10 min.
+- Cauterização química (ácido tricloroacético 50–70% ou nitrato de prata) do ponto sangrante visível.
+- Persistência: tamponamento anterior com gaze vaselinada ou esponja nasal; medir a PA e tratar a dor e a ansiedade.
+rec:
+- Soro fisiológico 0,9% spray nasal | Aplicar 2 jatos em cada narina de 4/4 h por 7 dias | 1 frasco
+- Pomada de neomicina + bacitracina | Aplicar fina camada na narina com cotonete 2x/dia por 7 dias | 1 bisnaga
+ori:
+- Não assoar o nariz com força nem colocar o dedo; evitar esforço, alimentos quentes e banho quente por 48 h; umidificar o ambiente.
+obs:
+- Tamponamento anterior: retirar em 48–72 h; considerar antibiótico (amoxicilina-clavulanato) se mantido > 48 h.
+- Avaliar anticoagulantes/antiagregantes, plaquetopenia e coagulopatia nos casos recorrentes.
+- Sangramento posterior (escorre para a garganta apesar da compressão): tamponamento posterior e otorrinolaringologia.
+alarme:
+- Sangramento que não para em 20 min, sangue escorrendo pela garganta, tontura ou desmaio.
+ref: Diretrizes da ABORL-CCF; Cadernos de Atenção Básica nº 28, MS.
+
+## Queimadura de pequena extensão (ambulatorial)
+cen: UPA
+grp: Pele e partes moles
+cid: T30.0
+tipo: Simples
+uni:
+- Resfriar com água corrente em temperatura ambiente por 10–20 min (não usar gelo, pasta de dente ou manteiga).
+- Analgesia: dipirona 1 g IV ou morfina 0,05–0,1 mg/kg IV se dor intensa.
+- Limpeza com SF 0,9% e clorexidina degermante diluída; desbridar flictenas rotas; manter as íntegras pequenas.
+- Curativo com sulfadiazina de prata 1% (ou curativo de hidrocoloide/alginato) e gaze; avaliar profilaxia do tétano.
+rec:
+- Sulfadiazina de prata 1% creme | Aplicar camada de 3–5 mm sobre a queimadura na troca do curativo, 1x/dia | 1 bisnaga
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor | 20 comprimidos
+- Paracetamol 500 mg + codeína 30 mg comprimido | Tomar 1 comprimido de 6/6 h se dor intensa (até 5 dias) | 20 comprimidos
+ori:
+- Trocar o curativo diariamente na UBS ou em casa conforme orientado; manter a área elevada; não estourar bolhas.
+obs:
+- Codeína em associação: Receita de Controle Especial em 2 vias.
+- Encaminhar a centro de queimados: 2º grau > 10% SCQ (adulto) ou > 5% (criança/idoso), 3º grau, face, mãos, pés, genitais, grandes articulações, queimadura elétrica/química, inalação.
+- Antibiótico sistêmico apenas se infecção (não profilático).
+alarme:
+- Vermelhidão que se espalha, pus, febre, mau cheiro, dor que aumenta.
+ref: Cartilha para tratamento de emergência das queimaduras — MS 2012.
+
+## Acidente botrópico (jararaca)
+cen: UPA
+grp: Toxicologia
+cid: T63.0
+tipo: Simples
+uni:
+- Lavar o local com água e sabão; manter o membro elevado e estendido; NÃO garrotear, cortar, sugar ou aplicar substâncias.
+- Hidratação: SF 0,9% para manter diurese ≥ 1–2 mL/kg/h (adulto 30–40 mL/h).
+- Soro antibotrópico (SAB) ou antibotrópico-laquético (SABL) IV, diluído ou não, em 20–60 min: leve 2–4 ampolas; moderado 4–8; grave 12 ampolas (mesma dose para crianças).
+- Tempo de coagulação (TC) antes e 12 h após a soroterapia; repetir 2 ampolas se o sangue continuar incoagulável após 24 h.
+- Pré-medicação não é obrigatória; ter adrenalina pronta para reação anafilactoide.
+- Analgesia: dipirona 1 g IV 6/6 h; profilaxia do tétano conforme a vacinação.
+rec:
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor | 20 comprimidos
+ori:
+- Retorno diário para avaliar o membro e o tempo de coagulação; repouso com o membro elevado.
+obs:
+- Soroterapia em hospital de referência (soros fornecidos pelo MS). Notificação compulsória.
+- Antibiótico apenas se abscesso ou celulite (amoxicilina-clavulanato ou cloranfenicol, conforme o guia).
+- Síndrome compartimental: avaliação cirúrgica; não usar AINE.
+alarme:
+- Sangramento de gengiva ou urina escura, diminuição da urina, aumento do inchaço, bolhas, dor intensa, tontura.
+ref: Guia de Animais Peçonhentos do Brasil — MS 2024; Manual de diagnóstico e tratamento de acidentes por animais peçonhentos — MS/Funasa.
+
+## Acidente escorpiônico
+cen: UPA
+grp: Toxicologia
+cid: T63.2
+tipo: Simples
+ped: 1
+uni:
+- Lidocaína 2% sem vasoconstritor 2–4 mL infiltrada no local da picada (criança: 1–2 mL); pode repetir até 3 vezes com intervalo de 60 min.
+- Dipirona 10–20 mg/kg IV ({{min(p*15,1000) ; 0 ; 15 mg/kg}} mg).
+- Observação: criança < 10 anos mínimo 6–12 h (vômitos indicam gravidade); adulto com dor isolada pode ter alta após controle da dor.
+- Moderado (vômitos ocasionais, sudorese, agitação) em criança < 10 anos: soro antiescorpiônico ou antiaracnídico 2–3 ampolas IV; grave (vômitos profusos, choque, edema pulmonar): 4–6 ampolas e UTI.
+rec:
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor | 12 comprimidos
+ori:
+- Compressas mornas no local; sacudir roupas e calçados; vedar ralos e frestas.
+obs:
+- Notificação compulsória. Crianças pequenas são o grupo de maior risco de óbito.
+alarme:
+- Vômitos repetidos, sudorese intensa, falta de ar, sonolência, agitação, palidez.
+ref: Guia de Animais Peçonhentos do Brasil — MS 2024.
+
+## Intoxicação por organofosforado ou carbamato
+cen: UPA
+grp: Toxicologia
+cid: T60.0
+tipo: Simples
+uni:
+- Equipe com EPI; retirar roupas e lavar a pele com água e sabão; ABC, O2, aspirar secreções.
+- Atropina 1–3 mg IV, dobrando a dose a cada 5 min até secar as secreções brônquicas (atropinização), depois infusão de 10–20% da dose total por hora.
+- Pralidoxima 30 mg/kg IV em 30 min, seguida de 8–10 mg/kg/h (organofosforado; benefício incerto, conforme disponibilidade).
+- Convulsão: diazepam 10 mg IV.
+- Carvão ativado 1 g/kg VO/SNG se ingestão < 1 h e via aérea protegida.
+obs:
+- Ligar para o CIATox: 0800 722 6001 (Disque-Intoxicação).
+- Alvo da atropinização: pulmões limpos, FC > 80, PAS > 80 mmHg, pupilas não puntiformes; não usar a pupila nem a taquicardia isoladas.
+- Notificação compulsória; investigar tentativa de suicídio.
+alarme:
+- Fraqueza muscular, dificuldade para respirar, sonolência dias após (síndrome intermediária).
+ref: Manual de Toxicologia Clínica — Secretaria de Saúde/CIATox; Diretrizes MS para intoxicações por agrotóxicos 2018.
+
+## Intoxicação por opioide ou benzodiazepínico
+cen: UPA
+grp: Toxicologia
+cid: T40.2
+tipo: Simples
+ped: 1
+uni:
+- Via aérea, ventilação com bolsa-valva-máscara e O2; glicemia capilar.
+- Naloxona 0,04–0,4 mg IV, repetir a cada 2–3 min até FR ≥ 12 (máx. 10 mg); criança: {{Math.round(min(p*0.1,2)*100)/100 ; 2 ; 0,1 mg/kg}} mg. Pode ser IM, SC ou intranasal.
+- Efeito da naloxona dura 30–90 min: observar por no mínimo 4–6 h (opioide de longa ação: infusão de 2/3 da dose de resposta por hora).
+- Flumazenil 0,2 mg IV em 30 s, repetir 0,2 mg/min até 1 mg — somente em intoxicação pura por benzodiazepínico em não usuário crônico (risco de convulsão).
+obs:
+- CIATox 0800 722 6001. Investigar coingestão (paracetamol, álcool, antidepressivos tricíclicos).
+- Avaliar ideação suicida antes da alta; acompanhamento no CAPS.
+alarme:
+- Sonolência que volta, respiração lenta, lábios roxos.
+ref: Formulário Terapêutico Nacional 2010; ACLS/AHA 2020 — emergências associadas a opioides.
+
+## Intoxicação por paracetamol
+cen: UPA
+grp: Toxicologia
+cid: T39.1
+tipo: Simples
+ped: 1
+uni:
+- Carvão ativado 1 g/kg (máx. 50 g) VO se ingestão < 1–2 h: {{min(p,50) ; 0 ; 1 g/kg}} g.
+- Paracetamol sérico com 4 h de ingestão (nomograma de Rumack-Matthew); TGO/TGP, TP, creatinina.
+- N-acetilcisteína IV (esquema de 21 h): 150 mg/kg em 200 mL SG 5% em 1 h ({{min(p,100)*150 ; 0 ; 150 mg/kg}} mg); 50 mg/kg em 500 mL em 4 h ({{min(p,100)*50 ; 0 ; 50 mg/kg}} mg); 100 mg/kg em 1.000 mL em 16 h ({{min(p,100)*100 ; 0 ; 100 mg/kg}} mg).
+- Alternativa VO: acetilcisteína 140 mg/kg de ataque, depois 70 mg/kg de 4/4 h por 17 doses.
+obs:
+- Indicar NAC se dose ingerida ≥ 150 mg/kg (ou ≥ 7,5 g), nível acima da linha de tratamento, hora desconhecida ou alteração de transaminases.
+- Peso > 100 kg: calcular com 100 kg. CIATox 0800 722 6001.
+alarme:
+- Vômitos, dor abdominal à direita, pele amarela, sonolência (24–72 h).
+ref: Manual de Toxicologia Clínica — CIATox; Formulário Terapêutico Nacional 2010.
+
+## Reação distônica aguda (por antiemético ou antipsicótico)
+cen: UPA
+grp: Neurologia
+cid: G24.0
+tipo: Controle especial (C1)
+uni:
+- Biperideno 5 mg IM ou IV lento (2 mg em < 12 anos; 0,04 mg/kg); repetir em 30 min se necessário.
+- Alternativa: difenidramina 50 mg IV ou prometazina 25–50 mg IM.
+rec:
+- Biperideno 2 mg comprimido | Tomar 1 comprimido de 12/12 h por 3 dias | 6 comprimidos
+ori:
+- Suspender metoclopramida, bromoprida ou o antipsicótico causador e informar em consultas futuras.
+obs:
+- Biperideno: Receita de Controle Especial (lista C1) em 2 vias.
+- Diferenciar de crise convulsiva e de tétano; investigar exposição a drogas.
+alarme:
+- Dificuldade para respirar ou engolir, rigidez com febre alta (síndrome neuroléptica maligna).
+ref: Formulário Terapêutico Nacional 2010.
+
+## Entorse de tornozelo e contusões
+cen: UPA
+grp: Musculoesquelético
+cid: S93.4
+tipo: Simples
+uni:
+- Regras de Ottawa para indicar radiografia; imobilização com tala ou órtese se grau II–III.
+- Cetoprofeno 100 mg IM ou dipirona 1 g IV.
+rec:
+- Ibuprofeno 600 mg comprimido | Tomar 1 comprimido de 8/8 h, após as refeições, por 5 dias | 15 comprimidos
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 6/6 h se dor | 20 comprimidos
+- Diclofenaco dietilamônio 10 mg/g gel | Aplicar no local 3x/dia, massageando, por 7 dias | 1 bisnaga
+ori:
+- Proteção, repouso relativo, gelo 15–20 min a cada 2–3 h nas primeiras 48 h, compressão com atadura e elevação do membro.
+- Retornar à carga progressivamente; fisioterapia/propriocepção nas lesões moderadas e graves.
+obs:
+- Profilaxia de TVP se imobilização prolongada de membro inferior com fatores de risco.
+alarme:
+- Dedos frios, roxos ou dormentes; dor que piora muito sob a tala; incapacidade persistente de apoiar o pé.
+ref: Ottawa Ankle Rules; Cadernos de Atenção Básica nº 28, MS.
+
+## Mordedura de cão ou gato — profilaxia antibiótica
+cen: UPA
+grp: Pele e partes moles
+cid: W54
+tipo: Antimicrobiano (2 vias)
+ped: 1
+uni:
+- Lavar abundantemente com água e sabão por 15 min; antissepsia; não suturar mordeduras de mão (salvo face, se necessário).
+- Avaliar profilaxia da raiva e do tétano (ver modelos específicos).
+rec:
+- Amoxicilina 875 mg + clavulanato 125 mg comprimido | Tomar 1 comprimido de 12/12 h por 3 a 5 dias (criança: amoxicilina-clavulanato 400+57 mg/5 mL {{min(p*45/80,11) ; 1 ; 45 mg/kg/dose}} mL de 12/12 h) | 10 comprimidos
+ori:
+- Retornar em 24–48 h para reavaliar a ferida; manter o membro elevado.
+obs:
+- Indicada em: mãos, pés, face, genitais, ferida profunda/puntiforme (gato), imunossuprimidos, esplenectomizados, lesões com > 8 h.
+- Alergia à penicilina: doxiciclina 100 mg 12/12 h + metronidazol 500 mg 8/8 h (ou sulfametoxazol-trimetoprima + clindamicina).
+alarme:
+- Vermelhidão que aumenta, febre, pus, dor ao mexer os dedos.
+ref: Normas técnicas de profilaxia da raiva humana — MS 2014; IDSA 2014 (infecções de pele e partes moles).
+
+## Abscesso cutâneo e furúnculo
+cen: UPA
+grp: Pele e partes moles
+cid: L02.9
+tipo: Antimicrobiano (2 vias)
+uni:
+- Anestesia local com lidocaína 2% sem vasoconstritor; incisão e drenagem; lavar a cavidade com SF 0,9%; dreno de Penrose ou gaze se cavidade grande.
+rec:
+- Cefalexina 500 mg cápsula | Tomar 1 cápsula de 6/6 h por 5 a 7 dias (se celulite associada) | 28 cápsulas
+- Sulfametoxazol 800 mg + trimetoprima 160 mg comprimido | Tomar 1 comprimido de 12/12 h por 5 a 7 dias (se suspeita de MRSA comunitário, em vez de cefalexina) | 14 comprimidos
+- Dipirona 500 mg comprimido | Tomar 2 comprimidos de 6/6 h se dor | 20 comprimidos
+ori:
+- Compressas mornas 3x/dia; curativo diário na UBS; não espremer.
+obs:
+- Abscesso pequeno drenado, sem celulite e imunocompetente: antibiótico geralmente desnecessário.
+- Furunculose de repetição: descolonização (mupirocina nasal 2x/dia por 5 dias + banho com clorexidina).
+alarme:
+- Febre, vermelhidão que aumenta, linhas vermelhas no membro.
+ref: IDSA 2014; Cadernos de Atenção Básica nº 28, MS.
+
+## Otite externa aguda
+cen: UPA
+grp: Otorrino
+cid: H60.9
+tipo: Antimicrobiano (2 vias)
+rec:
+- Ciprofloxacino 0,3% + hidrocortisona 1% solução otológica | Pingar 3 gotas no ouvido afetado de 12/12 h por 7 dias | 1 frasco
+- Ibuprofeno 400 mg comprimido | Tomar 1 comprimido de 8/8 h se dor, após as refeições | 15 comprimidos
+ori:
+- Manter o ouvido seco (algodão com vaselina no banho); não usar cotonete; evitar piscina por 7–10 dias.
+obs:
+- Alternativa: polimixina B + neomicina + hidrocortisona otológica (evitar aminoglicosídeo se perfuração timpânica).
+- Diabético idoso com dor intensa e tecido de granulação: suspeitar de otite externa maligna (Pseudomonas) — encaminhar.
+alarme:
+- Febre, inchaço atrás da orelha, paralisia facial, dor que não melhora em 72 h.
+ref: AAO-HNS Clinical Practice Guideline: Acute Otitis Externa 2014.
+
+## Pneumonia comunitária moderada (CURB-65 = 2) — início na UPA
+cen: UPA
+grp: Infecções respiratórias
+cid: J18.9
+tipo: Antimicrobiano (2 vias)
+uni:
+- Ceftriaxona 1 g IV de 12/12 h (ou 2 g 1x/dia), diluída em 100 mL de SF 0,9% em 30 min.
+- Azitromicina 500 mg IV 1x/dia (ou claritromicina 500 mg IV 12/12 h).
+- O2 para SpO2 ≥ 92%; hidratação; dipirona 1 g IV 6/6 h se febre.
+- Hemocultura × 2 antes do antibiótico se disponível sem atrasar; RX de tórax, hemograma, ureia, creatinina, eletrólitos, gasometria se SpO2 < 92%.
+rec:
+- Amoxicilina 875 mg + clavulanato 125 mg comprimido | Após melhora clínica, tomar 1 comprimido de 12/12 h para completar 5–7 dias de antibiótico | 14 comprimidos
+- Azitromicina 500 mg comprimido | Tomar 1 comprimido 1x/dia, completando 5 dias de azitromicina | 3 comprimidos
+ori:
+- Reavaliação em 48–72 h; hidratação; vacinação contra influenza e pneumococo após recuperação.
+obs:
+- CURB-65 ≥ 3, hipoxemia, sepse ou multilobar: internação (CURB-65 4–5: considerar UTI).
+- Alergia a betalactâmico: levofloxacino 750 mg 1x/dia.
+alarme:
+- Falta de ar, confusão mental, lábios roxos, febre que persiste após 72 h.
+ref: Diretrizes Brasileiras para Pneumonia Adquirida na Comunidade — SBPT 2018.
+
+## Emergência hipertensiva — controle inicial
+cen: UPA
+grp: Cardiovascular
+cid: I16.1
+tipo: Simples
+uni:
+- Monitorização, acesso venoso, ECG, troponina, creatinina, urina I, fundo de olho; identificar a lesão de órgão-alvo.
+- Nitroprussiato de sódio 50 mg em 250 mL SG 5% (200 mcg/mL), protegido da luz: iniciar 0,3–0,5 mcg/kg/min, titular até 10 mcg/kg/min.
+- SCA ou EAP: nitroglicerina 50 mg em 250 mL SG 5% (200 mcg/mL), iniciar 5–10 mcg/min, aumentar 5–10 mcg/min a cada 5 min.
+- Meta: reduzir a PA média em até 25% na 1ª hora, para 160/100 mmHg em 2–6 h e normalizar em 24–48 h.
+- Dissecção de aorta: PAS < 120 mmHg e FC < 60 em 20 min (betabloqueador IV antes do vasodilatador).
+obs:
+- AVC isquêmico: só reduzir se PA > 220/120 (ou > 185/110 se trombólise). Eclâmpsia/pré-eclâmpsia: ver modelo específico (hidralazina/sulfato de magnésio).
+- Não usar nifedipino sublingual.
+alarme:
+- Dor no peito, falta de ar, déficit neurológico, confusão, redução da urina.
+ref: Diretrizes Brasileiras de Hipertensão Arterial — SBC 2020; Posicionamento SBC sobre crises hipertensivas 2020.
+
+## Bradicardia sintomática
+cen: UPA
+grp: Cardiovascular
+cid: R00.1
+tipo: Simples
+uni:
+- Monitor, O2 se SpO2 < 94%, acesso venoso, ECG de 12 derivações; procurar causas (hipercalemia, intoxicação por betabloqueador/digital, IAM inferior).
+- Atropina 1 mg IV em bolus, repetir a cada 3–5 min (máx. 3 mg).
+- Sem resposta: dopamina 5–20 mcg/kg/min ou adrenalina 2–10 mcg/min IV, e/ou marca-passo transcutâneo.
+- Bloqueio AV de 2º grau Mobitz II ou BAVT: preparar marca-passo; atropina pode ser ineficaz.
+obs:
+- Instabilidade: hipotensão, alteração da consciência, sinais de choque, dor torácica isquêmica, insuficiência cardíaca aguda.
+- Intoxicação por betabloqueador: glucagon 3–10 mg IV; por bloqueador de canal de cálcio: gluconato de cálcio 10% 30 mL IV.
+alarme:
+- Desmaio, falta de ar, dor no peito, confusão.
+ref: Diretriz de Ressuscitação Cardiopulmonar — SBC 2019; AHA ACLS 2020.
+
+## Hipertireoidismo (doença de Graves)
+cen: UBS
+grp: Endócrino
+cid: E05.0
+tipo: Simples
+rec:
+- Metimazol 10 mg comprimido | Tomar 1 a 3 comprimidos (10–30 mg) 1x/dia conforme a gravidade, ajustando pelo T4 livre a cada 4–6 semanas | 60 comprimidos
+- Propranolol 40 mg comprimido | Tomar 1 comprimido de 8/8 h enquanto houver taquicardia/tremor | 90 comprimidos
+ori:
+- Parar o tabagismo (piora a oftalmopatia); retornar com exames a cada 4–6 semanas.
+obs:
+- Hemograma e TGO/TGP antes de iniciar. Agranulocitose (0,3%): suspender se febre ou dor de garganta e fazer hemograma.
+- Gestação (1º trimestre) e crise tireotóxica: propiltiouracil 100–150 mg 8/8 h.
+- Tratamento por 12–18 meses; definitivo com iodo radioativo ou cirurgia se recidiva.
+alarme:
+- Febre, dor de garganta, aftas (agranulocitose); pele amarela; coração muito acelerado; olhos saltados ou visão dupla.
+ref: Consenso Brasileiro para o Diagnóstico e Tratamento do Hipertireoidismo — SBEM 2013; ATA 2016.
+
+## Gota — profilaxia (hipouricemiante)
+cen: UBS
+grp: Musculoesquelético
+cid: M10.9
+tipo: Simples
+rec:
+- Alopurinol 100 mg comprimido | Tomar 1 comprimido 1x/dia, após uma refeição; aumentar 100 mg a cada 2–4 semanas até ácido úrico < 6 mg/dL (máx. 800 mg/dia) | 60 comprimidos
+- Colchicina 0,5 mg comprimido | Tomar 1 comprimido 1–2x/dia nos primeiros 3–6 meses do alopurinol (prevenção de crises) | 60 comprimidos
+ori:
+- Reduzir carnes vermelhas, vísceras, frutos do mar, cerveja, destilados e bebidas com frutose; perder peso; boa hidratação.
+- Não interromper o alopurinol durante uma crise.
+obs:
+- Indicação: ≥ 2 crises/ano, tofos, artropatia gotosa, litíase úrica, DRC estágio ≥ 3.
+- DRC: iniciar com 50 mg/dia; reação cutânea grave (DRESS/Stevens-Johnson) — suspender imediatamente. Interação grave com azatioprina.
+alarme:
+- Manchas ou bolhas na pele, febre, feridas na boca.
+ref: Recomendações da SBR para o tratamento da gota 2022; ACR 2020.
+
+## Pitiríase versicolor
+cen: UBS
+grp: Dermatologia e infecções
+cid: B36.0
+tipo: Simples
+rec:
+- Cetoconazol 2% xampu | Aplicar no corpo durante o banho, deixar agir 5 min e enxaguar, 1x/dia por 7 a 14 dias | 1 frasco
+- Fluconazol 150 mg cápsula | Se extensa ou recorrente: tomar 2 cápsulas (300 mg) 1x/semana por 2 semanas | 4 cápsulas
+ori:
+- As manchas claras podem demorar meses para repigmentar após a cura; evitar óleos na pele.
+obs:
+- Recidiva frequente: profilaxia com xampu 1x/semana ou 1x/mês, principalmente no verão.
+- Cetoconazol oral não é recomendado (hepatotoxicidade).
+alarme:
+- Lesões que coçam muito, mudam de aspecto ou não melhoram.
+ref: Consenso SBD; Formulário Terapêutico Nacional 2010.
+
+## Onicomicose
+cen: UBS
+grp: Dermatologia e infecções
+cid: B35.1
+tipo: Simples
+rec:
+- Terbinafina 250 mg comprimido | Tomar 1 comprimido 1x/dia por 6 semanas (mãos) ou 12 semanas (pés) | 84 comprimidos
+- Ciclopirox olamina 8% esmalte | Se poucas unhas e sem atingir a matriz: aplicar 1x/dia, removendo 1x/semana, por 6–12 meses | 1 frasco
+ori:
+- Manter os pés secos; trocar meias diariamente; não compartilhar alicates; tratar a micose dos pés junto.
+obs:
+- Confirmar com micológico direto/cultura antes do tratamento sistêmico. TGO/TGP no início e com 6 semanas.
+- Alternativa: itraconazol 200 mg 12/12 h por 1 semana/mês (pulsoterapia) — 2 pulsos (mãos) ou 3 (pés); evitar em IC.
+alarme:
+- Pele amarela, urina escura, perda do paladar, manchas na pele.
+ref: Consenso SBD; Formulário Terapêutico Nacional 2010.
+
+## Dermatite seborreica
+cen: UBS
+grp: Dermatologia e infecções
+cid: L21.9
+tipo: Simples
+rec:
+- Cetoconazol 2% xampu | Aplicar no couro cabeludo (e barba), deixar 5 min e enxaguar, 3x/semana por 4 semanas, depois 1x/semana | 1 frasco
+- Cetoconazol 2% creme | Aplicar na face/sulcos 1–2x/dia por 2–4 semanas | 1 bisnaga
+- Hidrocortisona 1% creme | Aplicar nas áreas vermelhas da face 2x/dia por até 7 dias nas crises | 1 bisnaga
+ori:
+- Doença crônica com recaídas (estresse, frio); lavar a face com sabonete suave.
+obs:
+- Dermatite seborreica extensa ou de início súbito: pesquisar HIV e doença de Parkinson.
+- Lactente (crosta láctea): óleo mineral antes do banho e xampu suave.
+alarme:
+- Feridas, secreção, piora rápida.
+ref: Consenso SBD.
+
+## Dor neuropática (neuropatia diabética, pós-herpética)
+cen: UBS
+grp: Neurologia
+cid: G62.9
+tipo: Controle especial (C1)
+rec:
+- Amitriptilina 25 mg comprimido | Tomar 1/2 a 1 comprimido à noite, aumentando a cada 1–2 semanas até 75 mg/dia se necessário | 30 comprimidos
+- Gabapentina 300 mg cápsula | Alternativa: 1 cápsula à noite, aumentando 300 mg a cada 3 dias até 300–600 mg 8/8 h | 90 cápsulas
+ori:
+- O efeito surge em 2–4 semanas; não suspender abruptamente; cuidado ao dirigir (sonolência).
+- Diabéticos: examinar os pés diariamente.
+obs:
+- Amitriptilina e gabapentina: Receita de Controle Especial (C1) em 2 vias.
+- Amitriptilina: evitar em idosos, cardiopatas (ECG se > 40 anos), glaucoma de ângulo fechado e retenção urinária — preferir nortriptilina.
+- Gabapentina: ajustar se TFG < 60.
+alarme:
+- Palpitações, desmaio, confusão, retenção urinária, ideias suicidas.
+ref: Recomendações da SBED para dor neuropática; RENAME 2024.
+
+## Fibromialgia
+cen: UBS
+grp: Musculoesquelético
+cid: M79.7
+tipo: Controle especial (C1)
+rec:
+- Amitriptilina 25 mg comprimido | Tomar 1/2 comprimido (12,5 mg) à noite, até 25–50 mg conforme tolerância | 30 comprimidos
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 8/8 h se dor | 30 comprimidos
+ori:
+- Exercício aeróbico regular (caminhada, hidroginástica) é o tratamento mais eficaz; higiene do sono; terapia cognitivo-comportamental.
+obs:
+- Alternativas: duloxetina 30–60 mg/dia, ciclobenzaprina 5–10 mg à noite, pregabalina.
+- Evitar opioides e benzodiazepínicos. Amitriptilina: Receita de Controle Especial.
+alarme:
+- Tristeza profunda, ideias de morte.
+ref: Recomendações da SBR para o tratamento da fibromialgia 2017.
+
+## Tendinopatia, bursite e dor de ombro
+cen: UBS
+grp: Musculoesquelético
+cid: M75.1
+tipo: Simples
+rec:
+- Naproxeno 500 mg comprimido | Tomar 1 comprimido de 12/12 h, após as refeições, por 7 a 10 dias | 20 comprimidos
+- Diclofenaco dietilamônio 10 mg/g gel | Aplicar no local 3x/dia por 14 dias | 1 bisnaga
+- Paracetamol 750 mg comprimido | Tomar 1 comprimido de 6/6 h se dor | 30 comprimidos
+ori:
+- Repouso relativo da atividade que causa dor; gelo 15 min 3x/dia; exercícios de fortalecimento e alongamento (fisioterapia).
+obs:
+- Infiltração de corticoide (triancinolona) em casos refratários, no máximo 3/ano por local.
+- Evitar AINE em DRC, úlcera, anticoagulação e IC. Associar omeprazol 20 mg em > 65 anos ou com risco gastrointestinal.
+alarme:
+- Febre com articulação quente; perda súbita de força.
+ref: Cadernos de Atenção Básica nº 28, MS.
+
+## Conjuntivite alérgica
+cen: UBS
+grp: Oftalmologia
+cid: H10.1
+tipo: Simples
+rec:
+- Cetotifeno 0,25 mg/mL colírio | Pingar 1 gota em cada olho de 12/12 h | 1 frasco
+- Lágrima artificial (carmelose 0,5%) colírio | Pingar 1 gota em cada olho até 4x/dia, gelada | 1 frasco
+- Loratadina 10 mg comprimido | Tomar 1 comprimido 1x/dia se rinite associada | 10 comprimidos
+ori:
+- Compressas frias; não coçar os olhos; evitar o alérgeno; lavar as mãos.
+obs:
+- Evitar colírios com corticoide sem avaliação oftalmológica (glaucoma, catarata, ceratite herpética).
+- Alternativa: olopatadina 0,1% 12/12 h.
+alarme:
+- Dor ocular, baixa visual, sensibilidade intensa à luz.
+ref: Consenso SBO/SBAI.
+
+## Hordéolo (terçol) e blefarite
+cen: UBS
+grp: Oftalmologia
+cid: H00.0
+tipo: Simples
+rec:
+- Tobramicina 0,3% pomada oftálmica | Aplicar na borda da pálpebra 2–3x/dia por 7 dias | 1 bisnaga
+ori:
+- Compressas mornas por 10 min, 4x/dia, com massagem suave; higiene das pálpebras com xampu infantil diluído; não espremer.
+obs:
+- Sem melhora em 2–4 semanas ou calázio volumoso: oftalmologia (drenagem).
+- Celulite periorbitária: antibiótico sistêmico (amoxicilina-clavulanato).
+alarme:
+- Inchaço de toda a pálpebra, febre, dor ao mover o olho, baixa da visão.
+ref: Cadernos de Atenção Básica nº 28, MS; AAO Preferred Practice Pattern.
+
+## Giardíase e amebíase intestinal
+cen: UBS
+grp: Gastrointestinal
+cid: A07.1
+tipo: Simples
+ped: 1
+rec:
+- Metronidazol 250 mg comprimido | Giardíase: 1 comprimido de 8/8 h por 5 a 7 dias; amebíase: 3 comprimidos (750 mg) de 8/8 h por 7 a 10 dias | 21 comprimidos
+- (Criança) Benzoilmetronidazol 40 mg/mL suspensão | Giardíase: dar {{min(p*5/40,6.2) ; 1 ; 5 mg/kg/dose}} mL de 8/8 h por 5 a 7 dias (amebíase: 35–50 mg/kg/dia ÷ 8/8 h por 7 a 10 dias) | 1 frasco
+ori:
+- Não ingerir bebida alcoólica durante e até 48 h após (efeito antabuse); tomar após as refeições; gosto metálico é comum.
+obs:
+- Dose única alternativa: secnidazol 2 g (criança 30 mg/kg) ou tinidazol 2 g.
+- Amebíase: associar teclozan ou etofamida (luminal) após o metronidazol; abscesso hepático — internar.
+alarme:
+- Sangue nas fezes, febre alta, dor no lado direito da barriga, desidratação.
+ref: Formulário Terapêutico Nacional 2010; Cadernos de Atenção Básica — Doenças infecciosas e parasitárias, MS.
+
+## Climatério — terapia hormonal
+cen: MULHER
+grp: Ginecologia
+cid: N95.1
+tipo: Simples
+rec:
+- Estradiol 1 mg + noretisterona 0,5 mg comprimido (mulher com útero) | Tomar 1 comprimido 1x/dia, contínuo | 28 comprimidos
+- Estradiol gel 0,06% (sem útero ou risco de TEV) | Aplicar 1 dose (1 régua/1,5 mg) na pele do braço ou coxa 1x/dia | 1 frasco
+- Estriol 1 mg/g creme vaginal | Atrofia vaginal: aplicar 1 aplicador à noite por 2 semanas, depois 2x/semana | 1 bisnaga
+ori:
+- Atividade física, cálcio da dieta, parar de fumar; mamografia e consultas anuais.
+obs:
+- Iniciar preferencialmente < 60 anos e < 10 anos da menopausa; menor dose eficaz; reavaliar anualmente.
+- Contraindicações: câncer de mama/endométrio, TEV, doença coronariana/AVC, hepatopatia grave, sangramento genital não investigado.
+- Sem útero: estrogênio isolado. Alternativa não hormonal para fogachos: paroxetina 7,5–10 mg, venlafaxina 37,5–75 mg.
+alarme:
+- Sangramento genital, dor ou inchaço na perna, dor no peito, nódulo na mama.
+ref: Consenso Brasileiro de Terapêutica Hormonal da Menopausa — SOBRAC/FEBRASGO 2018; Protocolos da Atenção Básica: Saúde das Mulheres, MS 2016.
+
+## Verrugas anogenitais (condiloma)
+cen: MULHER
+grp: IST e corrimentos
+cid: A63.0
+tipo: Simples
+uni:
+- Ácido tricloroacético (ATA) 80–90%: aplicar pequena quantidade só nas lesões, 1x/semana, até 8–10 semanas (pode ser usado na gestação).
+rec:
+- Imiquimode 50 mg/g creme | Aplicar nas lesões à noite, 3x/semana (dias alternados), lavar após 6–10 h, por até 16 semanas | 12 sachês
+ori:
+- Preservativo; examinar as parcerias; vacina HPV conforme o calendário do SUS.
+obs:
+- Imiquimode e podofilotoxina são contraindicados na gestação. Lesões extensas: crioterapia ou exérese.
+- Rastreamento de câncer do colo do útero em dia; testagem para HIV e sífilis.
+alarme:
+- Sangramento, ferida que não cicatriza, crescimento rápido das lesões.
+ref: PCDT IST — Ministério da Saúde 2022.
+
+## Inibição da lactação
+cen: MULHER
+grp: Puerpério
+cid: O92.5
+tipo: Simples
+rec:
+- Cabergolina 0,5 mg comprimido | Tomar 2 comprimidos (1 mg) em dose única, no 1º dia pós-parto | 2 comprimidos
+ori:
+- Enfaixamento das mamas não é necessário; usar sutiã firme; compressas frias; evitar estimular as mamas.
+obs:
+- Indicações: mãe com HIV ou HTLV, óbito fetal/neonatal, uso de medicamentos incompatíveis.
+- Lactação já estabelecida: 0,25 mg de 12/12 h por 2 dias.
+- Evitar em hipertensão gestacional/pré-eclâmpsia não controlada e psicose puerperal. A fórmula infantil é fornecida pelo SUS para filhos de mães com HIV.
+alarme:
+- Dor de cabeça intensa, alteração da visão, dor no peito.
+ref: PCDT Transmissão Vertical — MS 2022; Formulário Terapêutico Nacional.
+
+## Endometrite puerperal
+cen: MULHER
+grp: Puerpério
+cid: O86.1
+tipo: Antimicrobiano (2 vias)
+uni:
+- Clindamicina 900 mg IV de 8/8 h + gentamicina 5 mg/kg IV 1x/dia, até 48 h sem febre.
+- Ultrassonografia para restos ovulares (curetagem se presentes).
+rec:
+- Amoxicilina 875 mg + clavulanato 125 mg comprimido | Somente se indicado após a alta: tomar 1 comprimido de 12/12 h por 7 dias (geralmente desnecessário após boa resposta ao tratamento IV) | 14 comprimidos
+ori:
+- Manter a amamentação; higiene; retorno em 7 dias.
+obs:
+- Febre > 72 h apesar do tratamento: investigar abscesso, tromboflebite pélvica séptica, infecção de ferida.
+alarme:
+- Febre, secreção com mau cheiro, dor abdominal, sangramento aumentado.
+ref: Manual de Gestação de Alto Risco — MS 2022.
+
+## Trabalho de parto prematuro — tocólise e corticoide
+cen: MULHER
+grp: Obstetrícia de urgência
+cid: O60.0
+tipo: Simples
+uni:
+- Nifedipina 20 mg VO de ataque; se contrações persistirem, 10–20 mg a cada 30 min (máx. 60 mg na 1ª hora); manutenção 20 mg 8/8 h por 48 h.
+- Betametasona 12 mg IM, 2 doses com 24 h de intervalo (24 a 34 semanas e 6 dias).
+- Sulfato de magnésio para neuroproteção se < 32 semanas e parto iminente: 4 g IV em 20 min, depois 1 g/h até o parto.
+- Profilaxia para estreptococo do grupo B (penicilina cristalina 5 milhões UI IV, depois 2,5 milhões 4/4 h) se cultura desconhecida.
+obs:
+- Contraindicações à tocólise: corioamnionite, sofrimento fetal, DPP, pré-eclâmpsia grave, malformação incompatível com a vida, > 34 semanas.
+- Transferir para maternidade com UTI neonatal.
+alarme:
+- Perda de líquido, sangramento, febre, redução dos movimentos do bebê.
+ref: Manual de Gestação de Alto Risco — MS 2022.
+
+## Dependência de álcool — prevenção de recaída
+cen: MENTAL
+grp: Saúde mental
+cid: F10.2
+tipo: Simples
+rec:
+- Naltrexona 50 mg comprimido | Tomar 1 comprimido 1x/dia por 3 a 12 meses | 30 comprimidos
+- Tiamina 300 mg comprimido | Tomar 1 comprimido 1x/dia | 30 comprimidos
+ori:
+- Acompanhamento no CAPS AD, grupos de apoio (AA), envolver a família.
+obs:
+- Naltrexona: contraindicada com uso de opioides e hepatite aguda/insuficiência hepática; TGO/TGP no início e a cada 3 meses.
+- Alternativas: acamprosato 666 mg 8/8 h; dissulfiram 250 mg/dia (Receita de Controle Especial; só com consentimento e > 12 h sem álcool).
+- Iniciar após a desintoxicação; tratar depressão/ansiedade associadas.
+alarme:
+- Pele amarela, urina escura, tristeza intensa ou ideias de morte.
+ref: Cadernos de Atenção Básica nº 34 (Saúde Mental), MS; Diretrizes ABEAD.
+
+## Transtorno de pânico — tratamento de manutenção
+cen: MENTAL
+grp: Saúde mental
+cid: F41.0
+tipo: Controle especial (C1)
+rec:
+- Sertralina 50 mg comprimido | Tomar 1/2 comprimido (25 mg) pela manhã por 7 dias, depois 1 comprimido; ajustar até 150–200 mg/dia | 30 comprimidos
+ori:
+- O efeito começa em 2–4 semanas; manter 12 meses após a remissão; psicoterapia (TCC) e técnicas de respiração.
+- Evitar cafeína, álcool e estimulantes.
+obs:
+- Sertralina: Receita de Controle Especial (C1) em 2 vias.
+- Benzodiazepínico (clonazepam 0,25–0,5 mg 12/12 h) só nas primeiras 2–4 semanas, com Notificação de Receita B, e retirada gradual.
+- Alternativas: escitalopram 10–20 mg, paroxetina, venlafaxina.
+alarme:
+- Ideias de morte, agitação intensa, inquietação extrema no início do tratamento.
+ref: Cadernos de Atenção Básica nº 34 (Saúde Mental), MS; Diretrizes da ABP.
+
+## Epilepsia — monoterapia inicial
+cen: MENTAL
+grp: Neurologia
+cid: G40.9
+tipo: Controle especial (C1)
+rec:
+- Carbamazepina 200 mg comprimido | Crises focais: tomar 1/2 comprimido de 12/12 h, aumentando 200 mg/semana até 400–600 mg 12/12 h | 60 comprimidos
+- Ácido valproico 500 mg comprimido | Crises generalizadas: tomar 1 comprimido 1x/dia por 1 semana, depois 12/12 h (alvo 15–30 mg/kg/dia) | 60 comprimidos
+ori:
+- Tomar todos os dias, mesmo sem crises; sono regular; não dirigir até liberação; evitar álcool.
+obs:
+- Anticonvulsivantes: Receita de Controle Especial, com quantidade para até 6 meses (Portaria 344/1998).
+- Valproato: evitar em mulheres em idade fértil (teratogênico) — preferir lamotrigina ou levetiracetam. Carbamazepina: hiponatremia, interações, Stevens-Johnson.
+- Hemograma, sódio e transaminases no início e periodicamente.
+alarme:
+- Manchas ou bolhas na pele, febre, feridas na boca, sangramentos, vômitos com dor abdominal.
+ref: PCDT Epilepsia — Ministério da Saúde 2019.
+
+## Vômitos agudos (criança)
+cen: PED
+grp: Gastrointestinal
+cid: R11
+tipo: Simples
+ped: 1
+uni:
+- Ondansetrona 0,15 mg/kg VO ou IV ({{Math.round(min(p*0.15,4)*10)/10 ; 1 ; 0,15 mg/kg}} mg; máx. 4 mg), dose única, seguida de terapia de reidratação oral.
+rec:
+- Ondansetrona 4 mg comprimido orodispersível | Dar {{p<15?'meio comprimido (2 mg)':'1 comprimido (4 mg)'; 0 ; 2 mg (8–15 kg) ou 4 mg (> 15 kg)}} sob a língua de 8/8 h se vômitos (máx. 2 dias) | 6 comprimidos
+- Sais para reidratação oral | Oferecer 5 mL a cada 1–2 min e aumentar aos poucos; após cada vômito, 2 mL/kg | 4 envelopes
+ori:
+- Pequenos volumes frequentes; manter o aleitamento; dieta habitual assim que aceitar.
+obs:
+- Evitar metoclopramida e bromoprida em crianças (reações extrapiramidais) e prometazina em < 2 anos.
+- Ondansetrona: > 6 meses.
+alarme:
+- Vômitos com sangue ou verdes, barriga inchada, sonolência, sem urinar há 6–8 h, choro sem lágrimas.
+ref: SBP — Documento científico Diarreia aguda e vômitos 2017; Manejo da diarreia — MS.
+
+## Asma — tratamento de manutenção (criança)
+cen: PED
+grp: Respiratório
+cid: J45.9
+tipo: Simples
+ped: 1
+rec:
+- Beclometasona 50 mcg/dose spray com espaçador | Fazer 2 jatos de 12/12 h (até 5 anos: 1–2 jatos 12/12 h) e lavar a boca após | 1 frasco
+- Salbutamol 100 mcg/dose spray com espaçador | Fazer {{p<20?'2 a 4':'4 a 6'; 0 ; 2 a 6}} jatos se falta de ar ou chiado, até de 4/4 h | 1 frasco
+ori:
+- Usar sempre o espaçador (máscara facial até 4 anos); plano de ação escrito; afastar fumaça, poeira e mofo.
+- Manter a vacinação contra influenza em dia.
+obs:
+- Etapas (GINA): controle parcial → aumentar a dose do corticoide inalado ou associar LABA (> 6 anos). Montelucaste 4–5 mg é alternativa.
+- Reavaliar a cada 1–3 meses; checar técnica e adesão antes de subir a dose.
+alarme:
+- Falta de ar que não melhora com o salbutamol, dificuldade para falar ou mamar, lábios roxos.
+ref: GINA 2024; Diretrizes da SBPT para o manejo da asma 2020; PCDT Asma — MS 2023.
+
+## Oxiuríase (enterobíase)
+cen: PED
+grp: Gastrointestinal
+cid: B80
+tipo: Simples
+ped: 1
+rec:
+- Albendazol 400 mg comprimido mastigável ou 40 mg/mL suspensão | Dar 400 mg (1 comprimido ou 10 mL) em dose única e repetir após 2 semanas | 2 comprimidos
+ori:
+- Tratar toda a família; unhas curtas; lavar as mãos; trocar e lavar roupas de cama e íntimas em água quente.
+obs:
+- < 2 anos: albendazol 200 mg (5 mL); ou pamoato de pirvínio 10 mg/kg dose única ({{min(p*10,600) ; 0 ; 10 mg/kg}} mg).
+alarme:
+- Dor abdominal intensa, coceira com corrimento vaginal em meninas.
+ref: Formulário Terapêutico Nacional; SBP.
+
+## Prurigo estrófulo (picadas de inseto)
+cen: PED
+grp: Dermatologia e infecções
+cid: L28.2
+tipo: Simples
+ped: 1
+rec:
+- Dexclorfeniramina 2 mg/5 mL xarope | Dar {{min(p*0.125,5) ; 1 ; 0,05 mg/kg/dose}} mL de 8/8 h se coceira, por até 5 dias (> 2 anos) | 1 frasco
+- Pasta d'água ou loção de calamina | Aplicar nas lesões 3x/dia | 1 frasco
+- Hidrocortisona 1% creme | Aplicar nas lesões inflamadas 2x/dia por até 5 dias | 1 bisnaga
+ori:
+- Mosquiteiros, telas e repelente adequado à idade (icaridina > 2 anos); unhas curtas; não coçar.
+obs:
+- Lesões infectadas (crostas melicéricas): tratar como impetigo.
+alarme:
+- Febre, pus, manchas que se espalham, inchaço do rosto.
+ref: SBP — Departamento de Dermatologia.
