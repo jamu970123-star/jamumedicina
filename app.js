@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.11.0';
+const APP_VERSAO = '2.11.1';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes','doses_ped'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -237,7 +237,7 @@ function rotear() {
   if (limparTela) { try { limparTela(); } catch {} limparTela = null; }
   const h = location.hash.replace(/^#\/?/, '');
   const partes = h.split('/');
-  const app = $('#app');
+  const app = $('#app'); app.classList.remove('mod');
   let aba = 'inicio';
   if (!h) { app.innerHTML = telaInicio(); posInicio(); }
   else if (partes[0] === 'buscar') { aba = 'buscar'; app.innerHTML = telaBuscar(decodeURIComponent(partes[1] || '')); posBuscar(); }
@@ -248,6 +248,9 @@ function rotear() {
     if (!m) { location.hash = '#/'; return; }
     const sub = partes.slice(2).map(decodeURIComponent);
     if (m.id === 'doencas') aba = 'doencas';
+    const cm = (typeof CORES !== 'undefined' && CORES[m.id]) ? CORES[m.id][1] : '';
+    app.classList.toggle('mod', !!cm);
+    if (cm) { const n = parseInt(cm.slice(1), 16), cl = v => Math.round(v + (255 - v) * 0.38); app.style.setProperty('--mod', cm); app.style.setProperty('--mod-d', `rgb(${cl(n >> 16)},${cl((n >> 8) & 255)},${cl(n & 255)})`); }
     app.innerHTML = `<a class="voltar" href="${sub.length ? '#/m/' + m.id : '#/'}">‹ Voltar</a>` + m.render(sub);
     if (m.depois) limparTela = m.depois(sub) || null;
   }
