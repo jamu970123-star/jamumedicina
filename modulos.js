@@ -8,6 +8,64 @@ const v = id => num($('#' + id)?.value);
 const pesoGlobal = { get: () => cfg.get('pesoPac', ''), set: p => cfg.set('pesoPac', p) };
 function ligar(ids, f) { ids.forEach(i => { const e = $('#' + i); if (e) { e.addEventListener('input', f); e.addEventListener('change', f); } }); f(); }
 
+/* ===================== Página de uma condição (Especialidades e Doenças) ===================== */
+function telaCondicao(i, rota, extra = '') {
+  const p = (DB.protocolos.itens || [])[i]; if (!p) return '<p>Não encontrado.</p>';
+  const refs = (DB.diretrizes?.itens || {})[p.titulo] || [];
+  const corpo = p.doenca ? (() => {
+    const partes = p.texto.split(/\n(?=## )/).slice(1).map(x => { const k = x.indexOf('\n'); return [x.slice(3, k), x.slice(k + 1)]; });
+    return `<div class="acc">${partes.map(([t, v], k) => `<details${k < 1 ? ' open' : ''}><summary>${esc(t)}</summary><div>${md(v)}</div></details>`).join('')}</div>`;
+  })() : md(p.texto);
+  return `
+    <div class="card">${botaoFav(rota, p.titulo)}${p.esp ? `<span class="tag">${esc(p.esp)}</span>` : `<span class="tag">${esc(p.bloco)}</span><span class="tag">${esc(p.sistema)}</span>`}${p.bloco === 'Doenças raras' ? '<span class="tag rara">Doença rara</span>' : ''}${p.cid ? `<span class="tag">CID-10 ${esc(p.cid)}</span>` : ''}<h1>${esc(p.titulo)}</h1>${corpo}</div>
+    ${extra}
+    ${refs.length ? `<h2>Diretrizes e revisões mais recentes</h2><ul class="lista card atual">${refs.map(r => `<li><a target="_blank" rel="noopener" href="${r.doi ? 'https://doi.org/' + esc(r.doi) : 'https://pubmed.ncbi.nlm.nih.gov/' + esc(r.pmid) + '/'}">${esc(r.t)}<br><small>${esc(r.j)} · ${esc(r.d)}</small></a></li>`).join('')}</ul>
+      <p class="mut" style="font-size:12px">Lista atualizada automaticamente toda semana (PubMed) · ${esc(DB.diretrizes.versao || '')}</p>` : ''}
+    <p class="aviso">${esc(DB.protocolos.fonte || '')}</p>`;
+}
+
+/* ===================== 0. Doenças (aba própria) ===================== */
+const COR_ESP = ['#1e8a5a', '#c62828', '#2f7fc1', '#b7791f', '#7444d0', '#178f80', '#c03d7b', '#d1661f', '#3667d6', '#25853f', '#9440c4', '#1a8aa0', '#52606f', '#a21caf'];
+const doencas = () => (DB.protocolos.itens || []).map((p, i) => [p, i]).filter(([p]) => p.esp);
+const linhaDoenca = ([p, i]) => `<li><a href="#/m/doencas/d/${i}">${esc(p.titulo)}${p.bloco === 'Doenças raras' ? ' <span class="tag rara">rara</span>' : ''}<br><small>${esc(p.esp)}${p.cid ? ' · CID ' + esc(p.cid) : ''}</small></a></li>`;
+const listaAZ = l => { l = [...l].sort(([a], [c]) => a.titulo.localeCompare(c.titulo, 'pt')); const L = [...new Set(l.map(([p]) => norm(p.titulo)[0].toUpperCase()))];
+  return L.map(x => `<h3 class="letra">${x}</h3><ul class="lista card">${l.filter(([p]) => norm(p.titulo)[0].toUpperCase() === x).map(linhaDoenca).join('')}</ul>`).join(''); };
+registrar({
+  id: 'doencas', nome: 'Doenças', icone: '🩺', cor: '#0f766e',
+  render(sub) {
+    const it = doencas();
+    if (sub[0] === 'd') {
+      const i = +sub[1], p = (DB.protocolos.itens || [])[i]; if (!p) return '<p>Não encontrado.</p>';
+      const mesma = it.filter(([q, j]) => q.esp === p.esp && j !== i).sort(([a], [c]) => a.titulo.localeCompare(c.titulo, 'pt'));
+      const extra = mesma.length ? `<details class="acc1"><summary>Outras doenças em ${esc(p.esp)} (${mesma.length})</summary><ul class="lista">${mesma.map(linhaDoenca).join('')}</ul></details>` : '';
+      return telaCondicao(i, '#/m/doencas/d/' + i, extra);
+    }
+    if (sub[0] === 'e') { const e = sub[1], l = it.filter(([p]) => p.esp === e); return `<h1>${esc(e)}</h1><p class="mut">${l.length} doenças</p>${listaAZ(l)}`; }
+    if (sub[0] === 'raras') { const l = it.filter(([p]) => p.bloco === 'Doenças raras'); return `<h1>Doenças raras</h1><p class="mut">${l.length} doenças</p>${listaAZ(l)}`; }
+    if (sub[0] === 'az') return `<h1>Todas as doenças (A–Z)</h1><p class="mut">${it.length} doenças</p>${listaAZ(it)}`;
+    const esps = [...new Set(it.map(([p]) => p.esp))].sort((a, c) => a.localeCompare(c, 'pt'));
+    const n = e => it.filter(([p]) => p.esp === e).length;
+    return `<h1>Doenças</h1><p class="mut">${it.length} doenças com resumo médico: definição, epidemiologia, fisiopatologia, quadro clínico, diagnóstico, diferenciais, tratamento e prognóstico.</p>
+      <div class="buscaMod">${ico('buscar')}<input id="qDoe" type="search" placeholder="Busque doença, sintoma, exame ou CID"></div>
+      <div id="rDoe"></div>
+      <div id="cDoe"><div class="cartoes">${cartao('#/m/doencas/az', 'Todas as doenças (A–Z)', '#0f766e', 'buscar', it.length + ' doenças')}${cartao('#/m/doencas/raras', 'Doenças raras', '#a21caf', 'diagnapp', it.filter(([p]) => p.bloco === 'Doenças raras').length + ' doenças')}</div>
+      <h2>Por especialidade</h2>
+      <div class="cartoes">${esps.map((e, k) => cartao('#/m/doencas/e/' + encodeURIComponent(e), e, COR_ESP[k % COR_ESP.length], icoSistema(e), n(e) + (n(e) === 1 ? ' doença' : ' doenças'))).join('')}</div></div>`;
+  },
+  depois(sub) {
+    if (sub[0] !== undefined) return;
+    $('#qDoe').oninput = e => {
+      const q = norm(e.target.value).trim(), termos = q.split(/\s+/);
+      $('#cDoe').hidden = !!q;
+      if (!q) { $('#rDoe').innerHTML = ''; return; }
+      const l = doencas().map(([p, i]) => { const t = norm(p.titulo + ' ' + (p.cid || '')), c = norm(p.texto + ' ' + p.esp);
+        const ok = termos.every(x => t.includes(x) || c.includes(x)); return ok ? [p, i, termos.filter(x => t.includes(x)).length] : null; })
+        .filter(Boolean).sort((a, c) => c[2] - a[2] || a[0].titulo.localeCompare(c[0].titulo, 'pt'));
+      $('#rDoe').innerHTML = l.length ? `<p class="mut">${l.length} resultado${l.length > 1 ? 's' : ''}</p><ul class="lista card">${l.map(linhaDoenca).join('')}</ul>` : '<p class="mut">Nada encontrado.</p>';
+    };
+  }
+});
+
 /* ===================== 1. Especialidades (protocolos) ===================== */
 registrar({
   id: 'especialidades', nome: 'Especialidades', icone: '⚕️', cor: '#2fa860',
@@ -30,17 +88,7 @@ registrar({
         <div class="cartoes">${sis.map(s => cartao(`#/m/especialidades/b/${encodeURIComponent(b)}/${encodeURIComponent(s)}`, s, cor, icoSistema(s), doBloco.filter(([p]) => p.sistema === s).length + ' condiç' + (doBloco.filter(([p]) => p.sistema === s).length === 1 ? 'ão' : 'ões'))).join('')}</div>`;
     }
     if (sub[0] !== undefined) {
-      const p = it[+sub[0]]; if (!p) return '<p>Não encontrado.</p>';
-      const refs = (DB.diretrizes?.itens || {})[p.titulo] || [];
-      const corpo = p.doenca ? (() => {
-        const partes = p.texto.split(/\n(?=## )/).slice(1).map(x => { const i = x.indexOf('\n'); return [x.slice(3, i), x.slice(i + 1)]; });
-        return `<div class="acc">${partes.map(([t, v], k) => `<details${k < 1 ? ' open' : ''}><summary>${esc(t)}</summary><div>${md(v)}</div></details>`).join('')}</div>`;
-      })() : md(p.texto);
-      return `
-        <div class="card">${botaoFav('#/m/especialidades/' + sub[0], p.titulo)}<span class="tag">${esc(p.bloco)}</span><span class="tag">${esc(p.sistema)}</span>${p.cid ? `<span class="tag">CID-10 ${esc(p.cid)}</span>` : ''}<h1>${esc(p.titulo)}</h1>${corpo}</div>
-        ${refs.length ? `<h2>Diretrizes e revisões mais recentes</h2><ul class="lista card atual">${refs.map(r => `<li><a target="_blank" rel="noopener" href="${r.doi ? 'https://doi.org/' + esc(r.doi) : 'https://pubmed.ncbi.nlm.nih.gov/' + esc(r.pmid) + '/'}">${esc(r.t)}<br><small>${esc(r.j)} · ${esc(r.d)}</small></a></li>`).join('')}</ul>
-          <p class="mut" style="font-size:12px">Lista atualizada automaticamente toda semana (PubMed) · ${esc(DB.diretrizes.versao || '')}</p>` : ''}
-        <p class="aviso">${esc(DB.protocolos.fonte || '')}</p>`;
+      return telaCondicao(+sub[0], '#/m/especialidades/' + sub[0]);
     }
     const blocos = DB.protocolos.blocos || [...new Set(it.map(p => p.bloco))];
     return `<h1>Especialidades</h1><div class="buscaMod">${ico('buscar')}<input id="qEsp" type="search" placeholder="Busque uma condição"></div>

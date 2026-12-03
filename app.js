@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.8.0';
+const APP_VERSAO = '2.9.0';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -145,7 +145,7 @@ function indiceBusca() {
   const r = [];
   MODULOS.forEach(m => r.push({t: m.nome, s: 'Ferramenta', rota: '#/m/' + m.id}));
   (DB.medicamentos.itens || []).forEach((x, i) => r.push({t: x.nome, s: 'Bula · ' + x.classe, rota: '#/m/bulas/' + i, extra: x.classe}));
-  (DB.protocolos.itens || []).forEach((x, i) => r.push({t: x.titulo, s: x.bloco + ' · ' + x.sistema, rota: '#/m/especialidades/' + i}));
+  (DB.protocolos.itens || []).forEach((x, i) => r.push(x.esp ? {t: x.titulo, s: 'Doença · ' + x.esp, rota: '#/m/doencas/d/' + i, extra: x.cid} : {t: x.titulo, s: x.bloco + ' · ' + x.sistema, rota: '#/m/especialidades/' + i}));
   (DB.antimicrobianos.itens || []).forEach((x, i) => r.push({t: x.sindrome, s: 'Antimicrobiano · ' + x.grupo, rota: '#/m/atb/' + i}));
   (DB.antimicrobianos.patogenos || []).forEach((x, i) => r.push({t: x.nome, s: 'Patógeno · ' + x.tipo, rota: '#/m/atb/pp/' + i}));
   (DB.procedimentos.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Procedimento', rota: '#/m/proced/' + i}));
@@ -247,6 +247,7 @@ function rotear() {
     const m = MODULOS.find(x => x.id === partes[1]);
     if (!m) { location.hash = '#/'; return; }
     const sub = partes.slice(2).map(decodeURIComponent);
+    if (m.id === 'doencas') aba = 'doencas';
     app.innerHTML = `<a class="voltar" href="${sub.length ? '#/m/' + m.id : '#/'}">‹ Voltar</a>` + m.render(sub);
     if (m.depois) limparTela = m.depois(sub) || null;
   }

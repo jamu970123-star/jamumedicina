@@ -1,5 +1,6 @@
 /* Ícones de linha (SVG) e paleta dos módulos */
 const ICONES = {
+  doencas: '<rect x="5" y="3.5" width="14" height="17.5" rx="2.5" class="d"/><path d="M9 3.5h6v3H9z"/><path d="M12 10.5v6M9 13.5h6"/>',
   especialidades: '<path d="M5 3v5a6 6 0 0 0 12 0V3"/><path d="M11 14v1a5 5 0 0 0 10 0v-2"/><circle cx="21" cy="11" r="2" class="d"/>',
   flashcards: '<rect x="3" y="7" width="14" height="14" rx="2" class="d"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',
   diagnapp: '<circle cx="10" cy="10" r="7" class="d"/><path d="m21 21-5.5-5.5"/><path d="M6 10h1.5l1.2-2.2 2 4.4 1.3-2.2H14"/>',
@@ -52,7 +53,7 @@ const ICONES = {
 };
 // [fundo pastel, cor do ícone]
 const CORES = {
-  especialidades: ['#d5f5e3', '#1e8a5a'], flashcards: ['#e3e4fd', '#4f52c9'], diagnapp: ['#fdefc8', '#b7791f'], bulas: ['#fde0ec', '#c03d7b'],
+  doencas: ['#ccf2ec', '#0f766e'], especialidades: ['#d5f5e3', '#1e8a5a'], flashcards: ['#e3e4fd', '#4f52c9'], diagnapp: ['#fdefc8', '#b7791f'], bulas: ['#fde0ec', '#c03d7b'],
   doses: ['#ffe4d2', '#d1661f'], hidro: ['#d6effc', '#1f7fb8'], iot: ['#d3f3ee', '#178f80'], pcr: ['#fddcdc', '#d23b3b'],
   infusoes: ['#dce8fe', '#3667d6'], crescimento: ['#ebe1fd', '#7444d0'], gaso: ['#fcdde3', '#c62a4c'], atb: ['#dcf6dc', '#2f8f3a'],
   proced: ['#e4e9f0', '#4d5d73'], noticias: ['#d9edf9', '#2278ad'], interacoes: ['#f2e1fb', '#9440c4'], calc: ['#d4f1ec', '#1f8072'],
@@ -67,5 +68,5 @@ const ICO_SISTEMA = [[/cardio/i, 'cardio'], [/pneumo|respirat/i, 'iot'], [/endoc
   [/infec|infecto/i, 'atb'], [/neuro|psiq/i, 'cerebro'], [/hemato/i, 'gaso'], [/reumato/i, 'osso'], [/trauma/i, 'curativo'], [/periop/i, 'prescricoes'], [/toxico/i, 'exames'],
   [/alergia/i, 'pcr'], [/ginecologia geral/i, 'utero'], [/masto|rastre/i, 'diagnapp'], [/pré-natal/i, 'calendario'], [/parto|neonat/i, 'bebe'], [/obstétric/i, 'pcr'],
   [/puericult/i, 'doses'], [/hábitos/i, 'maocoracao'], [/imuniz/i, 'vacinas'], [/odonto/i, 'dente'], [/dermato/i, 'curativo'], [/onco/i, 'exames'], [/oftalmo/i, 'buscar'], [/ortoped/i, 'osso'], [/vascular/i, 'cardio'],
-  [/otorrino/i, 'iot'], [/colopro|hérnia/i, 'bisturi'], [/hepato/i, 'estomago'], [/genétic|erros inatos/i, 'diagnapp'], [/imuno/i, 'virus']];
+  [/otorrino/i, 'iot'], [/colopro|hérnia/i, 'bisturi'], [/hepato/i, 'estomago'], [/genétic|erros inatos/i, 'diagnapp'], [/imuno|alergia/i, 'virus'], [/urolog/i, 'rim'], [/pediatria/i, 'doses'], [/ginecologia/i, 'utero'], [/obstetr/i, 'bebe'], [/cirurgia/i, 'bisturi']];
 const icoSistema = n => (ICO_SISTEMA.find(([r]) => r.test(n)) || [0, 'especialidades'])[1];
