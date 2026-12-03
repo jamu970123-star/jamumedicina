@@ -1253,30 +1253,94 @@ registrar({
 });
 
 /* ===================== 14. Interações ===================== */
+const IX_G = {contraindicada: ['#881337', 'Contraindicada', 0], grave: ['#dc2626', 'Grave', 1], moderada: ['#a16207', 'Moderada', 2], leve: ['#0f766e', 'Leve', 3]};
+const IX_T = {QT: 'Prolonga o QT (risco conhecido)', qt: 'Pode prolongar o QT', SERO: 'Serotoninérgico', IMAO: 'Inibidor da MAO', IMAOF: 'Efeito IMAO (fraco)', ACO: 'Anticoagulante', VARF: 'Antagonista da vitamina K',
+  APL: 'Antiagregante plaquetário', AINE: 'Anti-inflamatório não esteroide', SANG: 'Aumenta o risco de sangramento', CORT: 'Corticoide sistêmico', K: 'Eleva o potássio', SRAA: 'Bloqueia o sistema renina-angiotensina',
+  DEPK: 'Reduz potássio/magnésio', DIG: 'Digitálico', TZ: 'Diurético tiazídico', LIT: 'Lítio', SNC: 'Depressor do SNC', OPI: 'Opioide', BZD: 'Benzodiazepínico', ACH: 'Anticolinérgico', DONE: 'Anticolinesterásico',
+  PDE5: 'Inibidor da PDE-5', NIT: 'Nitrato / doador de óxido nítrico', ALFA: 'Alfabloqueador', BRADI: 'Reduz FC / condução AV', BB: 'Betabloqueador', BCCND: 'Bloqueador de cálcio não di-hidropiridínico',
+  NEFRO: 'Nefrotóxico', OTO: 'Ototóxico', HIPOGLI: 'Hipoglicemiante', FQ: 'Fluoroquinolona', I3A4F: 'Inibidor potente do CYP3A4', I3A4M: 'Inibidor moderado do CYP3A4', S3A4: 'Metabolizado pelo CYP3A4',
+  S3A4X: 'Substrato sensível do CYP3A4', IND: 'Indutor enzimático', I2C9: 'Inibidor do CYP2C9', I2D6: 'Inibidor do CYP2D6', P2D6: 'Ativado pelo CYP2D6', I1A2: 'Inibidor do CYP1A2', S1A2: 'Metabolizado pelo CYP1A2',
+  PGPI: 'Inibidor da glicoproteína-P', PGPS: 'Substrato da glicoproteína-P', CAT: 'Cátion polivalente (quelação)', QUEL: 'Absorção reduzida por cátions', MTX: 'Antifolato', ALOP: 'Inibidor da xantina oxidase',
+  TIOP: 'Tiopurina', MIELO: 'Mielotóxico', CONV: 'Reduz o limiar convulsivo', CARB: 'Carbapenêmico', VALP: 'Valproato', DOPA: 'Antidopaminérgico', DOPAAP: 'Antipsicótico (antidopaminérgico)', LEVO: 'Dopaminérgico', SIMP: 'Simpaticomimético'};
+let IX = null;
+function ixBase() {
+  const d = DB.interacoes || {};
+  if (IX && IX.d === d) return IX;
+  let far = d.farmacos, regras = d.regras || [], pares = d.pares;
+  if (!far) { // formato antigo (só pares)
+    const n = [...new Set((d.itens || []).flatMap(i => [i.a, i.b]))];
+    far = n.map(x => [x, 'Medicamento', [], []]); pares = (d.itens || []).map(i => [i.a, i.b, i.grav, i.efeito, i.conduta]);
+  }
+  const P = new Map(); (pares || []).forEach(p => P.set([p[0], p[1]].sort().join('|'), p));
+  const F = new Map(far.map(f => [f[0], f]));
+  return (IX = {d, far, regras, P, F});
+}
+function ixPar(a, b) {
+  const {regras, P, F} = ixBase(), x = F.get(a), y = F.get(b); if (!x || !y || a === b) return null;
+  const it = [], p = P.get([a, b].sort().join('|'));
+  if (p) it.push({g: p[2], mec: 'Interação descrita para este par', ef: p[3], co: p[4], esp: 1});
+  for (const r of regras) if ((x[2].includes(r[0]) && y[2].includes(r[1])) || (x[2].includes(r[1]) && y[2].includes(r[0]))) it.push({g: r[2], mec: r[3], ef: r[4], co: r[5]});
+  if (!it.length) return null;
+  it.sort((u, v) => IX_G[u.g][2] - IX_G[v.g][2] || (v.esp || 0) - (u.esp || 0));
+  return {a, b, g: it[0].g, it};
+}
+const ixSel = g => `<span class="ix-g" style="--g:${IX_G[g][0]}">${IX_G[g][1]}</span>`;
+function ixCard(r, foco) {
+  const outro = foco ? (r.a === foco ? r.b : r.a) : null;
+  return `<details class="ix-c" style="--g:${IX_G[r.g][0]}"${foco ? '' : ' open'}><summary><span class="ix-bar"></span><span class="ix-tt"><b>${foco ? esc(outro) : `${esc(r.a)} <i>+</i> ${esc(r.b)}`}</b><small>${esc(r.it[0].ef)}</small></span>${ixSel(r.g)}</summary>
+    ${r.it.map(i => `<div class="ix-m"><div class="ix-mh">${ixSel(i.g)}<em>${esc(i.mec)}</em></div><p>${esc(i.ef)}</p><p class="ix-co"><b>Conduta:</b> ${esc(i.co)}</p></div>`).join('')}</details>`;
+}
 registrar({
   id: 'interacoes', nome: 'Interações', icone: '🧪', cor: '#1d6f9a',
-  render(sub) {
-    const nomes = [...new Set((DB.interacoes.itens || []).flatMap(i => [i.a, i.b]))].sort((a, b) => a.localeCompare(b, 'pt'));
-    return `<h1>Interações medicamentosas</h1><div class="card"><label for="iAdd">Adicionar medicamento</label>
-      <input id="iAdd" list="iNomes" placeholder="Digite e escolha"><datalist id="iNomes">${nomes.map(n => `<option value="${esc(n)}">`).join('')}</datalist>
-      <div id="iSel" style="margin-top:10px"></div></div><div id="iRes"></div><p class="aviso">${esc(DB.interacoes.fonte)}</p>`;
+  render() {
+    const {far, d} = ixBase();
+    const cls = {}; far.forEach(f => (cls[f[1]] = cls[f[1]] || []).push(f[0]));
+    return `<div id="ixW"><h1>Interações medicamentosas</h1><p class="cl-sub">${far.length} fármacos · ${(d.total || 0).toLocaleString('pt-BR')} combinações com interação descrita</p>
+      <div class="ix-busca"><div class="buscaMod">${ico('buscar')}<input id="iAdd" type="search" placeholder="Adicionar fármaco, sinônimo ou classe" autocomplete="off"></div><ul id="iSug" class="ix-sug" hidden></ul></div>
+      <div id="iSel" class="ix-sel"></div>
+      <div id="iRes"></div>
+      <section id="iExp"><h2 class="ix-h">Explorar por classe</h2><div class="ix-cls">${Object.keys(cls).sort((a, b) => a.localeCompare(b, 'pt')).map(c => `<details><summary>${esc(c)} <span>${cls[c].length}</span></summary><div>${cls[c].sort((a, b) => a.localeCompare(b, 'pt')).map(n => `<button type="button" data-add="${esc(n)}">${esc(n)}</button>`).join('')}</div></details>`).join('')}</div></section>
+      <p class="aviso">${esc(d.fonte || '')}</p></div>`;
   },
   depois(sub) {
-    const nomes = new Set((DB.interacoes.itens || []).flatMap(i => [i.a, i.b]));
-    let escolhidos = [];
-    if (sub[0]) { const base = norm(sub[0].split(/[ (]/)[0]); const achado = [...nomes].find(n => norm(n).startsWith(base)); if (achado) escolhidos.push(achado); }
+    const {far, F} = ixBase();
+    const idx = far.map(f => [f[0], norm([f[0], f[1], ...f[3]].join(' '))]);
+    let sel = [];
+    if (sub[0]) { const q = norm(decodeURIComponent(sub[0]).split(/[ (]/)[0]); const a = far.find(f => norm(f[0]).startsWith(q)) || far.find(f => f[3].some(s => norm(s).startsWith(q))); if (a) sel.push(a[0]); }
+    const add = n => { if (F.has(n) && !sel.includes(n)) sel.push(n); $('#iAdd').value = ''; $('#iSug').hidden = true; desenha(); };
     const desenha = () => {
-      $('#iSel').innerHTML = escolhidos.map((n, i) => `<span class="tag" style="font-size:14px">${esc(n)} <a href="#" data-rm="${i}">✕</a></span>`).join('') || '<span class="mut">Nenhum selecionado.</span>';
-      const ordem = {grave: 0, moderada: 1, leve: 2};
-      let res;
-      if (escolhidos.length === 1) res = DB.interacoes.itens.filter(i => i.a === escolhidos[0] || i.b === escolhidos[0]);
-      else res = DB.interacoes.itens.filter(i => escolhidos.includes(i.a) && escolhidos.includes(i.b));
-      res.sort((a, b) => ordem[a.grav] - ordem[b.grav]);
-      $('#iRes').innerHTML = !escolhidos.length ? '' : res.length ? res.map(i => `<div class="card"><span class="tag grav-${i.grav}">${i.grav}</span> <b>${esc(i.a)} + ${esc(i.b)}</b><p>${esc(i.efeito)}</p><p class="mut">Conduta: ${esc(i.conduta)}</p></div>`).join('')
-        : `<div class="card mut">Nenhuma interação ${escolhidos.length > 1 ? 'entre os selecionados ' : ''}na base. Isso não garante ausência de interação — consulte a bula.</div>`;
+      $('#iSel').innerHTML = sel.map((n, i) => `<span class="ix-chip">${esc(n)}<button type="button" data-rm="${i}" aria-label="Remover ${esc(n)}">✕</button></span>`).join('') + (sel.length > 1 ? '<button type="button" class="ix-limpa" id="iLimpa">Limpar tudo</button>' : '');
+      $('#iExp').hidden = !!sel.length;
+      const R = $('#iRes');
+      if (!sel.length) { R.innerHTML = '<div class="ix-vazio"><b>Como usar</b><p>Adicione um fármaco para ver o perfil e todas as interações conhecidas, ou adicione dois ou mais para checar a prescrição inteira.</p></div>'; return; }
+      const cont = l => { const c = {}; l.forEach(r => c[r.g] = (c[r.g] || 0) + 1); return `<div class="ix-sum">${Object.keys(IX_G).map(g => `<div style="--g:${IX_G[g][0]}" class="${c[g] ? '' : 'z'}"><b>${c[g] || 0}</b><span>${IX_G[g][1]}</span></div>`).join('')}</div>`; };
+      if (sel.length === 1) {
+        const f = F.get(sel[0]), l = far.map(o => ixPar(f[0], o[0])).filter(Boolean).sort((u, v) => IX_G[u.g][2] - IX_G[v.g][2] || (u.a === f[0] ? u.b : u.a).localeCompare(v.a === f[0] ? v.b : v.a, 'pt'));
+        R.innerHTML = `<div class="ix-perfil"><small>${esc(f[1])}</small><h2>${esc(f[0])}</h2>${f[3].length ? `<p class="mut">Também: ${esc(f[3].join(', '))}</p>` : ''}
+          ${f[2].length ? `<div class="ix-tags">${f[2].map(t => `<span>${esc(IX_T[t] || t)}</span>`).join('')}</div>` : ''}</div>
+          ${cont(l)}${l.length ? Object.keys(IX_G).filter(g => l.some(r => r.g === g)).map(g => `<h3 class="ix-gh" style="--g:${IX_G[g][0]}">${IX_G[g][1]} · ${l.filter(r => r.g === g).length}</h3>${l.filter(r => r.g === g).map(r => ixCard(r, f[0])).join('')}`).join('')
+          : '<div class="ix-vazio">Nenhuma interação relevante na base. Isso não garante ausência de interação — consulte a bula.</div>'}`;
+        return;
+      }
+      const l = []; for (let i = 0; i < sel.length; i++) for (let j = i + 1; j < sel.length; j++) { const r = ixPar(sel[i], sel[j]); if (r) l.push(r); }
+      l.sort((u, v) => IX_G[u.g][2] - IX_G[v.g][2]);
+      const np = sel.length * (sel.length - 1) / 2;
+      R.innerHTML = `<p class="ix-resumo">${np} combinaç${np > 1 ? 'ões' : 'ão'} analisada${np > 1 ? 's' : ''} · ${l.length} com interação</p>${cont(l)}
+        ${l.length ? l.map(r => ixCard(r)).join('') : '<div class="ix-vazio ok"><b>Nenhuma interação na base entre os selecionados.</b><p>Isso não garante ausência de interação — confira a bula.</p></div>'}`;
     };
-    $('#iAdd').onchange = e => { const x = [...nomes].find(n => norm(n) === norm(e.target.value)); if (x && !escolhidos.includes(x)) escolhidos.push(x); e.target.value = ''; desenha(); };
-    $('#iSel').onclick = e => { const r = e.target.dataset.rm; if (r !== undefined) { e.preventDefault(); escolhidos.splice(+r, 1); desenha(); } };
+    $('#iAdd').oninput = e => {
+      const q = norm(e.target.value).trim(), U = $('#iSug');
+      if (!q) { U.hidden = true; return; }
+      const m = idx.filter(([n, t]) => t.includes(q) && !sel.includes(n)).sort((a, b) => (norm(a[0]).startsWith(q) ? 0 : 1) - (norm(b[0]).startsWith(q) ? 0 : 1) || a[0].localeCompare(b[0], 'pt')).slice(0, 12);
+      U.innerHTML = m.length ? m.map(([n]) => `<li><button type="button" data-add="${esc(n)}"><b>${esc(n)}</b><small>${esc(F.get(n)[1])}</small></button></li>`).join('') : '<li class="mut ix-nd">Fármaco não encontrado na base.</li>';
+      U.hidden = false;
+    };
+    $('#iAdd').onkeydown = e => { if (e.key === 'Enter') { const b = $('#iSug button'); if (b) { e.preventDefault(); add(b.dataset.add); } } };
+    $('#ixW').onclick = e => {
+      const a = e.target.closest('[data-add]'); if (a) { add(a.dataset.add); return; }
+      const r = e.target.closest('[data-rm]'); if (r) { sel.splice(+r.dataset.rm, 1); desenha(); return; }
+      if (e.target.id === 'iLimpa') { sel = []; desenha(); }
+    };
     desenha();
   }
 });

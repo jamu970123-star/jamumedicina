@@ -1,0 +1,69 @@
+# marcadorA|marcadorB|gravidade|mecanismo|efeito|conduta
+QT|QT|grave|Farmacodinâmico|Prolongamento aditivo do intervalo QT, com risco de torsades de pointes e morte súbita.|Evitar a associação. Se indispensável: ECG basal e seriado, manter K ≥ 4 e Mg ≥ 2, evitar outros fatores de risco (bradicardia, hipocalemia).
+QT|qt|moderada|Farmacodinâmico|Possível prolongamento aditivo do QT.|ECG antes e após iniciar; corrigir K e Mg; cautela em cardiopatas, idosos e mulheres.
+qt|qt|leve|Farmacodinâmico|Pequeno risco aditivo de prolongamento do QT.|Considerar ECG em pacientes com fatores de risco (cardiopatia, distúrbio eletrolítico, QTc basal longo).
+DEPK|QT|moderada|Farmacodinâmico|Hipocalemia/hipomagnesemia induzida pelo diurético ou corticoide potencializa o risco de torsades.|Monitorar e repor K e Mg; ECG se outros fatores de risco.
+SERO|SERO|moderada|Farmacodinâmico|Risco de síndrome serotoninérgica (agitação, tremor, clônus, hipertermia, diarreia).|Usar menores doses, orientar sinais de alarme; evitar associações múltiplas, sobretudo ao iniciar ou aumentar doses.
+IMAO|SERO|contraindicada|Farmacodinâmico|Síndrome serotoninérgica grave e potencialmente fatal.|Contraindicado. Respeitar intervalo de 14 dias após IMAO (5 semanas após fluoxetina).
+IMAOF|SERO|grave|Farmacodinâmico|Linezolida tem efeito IMAO: risco de síndrome serotoninérgica.|Evitar; se necessário, monitorar de perto por 2 semanas ou suspender o serotoninérgico.
+IMAO|SIMP|contraindicada|Farmacodinâmico|Crise hipertensiva grave.|Contraindicado.
+IMAOF|SIMP|grave|Farmacodinâmico|Elevação importante da pressão arterial.|Evitar; monitorar PA.
+IMAO|LEVO|grave|Farmacodinâmico|Crise hipertensiva (IMAO não seletivo); com selegilina, potencialização dopaminérgica.|Usar apenas IMAO-B em dose habitual; monitorar PA e discinesias.
+ACO|ACO|grave|Farmacodinâmico|Dupla anticoagulação: alto risco de sangramento.|Evitar, exceto na transição programada entre anticoagulantes (respeitar o esquema de troca).
+ACO|APL|grave|Farmacodinâmico|Risco aditivo de sangramento maior.|Associar apenas com indicação formal (ex.: stent recente), pelo menor tempo; considerar IBP.
+ACO|AINE|grave|Farmacodinâmico|Sangramento digestivo e aumento do efeito anticoagulante.|Evitar AINE; preferir paracetamol/dipirona. Se inevitável: curto prazo e IBP.
+ACO|SANG|moderada|Farmacodinâmico|ISRS/IRSN reduzem a agregação plaquetária: aumento de sangramento.|Monitorar sangramento (e RNI se varfarina); considerar IBP.
+APL|APL|moderada|Farmacodinâmico|Dupla antiagregação aumenta sangramento (frequentemente intencional após SCA/stent).|Confirmar indicação e duração; considerar IBP.
+APL|AINE|moderada|Farmacodinâmico|Aumento do risco de sangramento gastrointestinal.|Evitar AINE em uso crônico; IBP se necessário.
+APL|SANG|moderada|Farmacodinâmico|Risco aumentado de sangramento.|Considerar IBP; orientar sinais de sangramento.
+AINE|AINE|moderada|Farmacodinâmico|Duplicidade terapêutica: mais toxicidade GI e renal sem ganho analgésico.|Não associar AINEs.
+AINE|SANG|moderada|Farmacodinâmico|Aumento de sangramento gastrointestinal.|Considerar IBP; preferir analgésico não AINE.
+AINE|CORT|moderada|Farmacodinâmico|Aumento do risco de úlcera e sangramento gastrointestinal.|Associar IBP; menor dose e tempo.
+AINE|SRAA|moderada|Farmacodinâmico|Redução do efeito anti-hipertensivo e risco de lesão renal aguda e hipercalemia.|Evitar em uso prolongado; monitorar creatinina e K, sobretudo em idosos e com diurético ("tríplice ameaça").
+AINE|DEPK|moderada|Farmacodinâmico|Redução do efeito diurético/anti-hipertensivo e risco renal.|Evitar AINE; monitorar função renal e PA.
+AINE|K|moderada|Farmacodinâmico|Risco de hipercalemia e piora da função renal.|Monitorar K e creatinina.
+AINE|LIT|grave|Farmacocinético|AINE reduz a excreção renal de lítio: intoxicação.|Evitar; se necessário, reduzir lítio e dosar litemia em 5–7 dias.
+AINE|MTX|grave|Farmacocinético|Redução da eliminação do metotrexato: mielotoxicidade e mucosite.|Evitar com metotrexato em dose oncológica; em dose baixa (artrite), monitorar hemograma e função renal.
+K|K|moderada|Farmacodinâmico|Risco aditivo de hipercalemia.|Monitorar K e creatinina em 1 semana; cautela se TFG < 45, diabetes ou idoso.
+SRAA|SRAA|grave|Farmacodinâmico|Duplo bloqueio do SRAA: hipercalemia, lesão renal aguda e hipotensão sem benefício clínico.|Evitar associação (IECA + BRA ou duplicidade).
+SRAA|LIT|grave|Farmacocinético|Aumento dos níveis de lítio (redução da excreção).|Reduzir dose de lítio e monitorar litemia.
+TZ|LIT|grave|Farmacocinético|Tiazídicos aumentam a litemia em 25–40%: intoxicação.|Evitar; se necessário, reduzir lítio em ~50% e dosar litemia.
+DEPK|DIG|grave|Farmacodinâmico|Hipocalemia/hipomagnesemia aumenta a toxicidade digitálica (arritmias).|Manter K 4–5 e Mg normal; monitorar digoxinemia e ECG.
+BB|BCCND|grave|Farmacodinâmico|Bradicardia grave, bloqueio AV e depressão miocárdica.|Evitar (sobretudo verapamil IV com betabloqueador); se necessário, monitorar FC, PR e PA.
+BRADI|BRADI|moderada|Farmacodinâmico|Efeito aditivo sobre frequência cardíaca e condução AV.|Monitorar FC e ECG; atenção a síncope e bloqueios.
+PDE5|NIT|contraindicada|Farmacodinâmico|Hipotensão grave e refratária.|Contraindicado. Intervalo mínimo: 24 h (sildenafila) ou 48 h (tadalafila) para usar nitrato.
+PDE5|ALFA|moderada|Farmacodinâmico|Hipotensão ortostática sintomática.|Iniciar com dose baixa, paciente estável no alfabloqueador; separar tomadas.
+SNC|SNC|moderada|Farmacodinâmico|Depressão aditiva do sistema nervoso central: sedação, quedas, depressão respiratória.|Usar menores doses; orientar não dirigir; cautela em idosos.
+OPI|BZD|grave|Farmacodinâmico|Depressão respiratória profunda, coma e morte (alerta da FDA/Anvisa).|Evitar; se necessário, menores doses, monitorizar SpO₂/FR e ter naloxona disponível.
+OPI|OPI|moderada|Farmacodinâmico|Duplicidade opioide: depressão respiratória e sedação.|Evitar dois opioides de horário; resgate de curta ação apenas com protocolo.
+ACH|ACH|moderada|Farmacodinâmico|Carga anticolinérgica aditiva: delirium, retenção urinária, constipação, taquicardia (especialmente em idosos).|Reduzir o número de anticolinérgicos; preferir alternativas (critérios de Beers).
+ACH|DONE|moderada|Farmacodinâmico|Anticolinérgicos antagonizam o efeito do anticolinesterásico.|Evitar anticolinérgicos em pacientes com demência.
+NEFRO|NEFRO|moderada|Farmacodinâmico|Nefrotoxicidade aditiva.|Monitorar creatinina e diurese; hidratação; ajustar doses; evitar associação se possível.
+OTO|OTO|moderada|Farmacodinâmico|Ototoxicidade aditiva (perda auditiva, zumbido).|Evitar doses altas de diurético de alça com aminoglicosídeo; monitorar função auditiva e renal.
+HIPOGLI|HIPOGLI|moderada|Farmacodinâmico|Risco aumentado de hipoglicemia.|Ajustar doses; monitorar glicemia capilar.
+HIPOGLI|FQ|moderada|Farmacodinâmico|Fluoroquinolonas causam disglicemia (hipoglicemia grave e hiperglicemia).|Monitorar glicemia; preferir outra classe em diabéticos em uso de insulina/sulfonilureia.
+HIPOGLI|BB|leve|Farmacodinâmico|Betabloqueadores mascaram sinais adrenérgicos da hipoglicemia (tremor, taquicardia).|Orientar automonitorização; preferir betabloqueadores cardiosseletivos.
+HIPOGLI|CORT|moderada|Farmacodinâmico|Corticoide eleva a glicemia e antagoniza o hipoglicemiante.|Monitorar glicemia; ajustar insulina (sobretudo à tarde com prednisona pela manhã).
+CORT|FQ|moderada|Farmacodinâmico|Risco aumentado de tendinite e ruptura de tendão (sobretudo > 60 anos).|Evitar associação; orientar suspender se dor tendínea.
+I3A4F|S3A4|grave|Farmacocinético (CYP3A4)|Inibidor potente do CYP3A4 eleva muito os níveis do substrato (toxicidade).|Evitar ou reduzir a dose do substrato com monitorização; considerar alternativa não metabolizada pelo CYP3A4.
+I3A4F|S3A4X|contraindicada|Farmacocinético (CYP3A4)|Aumento extremo dos níveis do fármaco sensível ao CYP3A4 (ex.: rabdomiólise com estatinas, bradicardia com ivabradina, sangramento com ticagrelor, toxicidade da colchicina).|Contraindicado. Suspender temporariamente o substrato ou trocar por alternativa.
+I3A4M|S3A4X|grave|Farmacocinético (CYP3A4)|Aumento importante dos níveis do substrato.|Evitar ou usar dose máxima reduzida (ex.: sinvastatina ≤ 20 mg); monitorar toxicidade.
+I3A4M|S3A4|moderada|Farmacocinético (CYP3A4)|Aumento moderado dos níveis do substrato.|Monitorar efeitos adversos; considerar redução de dose.
+IND|S3A4|grave|Farmacocinético (indução enzimática)|Indutor enzimático reduz muito os níveis do substrato: perda de eficácia (falha contraceptiva, trombose, rejeição, falha analgésica).|Evitar; trocar por alternativa ou ajustar dose com monitorização. Efeito persiste 2–4 semanas após suspender o indutor.
+IND|S3A4X|grave|Farmacocinético (indução enzimática)|Redução importante dos níveis e da eficácia do substrato.|Evitar associação ou ajustar dose com monitorização.
+IND|VARF|grave|Farmacocinético (indução enzimática)|Redução acentuada do RNI (perda do efeito anticoagulante); RNI sobe ao suspender o indutor.|Monitorar RNI semanalmente; ajustar varfarina ao iniciar e ao suspender.
+IND|ACO|grave|Farmacocinético (indução enzimática/P-gp)|Redução dos níveis dos anticoagulantes diretos: risco de trombose.|Evitar anticoagulantes diretos com indutores potentes; preferir varfarina ou heparina.
+I2C9|VARF|grave|Farmacocinético (CYP2C9)|Inibição do metabolismo da varfarina: aumento do RNI e sangramento.|Evitar ou reduzir varfarina 25–50% e dosar RNI em 3–5 dias.
+I2D6|P2D6|moderada|Farmacocinético (CYP2D6)|Inibição do CYP2D6 reduz a conversão em metabólito ativo (menor analgesia com codeína/tramadol; menor eficácia do tamoxifeno).|Preferir alternativa; com tamoxifeno, evitar paroxetina/fluoxetina/bupropiona.
+I1A2|S1A2|grave|Farmacocinético (CYP1A2)|Aumento importante dos níveis do substrato (ex.: teofilina — convulsões/arritmias; clozapina — sedação e convulsões).|Evitar ou reduzir a dose e monitorar níveis/toxicidade.
+PGPI|PGPS|grave|Farmacocinético (glicoproteína-P)|Inibição da glicoproteína-P eleva os níveis (toxicidade digitálica, sangramento com anticoagulantes diretos, toxicidade da colchicina).|Reduzir dose ou evitar; monitorar níveis (digoxina) ou sangramento.
+CAT|QUEL|moderada|Farmacocinético (absorção)|Cátions polivalentes (Ca, Fe, Mg, Al, Zn) formam quelatos e reduzem muito a absorção.|Separar as tomadas: quinolona/tetraciclina 2 h antes ou 6 h depois; levotiroxina 4 h; bifosfonato 30–60 min antes, em jejum.
+MTX|MIELO|moderada|Farmacodinâmico|Mielossupressão aditiva.|Monitorar hemograma.
+MIELO|MIELO|moderada|Farmacodinâmico|Mielotoxicidade aditiva (neutropenia, anemia, plaquetopenia).|Monitorar hemograma periodicamente.
+ALOP|TIOP|grave|Farmacocinético (xantina oxidase)|Alopurinol bloqueia o metabolismo da azatioprina/mercaptopurina: mielossupressão grave.|Evitar; se inevitável, reduzir azatioprina para 25–33% da dose e monitorar hemograma.
+CONV|CONV|moderada|Farmacodinâmico|Redução aditiva do limiar convulsivo.|Cautela em epilépticos, alcoolistas e na insuficiência renal; evitar doses altas.
+CARB|VALP|grave|Farmacocinético|Carbapenêmicos reduzem drasticamente os níveis de valproato em 24 h: risco de crises convulsivas.|Evitar; usar outro antibiótico ou outro anticonvulsivante durante o tratamento.
+DOPA|DOPA|moderada|Farmacodinâmico|Bloqueio dopaminérgico aditivo: efeitos extrapiramidais e síndrome neuroléptica maligna.|Evitar associação de antidopaminérgicos.
+DOPA|LEVO|grave|Farmacodinâmico|Antagonismo dopaminérgico: piora do parkinsonismo.|Evitar; usar domperidona ou ondansetrona como antiemético.
+DOPAAP|LEVO|moderada|Farmacodinâmico|Antipsicóticos antagonizam a levodopa e pioram o parkinsonismo.|Preferir quetiapina ou clozapina em doses baixas.
+DOPAAP|DOPA|grave|Farmacodinâmico|Efeitos extrapiramidais e risco de síndrome neuroléptica maligna.|Evitar metoclopramida/bromoprida em usuários de antipsicóticos.

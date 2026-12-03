@@ -1,0 +1,123 @@
+# a|b|gravidade|efeito|conduta  (complementam/precisam as regras por mecanismo)
+sinvastatina|genfibrozila|contraindicada|Risco muito elevado de miopatia e rabdomiólise.|Contraindicado. Se fibrato necessário, usar fenofibrato com estatina em dose moderada.
+atorvastatina|genfibrozila|grave|Aumento do risco de miopatia.|Evitar; preferir fenofibrato.
+rosuvastatina|genfibrozila|grave|Dobra os níveis de rosuvastatina: miopatia.|Evitar ou limitar rosuvastatina a 10 mg/dia.
+rosuvastatina|ciclosporina|grave|Aumento de 7 vezes nos níveis de rosuvastatina (OATP1B1).|Limitar rosuvastatina a 5 mg/dia.
+sinvastatina|ciclosporina|contraindicada|Rabdomiólise.|Contraindicado.
+atorvastatina|claritromicina|grave|Aumento dos níveis de atorvastatina.|Limitar atorvastatina a 20 mg/dia ou suspender durante o macrolídeo.
+sinvastatina|verapamil|grave|Aumento dos níveis de sinvastatina.|Não exceder sinvastatina 10 mg/dia.
+sinvastatina|diltiazem|grave|Aumento dos níveis de sinvastatina.|Não exceder sinvastatina 10 mg/dia.
+digoxina|amiodarona|grave|Amiodarona dobra a digoxinemia (P-gp) e soma bradicardia.|Reduzir digoxina em 50% e dosar nível sérico.
+digoxina|verapamil|grave|Aumento da digoxinemia e bloqueio AV.|Reduzir digoxina 30–50%; monitorar FC e nível.
+digoxina|claritromicina|grave|Aumento da digoxinemia (P-gp).|Evitar ou monitorar nível sérico.
+digoxina|espironolactona|leve|Pode interferir em alguns ensaios de digoxina e elevar levemente o nível.|Monitorar digoxinemia.
+clopidogrel|esomeprazol|moderada|Redução da ativação do clopidogrel (CYP2C19).|Preferir pantoprazol.
+clopidogrel|fluoxetina|moderada|Inibição do CYP2C19 reduz a ativação do clopidogrel, além de somar risco de sangramento.|Preferir sertralina ou outro antidepressivo.
+metformina|contraste iodado|moderada|Se houver lesão renal aguda pelo contraste, risco de acidose lática.|Suspender metformina no dia do exame se TFG < 30 ou contraste intra-arterial; reiniciar após 48 h com creatinina estável.
+metformina|álcool|moderada|Aumento do risco de acidose lática e hipoglicemia.|Evitar consumo abusivo.
+paracetamol|álcool|moderada|Uso crônico de álcool aumenta a hepatotoxicidade do paracetamol.|Limitar paracetamol a 2 g/dia em etilistas.
+paracetamol|isoniazida|moderada|Aumento do risco de hepatotoxicidade.|Evitar doses altas; monitorar enzimas hepáticas.
+isoniazida|fenitoína|grave|Isoniazida inibe o metabolismo da fenitoína: intoxicação (ataxia, nistagmo).|Monitorar nível sérico e reduzir dose.
+isoniazida|carbamazepina|grave|Aumento dos níveis de carbamazepina e hepatotoxicidade.|Monitorar nível sérico e enzimas.
+rifampicina|contraceptivo oral combinado|grave|Falha contraceptiva por indução enzimática.|Usar método de barreira ou DIU durante e até 28 dias após.
+carbamazepina|contraceptivo oral combinado|grave|Falha contraceptiva.|Preferir DIU ou acetato de medroxiprogesterona injetável.
+fenitoína|contraceptivo oral combinado|grave|Falha contraceptiva.|Preferir DIU ou método não hormonal.
+lamotrigina|contraceptivo oral combinado|moderada|Estrogênio reduz os níveis de lamotrigina em ~50% (perda do controle de crises); na pausa, os níveis sobem.|Ajustar dose de lamotrigina; preferir regime contínuo ou outro método.
+lamotrigina|ácido valproico|grave|Valproato dobra os níveis de lamotrigina: risco de Stevens-Johnson.|Reduzir lamotrigina à metade e titular lentamente.
+ácido valproico|meropenem|grave|Queda dos níveis de valproato em 24 h: crises convulsivas.|Evitar; trocar antibiótico ou anticonvulsivante.
+ácido valproico|topiramato|moderada|Hiperamonemia e encefalopatia.|Monitorar amônia se sonolência ou confusão.
+carbamazepina|claritromicina|grave|Aumento dos níveis de carbamazepina (toxicidade).|Preferir azitromicina; monitorar nível.
+carbamazepina|fluconazol|moderada|Aumento dos níveis de carbamazepina.|Monitorar nível sérico.
+fenitoína|ácido valproico|moderada|Deslocamento proteico e alteração dos níveis de ambos.|Monitorar fenitoína livre e valproato.
+fenitoína|amiodarona|grave|Aumento dos níveis de fenitoína.|Monitorar nível sérico.
+fenitoína|omeprazol|leve|Pode elevar discretamente a fenitoína.|Monitorar se sintomas.
+lítio|furosemida|moderada|Pode aumentar a litemia (depleção de volume).|Monitorar litemia.
+lítio|metronidazol|moderada|Aumento da litemia.|Monitorar nível sérico.
+metotrexato|sulfametoxazol|grave|Mielossupressão grave (efeito antifolato aditivo e menor excreção).|Evitar associação.
+metotrexato|omeprazol|moderada|Reduz a eliminação do metotrexato em dose alta.|Suspender IBP em ciclos de alta dose; trocar por anti-H2.
+metotrexato|amoxicilina|moderada|Penicilinas reduzem a excreção renal do metotrexato.|Monitorar toxicidade.
+azatioprina|alopurinol|grave|Mielossupressão grave.|Reduzir azatioprina a 25% da dose ou evitar.
+tacrolimo|claritromicina|grave|Aumento dos níveis de tacrolimo: nefrotoxicidade.|Evitar; dosar nível sérico.
+tacrolimo|fluconazol|grave|Aumento dos níveis de tacrolimo.|Reduzir dose e monitorar nível.
+ciclosporina|cetoconazol|grave|Aumento dos níveis de ciclosporina.|Monitorar nível sérico.
+colchicina|claritromicina|contraindicada|Toxicidade grave e fatal pela colchicina (CYP3A4 + P-gp).|Contraindicado, sobretudo na insuficiência renal/hepática.
+colchicina|ciclosporina|grave|Toxicidade da colchicina (miopatia, neuropatia).|Reduzir dose de colchicina; monitorar.
+colchicina|sinvastatina|moderada|Risco aumentado de miopatia.|Orientar sintomas musculares; dosar CK se dor.
+teofilina|ciprofloxacino|grave|Aumento dos níveis de teofilina: convulsões e arritmias.|Evitar; preferir outro antibiótico ou reduzir teofilina e monitorar.
+teofilina|claritromicina|moderada|Aumento dos níveis de teofilina.|Monitorar nível sérico.
+tizanidina|ciprofloxacino|contraindicada|Aumento de 10 vezes nos níveis de tizanidina: hipotensão grave e sedação.|Contraindicado.
+tizanidina|fluvoxamina|contraindicada|Aumento extremo dos níveis de tizanidina.|Contraindicado.
+clozapina|ciprofloxacino|grave|Aumento dos níveis de clozapina (CYP1A2).|Evitar; reduzir dose e monitorar.
+tamoxifeno|paroxetina|grave|Redução da formação de endoxifeno: menor eficácia contra o câncer de mama.|Evitar; preferir venlafaxina ou escitalopram.
+tamoxifeno|fluoxetina|grave|Redução da eficácia do tamoxifeno.|Evitar; preferir venlafaxina.
+tamoxifeno|varfarina|grave|Aumento importante do RNI.|Evitar ou monitorar RNI de perto.
+codeína|fluoxetina|moderada|Menor conversão em morfina: analgesia reduzida.|Preferir outro analgésico.
+tramadol|ondansetrona|moderada|Ondansetrona reduz a analgesia do tramadol e soma risco serotoninérgico.|Monitorar analgesia; considerar outro antiemético.
+tramadol|bupropiona|grave|Risco de convulsões e de menor analgesia.|Evitar associação.
+fluoxetina|selegilina|contraindicada|Síndrome serotoninérgica.|Contraindicado: aguardar 5 semanas após fluoxetina.
+sumatriptana|fluoxetina|moderada|Risco de síndrome serotoninérgica.|Orientar sinais; geralmente associação possível com cautela.
+linezolida|sertralina|grave|Síndrome serotoninérgica.|Evitar; monitorar se inevitável.
+azul de metileno|sertralina|contraindicada|Síndrome serotoninérgica grave (azul de metileno é IMAO potente).|Suspender o ISRS ou usar alternativa.
+quetiapina|claritromicina|grave|Aumento dos níveis de quetiapina e prolongamento do QT.|Evitar.
+haloperidol|levodopa + carbidopa|grave|Antagonismo dopaminérgico: piora do parkinsonismo.|Evitar; preferir quetiapina em doses baixas.
+metoclopramida|levodopa + carbidopa|grave|Piora do parkinsonismo.|Contraindicado na doença de Parkinson; usar domperidona.
+sildenafila|dinitrato de isossorbida|contraindicada|Hipotensão grave.|Contraindicado.
+sildenafila|ritonavir|grave|Aumento de até 11 vezes nos níveis de sildenafila.|Dose máxima 25 mg a cada 48 h.
+apixabana|cetoconazol|grave|Aumento dos níveis de apixabana: sangramento.|Evitar.
+rivaroxabana|claritromicina|moderada|Aumento dos níveis de rivaroxabana.|Cautela, sobretudo com disfunção renal.
+dabigatrana|verapamil|moderada|Aumento dos níveis de dabigatrana.|Tomar dabigatrana 2 h antes; reduzir dose para 110 mg 2x/dia.
+dabigatrana|amiodarona|moderada|Aumento dos níveis de dabigatrana.|Monitorar sangramento.
+varfarina|claritromicina|grave|Aumento do RNI.|Monitorar RNI em 3–5 dias.
+varfarina|azitromicina|moderada|Relatos de aumento do RNI.|Monitorar RNI.
+varfarina|amoxicilina|moderada|Alteração da flora intestinal pode aumentar o RNI.|Monitorar RNI em antibioticoterapia.
+varfarina|levofloxacino|moderada|Aumento do RNI.|Monitorar RNI.
+varfarina|doxiciclina|moderada|Aumento do RNI.|Monitorar RNI.
+varfarina|omeprazol|leve|Pequeno aumento do RNI.|Monitorar RNI.
+varfarina|alopurinol|moderada|Aumento do efeito anticoagulante.|Monitorar RNI.
+varfarina|prednisona|moderada|Corticoides podem elevar o RNI e o risco de sangramento GI.|Monitorar RNI.
+varfarina|carbamazepina|grave|Redução do RNI por indução enzimática.|Monitorar RNI semanalmente.
+varfarina|álcool|moderada|Ingestão aguda eleva o RNI; uso crônico reduz.|Evitar excesso; consumo estável e moderado.
+varfarina|erva-de-são-joão|grave|Redução do efeito anticoagulante.|Evitar.
+varfarina|tramadol|moderada|Relatos de aumento do RNI.|Monitorar RNI.
+ácido acetilsalicílico|metotrexato|moderada|Reduz a excreção de metotrexato.|AAS em dose baixa geralmente aceitável; monitorar.
+ácido acetilsalicílico|ticagrelor|moderada|AAS > 100 mg/dia reduz a eficácia do ticagrelor.|Manter AAS 75–100 mg/dia.
+insulina regular|álcool|moderada|Risco de hipoglicemia grave e prolongada.|Orientar não ingerir álcool em jejum; monitorar glicemia.
+glibenclamida|sulfametoxazol|grave|Hipoglicemia grave (inibição do CYP2C9).|Monitorar glicemia; preferir gliclazida ou outro antibiótico.
+glibenclamida|fluconazol|grave|Hipoglicemia (aumento dos níveis da sulfonilureia).|Monitorar glicemia.
+glimepirida|fluconazol|moderada|Aumento dos níveis da sulfonilureia.|Monitorar glicemia.
+dapagliflozina|furosemida|moderada|Depleção volêmica e hipotensão.|Ajustar diurético; orientar hidratação.
+empagliflozina|furosemida|moderada|Depleção volêmica e hipotensão.|Ajustar diurético.
+dapagliflozina|insulina regular|moderada|Risco de hipoglicemia e cetoacidose euglicêmica.|Reduzir insulina se necessário; atenção a cetose.
+levotiroxina|carbonato de cálcio|moderada|Redução da absorção de levotiroxina.|Separar 4 h.
+levotiroxina|hidróxido de alumínio e magnésio|moderada|Redução da absorção.|Separar 4 h.
+levotiroxina|colestiramina|moderada|Redução importante da absorção.|Separar 4–6 h.
+ciprofloxacino|carbonato de cálcio|moderada|Redução da absorção da quinolona.|Tomar ciprofloxacino 2 h antes ou 6 h depois.
+ceftriaxona|carbonato de cálcio|leve|Precipitação ceftriaxona-cálcio apenas com cálcio IV (grave em neonatos).|Em neonatos, não usar com soluções de cálcio IV; em adultos, não infundir na mesma linha.
+alendronato|carbonato de cálcio|moderada|Redução da absorção do bifosfonato.|Alendronato em jejum, 30 min antes de alimento e cálcio.
+espironolactona|sulfametoxazol|grave|Hipercalemia grave (trimetoprima bloqueia ENaC), sobretudo em idosos.|Evitar; se necessário, dosar K em 3–5 dias.
+enoxaparina|cetorolaco|grave|Sangramento grave.|Evitar.
+heparina|cetorolaco|grave|Sangramento grave.|Evitar.
+nitroglicerina|tadalafila|contraindicada|Hipotensão grave.|Contraindicado até 48 h após tadalafila.
+clonidina|propranolol|moderada|Rebote hipertensivo grave ao suspender a clonidina com betabloqueador em uso.|Suspender o betabloqueador dias antes da clonidina; desmame lento.
+salbutamol|propranolol|moderada|Betabloqueador não seletivo antagoniza o broncodilatador e pode causar broncoespasmo.|Evitar betabloqueador não seletivo em asmáticos.
+anfotericina B|digoxina|moderada|Hipocalemia aumenta a toxicidade digitálica.|Monitorar K.
+ritonavir|fluticasona|grave|Síndrome de Cushing iatrogênica e supressão adrenal.|Preferir beclometasona.
+ritonavir|budesonida|grave|Cushing iatrogênico e supressão adrenal.|Evitar; preferir beclometasona.
+efavirenz|contraceptivo oral combinado|grave|Redução da eficácia contraceptiva.|Usar método adicional (preservativo) ou DIU.
+hidroxicloroquina|azitromicina|grave|Prolongamento do QT.|Evitar; ECG se inevitável.
+haloperidol|lítio|moderada|Neurotoxicidade (encefalopatia, sintomas extrapiramidais).|Monitorar sinais neurológicos.
+diazepam|álcool|grave|Depressão do SNC e respiratória.|Evitar álcool.
+zolpidem|álcool|grave|Sedação profunda, comportamentos complexos do sono e depressão respiratória.|Evitar álcool.
+morfina|álcool|grave|Depressão respiratória.|Evitar álcool.
+metronidazol|lítio|moderada|Aumento da litemia.|Monitorar nível sérico.
+cetoconazol|omeprazol|moderada|IBP reduz a absorção do cetoconazol/itraconazol (pH gástrico).|Tomar com bebida ácida ou preferir fluconazol.
+itraconazol|omeprazol|moderada|Redução da absorção do itraconazol cápsulas.|Preferir solução oral ou separar.
+domperidona|cetoconazol|contraindicada|Aumento dos níveis de domperidona e QT longo.|Contraindicado.
+ondansetrona|apomorfina|contraindicada|Hipotensão grave e perda de consciência.|Contraindicado.
+dexmedetomidina|propofol|moderada|Sedação aditiva, bradicardia e hipotensão.|Reduzir doses; monitorar.
+cetamina|teofilina|moderada|Redução do limiar convulsivo.|Cautela.
+sulfato ferroso|omeprazol|leve|IBP reduz a absorção do ferro oral.|Tomar ferro com vitamina C/suco cítrico; reavaliar resposta.
+sulfato ferroso|levofloxacino|moderada|Redução da absorção da quinolona.|Separar 2 h antes ou 6 h depois.
+pseudoefedrina|propranolol|moderada|Elevação da PA (efeito alfa sem oposição).|Evitar em hipertensos.
+metilfenidato|bupropiona|moderada|Redução do limiar convulsivo e elevação da PA.|Monitorar.
+lisdexanfetamina|fluoxetina|moderada|Síndrome serotoninérgica e aumento dos níveis da anfetamina (CYP2D6).|Monitorar.

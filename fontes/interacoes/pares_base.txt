@@ -1,0 +1,68 @@
+varfarina|amiodarona|grave|Aumenta RNI e risco de sangramento (inibição CYP2C9).|Reduzir varfarina 30–50% e monitorar RNI.
+varfarina|metronidazol|grave|Aumento importante do RNI.|Evitar ou reduzir varfarina e monitorar RNI.
+varfarina|sulfametoxazol|grave|Aumento do RNI e sangramento.|Evitar; se necessário, monitorar RNI de perto.
+varfarina|fluconazol|grave|Aumento do RNI.|Monitorar RNI; reduzir dose.
+varfarina|ciprofloxacino|moderada|Pode aumentar RNI.|Monitorar RNI.
+varfarina|ácido acetilsalicílico|grave|Risco aditivo de sangramento.|Associar só com indicação formal; considerar IBP.
+varfarina|ibuprofeno|grave|Sangramento GI e aumento do efeito anticoagulante.|Evitar AINEs; preferir paracetamol.
+varfarina|paracetamol|leve|Doses > 2 g/dia contínuas podem elevar o RNI.|Monitorar RNI em uso regular.
+varfarina|sinvastatina|moderada|Leve aumento do RNI.|Monitorar RNI ao iniciar.
+varfarina|levotiroxina|moderada|Aumento do efeito anticoagulante ao corrigir hipotireoidismo.|Monitorar RNI.
+enoxaparina|ácido acetilsalicílico|moderada|Risco aditivo de sangramento.|Avaliar indicação; monitorar.
+clopidogrel|omeprazol|moderada|Redução da ativação do clopidogrel (CYP2C19).|Preferir pantoprazol.
+sinvastatina|amiodarona|grave|Aumento do risco de miopatia/rabdomiólise.|Não exceder sinvastatina 20 mg/dia.
+sinvastatina|azitromicina|leve|Raros relatos de miopatia.|Monitorar sintomas musculares.
+sinvastatina|fluconazol|grave|Aumento dos níveis da estatina (rabdomiólise).|Suspender estatina temporariamente.
+sinvastatina|anlodipino|moderada|Aumento dos níveis de sinvastatina.|Não exceder sinvastatina 20 mg/dia.
+atorvastatina|fluconazol|moderada|Aumento dos níveis da estatina.|Usar menor dose; monitorar.
+enalapril|espironolactona|grave|Hipercalemia.|Monitorar K e creatinina; evitar se TFG < 30.
+losartana|espironolactona|grave|Hipercalemia.|Monitorar K e creatinina.
+captopril|espironolactona|grave|Hipercalemia.|Monitorar K.
+enalapril|losartana|grave|Duplo bloqueio do SRAA: hipercalemia, IRA, hipotensão.|Evitar associação.
+enalapril|sulfametoxazol|moderada|Hipercalemia (trimetoprima).|Monitorar K.
+losartana|sulfametoxazol|moderada|Hipercalemia (trimetoprima).|Monitorar K.
+espironolactona|cloreto de potássio|grave|Hipercalemia grave.|Evitar suplementação de K.
+enalapril|cloreto de potássio|moderada|Hipercalemia.|Monitorar K.
+enalapril|ibuprofeno|moderada|Redução do efeito anti-hipertensivo e risco de IRA ("triple whammy" com diurético).|Evitar AINE; monitorar função renal.
+losartana|ibuprofeno|moderada|Redução do efeito anti-hipertensivo e risco de IRA.|Evitar AINE; monitorar função renal.
+furosemida|ibuprofeno|moderada|Redução do efeito diurético; risco renal.|Evitar AINE.
+metformina|furosemida|leve|Pode alterar níveis de metformina.|Monitorar glicemia e função renal.
+amiodarona|azitromicina|grave|Prolongamento do QT / torsades.|Evitar; ECG se inevitável.
+amiodarona|ciprofloxacino|grave|Prolongamento do QT.|Evitar.
+amiodarona|haloperidol|grave|Prolongamento do QT.|Evitar; monitorar ECG.
+amiodarona|ondansetrona|moderada|Prolongamento do QT.|Monitorar ECG e eletrólitos.
+amiodarona|fluconazol|grave|Prolongamento do QT.|Evitar.
+ondansetrona|haloperidol|moderada|Prolongamento do QT.|Monitorar ECG.
+azitromicina|haloperidol|moderada|Prolongamento do QT.|Monitorar ECG.
+ciprofloxacino|haloperidol|moderada|Prolongamento do QT.|Monitorar ECG.
+fluconazol|haloperidol|moderada|Prolongamento do QT.|Monitorar ECG.
+fluoxetina|tramadol|grave|Síndrome serotoninérgica e convulsões.|Evitar; preferir outro analgésico.
+sertralina|tramadol|grave|Síndrome serotoninérgica e convulsões.|Evitar.
+fluoxetina|haloperidol|moderada|Aumento dos níveis de haloperidol (CYP2D6).|Monitorar efeitos extrapiramidais.
+fluoxetina|ácido acetilsalicílico|moderada|Aumento do risco de sangramento.|Considerar IBP.
+sertralina|ácido acetilsalicílico|moderada|Aumento do risco de sangramento.|Considerar IBP.
+fluoxetina|varfarina|moderada|Risco de sangramento.|Monitorar RNI.
+morfina|midazolam|grave|Depressão respiratória aditiva.|Reduzir doses e monitorar SpO2/FR.
+morfina|diazepam|grave|Depressão respiratória aditiva.|Reduzir doses; monitorar.
+tramadol|midazolam|grave|Depressão do SNC/respiratória.|Monitorar.
+morfina|prometazina|grave|Depressão do SNC/respiratória.|Evitar/monitorar.
+haloperidol|prometazina|moderada|Sedação aditiva e QT.|Monitorar.
+metronidazol|álcool|grave|Reação dissulfiram-like.|Evitar álcool até 72h após.
+ciprofloxacino|sulfato ferroso|moderada|Redução da absorção da quinolona.|Separar 2h antes ou 6h depois.
+doxiciclina|sulfato ferroso|moderada|Redução da absorção.|Separar 2–3h.
+levotiroxina|sulfato ferroso|moderada|Redução da absorção de levotiroxina.|Separar 4h.
+levotiroxina|omeprazol|leve|Pode reduzir a absorção.|Monitorar TSH.
+fenitoína|fluconazol|grave|Aumento dos níveis de fenitoína.|Monitorar nível sérico.
+fenitoína|varfarina|grave|Efeito variável sobre RNI e níveis de fenitoína.|Monitorar RNI e nível.
+fenitoína|sulfametoxazol|moderada|Aumento dos níveis de fenitoína.|Monitorar.
+fenitoína|dexametasona|moderada|Redução do efeito do corticoide.|Pode ser necessário aumentar dexametasona.
+metoclopramida|haloperidol|grave|Efeitos extrapiramidais / SNM.|Evitar.
+insulina regular|prednisona|moderada|Hiperglicemia induzida por corticoide.|Ajustar insulina.
+metformina|prednisona|leve|Hiperglicemia.|Monitorar glicemia.
+furosemida|gentamicina|grave|Ototoxicidade e nefrotoxicidade.|Evitar; monitorar.
+furosemida|amiodarona|moderada|Hipocalemia aumenta risco de arritmia.|Manter K e Mg normais.
+hidroclorotiazida|amiodarona|moderada|Hipocalemia aumenta risco de arritmia.|Monitorar K e Mg.
+claritromicina|sinvastatina|contraindicada|Rabdomiólise (inibição CYP3A4).|Contraindicado — suspender estatina.
+ácido acetilsalicílico|ibuprofeno|moderada|Ibuprofeno reduz o efeito antiagregante; sangramento GI.|Evitar uso regular junto.
+prednisona|ibuprofeno|moderada|Aumento do risco de úlcera/sangramento GI.|Considerar IBP.
+sildenafila|nitroglicerina|contraindicada|Hipotensão grave.|Contraindicado (24–48h).

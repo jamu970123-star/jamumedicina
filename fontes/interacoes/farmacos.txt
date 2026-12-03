@@ -1,0 +1,240 @@
+# nome|classe|marcadores|sinônimos (opcional)
+paracetamol|Analgésico e antitérmico||acetaminofeno
+dipirona|Analgésico e antitérmico|MIELO|metamizol
+ibuprofeno|AINE|AINE NEFRO
+diclofenaco|AINE|AINE NEFRO
+naproxeno|AINE|AINE NEFRO
+cetoprofeno|AINE|AINE NEFRO
+cetorolaco|AINE|AINE NEFRO
+nimesulida|AINE|AINE NEFRO
+meloxicam|AINE|AINE NEFRO
+piroxicam|AINE|AINE NEFRO
+tenoxicam|AINE|AINE NEFRO
+celecoxibe|AINE (inibidor seletivo da COX-2)|AINE NEFRO
+indometacina|AINE|AINE NEFRO
+ácido acetilsalicílico|Antiagregante plaquetário / AINE|APL|AAS, aspirina
+morfina|Opioide forte|OPI SNC
+codeína|Opioide fraco|OPI SNC P2D6
+tramadol|Opioide fraco|OPI SNC SERO P2D6 CONV
+oxicodona|Opioide forte|OPI SNC S3A4
+fentanil|Opioide forte|OPI SNC S3A4 SERO
+metadona|Opioide forte|OPI SNC QT S3A4
+meperidina|Opioide|OPI SNC SERO CONV|petidina
+tapentadol|Opioide|OPI SNC SERO
+buprenorfina|Opioide (agonista parcial)|OPI SNC qt S3A4
+nalbufina|Opioide (agonista-antagonista)|OPI SNC
+diazepam|Benzodiazepínico|BZD SNC
+midazolam|Benzodiazepínico|BZD SNC S3A4
+alprazolam|Benzodiazepínico|BZD SNC S3A4
+clonazepam|Benzodiazepínico|BZD SNC
+lorazepam|Benzodiazepínico|BZD SNC
+bromazepam|Benzodiazepínico|BZD SNC
+zolpidem|Hipnótico não benzodiazepínico|SNC S3A4
+fenobarbital|Barbitúrico / anticonvulsivante|SNC IND
+fenitoína|Anticonvulsivante|IND
+carbamazepina|Anticonvulsivante|IND S3A4 MIELO
+oxcarbazepina|Anticonvulsivante|SNC
+ácido valproico|Anticonvulsivante / estabilizador do humor|SNC VALP|valproato, divalproato
+lamotrigina|Anticonvulsivante|
+topiramato|Anticonvulsivante|SNC
+levetiracetam|Anticonvulsivante|SNC
+gabapentina|Gabapentinoide|SNC
+pregabalina|Gabapentinoide|SNC
+fluoxetina|Antidepressivo ISRS|SERO SANG I2D6 qt
+sertralina|Antidepressivo ISRS|SERO SANG
+paroxetina|Antidepressivo ISRS|SERO SANG I2D6 ACH
+citalopram|Antidepressivo ISRS|SERO SANG QT
+escitalopram|Antidepressivo ISRS|SERO SANG QT
+fluvoxamina|Antidepressivo ISRS|SERO SANG I1A2 I3A4M
+venlafaxina|Antidepressivo IRSN|SERO SANG qt
+desvenlafaxina|Antidepressivo IRSN|SERO SANG
+duloxetina|Antidepressivo IRSN|SERO SANG
+vortioxetina|Antidepressivo multimodal|SERO SANG
+amitriptilina|Antidepressivo tricíclico|SERO ACH qt SNC
+nortriptilina|Antidepressivo tricíclico|SERO ACH qt SNC
+imipramina|Antidepressivo tricíclico|SERO ACH qt SNC
+clomipramina|Antidepressivo tricíclico|SERO ACH qt SNC
+bupropiona|Antidepressivo (IRDN)|I2D6 CONV
+mirtazapina|Antidepressivo|SERO SNC qt
+trazodona|Antidepressivo|SERO SNC qt
+selegilina|Inibidor da MAO-B|IMAO
+haloperidol|Antipsicótico típico|QT SNC DOPAAP
+clorpromazina|Antipsicótico típico|QT SNC ACH DOPAAP
+levomepromazina|Antipsicótico típico|qt SNC ACH DOPAAP
+quetiapina|Antipsicótico atípico|qt SNC S3A4 ACH DOPAAP
+olanzapina|Antipsicótico atípico|qt SNC ACH S1A2 DOPAAP
+risperidona|Antipsicótico atípico|qt SNC DOPAAP
+aripiprazol|Antipsicótico atípico|SNC DOPAAP
+ziprasidona|Antipsicótico atípico|QT SNC DOPAAP
+clozapina|Antipsicótico atípico|qt SNC ACH S1A2 MIELO CONV DOPAAP
+lítio|Estabilizador do humor|LIT qt|carbonato de lítio
+ondansetrona|Antiemético (antagonista 5-HT3)|QT SERO
+metoclopramida|Procinético / antiemético|DOPA
+domperidona|Procinético|QT S3A4
+bromoprida|Procinético|DOPA
+prometazina|Anti-histamínico H1 (1ª geração)|SNC ACH qt
+dimenidrinato|Anti-histamínico H1 (1ª geração)|SNC ACH
+hidroxizina|Anti-histamínico H1 (1ª geração)|SNC ACH qt
+difenidramina|Anti-histamínico H1 (1ª geração)|SNC ACH
+escopolamina|Antiespasmódico antimuscarínico|ACH|butilbrometo de escopolamina, hioscina
+omeprazol|Inibidor da bomba de prótons|
+esomeprazol|Inibidor da bomba de prótons|
+pantoprazol|Inibidor da bomba de prótons|
+hidróxido de alumínio e magnésio|Antiácido|CAT|antiácido
+carbonato de cálcio|Suplemento de cálcio / antiácido|CAT|cálcio
+sulfato ferroso|Suplemento de ferro|CAT|ferro
+sulfato de zinco|Suplemento de zinco|CAT|zinco
+sucralfato|Protetor de mucosa|CAT
+colestiramina|Sequestrante de ácidos biliares|CAT
+amiodarona|Antiarrítmico classe III|QT BRADI I2C9 I3A4M PGPI
+sotalol|Antiarrítmico / betabloqueador|QT BRADI BB
+propafenona|Antiarrítmico classe IC|qt BRADI
+digoxina|Digitálico|DIG BRADI PGPS
+metoprolol|Betabloqueador|BB BRADI
+atenolol|Betabloqueador|BB BRADI
+propranolol|Betabloqueador não seletivo|BB BRADI
+carvedilol|Betabloqueador|BB BRADI
+bisoprolol|Betabloqueador|BB BRADI
+nebivolol|Betabloqueador|BB BRADI
+verapamil|Bloqueador de canal de cálcio não di-hidropiridínico|BCCND BRADI I3A4M PGPI
+diltiazem|Bloqueador de canal de cálcio não di-hidropiridínico|BCCND BRADI I3A4M
+anlodipino|Bloqueador de canal de cálcio di-hidropiridínico|S3A4
+nifedipino|Bloqueador de canal de cálcio di-hidropiridínico|S3A4
+ivabradina|Inibidor da corrente If|BRADI S3A4X
+captopril|IECA|SRAA K
+enalapril|IECA|SRAA K
+ramipril|IECA|SRAA K
+lisinopril|IECA|SRAA K
+losartana|BRA|SRAA K
+valsartana|BRA|SRAA K
+candesartana|BRA|SRAA K
+olmesartana|BRA|SRAA K
+telmisartana|BRA|SRAA K
+sacubitril-valsartana|Inibidor de neprilisina + BRA|SRAA K
+espironolactona|Antagonista mineralocorticoide|K
+eplerenona|Antagonista mineralocorticoide|K S3A4X
+amilorida|Diurético poupador de potássio|K
+furosemida|Diurético de alça|DEPK OTO
+hidroclorotiazida|Diurético tiazídico|DEPK TZ
+clortalidona|Diurético tiazídico|DEPK TZ
+indapamida|Diurético tiazídico-like|DEPK TZ qt
+hidralazina|Vasodilatador direto|
+clonidina|Agonista alfa-2 central|BRADI SNC
+metildopa|Agonista alfa-2 central|SNC
+doxazosina|Alfabloqueador|ALFA
+prazosina|Alfabloqueador|ALFA
+tansulosina|Alfabloqueador uroseletivo|ALFA
+nitroglicerina|Nitrato|NIT
+dinitrato de isossorbida|Nitrato|NIT|isossorbida
+mononitrato de isossorbida|Nitrato|NIT
+nitroprussiato de sódio|Vasodilatador doador de óxido nítrico|NIT
+sildenafila|Inibidor da PDE-5|PDE5 S3A4
+tadalafila|Inibidor da PDE-5|PDE5 S3A4
+varfarina|Anticoagulante antagonista da vitamina K|ACO VARF
+rivaroxabana|Anticoagulante oral direto (anti-Xa)|ACO S3A4 PGPS
+apixabana|Anticoagulante oral direto (anti-Xa)|ACO S3A4
+edoxabana|Anticoagulante oral direto (anti-Xa)|ACO PGPS
+dabigatrana|Anticoagulante oral direto (anti-IIa)|ACO PGPS
+enoxaparina|Heparina de baixo peso molecular|ACO K
+heparina|Heparina não fracionada|ACO K
+clopidogrel|Antiagregante (inibidor P2Y12)|APL
+ticagrelor|Antiagregante (inibidor P2Y12)|APL S3A4X
+prasugrel|Antiagregante (inibidor P2Y12)|APL
+cilostazol|Antiagregante / vasodilatador|APL S3A4
+atorvastatina|Estatina|S3A4
+sinvastatina|Estatina|S3A4X
+lovastatina|Estatina|S3A4X
+rosuvastatina|Estatina|
+pravastatina|Estatina|
+genfibrozila|Fibrato|
+fenofibrato|Fibrato|
+cloreto de potássio|Repositor eletrolítico|K|potássio, KCl
+insulina regular|Insulina de ação rápida|HIPOGLI
+insulina NPH|Insulina de ação intermediária|HIPOGLI
+insulina glargina|Insulina de ação longa|HIPOGLI
+metformina|Biguanida|
+glibenclamida|Sulfonilureia|HIPOGLI
+gliclazida|Sulfonilureia|HIPOGLI
+glimepirida|Sulfonilureia|HIPOGLI
+dapagliflozina|Inibidor do SGLT2|
+empagliflozina|Inibidor do SGLT2|
+sitagliptina|Inibidor da DPP-4|
+pioglitazona|Tiazolidinediona|
+teofilina|Metilxantina|S1A2 CONV
+aminofilina|Metilxantina|S1A2 CONV
+salbutamol|Beta-2 agonista de curta ação|DEPK qt
+prednisona|Corticoide sistêmico|CORT DEPK
+prednisolona|Corticoide sistêmico|CORT DEPK
+dexametasona|Corticoide sistêmico|CORT DEPK
+hidrocortisona|Corticoide sistêmico|CORT DEPK
+metilprednisolona|Corticoide sistêmico|CORT DEPK S3A4
+budesonida|Corticoide inalatório/oral|S3A4
+fluticasona|Corticoide inalatório/nasal|S3A4
+amoxicilina|Penicilina|
+azitromicina|Macrolídeo|QT
+claritromicina|Macrolídeo|QT I3A4F PGPI
+eritromicina|Macrolídeo|QT I3A4M PGPI
+ciprofloxacino|Fluoroquinolona|qt FQ QUEL I1A2 CONV
+levofloxacino|Fluoroquinolona|QT FQ QUEL CONV
+moxifloxacino|Fluoroquinolona|QT FQ QUEL
+doxiciclina|Tetraciclina|QUEL
+sulfametoxazol|Sulfametoxazol + trimetoprima|K I2C9 MIELO|bactrim, SMX-TMP, sulfametoxazol-trimetoprima
+metronidazol|Nitroimidazol|I2C9 qt
+fluconazol|Antifúngico azólico|QT I3A4M I2C9
+cetoconazol|Antifúngico azólico|QT I3A4F PGPI
+itraconazol|Antifúngico azólico|qt I3A4F PGPI
+voriconazol|Antifúngico azólico|QT I3A4F I2C9
+anfotericina B|Antifúngico poliênico|NEFRO DEPK
+rifampicina|Rifamicina (antituberculoso)|IND
+isoniazida|Antituberculoso|
+linezolida|Oxazolidinona|IMAOF MIELO
+vancomicina|Glicopeptídeo|NEFRO OTO
+gentamicina|Aminoglicosídeo|NEFRO OTO
+amicacina|Aminoglicosídeo|NEFRO OTO
+polimixina B|Polimixina|NEFRO
+meropenem|Carbapenêmico|CARB
+imipenem|Carbapenêmico|CARB CONV
+ertapenem|Carbapenêmico|CARB
+ceftriaxona|Cefalosporina de 3ª geração|
+aciclovir|Antiviral|NEFRO
+ganciclovir|Antiviral|MIELO NEFRO
+ritonavir|Antirretroviral (potencializador)|I3A4F PGPI
+efavirenz|Antirretroviral (ITRNN)|IND qt
+zidovudina|Antirretroviral (ITRN)|MIELO
+tenofovir|Antirretroviral (ITRN)|NEFRO
+hidroxicloroquina|Antimalárico / imunomodulador|QT
+cloroquina|Antimalárico|QT
+metotrexato|Antimetabólito / imunossupressor|MTX MIELO NEFRO
+azatioprina|Imunossupressor|TIOP MIELO
+micofenolato|Imunossupressor|MIELO
+tacrolimo|Inibidor de calcineurina|S3A4 NEFRO K qt
+ciclosporina|Inibidor de calcineurina|S3A4 NEFRO K
+tamoxifeno|Modulador seletivo do receptor de estrogênio|P2D6 qt
+alopurinol|Inibidor da xantina oxidase|ALOP
+colchicina|Antigotoso|S3A4X PGPS
+levotiroxina|Hormônio tireoidiano|QUEL
+alendronato|Bifosfonato|QUEL
+contraceptivo oral combinado|Contraceptivo hormonal|S3A4|anticoncepcional, pílula
+sumatriptana|Triptano|SERO
+ciclobenzaprina|Relaxante muscular|SERO ACH SNC
+tizanidina|Relaxante muscular (alfa-2)|SNC S1A2
+baclofeno|Relaxante muscular|SNC
+carisoprodol|Relaxante muscular|SNC
+orfenadrina|Relaxante muscular|ACH SNC
+oxibutinina|Antimuscarínico urinário|ACH
+biperideno|Anticolinérgico antiparkinsoniano|ACH
+donepezila|Inibidor da acetilcolinesterase|BRADI qt DONE
+levodopa + carbidopa|Antiparkinsoniano|LEVO|levodopa
+pseudoefedrina|Simpaticomimético descongestionante|SIMP
+metilfenidato|Psicoestimulante|SIMP
+lisdexanfetamina|Psicoestimulante|SIMP SERO
+azul de metileno|Corante / antídoto|IMAO
+dextrometorfano|Antitussígeno|SERO
+cetamina|Anestésico dissociativo|SNC
+propofol|Anestésico venoso|SNC
+dexmedetomidina|Sedativo (agonista alfa-2)|SNC BRADI
+erva-de-são-joão|Fitoterápico (Hypericum perforatum)|IND SERO|hipérico
+suco de toranja|Alimento|I3A4M|grapefruit, pomelo
+álcool|Etanol|SNC|bebida alcoólica, etanol
+contraste iodado|Meio de contraste|NEFRO
+apomorfina|Agonista dopaminérgico|
