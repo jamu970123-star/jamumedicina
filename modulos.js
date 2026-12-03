@@ -677,69 +677,161 @@ registrar({
   }
 });
 
-/* ===================== 8. Infusões ===================== */
-// qtd em mg (ou UI), vol em mL, unidade de dose
+/* ===================== 8. Infusões e drippings: lista → calculadora dose ⇄ vazão ===================== */
+// u: unidade da dose · f: [mín, máx] usual · d: dose inicial · st: passo · s: soluções [conc, unidade, preparo]
 const INF = [
-  {n: 'Noradrenalina', q: 16, qu: 'mg', vol: 250, un: 'mcg/kg/min', fx: '0,01–1 (até 3)', dil: '4 amp 4 mg/4 mL + 234 mL SG 5%'},
-  {n: 'Adrenalina', q: 6, qu: 'mg', vol: 100, un: 'mcg/kg/min', fx: '0,01–1', dil: '6 amp 1 mg/mL + 94 mL SG 5%'},
-  {n: 'Dobutamina', q: 250, qu: 'mg', vol: 250, un: 'mcg/kg/min', fx: '2,5–20', dil: '1 amp 250 mg/20 mL + 230 mL SG 5%'},
-  {n: 'Dopamina', q: 250, qu: 'mg', vol: 250, un: 'mcg/kg/min', fx: '5–20', dil: '5 amp 50 mg/10 mL + 200 mL SG 5%'},
-  {n: 'Vasopressina', q: 20, qu: 'UI', vol: 100, un: 'UI/min', fx: '0,01–0,04 (fixa 0,03)', dil: '1 amp 20 UI/mL + 99 mL SF'},
-  {n: 'Nitroglicerina', q: 50, qu: 'mg', vol: 250, un: 'mcg/min', fx: '5–200', dil: '1 amp 50 mg/10 mL + 240 mL SG 5% (frasco de vidro)'},
-  {n: 'Nitroprussiato', q: 50, qu: 'mg', vol: 250, un: 'mcg/kg/min', fx: '0,3–10', dil: '1 amp 50 mg + 248 mL SG 5% (proteger da luz)'},
-  {n: 'Amiodarona (manutenção)', q: 900, qu: 'mg', vol: 500, un: 'mg/min', fx: '1 mg/min por 6h → 0,5 mg/min por 18h', dil: '6 amp 150 mg/3 mL + 482 mL SG 5%'},
-  {n: 'Midazolam', q: 150, qu: 'mg', vol: 150, un: 'mg/kg/h', fx: '0,02–0,2', dil: '3 amp 50 mg/10 mL + 120 mL SF'},
-  {n: 'Fentanil', q: 2.5, qu: 'mg', vol: 100, un: 'mcg/kg/h', fx: '0,7–3 (até 10)', dil: '50 mL (2500 mcg) + 50 mL SF'},
-  {n: 'Propofol 1%', q: 1000, qu: 'mg', vol: 100, un: 'mg/kg/h', fx: '0,3–4', dil: 'Puro, 10 mg/mL'},
-  {n: 'Cetamina', q: 500, qu: 'mg', vol: 100, un: 'mg/kg/h', fx: '0,1–1 (analgesia/sedação)', dil: '1 frasco 500 mg/10 mL + 90 mL SF'},
-  {n: 'Dexmedetomidina', q: 0.2, qu: 'mg', vol: 50, un: 'mcg/kg/h', fx: '0,2–1,4', dil: '1 amp 200 mcg/2 mL + 48 mL SF'},
-  {n: 'Insulina regular', q: 100, qu: 'UI', vol: 100, un: 'UI/kg/h', fx: '0,05–0,1 (CAD)', dil: '100 UI + 100 mL SF (desprezar 20 mL no equipo)'},
-  {n: 'Rocurônio', q: 500, qu: 'mg', vol: 100, un: 'mcg/kg/min', fx: '8–12', dil: '5 frascos 50 mg/5 mL + 75 mL SF'},
-  {n: 'Personalizado', q: 100, qu: 'mg', vol: 100, un: 'mcg/kg/min', fx: '—', dil: 'Informe a quantidade e o volume'}
+  {n: 'Adrenalina', u: 'mcg/kg/min', f: [0.01, 0.5], d: 0.1, s: [[16, 'mcg', '4 ampolas 1 mg/mL (4 mL) + 246 mL de SG 5% ou SF 0,9%'], [40, 'mcg', '10 ampolas 1 mg/mL (10 mL) + 240 mL de SG 5% ou SF 0,9%'], [60, 'mcg', '6 ampolas 1 mg/mL (6 mL) + 94 mL de SG 5% ou SF 0,9%']], obs: 'Preferir acesso venoso central. Choque refratário, bradicardia sintomática, anafilaxia.'},
+  {n: 'Alfentanil', u: 'mcg/kg/min', f: [0.5, 3], d: 1, s: [[25, 'mcg', '2 ampolas 0,5 mg/mL (10 mL = 5 mg) + 190 mL de SF 0,9%'], [500, 'mcg', 'Puro: 0,5 mg/mL']], obs: 'Analgesia/sedação em ventilação mecânica. Ataque 10–50 mcg/kg.'},
+  {n: 'Amiodarona', u: 'mg/min', f: [0.5, 1], d: 1, st: 0.1, s: [[1.8, 'mg', '6 ampolas 150 mg/3 mL (900 mg) + 482 mL de SG 5%'], [2.4, 'mg', '4 ampolas 150 mg/3 mL (600 mg) + 238 mL de SG 5%']], obs: '1 mg/min por 6 h, depois 0,5 mg/min por 18 h. Diluir somente em SG 5%; acesso central se > 2 mg/mL.'},
+  {n: 'Atracúrio', u: 'mcg/kg/min', f: [4, 12], d: 6, s: [[500, 'mcg', '2 ampolas 50 mg/5 mL (100 mg) + 190 mL de SF 0,9%'], [10000, 'mcg', 'Puro: 10 mg/mL']], obs: 'Bloqueador neuromuscular: só com sedação e analgesia adequadas. Libera histamina.'},
+  {n: 'Cetamina', u: 'mg/kg/h', f: [0.1, 2], d: 0.5, s: [[5, 'mg', '1 frasco 50 mg/mL (10 mL = 500 mg) + 90 mL de SF 0,9%'], [1, 'mg', '5 mL de 50 mg/mL (250 mg) + 245 mL de SF 0,9%']], obs: 'Analgesia 0,1–0,3 mg/kg/h; sedação 0,5–2 mg/kg/h. Útil na instabilidade hemodinâmica e no broncoespasmo.'},
+  {n: 'Cisatracúrio', u: 'mcg/kg/min', f: [1, 3], d: 1.5, st: 0.1, s: [[400, 'mcg', '4 ampolas 2 mg/mL (20 mL = 40 mg) + 80 mL de SF 0,9%'], [2000, 'mcg', 'Puro: 2 mg/mL']], obs: 'Bloqueador neuromuscular de escolha na insuficiência renal/hepática (eliminação de Hofmann).'},
+  {n: 'Dexmedetomidina', u: 'mcg/kg/h', f: [0.2, 1.4], d: 0.4, st: 0.1, s: [[4, 'mcg', '1 ampola 100 mcg/mL (2 mL = 200 mcg) + 48 mL de SF 0,9%'], [8, 'mcg', '2 ampolas 100 mcg/mL (4 mL = 400 mcg) + 46 mL de SF 0,9%']], obs: 'Sem dose de ataque em pacientes instáveis. Pode causar bradicardia e hipotensão.'},
+  {n: 'Diltiazem', u: 'mg/h', f: [5, 15], d: 10, s: [[1, 'mg', '2 frascos 50 mg (100 mg) reconstituídos + 100 mL de SF 0,9%']], obs: 'Controle de frequência na FA/flutter. Ataque 0,25 mg/kg IV em 2 min. Evitar na IC com FE reduzida.'},
+  {n: 'Dobutamina', u: 'mcg/kg/min', f: [2.5, 20], d: 5, s: [[1000, 'mcg', '1 ampola 250 mg/20 mL + 230 mL de SG 5% ou SF 0,9%'], [2000, 'mcg', '2 ampolas 250 mg/20 mL + 210 mL de SG 5% ou SF 0,9%'], [4000, 'mcg', '4 ampolas 250 mg/20 mL + 170 mL de SG 5% ou SF 0,9%']], obs: 'Inotrópico. Pode causar taquicardia, arritmias e hipotensão.'},
+  {n: 'Dopamina', u: 'mcg/kg/min', f: [2, 20], d: 5, s: [[1000, 'mcg', '5 ampolas 50 mg/10 mL (250 mg) + 200 mL de SG 5%'], [2000, 'mcg', '10 ampolas 50 mg/10 mL (500 mg) + 150 mL de SG 5%']], obs: '5–10 mcg/kg/min: efeito β (inotrópico); > 10: efeito α (vasopressor).'},
+  {n: 'Esmolol', u: 'mcg/kg/min', f: [50, 300], d: 50, s: [[10000, 'mcg', 'Puro: ampola 100 mg/10 mL (10 mg/mL)'], [10000, 'mcg', '1 frasco 2,5 g/10 mL + 240 mL de SF 0,9% (10 mg/mL)']], obs: 'Ataque 500 mcg/kg em 1 min. Aumentar 50 mcg/kg/min a cada 4–5 min.'},
+  {n: 'Fentanil', u: 'mcg/kg/h', f: [0.7, 10], d: 1, s: [[10, 'mcg', '2 ampolas 50 mcg/mL (20 mL = 1.000 mcg) + 80 mL de SF 0,9%'], [25, 'mcg', '50 mL de 50 mcg/mL (2.500 mcg) + 50 mL de SF 0,9%'], [50, 'mcg', 'Puro: 50 mcg/mL']], obs: 'Analgesia 1–3 mcg/kg/h. Risco de rigidez torácica em bolus rápido.'},
+  {n: 'Furosemida', u: 'mg/h', f: [10, 40], d: 10, s: [[2, 'mg', '10 ampolas 10 mg/mL (20 mL = 200 mg) + 80 mL de SF 0,9%'], [10, 'mg', 'Puro: 10 mg/mL']], obs: 'Ataque 40–100 mg IV antes da infusão. Proteger da luz.'},
+  {n: 'Heparina não fracionada', u: 'UI/kg/h', f: [12, 18], d: 18, st: 1, s: [[100, 'UI', '1 frasco 5.000 UI/mL (5 mL = 25.000 UI) + 245 mL de SF 0,9%'], [50, 'UI', '1 frasco 5.000 UI/mL (5 mL = 25.000 UI) + 495 mL de SF 0,9%']], obs: 'TEV: ataque 80 UI/kg + 18 UI/kg/h. SCA: ataque 60 UI/kg (máx. 4.000) + 12 UI/kg/h (máx. 1.000 UI/h). Ajustar pelo TTPa.'},
+  {n: 'Insulina regular', u: 'UI/kg/h', f: [0.05, 0.1], d: 0.1, st: 0.01, s: [[1, 'UI', '100 UI (1 mL) + 99 mL de SF 0,9%'], [0.5, 'UI', '50 UI (0,5 mL) + 99,5 mL de SF 0,9%']], obs: 'CAD/EHH: iniciar só com K ≥ 3,3. Glicemia capilar de 1/1 h. Desprezar 20 mL no equipo (adsorção).'},
+  {n: 'Isoproterenol', u: 'mcg/min', f: [2, 10], d: 2, st: 1, s: [[4, 'mcg', '5 ampolas 0,2 mg/mL (1 mg) + 245 mL de SG 5%'], [20, 'mcg', '5 ampolas 0,2 mg/mL (1 mg) + 45 mL de SG 5%']], obs: 'Bradicardia refratária / torsades de pointes (ponte até marca-passo).'},
+  {n: 'Levosimendana', u: 'mcg/kg/min', f: [0.05, 0.2], d: 0.1, st: 0.01, s: [[50, 'mcg', '1 frasco 2,5 mg/mL (5 mL = 12,5 mg) + 245 mL de SG 5%'], [25, 'mcg', '1 frasco 2,5 mg/mL (5 mL = 12,5 mg) + 495 mL de SG 5%']], obs: 'Infusão por 24 h. Sem ataque se PAS < 100 mmHg. Pode causar hipotensão e hipocalemia.'},
+  {n: 'Lidocaína', u: 'mg/min', f: [1, 4], d: 1, st: 0.5, s: [[4, 'mg', 'Lidocaína 2% sem vasoconstritor 50 mL (1 g) + 200 mL de SG 5%'], [8, 'mg', 'Lidocaína 2% sem vasoconstritor 100 mL (2 g) + 150 mL de SG 5%']], obs: 'Arritmia ventricular: ataque 1–1,5 mg/kg. Toxicidade: parestesia, convulsão, confusão.'},
+  {n: 'Midazolam', u: 'mg/kg/h', f: [0.02, 0.2], d: 0.05, st: 0.01, s: [[1, 'mg', '3 ampolas 50 mg/10 mL (150 mg) + 120 mL de SF 0,9%'], [0.5, 'mg', '2 ampolas 50 mg/10 mL (100 mg) + 180 mL de SF 0,9%'], [5, 'mg', 'Puro: 5 mg/mL']], obs: 'Acúmulo na insuficiência renal/hepática e em infusões prolongadas.'},
+  {n: 'Milrinona', u: 'mcg/kg/min', f: [0.125, 0.75], d: 0.375, st: 0.125, s: [[200, 'mcg', '1 ampola 1 mg/mL (20 mL = 20 mg) + 80 mL de SG 5%'], [400, 'mcg', '2 ampolas 1 mg/mL (40 mL = 40 mg) + 60 mL de SG 5%']], obs: 'Reduzir a dose na insuficiência renal. Pode causar hipotensão.'},
+  {n: 'Morfina', u: 'mg/h', f: [1, 10], d: 2, s: [[1, 'mg', '10 ampolas 10 mg/mL (100 mg) + 90 mL de SF 0,9%'], [0.5, 'mg', '5 ampolas 10 mg/mL (50 mg) + 95 mL de SF 0,9%']], obs: 'Ajustar na insuficiência renal (metabólito ativo). Antídoto: naloxona.'},
+  {n: 'Nitroglicerina', u: 'mcg/min', f: [5, 200], d: 10, s: [[200, 'mcg', '1 ampola 5 mg/mL (10 mL = 50 mg) + 240 mL de SG 5%'], [400, 'mcg', '2 ampolas 5 mg/mL (20 mL = 100 mg) + 230 mL de SG 5%']], obs: 'Frasco de vidro e equipo próprio. Aumentar 5–10 mcg/min a cada 3–5 min. Contraindicada com inibidor de PDE-5.'},
+  {n: 'Nitroprussiato', u: 'mcg/kg/min', f: [0.3, 10], d: 0.5, st: 0.1, s: [[200, 'mcg', '1 frasco 50 mg/2 mL + 248 mL de SG 5%'], [400, 'mcg', '2 frascos 50 mg/2 mL + 246 mL de SG 5%']], obs: 'Proteger da luz. Toxicidade por cianeto/tiocianato em doses altas ou prolongadas.'},
+  {n: 'Noradrenalina', u: 'mcg/kg/min', f: [0.01, 1], d: 0.1, s: [[64, 'mcg', '4 ampolas 4 mg/4 mL (16 mg) + 234 mL de SG 5%'], [32, 'mcg', '2 ampolas 4 mg/4 mL (8 mg) + 242 mL de SG 5%'], [128, 'mcg', '8 ampolas 4 mg/4 mL (32 mg) + 218 mL de SG 5%']], obs: 'Vasopressor de 1ª escolha no choque séptico. Alvo PAM ≥ 65 mmHg. Preferir acesso central.'},
+  {n: 'Ocitocina', u: 'mUI/min', f: [1, 20], d: 2, st: 1, s: [[10, 'mUI', '1 ampola 5 UI + 500 mL de SG 5% ou SF 0,9%'], [20, 'mUI', '2 ampolas 5 UI + 500 mL de SG 5% ou SF 0,9%']], obs: 'Indução: iniciar 1–2 mUI/min e aumentar 1–2 mUI/min a cada 30–40 min. Hemorragia pós-parto: 20–40 UI em 500–1.000 mL.'},
+  {n: 'Pancurônio', u: 'mcg/kg/min', f: [0.8, 1.7], d: 1, st: 0.1, s: [[200, 'mcg', '5 ampolas 2 mg/mL (10 mL = 20 mg) + 90 mL de SF 0,9%']], obs: 'Bloqueador de longa duração; acúmulo na insuficiência renal. Pode causar taquicardia.'},
+  {n: 'Propofol', u: 'mg/kg/h', f: [0.3, 4], d: 1, st: 0.1, s: [[10, 'mg', 'Propofol 1% puro (10 mg/mL)'], [20, 'mg', 'Propofol 2% puro (20 mg/mL)']], obs: 'Trocar o frasco e o equipo a cada 12 h. Risco de síndrome de infusão do propofol se > 4 mg/kg/h por > 48 h.'},
+  {n: 'Remifentanil', u: 'mcg/kg/min', f: [0.05, 0.5], d: 0.1, st: 0.01, s: [[50, 'mcg', '1 frasco 5 mg reconstituído + 100 mL de SF 0,9%'], [20, 'mcg', '1 frasco 2 mg reconstituído + 100 mL de SF 0,9%']], obs: 'Início e fim de ação muito rápidos: planejar a analgesia antes de suspender.'},
+  {n: 'Rocurônio', u: 'mcg/kg/min', f: [5, 12], d: 8, s: [[2500, 'mcg', '5 frascos 50 mg/5 mL (250 mg) + 75 mL de SF 0,9%'], [10000, 'mcg', 'Puro: 10 mg/mL']], obs: 'Reversão com sugamadex. Só com sedação adequada.'},
+  {n: 'Sufentanil', u: 'mcg/kg/h', f: [0.1, 1], d: 0.3, st: 0.1, s: [[2.5, 'mcg', '1 ampola 50 mcg/mL (5 mL = 250 mcg) + 95 mL de SF 0,9%'], [1, 'mcg', '1 ampola 50 mcg/mL (5 mL = 250 mcg) + 245 mL de SF 0,9%']], obs: 'Opioide 5–10 vezes mais potente que o fentanil.'},
+  {n: 'Sulfato de magnésio', u: 'g/h', f: [1, 2], d: 1, st: 0.5, s: [[10, 'mg', 'MgSO₄ 50% 10 mL (5 g) + 490 mL de SG 5% (Zuspan)'], [40, 'mg', 'MgSO₄ 50% 40 mL (20 g) + 460 mL de SG 5%']], obs: 'Pré-eclâmpsia: ataque 4 g IV em 20 min + 1 g/h por 24 h. Monitorar reflexo patelar, FR e diurese. Antídoto: gluconato de cálcio.'},
+  {n: 'Tiopental', u: 'mg/kg/h', f: [1, 5], d: 2, st: 0.5, s: [[10, 'mg', '1 frasco 1 g reconstituído em 100 mL de SF 0,9%'], [25, 'mg', '1 frasco 1 g em 40 mL de água destilada (2,5%)']], obs: 'Estado de mal epiléptico refratário / hipertensão intracraniana. Hipotensão frequente: ter vasopressor disponível.'},
+  {n: 'Vasopressina', u: 'UI/min', f: [0.01, 0.04], d: 0.03, st: 0.01, s: [[0.2, 'UI', '1 ampola 20 UI/mL + 99 mL de SF 0,9%'], [0.1, 'UI', '1 ampola 20 UI/mL + 199 mL de SF 0,9%']], obs: 'Choque séptico: dose fixa de 0,03 UI/min associada à noradrenalina. Não titular como vasopressor isolado.'},
+  {n: 'Vecurônio', u: 'mcg/kg/min', f: [0.8, 1.7], d: 1, st: 0.1, s: [[200, 'mcg', '2 frascos 10 mg reconstituídos + 100 mL de SF 0,9%'], [1000, 'mcg', '1 frasco 10 mg em 10 mL de água destilada (puro)']], obs: 'Bloqueador sem liberação de histamina. Acúmulo na insuficiência hepática.'}
 ];
-const UNS = ['mcg/kg/min', 'mcg/kg/h', 'mg/kg/h', 'mcg/min', 'mg/min', 'mg/h', 'UI/min', 'UI/h', 'UI/kg/h'];
-function fatorInf(un, qu) {
-  // retorna {massa por mL na unidade da dose ÷ unidade do preparo, usaPeso, porMin}
-  const [mass, ...rest] = un.split('/');
-  const usaPeso = rest.includes('kg'), porMin = rest.includes('min');
-  const conv = qu === 'UI' ? 1 : (mass === 'mcg' ? 1000 : 1);
-  return {conv, usaPeso, porMin, mass};
+const INF_UN = ['mcg/kg/min', 'mcg/kg/h', 'mg/kg/min', 'mg/kg/h', 'mcg/min', 'mcg/h', 'mg/min', 'mg/h', 'g/h', 'UI/kg/h', 'UI/min', 'UI/h', 'mUI/min'];
+const INF_F = {g: 1e6, mg: 1e3, mcg: 1, UI: 1e3, mUI: 1};
+const infClasse = u => /UI/.test(u) ? 'ui' : 'massa';
+const infPartes = un => { const [m, ...r] = un.split('/'); return {m, kg: r.includes('kg'), min: r.includes('min')}; };
+// fator: dose (na unidade un) → mL/h, dada concentração c (unidade cu por mL)
+function infK(un, c, cu, p) {
+  const {m, kg, min} = infPartes(un);
+  if (infClasse(m) !== infClasse(cu) || !(c > 0)) return NaN;
+  if (kg && !(p > 0)) return NaN;
+  return INF_F[m] * (kg ? p : 1) * (min ? 60 : 1) / (c * INF_F[cu]);
+}
+const infNum = s => { const x = parseFloat(String(s).replace(/\./g, '').replace(',', '.')); return isFinite(x) ? x : NaN; };
+const infNumP = s => { const x = parseFloat(String(s).replace(',', '.')); return isFinite(x) ? x : NaN; };
+const infDec = x => { if (!(x > 0)) return 2; const e = Math.floor(Math.log10(x)); return Math.max(0, Math.min(4, 1 - e)); };
+const infFmt = (x, d) => isFinite(x) ? x.toLocaleString('pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d}) : '';
+const infConc = (c, cu) => cu === 'mcg' && c >= 1000 ? fmt(c / 1000, 2) + ' mg/mL' : cu === 'mg' && c < 1 ? fmt(c * 1000, 0) + ' mcg/mL' : cu === 'mUI' && c >= 1000 ? fmt(c / 1000, 2) + ' UI/mL' : fmt(c, c < 1 ? 2 : c < 10 ? 2 : 0) + ' ' + cu + '/mL';
+const infPasso = x => x.st || Math.pow(10, Math.floor(Math.log10(x.f[0])));
+const infBula = n => { const k = norm(n.split(' ')[0]); return (DB.medicamentos?.itens || []).findIndex(m => norm(m.nome).startsWith(k)); };
+const VZ = [['mlh', 'mL/h', 1], ['gtt', 'gotas/min', 1 / 3], ['mgt', 'microgotas/min', 1]];
+const infCampo = (id, val, un, unBt) => `<div class="if-pill"><button type="button" class="if-pm" data-c="${id}" data-s="-1" aria-label="Diminuir">−</button><input id="${id}" inputmode="decimal" autocomplete="off" value="${val}"><span class="if-un">${unBt || un}</span><button type="button" class="if-pm" data-c="${id}" data-s="1" aria-label="Aumentar">+</button></div>`;
+const CONV = [
+  ['pct', '%', 'mg/mL'], ['gts', 'mL/h', 'gotas/min'], ['kgmin', 'mcg/kg/min', 'mL/h'], ['mcgmin', 'mL/h', 'mcg/min']
+];
+function infConvForm(k) {
+  const c = (id, r, ph) => `<label class="if-cf"><span>${r}</span><input id="${id}" inputmode="decimal" placeholder="${ph}" autocomplete="off"></label>`;
+  if (k === 'pct') return `<div class="if-cg">${c('cA', 'Concentração (%)', '2')}${c('cB', 'mg/mL', '20')}</div><p class="if-ch">1% = 1 g em 100 mL = 10 mg/mL</p>`;
+  if (k === 'gts') return `<div class="if-cg">${c('cA', 'Vazão (mL/h)', '60')}${c('cB', 'Macrogotas/min', '20')}</div><p class="if-ch" id="cX">Macrogota: 20 gotas = 1 mL · microgota: 60 microgotas = 1 mL (microgotas/min = mL/h)</p>`;
+  if (k === 'kgmin') return `<div class="if-cg">${c('cP', 'Peso (kg)', '70')}${c('cC', 'Concentração (mcg/mL)', '64')}</div><div class="if-cg">${c('cA', 'Dose (mcg/kg/min)', '0,1')}${c('cB', 'Vazão (mL/h)', '6,6')}</div><p class="if-ch">mL/h = dose × peso × 60 ÷ concentração</p>`;
+  return `<div class="if-cg">${c('cC', 'Concentração (mcg/mL)', '200')}<span></span></div><div class="if-cg">${c('cA', 'Vazão (mL/h)', '3')}${c('cB', 'Dose (mcg/min)', '10')}</div><p class="if-ch">mcg/min = mL/h × concentração ÷ 60</p>`;
+}
+function infConvLigar(k) {
+  const g = id => infNumP($('#' + id)?.value), put = (id, x, d = 2) => { $('#' + id).value = isFinite(x) ? String(+x.toFixed(d)).replace('.', ',') : ''; };
+  const ab = {pct: [a => a * 10, b => b / 10], gts: [a => a / 3, b => b * 3]}[k];
+  const fk = () => k === 'kgmin' ? g('cP') * 60 / g('cC') : 60 / g('cC'); // dose→mL/h (kgmin) ; mcgmin: mL/h→mcg/min = x*c/60
+  const doA = () => { const a = g('cA'); if (ab) put('cB', ab[0](a)); else if (k === 'kgmin') put('cB', a * fk()); else put('cB', a * g('cC') / 60); };
+  const doB = () => { const b = g('cB'); if (ab) put('cA', ab[1](b), 3); else if (k === 'kgmin') put('cA', b / fk(), 4); else put('cA', b * 60 / g('cC'), 2); };
+  let ult = 'A';
+  $('#cA').oninput = () => { ult = 'A'; doA(); }; $('#cB').oninput = () => { ult = 'B'; doB(); };
+  ['cP', 'cC'].forEach(id => { if ($('#' + id)) $('#' + id).oninput = () => ult === 'A' ? doA() : doB(); });
 }
 registrar({
   id: 'infusoes', nome: 'Infusões e Drippings', icone: '💧', cor: '#58b878',
-  render() {
-    return `<h1>Infusões contínuas</h1><div class="card">
-      ${sel('fD', 'Medicamento', INF.map((x, i) => [i, x.n]))}
-      <p class="mut" id="fDil" style="font-size:13px"></p>
-      <div class="lin">${campo('fQ', 'Quantidade no preparo')}${sel('fQu', 'Unidade', ['mg', 'UI'])}${campo('fV', 'Volume total (mL)')}</div>
-      <div class="lin">${campo('fP', 'Peso (kg)', `value="${esc(pesoGlobal.get())}"`)}${sel('fUn', 'Unidade da dose', UNS)}</div>
-      <div class="lin">${campo('fDose', 'Dose →')}${campo('fMl', '← Vazão (mL/h)')}</div>
-      <div class="res" id="fRes"></div></div>
-      <p class="aviso">Diluições usuais no Brasil — confira o padrão da sua instituição e a apresentação disponível.</p>`;
+  subitens: [...INF.map((x, i) => ({t: x.n + ' – infusão contínua (mL/h)', rota: '#/m/infusoes/' + i})), {t: 'Conversões: % ⇄ mg/mL, mL/h ⇄ gotas/min, mcg/kg/min ⇄ mL/h', rota: '#/m/infusoes/conv'}],
+  render(sub) {
+    const s0 = sub[0];
+    const abas = at => `<div class="if-abas"><a href="#/m/infusoes" class="${at === 'i' ? 'on' : ''}">Infusões</a><a href="#/m/infusoes/conv" class="${at === 'c' ? 'on' : ''}">Conversões</a></div>`;
+    const topo = `<div class="if-topo"><h1>Infusões e drippings</h1><a class="if-novo" href="#/m/infusoes/novo" aria-label="Infusão personalizada" title="Infusão personalizada">+</a></div>`;
+    if (s0 === 'conv') return topo + abas('c') + `<div class="if-convs">${CONV.map(([k, a, b]) => `<details class="if-conv" data-k="${k}"><summary><span>${a}</span><i>⇄</i><span>${b}</span></summary><div class="if-cbody"></div></details>`).join('')}</div>`;
+    if (s0 === undefined) return topo + abas('i') + `<div class="buscaMod if-busca">${ico('buscar')}<input id="ifQ" type="search" placeholder="Buscar medicamento" autocomplete="off"></div>
+      <ul class="if-lst">${INF.map((x, i) => `<li data-t="${esc(norm(x.n))}"><a href="#/m/infusoes/${i}"><span>${esc(x.n)}<small>${x.u}</small></span><i>›</i></a></li>`).join('')}
+      <li data-t="personalizada outro"><a href="#/m/infusoes/novo"><span>Infusão personalizada<small>qualquer medicamento e diluição</small></span><i>›</i></a></li></ul>
+      <p class="aviso">Diluições usuais no Brasil. Confira o padrão da sua instituição e a apresentação disponível.</p>`;
+    const novo = s0 === 'novo', x = novo ? {n: 'Infusão personalizada', u: 'mcg/kg/min', f: null, d: '', s: []} : INF[+s0];
+    if (!x) return '<p>Não encontrado.</p>';
+    const bi = novo ? -1 : infBula(x.n);
+    const bula = bi >= 0 ? `<a class="if-bula" href="#/m/bulas/${bi}">Ver bula</a>` : novo ? '' : `<a class="if-bula" target="_blank" rel="noopener" href="${linkBulario(x.n)}">Ver bula</a>`;
+    return `<div class="if-cab"><h1>${esc(x.n)}</h1><div class="if-acoes">${bula}${botaoFav('#/m/infusoes/' + s0, x.n + ' (infusão)')}</div></div>
+      <div class="card if-card" id="ifPesoC"><div class="if-row"><label for="ifP">Peso</label><div class="if-pill if-pp"><input id="ifP" inputmode="decimal" placeholder="—" autocomplete="off" value="${esc(String(pesoGlobal.get() || '').replace('.', ','))}"><span class="if-un">kg</span></div></div></div>
+      <div class="card if-card">
+        ${novo ? `<div class="if-row"><label for="ifU">Unidade</label><select id="ifU" class="if-sel">${INF_UN.map(u => `<option>${u}</option>`).join('')}</select></div>` : ''}
+        <div class="if-row"><label for="ifD">Dose</label>${infCampo('ifD', x.d === '' ? '' : infFmt(x.d, infDec(infPasso(x))), x.u)}</div>
+        <p class="if-usual" id="ifUs">${x.f ? `Dose usual: ${fmt(x.f[0], 3)}–${fmt(x.f[1], 3)} ${x.u}` : 'Informe a dose e a solução'}</p>
+        <div class="if-row"><label for="ifV">Vazão</label>${infCampo('ifV', '', '', `<button type="button" class="if-vz" id="ifVz">mL/h ⇄</button>`)}</div>
+      </div>
+      <div class="card if-card"><h3 class="if-h3">Solução</h3>
+        <div class="if-sols">${x.s.map(([c, cu, t], i) => `<button type="button" class="if-sol${i ? '' : ' on'}" data-i="${i}"><b>${infConc(c, cu)}</b><small>${esc(t)}</small></button>`).join('')}
+        <button type="button" class="if-sol${x.s.length ? '' : ' on'}" data-i="p"><b>Personalizada</b><small>Informe a quantidade total e o volume final</small></button></div>
+        <div class="if-pers" id="ifPers" ${x.s.length ? 'hidden' : ''}><div class="if-cg"><label class="if-cf"><span>Quantidade total</span><input id="ifQ1" inputmode="decimal" placeholder="16"></label><label class="if-cf"><span>Unidade</span><select id="ifQu"><option>mg</option><option>mcg</option><option>g</option><option>UI</option></select></label><label class="if-cf"><span>Volume final (mL)</span><input id="ifQv" inputmode="decimal" placeholder="250"></label></div></div>
+      </div>
+      <div id="ifR"></div>
+      ${x.obs ? `<div class="card if-obs"><p>${esc(x.obs)}</p></div>` : ''}
+      <p class="aviso">Confira a apresentação disponível e o protocolo da sua instituição. Velocidade em bomba de infusão.</p>`;
   },
-  depois() {
-    const carrega = () => { const x = INF[+$('#fD').value]; $('#fQ').value = x.q; $('#fQu').value = x.qu; $('#fV').value = x.vol; $('#fUn').value = x.un; $('#fDil').textContent = 'Preparo: ' + x.dil + ' · Faixa: ' + x.fx + ' ' + x.un; calc('dose'); };
-    let ultimo = 'dose';
-    const calc = origem => {
-      ultimo = origem || ultimo;
-      const q = v('fQ'), vol = v('fV'), p = v('fP'), un = $('#fUn').value, qu = $('#fQu').value;
-      if (isFinite(p)) pesoGlobal.set(p);
-      const {conv, usaPeso, porMin, mass} = fatorInf(un, qu);
-      if (!(q > 0 && vol > 0)) return;
-      if (usaPeso && !(p > 0)) { $('#fRes').innerHTML = 'Informe o peso.'; return; }
-      if ((qu === 'UI') !== (mass === 'UI')) { $('#fRes').innerHTML = 'Unidade do preparo incompatível com a unidade da dose.'; return; }
-      const conc = q * conv / vol; // unidade-da-dose por mL
-      const k = (usaPeso ? p : 1) * (porMin ? 60 : 1); // dose -> unidade/h
-      if (ultimo === 'dose') { const d = v('fDose'); $('#fMl').value = isFinite(d) ? +(d * k / conc).toFixed(2) : ''; }
-      else { const m = v('fMl'); $('#fDose').value = isFinite(m) ? +(m * conc / k).toFixed(4) : ''; }
-      $('#fRes').innerHTML = `Concentração: <b>${fmt(conc, 3)} ${mass}/mL</b><br>${fmt(v('fDose'), 4)} ${un} = <b>${fmt(v('fMl'), 2)} mL/h</b>` +
-        `<br><small class="mut">1 mL/h = ${fmt(conc / k, 4)} ${un}</small>`;
+  depois(sub) {
+    const s0 = sub[0];
+    if (s0 === 'conv') { $$('.if-conv').forEach(d => d.addEventListener('toggle', () => { if (d.open) { $$('.if-conv').forEach(o => { if (o !== d) { o.open = false; $('.if-cbody', o).innerHTML = ''; } }); $('.if-cbody', d).innerHTML = infConvForm(d.dataset.k); infConvLigar(d.dataset.k); } })); return; }
+    if (s0 === undefined) { $('#ifQ').oninput = e => { const q = norm(e.target.value).trim(); $$('.if-lst li').forEach(li => li.hidden = q && !li.dataset.t.includes(q)); }; return; }
+    const novo = s0 === 'novo', x = novo ? {u: 'mcg/kg/min', f: null, s: []} : INF[+s0]; if (!x) return;
+    let sol = x.s.length ? 0 : 'p', vz = 0, ult = 'd';
+    const un = () => novo ? $('#ifU').value : x.u;
+    const conc = () => { if (sol !== 'p') return x.s[sol]; const q = infNumP($('#ifQ1').value), v = infNumP($('#ifQv').value), u = $('#ifQu').value; return q > 0 && v > 0 ? [q / v, u] : [NaN, u]; };
+    const passoD = () => novo ? (infNumP($('#ifD').value) > 0 ? Math.pow(10, Math.floor(Math.log10(infNumP($('#ifD').value)))) : 0.1) : infPasso(x);
+    const unidades = () => { const u = un(); $('.if-row #ifD + .if-un').textContent = u; $('#ifPesoC').classList.toggle('if-dim', !infPartes(u).kg); };
+    const calc = () => {
+      const u = un(), p = infNumP($('#ifP').value), [c, cu] = conc();
+      if (p > 0) pesoGlobal.set(p);
+      const kg = infPartes(u).kg, K = infK(u, c, cu, p), vf = VZ[vz][2];
+      const R = $('#ifR');
+      if (kg && !(p > 0)) { R.innerHTML = `<div class="card if-res if-aviso">Informe o peso para calcular.</div>`; if (ult === 'd') $('#ifV').value = ''; else $('#ifD').value = ''; return; }
+      if (!isFinite(K)) { R.innerHTML = `<div class="card if-res if-aviso">${isFinite(c) ? 'A unidade da solução não combina com a unidade da dose.' : 'Informe a solução.'}</div>`; return; }
+      if (ult === 'd') { const d = infNumP($('#ifD').value); $('#ifV').value = d >= 0 ? infFmt(d * K * vf, vz === 1 ? 1 : 2) : ''; }
+      else { const v = infNumP($('#ifV').value); $('#ifD').value = v >= 0 ? infFmt(v / vf / K, infDec(passoD()) + 1) : ''; }
+      const d = infNumP($('#ifD').value), mlh = d * K;
+      const fora = x.f && d > 0 && (d < x.f[0] * 0.999 || d > x.f[1] * 1.001);
+      $('#ifUs').classList.toggle('fora', !!fora);
+      const {m} = infPartes(u), porH = d * (kg ? p : 1) * (infPartes(u).min ? 60 : 1); // em m/h
+      const tot = m === 'mcg' && porH >= 1000 ? fmt(porH / 1000, 2) + ' mg/h' : m === 'mUI' && porH >= 1000 ? fmt(porH / 1000, 2) + ' UI/h' : fmt(porH, porH < 10 ? 2 : 0) + ' ' + m + '/h';
+      let tab = '';
+      if (x.f) { const [a, b] = x.f, n = 5, ps = [...new Set(Array.from({length: n}, (_, i) => +(a + (b - a) * i / (n - 1)).toPrecision(2)))];
+        tab = `<h3>Doses da faixa usual</h3><table class="if-tab"><tr><th>${u}</th><th>mL/h</th><th>gotas/min</th></tr>${ps.map(q => `<tr${Math.abs(q - d) < 1e-9 ? ' class="on"' : ''}><td>${fmt(q, 3)}</td><td>${fmt(q * K, 1)}</td><td>${fmt(q * K / 3, 0)}</td></tr>`).join('')}</table>`; }
+      R.innerHTML = d > 0 && isFinite(mlh) ? `<div class="card if-res"><div class="if-big"><b>${fmt(mlh, mlh < 10 ? 2 : 1)}</b><span>mL/h</span></div>
+        <div class="if-eq"><span>${fmt(mlh / 3, 1)} gotas/min</span><span>${fmt(mlh, 1)} microgotas/min</span><span>${tot}</span><span>${fmt(mlh * 24, 0)} mL em 24 h</span></div>
+        <p class="if-conc">Concentração: <b>${infConc(c, cu)}</b> · 1 mL/h = ${fmt(1 / K, 4)} ${u}</p>
+        ${fora ? `<p class="if-fora">⚠️ Dose fora da faixa usual (${fmt(x.f[0], 3)}–${fmt(x.f[1], 3)} ${u}).</p>` : ''}${tab}</div>` : `<div class="card if-res if-aviso">Informe a dose ou a vazão.</div>`;
     };
-    $('#fD').onchange = carrega;
-    ['fQ', 'fQu', 'fV', 'fP', 'fUn'].forEach(i => $('#' + i).addEventListener('input', () => calc()));
-    $('#fQu').onchange = () => calc(); $('#fUn').onchange = () => calc();
-    $('#fDose').oninput = () => calc('dose'); $('#fMl').oninput = () => calc('ml');
-    carrega();
+    $('#ifD').oninput = () => { ult = 'd'; calc(); }; $('#ifV').oninput = () => { ult = 'v'; calc(); };
+    $('#ifP').oninput = calc; ['ifQ1', 'ifQv'].forEach(i => $('#' + i).oninput = calc); $('#ifQu').onchange = calc;
+    if (novo) $('#ifU').onchange = () => { unidades(); calc(); };
+    $$('.if-pm').forEach(b => b.onclick = () => {
+      const id = b.dataset.c, el = $('#' + id), cur = infNumP(el.value) || 0, s = +b.dataset.s;
+      const st = id === 'ifD' ? passoD() : (cur < 10 ? 0.1 : 1) * (vz === 1 ? 1 : 1);
+      const nv = Math.max(0, Math.round((cur + s * st) / st) * st);
+      el.value = infFmt(nv, id === 'ifD' ? infDec(st) : (st < 1 ? 1 : 0)); ult = id === 'ifD' ? 'd' : 'v'; calc();
+    });
+    $('#ifVz').onclick = () => { vz = (vz + 1) % VZ.length; $('#ifVz').textContent = VZ[vz][1] + ' ⇄'; ult = 'd'; calc(); };
+    $$('.if-sol').forEach(b => b.onclick = () => { $$('.if-sol').forEach(o => o.classList.toggle('on', o === b)); sol = b.dataset.i === 'p' ? 'p' : +b.dataset.i; $('#ifPers').hidden = sol !== 'p'; ult = 'd'; calc(); });
+    unidades(); calc();
   }
 });
 
@@ -866,21 +958,159 @@ function interpretaGaso(g) {
   }
   return out;
 }
+/* Gasometria: formulário por seções, guia e histórico por paciente (salvo só neste aparelho) */
+const GS_SEC = [
+  [1, 'Parâmetros principais', false, '#e11d48', [['gPh', 'pH *', '7,40', 'Ref. 7,35–7,45'], ['gCo2', 'PaCO₂ *', '40', 'Ref. 35–45 mmHg'], ['gHco3', 'HCO₃⁻ *', '24', 'Ref. 22–26 mEq/L'], ['gBe', 'Base excess', '0', 'Ref. −3 a +3 mEq/L']]],
+  [2, 'Oxigenação', true, '#0ea5e9', [['gPo2', 'PaO₂', '90', 'Ref. 80–100 mmHg'], ['gFio2', 'FiO₂ (%)', '21', 'Ar ambiente = 21%'], ['gSat', 'SatO₂ (%)', '97', 'Ref. ≥ 95%']]],
+  [3, 'Eletrólitos', true, '#8b5cf6', [['gNa', 'Sódio (Na⁺)', '140', 'Ref. 135–145 mEq/L'], ['gCl', 'Cloro (Cl⁻)', '100', 'Ref. 98–107 mEq/L'], ['gK', 'Potássio (K⁺)', '4,0', 'Ref. 3,5–5,0 mEq/L']]],
+  [4, 'Parâmetros adicionais', true, '#64748b', [['gLac', 'Lactato', '1,0', 'Ref. < 2 mmol/L'], ['gAlb', 'Albumina', '4,0', 'Ref. 3,5–5,0 g/dL']]]
+];
+const GS_CAMPOS = {ph: 'gPh', pco2: 'gCo2', hco3: 'gHco3', be: 'gBe', po2: 'gPo2', fio2: 'gFio2', sat: 'gSat', na: 'gNa', cl: 'gCl', k: 'gK', lac: 'gLac', alb: 'gAlb', idade: 'gIdade'};
+const gsHist = () => cfg.get('gasoHist', []);
+function gsLer() {
+  const g = {pac: $('#gPac').value.trim(), nota: $('#gNota').value.trim(), cron: $('#gCron').checked};
+  Object.entries(GS_CAMPOS).forEach(([k, id]) => { const x = v(id); if (isFinite(x)) g[k] = x; });
+  return g;
+}
+const gsN = x => typeof x === 'number' && isFinite(x);
+function gsInterpretar(g) {
+  const base = interpretaGaso({ph: g.ph, pco2: g.pco2, hco3: g.hco3, na: gsN(g.na) ? g.na : NaN, cl: gsN(g.cl) ? g.cl : NaN, alb: gsN(g.alb) ? g.alb : NaN, cron: !!g.cron});
+  if (!base) return null;
+  const {ph, pco2, hco3} = g, ac = [], ox = [], ex = [];
+  let tit;
+  const mA = hco3 < 22, mB = hco3 > 26, rA = pco2 > 45, rB = pco2 < 35;
+  if (ph < 7.35) tit = mA && rA ? 'Acidose mista' : mA ? 'Acidose metabólica' : rA ? `Acidose respiratória ${g.cron ? 'crônica' : 'aguda'}` : 'Acidemia';
+  else if (ph > 7.45) tit = mB && rB ? 'Alcalose mista' : mB ? 'Alcalose metabólica' : rB ? `Alcalose respiratória ${g.cron ? 'crônica' : 'aguda'}` : 'Alcalemia';
+  else tit = mA && rB ? 'Distúrbio misto (ac. metabólica + alc. respiratória)' : mB && rA ? 'Distúrbio misto (alc. metabólica + ac. respiratória)' : 'Sem distúrbio ácido-base primário';
+  const ag = gsN(g.na) && gsN(g.cl) ? g.na - g.cl - hco3 + (gsN(g.alb) ? 2.5 * (4 - g.alb) : 0) : NaN;
+  if (/metabólica/.test(tit) && /Acidose/.test(tit) && isFinite(ag)) tit += ag > 12 ? ' com ânion gap elevado' : ' com ânion gap normal';
+  const niv = ph < 7.2 || ph > 7.55 ? 'grave' : ph < 7.35 || ph > 7.45 ? 'mod' : tit.startsWith('Sem') ? 'ok' : 'leve';
+  if (gsN(g.be)) ac.push(`Base excess ${g.be > 0 ? '+' : ''}${fmt(g.be, 1)} mEq/L: ${g.be < -3 ? 'déficit de base → componente metabólico ácido' : g.be > 3 ? 'excesso de base → componente metabólico alcalino' : 'normal'}.`);
+  if (gsN(g.po2)) {
+    const f = gsN(g.fio2) ? (g.fio2 > 1 ? g.fio2 / 100 : g.fio2) : 0.21;
+    ox.push(`PaO₂ ${fmt(g.po2, 0)} mmHg: ${g.po2 < 40 ? '<b>hipoxemia grave</b>' : g.po2 < 60 ? '<b>hipoxemia moderada</b> (insuficiência respiratória)' : g.po2 < 80 ? 'hipoxemia leve' : g.po2 > 120 ? 'hiperóxia — considerar reduzir a FiO₂' : 'normal'}.`);
+    const pf = g.po2 / f;
+    ox.push(`Relação PaO₂/FiO₂: <b>${fmt(pf, 0)}</b> ${pf <= 100 ? '→ hipoxemia grave (SDRA grave se critérios de Berlim)' : pf <= 200 ? '→ SDRA moderada se critérios de Berlim' : pf <= 300 ? '→ SDRA leve se critérios de Berlim' : '(normal > 400)'}.`);
+    const pA = f * 713 - pco2 / 0.8, grad = pA - g.po2, esp = gsN(g.idade) ? g.idade / 4 + 4 : null;
+    ox.push(`Gradiente alvéolo-arterial: <b>${fmt(grad, 0)} mmHg</b>${esp ? ` (esperado até ${fmt(esp, 0)} para a idade)` : ' (normal < 10–20)'}${grad > (esp || 20) ? ' → aumentado: distúrbio V/Q, shunt ou difusão' : g.po2 < 80 ? ' → normal: hipoventilação ou FiO₂ baixa' : ''}.`);
+  }
+  if (gsN(g.sat)) ox.push(`SatO₂ ${fmt(g.sat, 0)}%${g.sat < 90 ? ' — <b>abaixo de 90%</b>' : g.sat < 94 ? ' — limítrofe' : ''}.`);
+  if (gsN(g.lac)) ex.push(`Lactato ${fmt(g.lac, 1)} mmol/L: ${g.lac >= 4 ? '<b>hiperlactatemia grave</b> (≥ 4: hipoperfusão, choque — reavaliar em 2 h)' : g.lac >= 2 ? '<b>hiperlactatemia</b> (sepse/hipoperfusão? repetir após ressuscitação)' : 'normal'}.`);
+  if (gsN(g.k)) ex.push(`Potássio ${fmt(g.k, 1)} mEq/L${g.k < 3.5 ? ' — hipocalemia' : g.k > 5 ? ' — hipercalemia' : ''}${ph < 7.35 && g.k > 5 ? ' (a acidose desloca K para fora da célula)' : ph > 7.45 && g.k < 3.5 ? ' (a alcalose desloca K para dentro da célula)' : ''}.`);
+  if (gsN(g.alb) && g.alb < 3.5) ex.push(`Hipoalbuminemia (${fmt(g.alb, 1)} g/dL): o ânion gap foi corrigido (+2,5 por g/dL abaixo de 4).`);
+  return {tit, niv, ac: base, be: ac, ox, ex};
+}
+const GS_NV = {ok: ['Normal', 'var(--ok)'], leve: ['Compensado', 'var(--warn)'], mod: ['Alterado', '#f97316'], grave: ['Grave', 'var(--bad)']};
+const gsData = t => new Date(t).toLocaleString('pt-BR', {day: '2-digit', month: '2-digit', year: '2-digit', hour: '2-digit', minute: '2-digit'});
+const gsChips = e => [['pH', e.ph, 2], ['PaCO₂', e.pco2, 0], ['HCO₃', e.hco3, 1], ['PaO₂', e.po2, 0], ['Lac', e.lac, 1]].filter(c => gsN(c[1])).map(([t, x, d]) => `<span><i>${t}</i> ${t === 'pH' ? x.toFixed(2).replace('.', ',') : fmt(x, d)}</span>`).join('');
+function gsFicha(e) {
+  const r = gsInterpretar(e), n = GS_NV[e.niv || r.niv];
+  const lista = (t, l) => l.length ? `<h3>${t}</h3><ul>${l.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+  const ant = e.pac ? gsHist().filter(x => x.pac === e.pac && x.id < e.id).sort((a, b) => b.id - a.id)[0] : null;
+  const dif = ant ? [['pH', 'ph', 2], ['PaCO₂', 'pco2', 0], ['HCO₃', 'hco3', 1], ['PaO₂', 'po2', 0], ['Lactato', 'lac', 1]].filter(([, k]) => gsN(e[k]) && gsN(ant[k])).map(([t, k, d]) => { const dd = e[k] - ant[k]; return `<span>${t} ${fmt(ant[k], d)} → <b>${fmt(e[k], d)}</b> <em class="${dd > 0 ? 'up' : dd < 0 ? 'dn' : ''}">${dd > 0 ? '▲' : dd < 0 ? '▼' : '='}</em></span>`; }).join('') : '';
+  return `<div class="card gs-res" style="--n:${n[1]}">
+    <div class="gs-rcab"><span class="gs-niv">${n[0]}</span><small>${gsData(e.id)}</small></div>
+    ${e.pac ? `<a class="gs-rpac" href="#/m/gaso/p/${encodeURIComponent(e.pac)}">${ico('historico')} ${esc(e.pac)}</a>` : ''}
+    <h2>${r.tit}</h2><div class="gs-chips">${gsChips(e)}</div>
+    ${ant ? `<div class="gs-dif"><b>Comparado à gasometria anterior (${gsData(ant.id)}):</b>${dif || '<span>Sem parâmetros em comum</span>'}</div>` : ''}
+    ${lista('Equilíbrio ácido-base', [...r.ac, ...r.be])}${lista('Oxigenação', r.ox)}${lista('Outros achados', r.ex)}
+    ${e.nota ? `<h3>Notas clínicas</h3><p class="gs-nota">${esc(e.nota)}</p>` : ''}
+    <div class="gs-acoes"><a class="bt sec" href="#/m/gaso">Nova gasometria</a><button class="bt sec" id="gCopiar">Copiar</button><button class="bt sec gs-del" id="gDel">Excluir</button></div></div>
+    <p class="aviso">Interpretação automática: correlacione com a clínica. O histórico fica salvo apenas neste aparelho.</p>`;
+}
+function gsTexto(e) {
+  const r = gsInterpretar(e), limpa = s => s.replace(/<[^>]+>/g, '');
+  return [`Gasometria ${gsData(e.id)}${e.pac ? ' — ' + e.pac : ''}`, [['pH', e.ph], ['PaCO2', e.pco2], ['HCO3', e.hco3], ['BE', e.be], ['PaO2', e.po2], ['FiO2', e.fio2], ['Na', e.na], ['Cl', e.cl], ['K', e.k], ['Lactato', e.lac], ['Albumina', e.alb]].filter(c => gsN(c[1])).map(c => c[0] + ' ' + fmt(c[1], 2)).join(' · '),
+    'Conclusão: ' + r.tit, ...[...r.ac, ...r.be, ...r.ox, ...r.ex].map(x => '- ' + limpa(x)), e.nota ? 'Notas: ' + e.nota : ''].filter(Boolean).join('\n');
+}
+function gsListaHist() {
+  const h = gsHist();
+  if (!h.length) return `<div class="card gs-vazio">${ico('historico')}<b>Nenhuma gasometria salva ainda</b><span>Ao interpretar uma gasometria, ela é salva aqui automaticamente, agrupada por paciente.</span><a class="bt gs-bt" href="#/m/gaso">Interpretar gasometria</a></div>`;
+  const g = {}; h.forEach(e => (g[e.pac || ''] = g[e.pac || ''] || []).push(e));
+  const ps = Object.entries(g).sort((a, b) => b[1][0].id - a[1][0].id);
+  return `<div class="buscaMod gs-busca">${ico('buscar')}<input id="gQ" type="search" placeholder="Buscar paciente" autocomplete="off"></div>
+    <p class="gs-cont2">${ps.length} ${ps.length > 1 ? 'pacientes' : 'paciente'} · ${h.length} ${h.length > 1 ? 'gasometrias' : 'gasometria'}</p>
+    <ul class="gs-pacs">${ps.map(([p, l]) => { const u = l[0], nv = GS_NV[u.niv] || GS_NV.ok;
+      return `<li class="gs-pac" data-t="${esc(norm(p || 'sem identificacao'))}"><a href="#/m/gaso/p/${encodeURIComponent(p)}"><span class="gs-av" style="--n:${nv[1]}">${esc((p || '?').trim().slice(0, 2).toUpperCase())}</span><span class="gs-pt"><b>${esc(p || 'Sem identificação')}</b><small>${l.length} ${l.length > 1 ? 'gasometrias' : 'gasometria'} · última ${gsData(u.id)}</small><em>${esc(u.tit || '')}</em></span><i>›</i></a></li>`; }).join('')}</ul>
+    <p class="aviso">O histórico fica salvo apenas neste aparelho.</p>`;
+}
+function gsGrafico(l, k, d) {
+  const pts = l.filter(e => gsN(e[k])); if (pts.length < 2) return '';
+  const W = 300, H = 70, ys = pts.map(e => e[k]), y0 = Math.min(...ys), y1 = Math.max(...ys), r = y1 - y0 || 1;
+  const px = i => 12 + i * (W - 24) / (pts.length - 1), py = y => H - 14 - (y - y0) / r * (H - 28);
+  return `<svg viewBox="0 0 ${W} ${H}" class="gs-graf"><polyline points="${pts.map((e, i) => px(i) + ',' + py(e[k])).join(' ')}"/>${pts.map((e, i) => `<circle cx="${px(i)}" cy="${py(e[k])}" r="3.5"/><text x="${px(i)}" y="${py(e[k]) - 7}">${fmt(e[k], d)}</text>`).join('')}</svg>`;
+}
+function gsPaciente(p) {
+  const l = gsHist().filter(x => (x.pac || '') === p).sort((a, b) => a.id - b.id);
+  if (!l.length) return `<div class="card gs-vazio"><b>Nenhuma gasometria para este paciente</b><a class="bt gs-bt" href="#/m/gaso/hist">Voltar ao histórico</a></div>`;
+  const tend = [['pH', 'ph', 2], ['PaCO₂', 'pco2', 0], ['HCO₃⁻', 'hco3', 1], ['PaO₂', 'po2', 0], ['Lactato', 'lac', 1]].map(([t, k, d]) => { const s = gsGrafico(l, k, d); return s ? `<div class="gs-tend"><small>${t}</small>${s}</div>` : ''; }).join('');
+  return `<div class="gs-phead"><span class="gs-av g">${esc((p || '?').slice(0, 2).toUpperCase())}</span><div><h2>${esc(p || 'Sem identificação')}</h2><small>${l.length} ${l.length > 1 ? 'gasometrias' : 'gasometria'}</small></div></div>
+    ${tend ? `<div class="card gs-tends"><h3>Evolução</h3>${tend}</div>` : ''}
+    <ul class="gs-tl">${l.slice().reverse().map(e => { const nv = GS_NV[e.niv] || GS_NV.ok; return `<li style="--n:${nv[1]}"><a href="#/m/gaso/h/${e.id}"><small>${gsData(e.id)}</small><b>${esc(e.tit || '')}</b><span class="gs-chips">${gsChips(e)}</span></a></li>`; }).join('')}</ul>
+    <div class="gs-acoes"><a class="bt sec" href="#/m/gaso">Nova gasometria</a><button class="bt sec gs-del" id="gDelP">Excluir histórico do paciente</button></div>`;
+}
+function gsGuia() {
+  const P = [
+    ['Confira a amostra', 'Os valores são coerentes entre si? Pela equação de Henderson-Hasselbalch, [H⁺] = 24 × PaCO₂ / HCO₃⁻ (pH 7,40 ≈ 40 nmol/L). O app avisa se houver inconsistência.'],
+    ['Olhe o pH', '< 7,35 = acidemia · > 7,45 = alcalemia · 7,35–7,45 = normal (ou distúrbio misto / compensado).'],
+    ['Identifique o distúrbio primário', 'Acidemia com HCO₃⁻ baixo → acidose metabólica; com PaCO₂ alta → acidose respiratória. Alcalemia com HCO₃⁻ alto → alcalose metabólica; com PaCO₂ baixa → alcalose respiratória.'],
+    ['Avalie a compensação', 'Acidose metabólica: PaCO₂ esperada = 1,5 × HCO₃⁻ + 8 ± 2 (Winter). Alcalose metabólica: PaCO₂ = 0,7 × HCO₃⁻ + 21 ± 2. Respiratória aguda: HCO₃⁻ varia 1 (acidose) ou 2 (alcalose) por 10 mmHg de PaCO₂; crônica: 3,5 ou 4–5 por 10 mmHg. Fora do esperado = distúrbio associado.'],
+    ['Calcule o ânion gap', 'AG = Na⁺ − (Cl⁻ + HCO₃⁻), normal 8–12. Corrigir pela albumina: AG + 2,5 × (4 − albumina). AG elevado: cetoacidose, lactato, uremia, tóxicos (metanol, etilenoglicol, salicilatos). AG normal: diarreia, acidose tubular renal, excesso de SF 0,9%.'],
+    ['Delta/delta (se AG elevado)', 'ΔAG / ΔHCO₃⁻ = (AG − 12) / (24 − HCO₃⁻). < 1: acidose de AG normal associada · 1–2: AG elevado pura · > 2: alcalose metabólica associada.'],
+    ['Avalie a oxigenação', 'PaO₂ normal 80–100 mmHg. Relação PaO₂/FiO₂ ≤ 300, ≤ 200 e ≤ 100: SDRA leve, moderada e grave (Berlim). Gradiente A-a = FiO₂ × 713 − PaCO₂/0,8 − PaO₂; esperado ≈ idade/4 + 4.'],
+    ['Lactato e contexto', 'Lactato ≥ 2 mmol/L sugere hipoperfusão; ≥ 4 indica gravidade (sepse/choque). Sempre interprete junto da história e do exame clínico.']
+  ];
+  return `<div class="gs-guia">${P.map(([t, x], i) => `<div class="card gs-passo"><span>${i + 1}</span><div><b>${t}</b><p>${x}</p></div></div>`).join('')}
+    <div class="card"><h3 style="margin-top:0">Valores de referência (arterial)</h3><table class="gs-ref">${[['pH', '7,35–7,45'], ['PaCO₂', '35–45 mmHg'], ['HCO₃⁻', '22–26 mEq/L'], ['Base excess', '−3 a +3 mEq/L'], ['PaO₂', '80–100 mmHg'], ['SatO₂', '≥ 95%'], ['Lactato', '< 2 mmol/L'], ['Ânion gap', '8–12 mEq/L']].map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table></div>
+    <p class="aviso">Fontes: Berend K et al. N Engl J Med 2014;371:1434-45; ARDS Definition Task Force. JAMA 2012;307:2526-33.</p></div>`;
+}
 registrar({
   id: 'gaso', nome: 'Gasometria Fácil', icone: '🩸', cor: '#f6ecec',
-  render() {
-    return `<h1>Gasometria arterial</h1><div class="card">
-      <div class="lin">${campo('gPh', 'pH')}${campo('gCo2', 'pCO2 (mmHg)')}${campo('gHco3', 'HCO3 (mEq/L)')}</div>
-      <div class="lin">${campo('gNa', 'Na (mEq/L)')}${campo('gCl', 'Cl (mEq/L)')}${campo('gAlb', 'Albumina (g/dL)')}</div>
-      <label class="chk"><input type="checkbox" id="gCron"> Distúrbio respiratório crônico (> 3–5 dias)</label>
-      <div class="res" id="gRes">Preencha pH, pCO2 e HCO3.</div></div>
-      <p class="aviso">Valores de referência: pH 7,35–7,45 · pCO2 35–45 · HCO3 22–26. Interpretação automática deve ser correlacionada com a clínica.</p>`;
+  subitens: [{t: 'Interpretar gasometria arterial', rota: '#/m/gaso'}, {t: 'Gasometria: guia de interpretação passo a passo', rota: '#/m/gaso/guia'}, {t: 'Gasometria: histórico de pacientes', rota: '#/m/gaso/hist'}],
+  render(sub) {
+    const aba = sub[0] === 'guia' ? 'g' : sub[0] === 'hist' || sub[0] === 'h' || sub[0] === 'p' ? 'h' : 'c';
+    const abas = `<h1 class="gs-tit">Gasometria</h1><nav class="gs-abas">${[['c', '#/m/gaso', 'gota', 'Interpretar'], ['g', '#/m/gaso/guia', 'livro', 'Guia'], ['h', '#/m/gaso/hist', 'historico', 'Histórico']].map(([k, h, i, t]) => `<a href="${h}" class="${aba === k ? 'on' : ''}">${ico(i)}<span>${t}</span></a>`).join('')}</nav>`;
+    if (aba === 'g') return abas + gsGuia();
+    if (sub[0] === 'h') { const e = gsHist().find(x => x.id === +sub[1]); return abas + (e ? gsFicha(e) : '<div class="card gs-vazio"><b>Registro não encontrado</b><span>Ele pode ter sido excluído.</span></div>'); }
+    if (sub[0] === 'p') return abas + gsPaciente(decodeURIComponent(sub[1] || ''));
+    if (aba === 'h') return abas + gsListaHist();
+    const ult = cfg.get('gasoPac', '');
+    return abas + `<div class="card gs-form">
+      <label class="gs-lbl" for="gPac">Paciente <i>opcional · para o histórico</i></label>
+      <input id="gPac" list="gPacs" maxlength="60" placeholder="Nome, leito ou registro" autocomplete="off" value="${esc(ult)}">
+      <datalist id="gPacs">${[...new Set(gsHist().map(x => x.pac).filter(Boolean))].map(p => `<option value="${esc(p)}">`).join('')}</datalist>
+      ${GS_SEC.map(([n, t, op, cor, cs]) => `<section class="gs-sec" style="--s:${cor}"><h3><span>${n}</span>${t}${op ? ' <i>opcional</i>' : ''}</h3><div class="gs-g">${cs.map(([id, r, ph, ref]) => `<label class="gs-c"><span>${r}</span><input id="${id}" inputmode="decimal" placeholder="${ph}" autocomplete="off"><small>${ref}</small></label>`).join('')}</div>
+        ${n === 1 ? '<label class="chk gs-chk"><input type="checkbox" id="gCron"> Distúrbio respiratório crônico (> 3–5 dias)</label>' : ''}${n === 2 ? '<label class="gs-c gs-id"><span>Idade (anos) — para o gradiente A-a</span><input id="gIdade" inputmode="numeric" placeholder="50" autocomplete="off"></label>' : ''}</section>`).join('')}
+      <label class="gs-lbl" for="gNota">Notas clínicas <i>opcional</i></label>
+      <textarea id="gNota" maxlength="250" rows="3" placeholder="Contexto, quadro clínico, suporte ventilatório…"></textarea><small class="gs-cont" id="gCont">0/250</small>
+      <button class="bt gs-bt" id="gBt" disabled>${ico('calc')} Interpretar gasometria</button>
+      <p class="gs-req">Obrigatórios: pH, PaCO₂ e HCO₃⁻</p></div><div id="gRes"></div>`;
   },
-  depois() {
-    ligar(['gPh', 'gCo2', 'gHco3', 'gNa', 'gCl', 'gAlb', 'gCron'], () => {
-      const r = interpretaGaso({ph: v('gPh'), pco2: v('gCo2'), hco3: v('gHco3'), na: v('gNa'), cl: v('gCl'), alb: v('gAlb'), cron: $('#gCron').checked});
-      $('#gRes').innerHTML = r ? r.map(x => `<p style="margin:6px 0">${x}</p>`).join('') : 'Preencha pH, pCO2 e HCO3.';
-    });
+  depois(sub) {
+    if (sub[0] === 'guia') return;
+    if (sub[0] === 'h') {
+      const e = gsHist().find(x => x.id === +sub[1]); if (!e) return;
+      const b = $('#gDel'); if (b) confirmarToque(b, () => { cfg.set('gasoHist', gsHist().filter(x => x.id !== e.id)); toast('Registro excluído'); location.hash = e.pac ? '#/m/gaso/p/' + encodeURIComponent(e.pac) : '#/m/gaso/hist'; });
+      const cp = $('#gCopiar'); if (cp) cp.onclick = () => { navigator.clipboard?.writeText(gsTexto(e)).then(() => toast('Copiado')).catch(() => toast('Não foi possível copiar')); };
+      return;
+    }
+    if (sub[0] === 'p') { const b = $('#gDelP'); if (b) { const p = decodeURIComponent(sub[1] || ''); confirmarToque(b, () => { cfg.set('gasoHist', gsHist().filter(x => (x.pac || '') !== p)); toast('Histórico do paciente excluído'); location.hash = '#/m/gaso/hist'; }); } return; }
+    if (sub[0] === 'hist') {
+      const q = $('#gQ'); if (q) q.oninput = () => { const t = norm(q.value).trim(); $$('.gs-pac').forEach(li => li.hidden = t && !li.dataset.t.includes(t)); };
+      return;
+    }
+    const ids = GS_SEC.flatMap(s => s[4].map(c => c[0]));
+    const ok = () => ['gPh', 'gCo2', 'gHco3'].every(i => isFinite(v(i)));
+    const ver = () => { $('#gBt').disabled = !ok(); };
+    ids.forEach(i => $('#' + i).addEventListener('input', ver));
+    $('#gNota').oninput = e => { $('#gCont').textContent = e.target.value.length + '/250'; };
+    $('#gBt').onclick = () => {
+      const g = gsLer(); const r = gsInterpretar(g); if (!r) return;
+      const e = {id: Date.now(), ...g, tit: r.tit, niv: r.niv};
+      const h = gsHist(); h.unshift(e); cfg.set('gasoHist', h.slice(0, 300)); cfg.set('gasoPac', g.pac);
+      location.hash = '#/m/gaso/h/' + e.id;
+    };
+    ver();
   }
 });
 
