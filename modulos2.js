@@ -1,9 +1,9 @@
-/* JAMUMEDICINA – módulos adicionais: DiagnApp, Prescrições, Exames, CID-10, Vacinas, Checklists, Anotações e escores extras */
+/* JAMUMEDICINA – módulos adicionais: Diagnóstico diferencial, Prescrições, Exames, CID-10, Vacinas, Checklists, Anotações e escores extras */
 'use strict';
 
 const copiarTexto = (t, msg = 'Copiado') => { try { navigator.clipboard.writeText(t).then(() => toast('📋 ' + msg), () => toast('Não foi possível copiar')); } catch { toast('Não foi possível copiar'); } };
 
-/* ===================== DiagnApp: assistente em etapas (sem IA: base de regras ponderada) ===================== */
+/* ===================== Diagnóstico diferencial: assistente em etapas (sem IA: base de regras ponderada) ===================== */
 const DG_PASSOS = ['idade', 'sexo', 'raca', 'regiao', 'fatores', 'sintomas', 'resultado'];
 const DG_RACAS = [['BR', 'Branco'], ['NG', 'Negro'], ['PD', 'Pardo'], ['AM', 'Amarelo'], ['IN', 'Indígena']];
 const DG_REG = {nac: [['N', 'Norte'], ['CO', 'Centro-oeste'], ['NE', 'Nordeste'], ['S', 'Sul'], ['SE', 'Sudeste']],
@@ -93,7 +93,7 @@ function dgTela() {
   const ult = passo === 'resultado', podeAv = passo === 'sexo' ? !!DG.sexo : passo === 'sintomas' ? DG.s.length > 0 : true;
   const nav = ult ? `<div class="dg-nav"><button class="dg-volta" id="dgVolta">‹ Voltar</button><button class="dg-av" id="dgNovo">Nova consulta ↺</button></div>`
     : `<div class="dg-nav">${p ? '<button class="dg-volta" id="dgVolta">‹ Voltar</button>' : '<span></span>'}<button class="dg-av" id="dgAv"${podeAv ? '' : ' disabled'}>${passo === 'sintomas' ? 'Ver diagnósticos' : 'Avançar'} <b>›</b></button></div>`;
-  return `<div class="dg-topo"><h1>DiagnApp</h1><button class="icone dg-reset" id="dgReset" title="Recomeçar" aria-label="Recomeçar">↺</button></div>${prog}
+  return `<div class="dg-topo"><h1>Diagnóstico diferencial</h1><button class="icone dg-reset" id="dgReset" title="Recomeçar" aria-label="Recomeçar">↺</button></div>${prog}
     <div class="${ult ? '' : 'dg-card'}">${corpo}</div>${nav}`;
 }
 
@@ -155,7 +155,7 @@ function dgLigar() {
 }
 
 registrar({
-  id: 'diagnapp', nome: 'DiagnApp', icone: '🧠', cor: '#ef7d12',
+  id: 'diagnapp', nome: 'Diagnóstico diferencial', icone: '🧠', cor: '#1d5fd6',
   render() { return `<div id="dgApp">${dgTela()}</div>`; },
   depois() { dgLigar(); return () => { $$('.dg-ov').forEach(o => o.remove()); document.body.style.overflow = ''; }; }
 });

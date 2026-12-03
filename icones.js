@@ -55,7 +55,7 @@ const ICONES = {
 };
 // [fundo pastel, cor do ícone]
 const CORES = {
-  doencas: ['#ccf2ec', '#0f766e'], especialidades: ['#d5f5e3', '#1e8a5a'], flashcards: ['#e3e4fd', '#4f52c9'], diagnapp: ['#fdefc8', '#b7791f'], bulas: ['#fde0ec', '#c03d7b'],
+  doencas: ['#ccf2ec', '#0f766e'], especialidades: ['#d5f5e3', '#1e8a5a'], flashcards: ['#e3e4fd', '#4f52c9'], diagnapp: ['#d6e4ff', '#1d5fd6'], bulas: ['#fde0ec', '#c03d7b'],
   doses: ['#ffe4d2', '#d1661f'], hidro: ['#d6effc', '#1f7fb8'], iot: ['#d3f3ee', '#178f80'], pcr: ['#fddcdc', '#d23b3b'],
   infusoes: ['#dce8fe', '#3667d6'], crescimento: ['#ebe1fd', '#7444d0'], gaso: ['#fcdde3', '#c62a4c'], atb: ['#dcf6dc', '#2f8f3a'],
   proced: ['#e4e9f0', '#4d5d73'], noticias: ['#d9edf9', '#2278ad'], interacoes: ['#f2e1fb', '#9440c4'], calc: ['#d4f1ec', '#1f8072'],
