@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T23:46:01",
+ "gerado_em": "2026-12-03T00:28:10",
  "arquivos": {
   "antimicrobianos": {
    "arquivo": "antimicrobianos.json",
@@ -99,9 +99,9 @@
   },
   "protocolos": {
    "arquivo": "protocolos.json",
-   "versao": "2026.12.03",
-   "sha1": "332b5943d78c",
-   "tamanho": 59330
+   "versao": "2026.12.06",
+   "sha1": "ac71dc270abc",
+   "tamanho": 475886
   },
   "vacinas": {
    "arquivo": "vacinas.json",

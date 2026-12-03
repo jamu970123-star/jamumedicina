@@ -14,6 +14,11 @@ registrar({
   render(sub) {
     const it = DB.protocolos.itens || [], dec = decodeURIComponent;
     const lista = l => `<ul class="lista card">${l.map(([p, i]) => `<li><a href="#/m/especialidades/${i}">${esc(p.titulo)}<br><small>${esc(p.bloco)} · ${esc(p.sistema)}</small></a></li>`).join('')}</ul>`;
+    if (sub[0] === 'az') {
+      const l = it.map((p, i) => [p, i]).sort(([a], [c]) => a.titulo.localeCompare(c.titulo, 'pt'));
+      const letras = [...new Set(l.map(([p]) => norm(p.titulo)[0].toUpperCase()))];
+      return `<h1>Todas as condições (A–Z)</h1><p class="mut">${l.length} condições</p>${letras.map(L => `<h2 id="az${L}">${L}</h2>${lista(l.filter(([p]) => norm(p.titulo)[0].toUpperCase() === L))}`).join('')}`;
+    }
     if (sub[0] === 'b') {
       const b = dec(sub[1] || ''), cor = COR_BLOCO[b] || '#64748b', doBloco = it.map((p, i) => [p, i]).filter(([p]) => p.bloco === b);
       if (sub[2] !== undefined) {
@@ -27,8 +32,12 @@ registrar({
     if (sub[0] !== undefined) {
       const p = it[+sub[0]]; if (!p) return '<p>Não encontrado.</p>';
       const refs = (DB.diretrizes?.itens || {})[p.titulo] || [];
+      const corpo = p.doenca ? (() => {
+        const partes = p.texto.split(/\n(?=## )/).slice(1).map(x => { const i = x.indexOf('\n'); return [x.slice(3, i), x.slice(i + 1)]; });
+        return `<div class="acc">${partes.map(([t, v], k) => `<details${k < 1 ? ' open' : ''}><summary>${esc(t)}</summary><div>${md(v)}</div></details>`).join('')}</div>`;
+      })() : md(p.texto);
       return `
-        <div class="card">${botaoFav('#/m/especialidades/' + sub[0], p.titulo)}<span class="tag">${esc(p.bloco)}</span><span class="tag">${esc(p.sistema)}</span><h1>${esc(p.titulo)}</h1>${md(p.texto)}</div>
+        <div class="card">${botaoFav('#/m/especialidades/' + sub[0], p.titulo)}<span class="tag">${esc(p.bloco)}</span><span class="tag">${esc(p.sistema)}</span>${p.cid ? `<span class="tag">CID-10 ${esc(p.cid)}</span>` : ''}<h1>${esc(p.titulo)}</h1>${corpo}</div>
         ${refs.length ? `<h2>Diretrizes e revisões mais recentes</h2><ul class="lista card atual">${refs.map(r => `<li><a target="_blank" rel="noopener" href="${r.doi ? 'https://doi.org/' + esc(r.doi) : 'https://pubmed.ncbi.nlm.nih.gov/' + esc(r.pmid) + '/'}">${esc(r.t)}<br><small>${esc(r.j)} · ${esc(r.d)}</small></a></li>`).join('')}</ul>
           <p class="mut" style="font-size:12px">Lista atualizada automaticamente toda semana (PubMed) · ${esc(DB.diretrizes.versao || '')}</p>` : ''}
         <p class="aviso">${esc(DB.protocolos.fonte || '')}</p>`;
@@ -36,20 +45,20 @@ registrar({
     const blocos = DB.protocolos.blocos || [...new Set(it.map(p => p.bloco))];
     return `<h1>Especialidades</h1><div class="buscaMod">${ico('buscar')}<input id="qEsp" type="search" placeholder="Busque uma condição"></div>
       <div id="rEsp"></div>
-      <div class="cartoes" id="cEsp">${blocos.map(b => cartao('#/m/especialidades/b/' + encodeURIComponent(b), b, COR_BLOCO[b] || '#64748b', ICO_BLOCO[b] || 'especialidades', it.filter(p => p.bloco === b).length + ' condições')).join('')}</div>`;
+      <div class="cartoes" id="cEsp">${cartao('#/m/especialidades/az', 'Todas as condições (A–Z)', '#0f766e', 'buscar', it.length + ' condições')}${blocos.map(b => cartao('#/m/especialidades/b/' + encodeURIComponent(b), b, COR_BLOCO[b] || '#64748b', ICO_BLOCO[b] || 'especialidades', it.filter(p => p.bloco === b).length + ' condições')).join('')}</div>`;
   },
   depois(sub) {
     if (sub[0] !== undefined) return;
     $('#qEsp').oninput = e => {
       const q = norm(e.target.value), it = DB.protocolos.itens || [];
       $('#cEsp').hidden = !!q;
-      $('#rEsp').innerHTML = q ? (() => { const l = it.map((p, i) => [p, i]).filter(([p]) => norm(p.titulo + ' ' + p.sistema + ' ' + p.bloco + ' ' + p.texto).includes(q));
+      $('#rEsp').innerHTML = q ? (() => { const l = it.map((p, i) => [p, i]).filter(([p]) => norm(p.titulo + ' ' + p.sistema + ' ' + p.bloco + ' ' + (p.cid || '') + ' ' + p.texto).includes(q)).sort(([a], [c]) => (norm(c.titulo).includes(q) - norm(a.titulo).includes(q)));
         return l.length ? `<ul class="lista card">${l.map(([p, i]) => `<li><a href="#/m/especialidades/${i}">${esc(p.titulo)}<br><small>${esc(p.bloco)} · ${esc(p.sistema)}</small></a></li>`).join('')}</ul>` : '<p class="mut">Nada encontrado.</p>'; })() : '';
     };
   }
 });
-const COR_BLOCO = {'Cirurgia': '#f08a24', 'Clínica': '#f2a33a', 'Emergência': '#e5484d', 'Ginecologia': '#e9b308', 'Obstetrícia': '#4aa3c8', 'Odontologia': '#4fb3a9', 'Pediatria': '#2f7fc1', 'Preventiva': '#7c5cc4'};
-const ICO_BLOCO = {'Cirurgia': 'bisturi', 'Clínica': 'maleta', 'Emergência': 'sirene', 'Ginecologia': 'utero', 'Obstetrícia': 'bebe', 'Odontologia': 'dente', 'Pediatria': 'doses', 'Preventiva': 'maocoracao'};
+const COR_BLOCO = {'Cirurgia': '#f08a24', 'Clínica': '#f2a33a', 'Emergência': '#e5484d', 'Ginecologia': '#e9b308', 'Obstetrícia': '#4aa3c8', 'Odontologia': '#4fb3a9', 'Pediatria': '#2f7fc1', 'Preventiva': '#7c5cc4', 'Doenças raras': '#a21caf'};
+const ICO_BLOCO = {'Cirurgia': 'bisturi', 'Clínica': 'maleta', 'Emergência': 'sirene', 'Ginecologia': 'utero', 'Obstetrícia': 'bebe', 'Odontologia': 'dente', 'Pediatria': 'doses', 'Preventiva': 'maocoracao', 'Doenças raras': 'diagnapp'};
 
 /* ===================== 2. Flashcards ===================== */
 registrar({

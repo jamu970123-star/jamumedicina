@@ -66,5 +66,6 @@ const cartao = (href, titulo, cor, icone, sub = '') => `<a class="cartao" href="
 const ICO_SISTEMA = [[/cardio/i, 'cardio'], [/pneumo|respirat/i, 'iot'], [/endocrin|metab/i, 'hidro'], [/nefro|^urolog/i, 'rim'], [/gastro|abdome/i, 'estomago'],
   [/infec|infecto/i, 'atb'], [/neuro|psiq/i, 'cerebro'], [/hemato/i, 'gaso'], [/reumato/i, 'osso'], [/trauma/i, 'curativo'], [/periop/i, 'prescricoes'], [/toxico/i, 'exames'],
   [/alergia/i, 'pcr'], [/ginecologia geral/i, 'utero'], [/masto|rastre/i, 'diagnapp'], [/pré-natal/i, 'calendario'], [/parto|neonat/i, 'bebe'], [/obstétric/i, 'pcr'],
-  [/puericult/i, 'doses'], [/hábitos/i, 'maocoracao'], [/imuniz/i, 'vacinas'], [/odonto/i, 'dente']];
+  [/puericult/i, 'doses'], [/hábitos/i, 'maocoracao'], [/imuniz/i, 'vacinas'], [/odonto/i, 'dente'], [/dermato/i, 'curativo'], [/onco/i, 'exames'], [/oftalmo/i, 'buscar'], [/ortoped/i, 'osso'], [/vascular/i, 'cardio'],
+  [/otorrino/i, 'iot'], [/colopro|hérnia/i, 'bisturi'], [/hepato/i, 'estomago'], [/genétic|erros inatos/i, 'diagnapp'], [/imuno/i, 'virus']];
 const icoSistema = n => (ICO_SISTEMA.find(([r]) => r.test(n)) || [0, 'especialidades'])[1];
