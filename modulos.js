@@ -1157,16 +1157,83 @@ registrar({
 });
 
 /* ===================== 12. Procedimentos ===================== */
+const PR_REG = {'Via aérea': ['#0891b2', 'iot'], 'Tórax': ['#e11d48', 'cardio'], 'Vascular': ['#7c3aed', 'gota'], 'Abdome': ['#65a30d', 'estomago'],
+  'Urogenital': ['#2563eb', 'rim'], 'Coluna e SNC': ['#9333ea', 'cerebro'], 'Pele e partes moles': ['#db2777', 'curativo'], 'Musculoesquelético': ['#475569', 'osso'],
+  'Cabeça e pescoço': ['#0d9488', 'dente'], 'Obstetrícia e ginecologia': ['#c026d3', 'utero'], 'Pediatria e neonatal': ['#0284c7', 'bebe'], 'Analgesia e sedação': ['#4f46e5', 'doses']};
+const prReg = r => PR_REG[r] || ['#4d5d73', 'proced'];
+const prLista = a => a && a.length ? `<ul class="pr-ul">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+const prItem = (p, i, def) => { const [cor, ic] = prReg(p.regiao); return `<li data-t="${esc(norm(p.titulo + ' ' + (p.regiao || '') + ' ' + (p.definicao || '')))}"><a href="#/m/proced/${i}"><span class="pr-ic" style="--c:${cor}">${ico(ic)}</span><span class="pr-tx"><b>${esc(p.titulo)}</b><small>${esc(def ? (p.definicao || '').split(/[,.;]/)[0] : (p.regiao || 'Procedimento'))}</small></span><i>›</i></a></li>`; };
 registrar({
   id: 'proced', nome: 'Procedimentos', icone: '🩺', cor: '#e8b818',
   render(sub) {
-    const it = DB.procedimentos.itens || [];
+    const P = DB.procedimentos || {}, it = P.itens || [];
+    const regs = (P.regioes || []).filter(r => it.some(p => p.regiao === r));
+    if (sub[0] === 'r') {
+      const r = decodeURIComponent(sub[1] || ''), [cor, ic] = prReg(r), l = it.map((p, i) => [p, i]).filter(([p]) => p.regiao === r);
+      if (!l.length) return '<p>Região não encontrada.</p>';
+      return `<div class="pr-rcab" style="--c:${cor}"><span class="pr-ic g">${ico(ic)}</span><div><small>Região</small><h1>${esc(r)}</h1><p>${l.length} procedimento${l.length > 1 ? 's' : ''}</p></div></div>
+        <ul class="pr-lst">${l.map(([p, i]) => prItem(p, i, 1)).join('')}</ul>`;
+    }
     if (sub[0] !== undefined) {
       const p = it[+sub[0]]; if (!p) return '<p>Não encontrado.</p>';
-      return `<div class="card">${botaoFav('#/m/proced/' + sub[0], p.titulo)}<h1>${esc(p.titulo)}</h1><h3>Indicações</h3><p>${esc(p.indicacao)}</p><h3>Material</h3><p>${esc(p.material)}</p>
-        <h3>Passo a passo</h3>${p.passos.map((s, i) => `<label class="chk"><input type="checkbox"> ${i + 1}. ${esc(s)}</label>`).join('')}<h3>Complicações</h3><p>${esc(p.complicacoes)}</p></div><p class="aviso">${esc(DB.procedimentos.fonte)}</p>`;
+      const [cor, ic] = prReg(p.regiao);
+      const ind = p.indicacoes || (p.indicacao ? [p.indicacao] : []), mat = p.materiais || (p.material ? [p.material] : []);
+      const tec = p.tecnica || p.passos || [], comp = p.complicacoes ? (Array.isArray(p.complicacoes) ? p.complicacoes : [p.complicacoes]) : [];
+      const bloco = (t, a, ic2, aberto) => a && a.length ? `<details class="pr-blk"${aberto ? ' open' : ''}><summary>${ico(ic2)}<b>${t}</b><span>${a.length}</span></summary>${prLista(a)}</details>` : '';
+      const abas = [['geral', 'Visão geral'], ['mat', 'Material'], ['tec', 'Técnica'], ['pos', 'Pós e dicas']]
+        .filter(([k]) => k !== 'pos' || (p.pos || []).length || (p.dicas || []).length);
+      return `<div class="pr-cab" style="--c:${cor}"><a class="pr-reg" href="#/m/proced/r/${encodeURIComponent(p.regiao || '')}">${ico(ic)} ${esc(p.regiao || 'Procedimento')}</a>${botaoFav('#/m/proced/' + sub[0], p.titulo)}<h1>${esc(p.titulo)}</h1></div>
+        <div class="pr-abas" role="tablist" style="--c:${cor}">${abas.map(([k, t], j) => `<button role="tab" data-a="${k}" aria-selected="${j ? 'false' : 'true'}">${t}</button>`).join('')}</div>
+        <div class="pr-pn" data-p="geral" style="--c:${cor}">
+          ${p.definicao ? `<div class="pr-def"><b>Definição</b><p>${esc(p.definicao)}</p></div>` : ''}
+          ${bloco('Indicações', ind, 'checklists', true)}${bloco('Contraindicações', p.contraindicacoes, 'sirene')}${bloco('Complicações', comp, 'cardio')}
+        </div>
+        <div class="pr-pn" data-p="mat" hidden style="--c:${cor}">
+          <h3 class="pr-h">Materiais</h3>${prLista(mat)}
+          ${(p.anestesia || []).length ? `<div class="pr-dose"><b>${ico('doses')} Anestesia, analgesia e doses</b>${prLista(p.anestesia)}</div>` : ''}
+        </div>
+        <div class="pr-pn" data-p="tec" hidden style="--c:${cor}">
+          <div class="pr-prog"><span id="prN">0 de ${tec.length} passos</span><button type="button" class="pr-lp" id="prLp">Limpar</button></div>
+          <ol class="pr-ol">${tec.map(s => `<li><label><input type="checkbox"><span>${esc(s)}</span></label></li>`).join('')}</ol>
+        </div>
+        <div class="pr-pn" data-p="pos" hidden style="--c:${cor}">
+          ${(p.pos || []).length ? `<h3 class="pr-h">Cuidados após o procedimento</h3>${prLista(p.pos)}` : ''}
+          ${(p.dicas || []).map(d => `<div class="pr-dica"><b>Dica prática</b><p>${esc(d)}</p></div>`).join('')}
+        </div>
+        <p class="aviso">${esc(P.fonte || '')}</p>`;
     }
-    return `<h1>Procedimentos</h1><ul class="lista card">${it.map((p, i) => `<li><a href="#/m/proced/${i}">${esc(p.titulo)}</a></li>`).join('')}</ul>`;
+    const az = it.map((p, i) => [p, i]).sort((a, b) => a[0].titulo.localeCompare(b[0].titulo, 'pt'));
+    let letra = '';
+    const azHtml = az.map(([p, i]) => { const L = norm(p.titulo[0]).toUpperCase(); const h = L !== letra ? `</ul><h2 class="pr-l">${(letra = L)}</h2><ul class="pr-lst">` : ''; return h + prItem(p, i); }).join('');
+    return `<h1>Procedimentos</h1><p class="cl-sub">${it.length} procedimentos em ${regs.length} regiões, com material, doses e técnica passo a passo</p>
+      <div class="buscaMod">${ico('buscar')}<input id="prQ" type="search" placeholder="Buscar procedimento (ex.: dreno, luxação, bloqueio)" autocomplete="off"></div>
+      <div class="pr-modo" role="tablist"><button data-m="reg" aria-selected="true">Por região</button><button data-m="az" aria-selected="false">A–Z</button></div>
+      <div id="prReg" class="pr-grid">${regs.map(r => { const [cor, ic] = prReg(r), n = it.filter(p => p.regiao === r).length; return `<a href="#/m/proced/r/${encodeURIComponent(r)}" style="--c:${cor}"><span class="pr-ic">${ico(ic)}</span><b>${esc(r)}</b><small>${n} procedimento${n > 1 ? 's' : ''}</small></a>`; }).join('')}</div>
+      <div id="prAz" hidden><ul class="pr-lst">${azHtml}</ul></div>
+      <p class="cl-nada" id="prN0" hidden>Nenhum procedimento encontrado.</p>`;
+  },
+  depois(sub) {
+    if (sub[0] === 'r') return;
+    if (sub[0] !== undefined) {
+      $$('.pr-abas button').forEach(b => b.onclick = () => {
+        $$('.pr-abas button').forEach(o => o.setAttribute('aria-selected', o === b ? 'true' : 'false'));
+        $$('.pr-pn').forEach(p => p.hidden = p.dataset.p !== b.dataset.a);
+      });
+      const cont = () => { const c = $$('.pr-ol input'); if ($('#prN')) $('#prN').textContent = `${c.filter(x => x.checked).length} de ${c.length} passos`; };
+      $$('.pr-ol input').forEach(c => c.onchange = cont);
+      if ($('#prLp')) $('#prLp').onclick = () => { $$('.pr-ol input').forEach(c => c.checked = false); cont(); };
+      return;
+    }
+    let modo = 'reg';
+    const aplicar = () => {
+      const q = norm($('#prQ').value).trim(), az = modo === 'az' || q;
+      $('#prReg').hidden = !!az; $('#prAz').hidden = !az;
+      let n = 0;
+      $$('#prAz .pr-lst').forEach(u => { let k = 0; $$('li', u).forEach(l => { l.hidden = !!q && !l.dataset.t.includes(q); if (!l.hidden) k++; }); u.hidden = !k; const h = u.previousElementSibling; if (h && h.classList.contains('pr-l')) h.hidden = !k || !!q; n += k; });
+      $('#prN0').hidden = !!n;
+    };
+    $('#prQ').oninput = aplicar;
+    $$('.pr-modo button').forEach(b => b.onclick = () => { modo = b.dataset.m; $$('.pr-modo button').forEach(o => o.setAttribute('aria-selected', o === b ? 'true' : 'false')); aplicar(); });
   }
 });
 

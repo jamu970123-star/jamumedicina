@@ -1,0 +1,511 @@
+## Artrocentese do joelho
+reg: Musculoesquelético
+def: Punção da articulação do joelho para aspiração de líquido sinovial (diagnóstico de artrite séptica, cristais, hemartrose) ou infiltração terapêutica.
+ind:
+- Monoartrite aguda (excluir artrite séptica e gota/pseudogota).
+- Derrame volumoso doloroso, hemartrose tensa (alívio).
+- Infiltração de corticoide ou anestésico.
+ci:
+- Celulite, psoríase ou infecção da pele sobre o local de punção.
+- Prótese articular (fazer com ortopedia), bacteremia (relativa para infiltração).
+- Coagulopatia grave e anticoagulação não são contraindicações absolutas (agulha fina, compressão).
+comp:
+- Infecção iatrogênica (rara: < 1/10.000), hemartrose, lesão de cartilagem, reação vasovagal.
+- Corticoide: artrite por cristais pós-injeção, atrofia cutânea, hiperglicemia transitória.
+mat:
+- Clorexidina, luvas estéreis, campos.
+- Lidocaína 1%, agulha 25G (pele) e agulha 18–20G × 40 mm (aspiração), seringa de 20–60 mL, torneira de 3 vias.
+- Tubos: EDTA/heparina (celularidade), estéril/frasco de hemocultura (Gram e cultura), seco (cristais — análise a fresco em até 1 h).
+- Infiltração: triancinolona hexacetonida 40 mg ou metilprednisolona acetato 40–80 mg + lidocaína 1% 2–4 mL.
+anest:
+- Lidocaína 1%: 2–5 mL na pele e cápsula.
+tec:
+- Decúbito dorsal com o joelho estendido e o quadríceps relaxado (ou com coxim sob o joelho em flexão de 15–20°).
+- Abordagem suprapatelar lateral (preferida): ponto 1 cm lateral e 1 cm superior ao polo superolateral da patela.
+- Antissepsia, anestesia.
+- Inserir a agulha 18G apontando para o espaço entre a patela e o fêmur (direção medial e levemente inferior), aspirando continuamente.
+- Comprimir o recesso suprapatelar com a outra mão (ordenhar o líquido para o ponto de punção).
+- Aspirar todo o líquido possível; trocar a seringa mantendo a agulha pela torneira.
+- Infiltração: após aspirar, injetar o corticoide pela mesma agulha.
+- Curativo; mobilizar o joelho.
+pos:
+- Líquido sinovial: > 50.000 leucócitos/mm³ com > 90% de neutrófilos sugere artrite séptica (Gram/cultura); cristais de urato (agulha, birrefringência negativa) ou pirofosfato de cálcio (romboides, positiva).
+- Após infiltração: repouso relativo 24–48 h.
+dica:
+- A presença de cristais não exclui infecção: aguarde a cultura se o quadro for sugestivo.
+
+## Redução de luxação anterior do ombro
+reg: Musculoesquelético
+def: Redução fechada da cabeça umeral deslocada anteriormente em relação à glenoide (95% das luxações de ombro).
+ind:
+- Luxação anterior glenoumeral confirmada (clínica + radiografia pré-redução, especialmente no 1º episódio ou trauma de alta energia).
+ci:
+- Fratura-luxação com fratura do colo umeral (redução cirúrgica/ortopedia).
+- Luxação com lesão vascular (urgência ortopédica/vascular).
+comp:
+- Fratura iatrogênica, lesão do nervo axilar, lesão do manguito rotador, falha da redução, recidiva.
+mat:
+- Analgesia e sedação, monitorização, lençol (tração-contratração), tipoia.
+anest:
+- Sem sedação, muitas técnicas funcionam (Cunningham, rotação externa) em pacientes colaborativos.
+- Lidocaína intra-articular: 20 mL de lidocaína 1% com agulha 20G 2 cm abaixo da borda lateral do acrômio (aguardar 15 min).
+- Sedação: propofol 0,5–1 mg/kg + fentanil 0,5–1 mcg/kg, ou cetamina 1 mg/kg IV.
+tec:
+- Avaliar e documentar pulsos e sensibilidade na região deltoide (nervo axilar) antes e depois.
+- Rotação externa (Hennepin): paciente sentado ou deitado, braço aduzido e cotovelo a 90°; rodar lentamente o antebraço externamente (5–10 min, parando se houver espasmo) até 70–110°, quando costuma reduzir.
+- Manobra de Cunningham (sem sedação): paciente sentado, mão do lado afetado no ombro do médico; massagear trapézio, deltoide e bíceps enquanto o paciente relaxa os ombros (encolher para trás).
+- FARES: tração longitudinal com o braço estendido e oscilações verticais (5 cm, 2–3 por s) enquanto abduz progressivamente; em 90° acrescentar rotação externa.
+- Stimson: decúbito ventral com o braço pendente e peso de 2–5 kg no punho por 20–30 min.
+- Tração-contratração: tração axial no membro com lençol na axila exercendo contratração (último recurso; risco de lesão).
+- Sinal de redução: "clunk", retorno do contorno arredondado do ombro e capacidade de tocar o ombro oposto.
+pos:
+- Radiografia pós-redução (AP e axilar/Y); reavaliar neurovascular.
+- Tipoia por 1–3 semanas (menos em idosos para evitar rigidez); ortopedia ambulatorial.
+dica:
+- Rodar lentamente: a pressa provoca espasmo; a paciência é a melhor anestesia.
+
+## Redução de pronação dolorosa (subluxação da cabeça do rádio)
+reg: Musculoesquelético
+def: Redução do ligamento anular deslocado sobre a cabeça do rádio em crianças pequenas ("cotovelo de babá").
+ind:
+- Criança de 1–5 anos que deixou de usar o braço após tração longitudinal, segurando-o junto ao corpo, em pronação e leve flexão, sem edema ou deformidade.
+ci:
+- Mecanismo de queda/trauma direto, edema, equimose, dor à palpação óssea (fazer radiografia antes para excluir fratura).
+comp:
+- Falha de redução, recidiva; fratura não diagnosticada.
+mat:
+- Nenhum (avaliação clínica).
+tec:
+- Hiperpronação (preferida, mais eficaz): segurar o cotovelo com o polegar sobre a cabeça do rádio; com a outra mão, pronar forçadamente o antebraço.
+- Supinação-flexão: supinar o antebraço e, em seguida, fletir totalmente o cotovelo.
+- Sente-se um clique sobre a cabeça do rádio.
+- Observar por 10–15 min: a criança volta a usar o braço (pegar um brinquedo acima da cabeça).
+- Falha: repetir ou alternar a técnica; após 2–3 falhas, radiografia.
+pos:
+- Não necessita de imobilização; orientar os pais a evitar tração pelas mãos.
+dica:
+- Ofereça um adesivo ou brinquedo após 10 min para testar o uso do braço.
+
+## Redução de luxação interfalângica dos dedos
+reg: Musculoesquelético
+def: Redução fechada de luxação dorsal da articulação interfalângica proximal (IFP) ou distal, lesão comum em esportes com bola.
+ind:
+- Luxação dorsal da IFP/IFD sem fratura significativa ou ferida aberta.
+ci:
+- Luxação exposta (lavagem e antibiótico; redução com ortopedia), fratura-luxação instável, luxação volar (lesão da banda central — maior chance de cirurgia), irredutibilidade (interposição da placa volar).
+comp:
+- Instabilidade, rigidez, deformidade em botoeira ou pescoço de cisne, fratura iatrogênica.
+mat:
+- Bloqueio digital, tala de alumínio ou esparadrapo (buddy taping).
+anest:
+- Bloqueio digital: lidocaína 1–2% 2–3 mL.
+tec:
+- Radiografia pré-redução (frente e perfil).
+- Bloqueio digital.
+- Hiperestender levemente a falange luxada, aplicar tração longitudinal e empurrar a base da falange distal para volar (sobre a cabeça da falange proximal), depois fletir.
+- Testar a estabilidade ativa e passiva (flexão-extensão completa).
+- Radiografia pós-redução.
+pos:
+- Imobilização: esparadrapo ao dedo vizinho (buddy taping) por 3–6 semanas ou tala em leve flexão (IFP 20–30°) por 1–2 semanas para luxações instáveis; mobilização precoce.
+- Encaminhar à ortopedia/cirurgia de mão.
+dica:
+- Não imobilize a IFP em extensão total por longo tempo: rigidez é a complicação mais comum.
+
+## Imobilização com tala gessada
+reg: Musculoesquelético
+def: Confecção de tala (goteira) de gesso ou fibra para imobilização provisória de fraturas, luxações reduzidas e entorses graves, permitindo acomodar o edema.
+ind:
+- Fraturas e entorses agudas antes da avaliação definitiva (gesso circular).
+- Imobilização após redução de fraturas/luxações.
+ci:
+- Feridas abertas não tratadas, síndrome compartimental (fasciotomia), lesões que exigem cirurgia de urgência.
+comp:
+- Síndrome compartimental (tala apertada ou edema), úlceras de pressão, lesão nervosa (fibular na cabeça da fíbula), queimadura térmica (água quente/espessura excessiva), rigidez.
+mat:
+- Ataduras gessadas ou tala de fibra (comprimentos: membro superior 10–15 cm de largura; membro inferior 15–20 cm).
+- Malha tubular, algodão ortopédico (2–3 camadas), atadura de crepe, água em temperatura ambiente, tesoura.
+- Espessura: membro superior 8–10 camadas; membro inferior 12–15 camadas.
+tec:
+- Avaliar e documentar o status neurovascular.
+- Medir a tala no membro contralateral; posicionar o membro em posição funcional.
+- Malha tubular e algodão (camada extra nas proeminências ósseas).
+- Molhar o gesso (água fria/morna — nunca quente), retirar o excesso e alisar as camadas.
+- Aplicar a tala e moldar com as palmas (sem pontas de dedo); fixar com atadura de crepe sem apertar.
+- Exemplos: antebraquiopalmar volar (fratura distal do rádio, punho a 20° de extensão); pinça de confeiteiro (sugar-tong) para rádio distal instável; tala ulnar (fraturas do 4º/5º metacarpo, MF a 70–90°); suropodálica posterior (tornozelo a 90°); inguinopodálica posterior (joelho/tíbia).
+pos:
+- Elevar o membro, mobilizar os dedos, gelo sobre a tala.
+- Orientar sinais de alarme: dor desproporcional, dormência, palidez, edema progressivo dos dedos → retorno imediato.
+- Retorno à ortopedia em 5–7 dias.
+dica:
+- Dor que piora com estiramento passivo dos dedos = síndrome compartimental até prova em contrário: afrouxe tudo.
+
+## Bloqueio de hematoma (fratura distal do rádio)
+reg: Musculoesquelético
+def: Injeção de anestésico local diretamente no hematoma da fratura para analgesia durante a redução fechada.
+ind:
+- Redução de fratura distal do rádio (Colles/Smith) no pronto-socorro.
+ci:
+- Fratura exposta, infecção cutânea local, alergia ao anestésico.
+comp:
+- Analgesia insuficiente, conversão teórica de fratura fechada em exposta (infecção — rara), toxicidade sistêmica (raro).
+mat:
+- Lidocaína 1–2% sem adrenalina, seringa 10 mL, agulha 21–22G, clorexidina.
+anest:
+- Lidocaína 2%: 5–10 mL no hematoma (adulto; máx. 4,5 mg/kg). Bupivacaína 0,25% 5–10 mL prolonga a analgesia.
+tec:
+- Localizar o traço de fratura dorsalmente pela radiografia e palpação (degrau).
+- Antissepsia.
+- Inserir a agulha no dorso do punho sobre a fratura, aspirando até refluxo de sangue escuro (confirma o hematoma).
+- Injetar lentamente o anestésico; algumas gotas também no estiloide ulnar se fraturado.
+- Aguardar 10–15 min antes da redução (tração longitudinal, desimpactação e correção do desvio).
+pos:
+- Tala pós-redução, radiografia de controle e reavaliação neurovascular (nervo mediano).
+dica:
+- Sem aspirar sangue, o anestésico não está no hematoma: reposicione.
+
+## Bloqueio do compartimento da fáscia ilíaca
+reg: Musculoesquelético
+def: Bloqueio regional com grande volume de anestésico abaixo da fáscia ilíaca, atingindo os nervos femoral e cutâneo femoral lateral, para analgesia de fraturas do quadril e do fêmur.
+ind:
+- Fratura de colo/transtrocantérica do fêmur e fratura diafisária do fêmur (analgesia no pronto-socorro, reduz opioides e delirium em idosos).
+ci:
+- Infecção local, enxerto/cirurgia vascular femoral prévia, alergia, recusa.
+- Coagulopatia grave (relativa: bloqueio superficial e compressível).
+comp:
+- Toxicidade sistêmica de anestésico local (convulsão, arritmia — ter emulsão lipídica 20%), punção vascular, falha de bloqueio, lesão nervosa (rara).
+mat:
+- USG linear, agulha de bloqueio 20–22G × 50–100 mm (ponta romba), extensor, clorexidina, luvas.
+- Bupivacaína 0,25% ou ropivacaína 0,2–0,375%; emulsão lipídica 20% disponível.
+anest:
+- Volume 30–40 mL: ex. ropivacaína 0,375% 30 mL (112 mg) ou bupivacaína 0,25% 30–40 mL (75–100 mg). Doses máximas: bupivacaína 2,5 mg/kg; ropivacaína 3 mg/kg; lidocaína 4,5 mg/kg.
+- Toxicidade: emulsão lipídica 20% 1,5 mL/kg em bolus, depois 0,25 mL/kg/min.
+tec:
+- Monitorização (SpO₂, ECG, PA); decúbito dorsal.
+- Linha entre a espinha ilíaca anterossuperior e o tubérculo púbico: dividir em terços; ponto 1 cm abaixo da junção do terço lateral com o médio (técnica infrainguinal sem USG — "duplo clique" ao atravessar a fáscia lata e a fáscia ilíaca).
+- Guiado por USG (preferido): transdutor no eixo transverso abaixo do ligamento inguinal; identificar artéria femoral (medial), músculo iliopsoas e a fáscia ilíaca (linha hiperecoica sobre o iliopsoas).
+- Inserir em plano, de lateral para medial, até atravessar a fáscia ilíaca; aspirar e injetar 5 mL observando a fáscia descolar do músculo em direção medial.
+- Injetar o restante em alíquotas de 5 mL, aspirando entre elas.
+- Avaliar a analgesia em 15–30 min.
+pos:
+- Monitorar por 30–60 min (toxicidade); risco de queda (bloqueio motor do quadríceps).
+dica:
+- A distribuição em direção ao nervo femoral (medial) e sob a fáscia é o sinal de sucesso; se o anestésico ficar acima da fáscia, reposicione.
+
+## Sedação e analgesia para procedimentos
+reg: Analgesia e sedação
+def: Administração de sedativos e analgésicos para permitir procedimentos dolorosos ou desconfortáveis mantendo, idealmente, ventilação espontânea e reflexos de proteção.
+ind:
+- Redução de fraturas e luxações, cardioversão elétrica, drenagem de abscessos grandes, suturas complexas em crianças, exames de imagem em pacientes agitados.
+ci:
+- Via aérea difícil prevista sem equipe e material de via aérea avançada.
+- ASA ≥ IV (avaliar ambiente mais controlado), instabilidade hemodinâmica não corrigida.
+- Jejum não é obrigatório na urgência, mas pesar o risco de broncoaspiração.
+- Cetamina: < 3 meses, psicose ativa; cautela em hipertensão grave/doença coronariana.
+comp:
+- Depressão respiratória, apneia, obstrução de via aérea, laringoespasmo (cetamina), hipotensão (propofol), vômitos, agitação na emergência (cetamina), broncoaspiração.
+mat:
+- Monitorização contínua: SpO₂, capnografia, PA, ECG.
+- Oxigênio, aspirador, bolsa-válvula-máscara, cânulas, material de intubação, acesso venoso.
+- Antagonistas: naloxona 0,4 mg/mL e flumazenil 0,1 mg/mL.
+- Profissional dedicado exclusivamente à sedação e monitorização.
+anest:
+- Cetamina (dissociativa; mantém reflexos): 1–1,5 mg/kg IV em 30–60 s (+ 0,5 mg/kg se necessário); IM 4–5 mg/kg.
+- Propofol: 0,5–1 mg/kg IV, depois 0,25–0,5 mg/kg a cada 1–3 min (cautela: apneia/hipotensão).
+- Cetofol (cetamina + propofol 1:1): 0,5 mg/kg de cada.
+- Etomidato: 0,1–0,15 mg/kg IV (cardioversão, instáveis; mioclonias).
+- Midazolam: 0,02–0,05 mg/kg IV (máx. 2–2,5 mg por dose, titular a cada 2–3 min); intranasal 0,3–0,5 mg/kg (máx. 10 mg) em crianças.
+- Fentanil: 0,5–1 mcg/kg IV (titular a cada 3–5 min); intranasal 1,5 mcg/kg.
+- Dexmedetomidina: 0,5–1 mcg/kg em 10 min, depois 0,2–0,7 mcg/kg/h (sedação leve, sem depressão respiratória).
+- Reversão: naloxona 0,04–0,1 mg IV titulada (até 0,4 mg); flumazenil 0,2 mg IV (repetir até 1 mg; evitar em usuários crônicos de benzodiazepínicos).
+tec:
+- Avaliar: ASA, via aérea (Mallampati, abertura de boca, pescoço), jejum, alergias; obter consentimento.
+- Escolher o fármaco conforme o procedimento (dor intensa e curta: cetamina ou cetofol; sem dor e curto: propofol/etomidato; ansiólise: midazolam).
+- Pré-oxigenar; posicionar com cabeceira elevada se possível.
+- Titular doses pequenas até o nível desejado; registrar sinais vitais a cada 5 min.
+- Intervir precocemente: elevação do mento, anteriorização da mandíbula, cânulas, ventilação com bolsa.
+- Laringoespasmo (cetamina): pressão no ponto de Larson, CPAP com bolsa; se refratário, succinilcolina 0,1–0,5 mg/kg (ou dose de intubação).
+pos:
+- Recuperação monitorizada até o retorno ao estado basal (escala de Aldrete ≥ 9).
+- Alta acompanhado, sem dirigir por 24 h.
+dica:
+- A capnografia detecta hipoventilação minutos antes da queda de SpO₂ — especialmente com O₂ suplementar.
+
+## Tamponamento nasal anterior (epistaxe)
+reg: Cabeça e pescoço
+def: Controle de epistaxe anterior por compressão, cauterização ou tampão intranasal.
+ind:
+- Epistaxe anterior persistente após 10–15 min de compressão digital contínua.
+ci:
+- Fratura de base de crânio suspeita (cuidado com material intranasal), epistaxe posterior (necessita tamponamento posterior/balão e otorrino).
+comp:
+- Sinusite, otite, necrose de septo/asa nasal, deslocamento posterior do tampão com obstrução de via aérea, síndrome do choque tóxico (rara), reação vagal.
+mat:
+- Fotóforo/espéculo nasal, aspirador com ponta de Frazier, cuba rim, avental e proteção ocular.
+- Algodão embebido em vasoconstritor (oximetazolina 0,05% ou adrenalina 1:10.000) + lidocaína 2–4% tópica.
+- Bastão de nitrato de prata.
+- Tampão de esponja expansível (Merocel 8–10 cm) ou cateter balão anterior (Rapid Rhino); gaze vaselinada em fita (alternativa).
+- Ácido tranexâmico 500 mg/5 mL (tópico — embeber algodão).
+anest:
+- Algodão com lidocaína 2–4% + vasoconstritor por 10 min.
+tec:
+- Paciente sentado inclinado para frente; compressão firme da porção mole do nariz por 10–15 min sem soltar; gelo na nuca/região.
+- Assoar para retirar coágulos; aplicar spray de oximetazolina; nova compressão.
+- Avaliar PA e anticoagulação/coagulopatia.
+- Inspecionar com espéculo: ponto sangrante no plexo de Kiesselbach (septo anterior) → cauterizar com nitrato de prata por 5–10 s, do redor para o centro, somente de um lado do septo (risco de perfuração).
+- Alternativa: algodão embebido em ácido tranexâmico por 10 min.
+- Persistência: tampão de Merocel lubrificado, introduzido paralelo ao assoalho nasal (horizontalmente, não para cima) em toda a extensão; hidratar com 5–10 mL de SF para expandir.
+- Balão anterior: imergir em água, inserir ao longo do assoalho e insuflar com ar até ficar firme.
+- Observar 15–30 min a orofaringe (sangramento posterior persistente → tamponamento posterior/otorrino).
+pos:
+- Retirar o tampão em 24–72 h (otorrino); antibiótico profilático não é rotineiro.
+- Orientar umidificação nasal (SF, vaselina), evitar assoar e esforço.
+dica:
+- Compressão no lugar errado (osso nasal) é a causa mais comum de falha: comprima as asas nasais.
+
+## Remoção de corpo estranho de ouvido e nariz
+reg: Cabeça e pescoço
+def: Retirada de objetos introduzidos no conduto auditivo externo ou na fossa nasal, frequente em crianças.
+ind:
+- Corpo estranho visível em conduto auditivo ou narina anterior.
+- Bateria de botão em nariz/ouvido = urgência (necrose em horas).
+ci:
+- Objeto posterior, impactado, com lesão timpânica ou paciente não colaborativo → otorrino/sedação.
+- Irrigação contraindicada: perfuração timpânica, bateria, materiais orgânicos que incham (sementes, feijão).
+comp:
+- Lesão do conduto (sangramento), perfuração timpânica, aspiração de corpo estranho nasal (via aérea), deslocamento posterior.
+mat:
+- Fotóforo, otoscópio, espéculo nasal, pinça jacaré (Hartmann), gancho rombo/cureta de cerúmen, cateter de aspiração fino.
+- Seringa de 20 mL com cateter 18–20G (irrigação com água morna), lidocaína 2% (insetos), oximetazolina, sonda de Foley 6–8 Fr (técnica do balão).
+anest:
+- Insetos vivos no ouvido: instilar lidocaína 2% ou óleo mineral para imobilizar antes da retirada.
+- Nariz: vasoconstritor + lidocaína tópica.
+tec:
+- Boa iluminação, contenção adequada da criança (lençol ou colo dos pais).
+- Ouvido: objetos rígidos esféricos → gancho rombo passado além do objeto e puxado para fora (a pinça pode empurrar); objetos irregulares/macios → pinça jacaré; irrigação com água morna direcionada à parede superior do conduto (sem perfuração/bateria).
+- Nariz — "beijo da mãe" (pressão positiva): ocluir a narina contralateral e a mãe sopra firmemente na boca da criança.
+- Nariz — insuflar ar por bolsa-válvula (máscara sobre a boca, narina oposta ocluída).
+- Nariz — cateter de Foley 6–8 Fr passado além do objeto, insuflar 1–2 mL e tracionar.
+- Após a retirada, examinar ambas as narinas e os dois ouvidos (corpos estranhos múltiplos).
+pos:
+- Gotas otológicas antibióticas se lesão do conduto; retorno se otalgia ou secreção.
+dica:
+- Bateria de botão: remova imediatamente e não irrigue — a corrente provoca necrose em poucas horas.
+
+## Irrigação ocular
+reg: Cabeça e pescoço
+def: Lavagem copiosa da superfície ocular para remoção de substâncias químicas, emergência oftalmológica cujo prognóstico depende do início imediato.
+ind:
+- Queimadura química ocular (álcalis são mais graves que ácidos).
+- Corpos estranhos múltiplos não aderidos (areia, poeira).
+ci:
+- Suspeita de perfuração do globo ocular (não comprimir, proteger com escudo rígido e encaminhar).
+comp:
+- Abrasão corneana, desconforto; irrigação insuficiente.
+mat:
+- SF 0,9% ou Ringer lactato (1–2 L por olho, ou mais), equipo, lente de irrigação de Morgan (opcional), anestésico tópico (tetracaína/proximetacaína 0,5–1%), fita de pH, blefarostato ou afastador de pálpebras, cotonetes, fluoresceína.
+anest:
+- Colírio anestésico (tetracaína 1% ou proximetacaína 0,5%), 1–2 gotas, repetir a cada 10–15 min se necessário.
+tec:
+- Iniciar imediatamente (antes da história detalhada e da acuidade visual).
+- Instilar anestésico tópico; paciente deitado com a cabeça inclinada para o lado afetado.
+- Afastar as pálpebras e irrigar com fluxo contínuo do canto medial para o lateral, pedindo para o paciente olhar em todas as direções.
+- Everter a pálpebra superior e limpar os fórnices com cotonete úmido (partículas de cal/cimento).
+- Medir o pH do fundo de saco após 1–2 L e 5 min de pausa: continuar até pH 7,0–7,5.
+- Avaliar acuidade visual, fluoresceína (lesões epiteliais) e isquemia límbica.
+pos:
+- Encaminhar com urgência à oftalmologia (queimaduras por álcali, opacidade de córnea, isquemia límbica).
+- Colírio antibiótico, cicloplégico e analgesia oral conforme orientação.
+dica:
+- Na queimadura química, irrigue com o que estiver disponível (até água da torneira): cada minuto conta.
+
+## Cantotomia lateral e cantólise
+reg: Cabeça e pescoço
+def: Secção do tendão cantal lateral para descompressão da órbita na síndrome compartimental orbitária (hematoma retrobulbar), salvando a visão.
+ind:
+- Síndrome compartimental orbitária (geralmente trauma) com perda visual aguda ou defeito pupilar aferente, proptose tensa, oftalmoplegia, pressão intraocular > 40 mmHg.
+ci:
+- Ruptura do globo ocular.
+comp:
+- Sangramento, lesão do globo, da glândula lacrimal ou do músculo reto lateral; infecção; ectrópio/deformidade cantal.
+mat:
+- Pinça hemostática reta (mosquito), tesoura reta romba (Íris/Stevens), pinça dente-de-rato, lidocaína 1% com adrenalina, agulha 27G, SF.
+anest:
+- Lidocaína 1% com adrenalina 1–2 mL no canto lateral (sem penetrar a órbita).
+tec:
+- Antissepsia leve com SF/clorexidina aquosa (evitar soluções alcoólicas no olho).
+- Infiltrar o canto lateral.
+- Clampear com pinça hemostática o canto lateral horizontalmente até a borda orbitária por 1 min (hemostasia e marcação).
+- Cantotomia: incisão horizontal de 1–2 cm com a tesoura do canto lateral até a borda orbitária.
+- Cantólise inferior: tracionar a pálpebra inferior para frente, identificar o ramo inferior do tendão cantal (sente-se como uma corda) e seccioná-lo com a tesoura apontada para baixo e para trás, sem atingir o globo.
+- A pálpebra inferior deve ficar frouxa; se a pressão não ceder, cantólise superior.
+- Reavaliar acuidade visual, pupila e pressão intraocular.
+pos:
+- Encaminhar imediatamente à oftalmologia; a ferida cicatriza por segunda intenção ou é reparada depois.
+dica:
+- A janela para salvar a visão é de cerca de 90–120 minutos: não atrase pela TC se a clínica for clara.
+
+## Drenagem de abscesso periamigdaliano
+reg: Cabeça e pescoço
+def: Punção aspirativa ou incisão do abscesso entre a cápsula amigdaliana e o músculo constritor superior da faringe.
+ind:
+- Abscesso periamigdaliano: odinofagia intensa, trismo, voz "de batata quente", abaulamento do palato mole com desvio da úvula para o lado oposto.
+ci:
+- Trismo grave impedindo exame/acesso, paciente não colaborativo (otorrino/centro cirúrgico).
+- Coagulopatia (relativa); suspeita de abscesso parafaríngeo/retrofaríngeo ou de aneurisma (TC).
+comp:
+- Punção da artéria carótida interna (posterolateral), aspiração de sangue ou pus, sangramento, recidiva.
+mat:
+- Fotóforo, abaixador de língua, aspirador de Yankauer.
+- Lidocaína 10% spray e lidocaína 1–2% com adrenalina, seringa 10 mL, agulha 18G × 40 mm (com a ponta protegida: cortar a capa deixando 1 cm de agulha exposta).
+- Bisturi lâmina 11 ou 15 com proteção (fita deixando 1 cm), pinça hemostática curva.
+anest:
+- Spray de lidocaína 10% na orofaringe + infiltração da mucosa com lidocaína 1–2% com adrenalina 1–2 mL.
+- Analgesia sistêmica (cetorolaco 30 mg IV ou opioide) e corticoide (dexametasona 10 mg IV) reduzem dor e trismo.
+tec:
+- Paciente sentado com a cabeça apoiada; USG intraoral ajuda a localizar.
+- Punção aspirativa: inserir a agulha protegida no ponto de maior flutuação (geralmente polo superior, acima da amígdala), no máximo 1 cm de profundidade, sem direcionar lateralmente; aspirar.
+- Se não houver pus, tentar mais inferiormente (polo médio e inferior).
+- Incisão (alternativa): incisão de 1 cm na mucosa no ponto de flutuação, dilatação romba com pinça curva e aspiração.
+- Aspirar o pus continuamente com Yankauer.
+pos:
+- Antibiótico: amoxicilina-clavulanato 875/125 mg 12/12 h ou clindamicina 300–450 mg 6/6 h por 10–14 dias (IV se intolerância oral).
+- Analgésicos, hidratação; retorno em 24 h; encaminhar à otorrino (recidivas → amigdalectomia).
+dica:
+- Nunca ultrapasse 1 cm de profundidade nem direcione lateralmente: a carótida interna fica 2,5 cm posterolateral à amígdala.
+
+## Redução de luxação da articulação temporomandibular
+reg: Cabeça e pescoço
+def: Redução manual do côndilo mandibular luxado anteriormente à eminência articular.
+ind:
+- Luxação anterior da ATM (boca aberta sem conseguir fechar, após bocejo, riso, vômito ou procedimento odontológico).
+ci:
+- Fratura de mandíbula associada (radiografia se trauma).
+comp:
+- Mordida no polegar do examinador, fratura, recidiva.
+mat:
+- Gazes para proteger os polegares, luvas, analgesia/relaxante.
+anest:
+- Muitas vezes desnecessária; se espasmo: midazolam 1–2 mg IV ou bloqueio do nervo massetérico/ATM com lidocaína 1% 2 mL bilateral.
+tec:
+- Paciente sentado com a cabeça apoiada na parede (occipício encostado); médico à frente.
+- Polegares protegidos com gaze sobre os molares inferiores (ou na face externa do ramo mandibular — técnica extraoral), demais dedos sob o ângulo da mandíbula.
+- Pressionar firmemente para baixo (desencaixar o côndilo da eminência) e depois para trás, enquanto os dedos elevam o mento.
+- Reduzir um lado por vez se bilateral.
+- Técnica extraoral (sem risco de mordida): pressão no processo coronoide deslocado de um lado para trás e no ângulo mandibular do outro para frente.
+- Técnica da espátula: apoiar a espátula sobre os molares e pedir para o paciente morder e rolar (provoca relaxamento reflexo).
+pos:
+- Orientar a evitar abertura bucal excessiva por 1–2 semanas (apoiar o queixo ao bocejar), dieta pastosa, AINE.
+dica:
+- Retire as mãos rapidamente ao sentir o encaixe: a mandíbula fecha com força.
+
+## Parto vaginal assistido (apresentação cefálica)
+reg: Obstetrícia e ginecologia
+def: Assistência ao período expulsivo, ao desprendimento fetal e à dequitação no parto vaginal espontâneo de feto único em apresentação cefálica.
+ind:
+- Trabalho de parto em período expulsivo (dilatação completa) — parto iminente no pronto-socorro ou maternidade.
+ci:
+- Situações que exigem cesariana: placenta prévia total, apresentação córnica, prolapso de cordão com feto vivo (posição genupeitoral e cesariana imediata), sofrimento fetal com parto distante.
+comp:
+- Laceração perineal, hemorragia pós-parto (atonia — principal), distocia de ombro, retenção placentária, inversão uterina (tração excessiva do cordão).
+- Neonatais: depressão respiratória, hipotermia.
+mat:
+- Kit de parto: luvas e campos estéreis, 2 pinças Kelly, tesoura (cordão), clamp umbilical, gazes, bacia para placenta.
+- Ocitocina 10 UI IM (ou 5–10 UI IV lenta), material de reanimação neonatal (berço aquecido, bolsa neonatal 240 mL, máscaras 0 e 1, aspirador), campos aquecidos.
+- Material de sutura (Vicryl rapid 2-0/3-0), lidocaína 1%.
+anest:
+- Lidocaína 1% para episiotomia/sutura: 10–20 mL de infiltração perineal; bloqueio pudendo (10 mL de cada lado).
+tec:
+- Posição de escolha da mulher (semissentada, lateral, quatro apoios); incentivar puxos espontâneos.
+- Proteção perineal: compressas mornas no períneo; uma mão controla a deflexão da cabeça (evitar desprendimento explosivo), a outra apoia o períneo.
+- Episiotomia apenas seletiva (não de rotina): mediolateral a 60° da linha média, se necessário.
+- Após desprendimento da cabeça: verificar circular de cordão (afrouxar ou passar sobre a cabeça; se apertada, clampear e cortar) e aguardar a rotação externa.
+- Ombro anterior: tração suave para baixo; ombro posterior: tração para cima. Apoiar o corpo do RN.
+- RN vigoroso: colocar sobre o abdome da mãe (pele a pele), secar e cobrir; clampear o cordão após 1–3 min (clampeamento tardio).
+- RN não vigoroso (sem choro ou respiração, hipotônico): clampear e levar à reanimação neonatal.
+- Manejo ativo do 3º período: ocitocina 10 UI IM logo após o nascimento; tração controlada do cordão com contratração suprapúbica (manobra de Brandt-Andrews) após sinais de descolamento.
+- Examinar a placenta (integridade dos cotilédones e membranas) e o canal de parto; massagem uterina se útero amolecido.
+pos:
+- Observar sangramento, tônus uterino e sinais vitais a cada 15 min na 1ª hora (4º período).
+- Hemorragia pós-parto: massagem uterina bimanual, ocitocina 20–40 UI em 500 mL de SF, ácido tranexâmico 1 g IV em até 3 h, misoprostol 800 mcg retal.
+- Amamentação na 1ª hora; vitamina K 1 mg IM no RN.
+dica:
+- Sangramento pós-parto: pense nos 4 T — Tônus, Trauma, Tecido (retenção), Trombina.
+
+## Manobras para distocia de ombro
+reg: Obstetrícia e ginecologia
+def: Sequência de manobras para liberar o ombro anterior impactado atrás da sínfise púbica após o desprendimento da cabeça fetal.
+ind:
+- Sinal da tartaruga (cabeça retrai contra o períneo) e falha do desprendimento dos ombros com tração suave.
+ci:
+- Nenhuma (emergência). Evitar tração forte da cabeça, pressão no fundo uterino e rotação do pescoço.
+comp:
+- Maternas: laceração perineal grave, hemorragia pós-parto.
+- Fetais: lesão do plexo braquial (Erb), fratura de clavícula/úmero, asfixia, óbito.
+mat:
+- Equipe (chamar ajuda: obstetra, neonatologista, anestesista), material de reanimação neonatal.
+tec:
+- Anotar o horário do desprendimento da cabeça; chamar ajuda; NÃO tracionar com força, NÃO empurrar o fundo uterino.
+- 1. McRoberts: hiperflexão das coxas sobre o abdome (2 assistentes) — resolve 40–50% dos casos.
+- 2. Pressão suprapúbica: assistente pressiona acima do púbis, do lado do dorso fetal, empurrando o ombro anterior para baixo e para a linha média (contínua ou em pulsos, por 30 s).
+- 3. Considerar episiotomia para ganhar espaço para as manobras internas.
+- 4. Remoção do braço posterior: introduzir a mão pela concavidade sacral, fletir o cotovelo do feto e deslizar o braço posterior sobre o tórax para fora.
+- 5. Manobras rotacionais (Rubin II e Woods): pressionar a face posterior do ombro anterior (aduzir) ou a face anterior do ombro posterior, girando o feto 180° como um parafuso.
+- 6. Gaskin: posição de quatro apoios e tentar desprender o ombro posterior.
+- Últimos recursos: fratura intencional da clavícula, manobra de Zavanelli (recolocação da cabeça e cesariana), sinfisiotomia.
+pos:
+- Reanimação neonatal, avaliação do plexo braquial, revisão do canal de parto, prevenção de hemorragia pós-parto.
+- Registrar detalhadamente as manobras e os tempos.
+dica:
+- Mnemônico ALEERTA: Ajuda, Levantar as pernas (McRoberts), Externa (pressão suprapúbica), Episiotomia, Remover o braço posterior, Toque para rotação interna, Alterar posição (quatro apoios).
+
+## Sutura de laceração perineal
+reg: Obstetrícia e ginecologia
+def: Reparo das lacerações perineais de 1º e 2º grau (e da episiotomia) após o parto vaginal.
+ind:
+- Laceração de 1º grau com sangramento ou distorção anatômica; laceração de 2º grau; episiotomia.
+ci:
+- Lacerações de 3º e 4º grau (esfíncter anal e mucosa retal) → reparo por obstetra experiente em centro cirúrgico.
+comp:
+- Hematoma, infecção, deiscência, dispareunia, fístula retovaginal (ponto transfixando o reto).
+mat:
+- Fio absorvível sintético de absorção rápida (Vicryl rapid 2-0 ou 3-0) com agulha cilíndrica 26–36 mm.
+- Porta-agulha, pinça, tesoura, gazes, tampão vaginal (contar e retirar), lidocaína 1%, agulha 21G.
+anest:
+- Lidocaína 1%: 10–20 mL infiltrada nas bordas da laceração (máx. 4,5 mg/kg) ou bloqueio pudendo; usar a analgesia peridural se presente.
+tec:
+- Posição de litotomia, boa iluminação; inspecionar e classificar a laceração (toque retal para avaliar o esfíncter).
+- Introduzir tampão vaginal com fio de reparo (contar gazes) para melhorar a visualização.
+- Mucosa vaginal: primeiro ponto 1 cm acima do ápice da laceração; sutura contínua (não ancorada) até o anel himenal.
+- Músculos perineais: pontos separados ou sutura contínua, aproximando os músculos sem deixar espaço morto.
+- Pele: sutura subcuticular (intradérmica) contínua — menos dor que pontos separados.
+- Retirar o tampão; toque retal para confirmar que nenhum ponto transfixou o reto; contar as gazes.
+pos:
+- Analgesia (paracetamol, AINE), gelo nas primeiras 24 h, higiene com água; os pontos absorvem.
+- Reavaliar se dor intensa (hematoma).
+dica:
+- Sempre faça o toque retal antes e depois: lesões de esfíncter não reconhecidas causam incontinência.
+
+## Drenagem de abscesso da glândula de Bartholin
+reg: Obstetrícia e ginecologia
+def: Incisão e drenagem do abscesso da glândula de Bartholin com colocação de cateter de Word para formar um trajeto epitelizado e prevenir recidiva.
+ind:
+- Abscesso de Bartholin sintomático e flutuante.
+ci:
+- Massa sólida ou mulher > 40 anos com massa persistente (biópsia: excluir carcinoma).
+comp:
+- Recidiva (10–15% com cateter; mais sem ele), sangramento, celulite, dispareunia.
+mat:
+- Lidocaína 1–2% com adrenalina, bisturi lâmina 11, pinça hemostática fina, SF, cateter de Word 10 Fr (balão 2–3 mL) ou sonda de Foley 8–10 Fr, seringa com 2–3 mL de água, swab para cultura.
+anest:
+- Lidocaína 1% com adrenalina 3–5 mL infiltrada na mucosa sobre o abscesso.
+tec:
+- Posição de litotomia; antissepsia.
+- Incisão de 5 mm na face MUCOSA (interna) do vestíbulo, por fora do anel himenal, na altura do abscesso (não pela pele).
+- Drenar, coletar cultura (Neisseria/Chlamydia se risco), romper loculações com pinça.
+- Inserir o cateter de Word e insuflar o balão com 2–3 mL de água; a extremidade fica dentro da vagina.
+- Alternativa: marsupialização (sutura das bordas da cavidade à mucosa) — preferida em recidivas.
+pos:
+- Manter o cateter 4 semanas; banhos de assento.
+- Antibiótico apenas se celulite ou IST (ex.: ceftriaxona + doxiciclina conforme cultura).
+dica:
+- Incisões na face cutânea deixam fístula aparente e dolorosa: use sempre a face mucosa.

@@ -1,0 +1,585 @@
+## Ventilação com bolsa-válvula-máscara
+reg: Via aérea
+def: Ventilação manual com pressão positiva por máscara facial acoplada a bolsa autoinflável, técnica básica e prioritária de oxigenação em apneia ou hipoventilação.
+ind:
+- Apneia ou respiração ineficaz (bradipneia, gasping).
+- Hipoxemia durante a sequência rápida de intubação (entre tentativas).
+- Reanimação cardiopulmonar e neonatal.
+ci:
+- Relativas: estômago cheio sem proteção (ventilar com volumes baixos), trauma facial grave, obstrução completa de via aérea superior por corpo estranho (desobstruir antes).
+comp:
+- Distensão gástrica, vômito e broncoaspiração.
+- Hiperventilação com redução do retorno venoso e hipotensão.
+- Barotrauma.
+mat:
+- Bolsa autoinflável: adulto 1.500–1.600 mL; pediátrica 450–500 mL; neonatal 240 mL.
+- Máscaras de tamanhos variados (cobrem do dorso do nariz à fenda do queixo, sem pressionar os olhos).
+- Reservatório de O₂ e fonte 15 L/min; válvula de PEEP (5–10 cmH₂O).
+- Cânula orofaríngea (Guedel): medir do canto da boca ao ângulo da mandíbula; cânula nasofaríngea: da narina ao trago (adulto 6–7 mm).
+- Aspirador rígido; capnógrafo (pode ser conectado à máscara).
+tec:
+- Posicionar: alinhamento orelha-esterno (coxim occipital no adulto; coxim sob ombros no lactente); elevação do mento e anteriorização da mandíbula (sem hiperextensão se suspeita de lesão cervical).
+- Inserir cânula orofaríngea (paciente sem reflexo de vômito) e/ou nasofaríngea.
+- Técnica com 2 pessoas (preferível): um segura a máscara com as duas mãos (polegares e tenares em "V" sobre a máscara, demais dedos tracionando a mandíbula para cima); outro comprime a bolsa.
+- Técnica com 1 pessoa: "C-E" — polegar e indicador em C sobre a máscara, 3 dedos em E na mandíbula.
+- Volume: apenas o suficiente para elevar o tórax (~6–7 mL/kg, ≈ 1/3 da bolsa adulta), em 1 s.
+- Frequência: 1 a cada 6 s (10/min) com via aérea avançada ou em parada respiratória; RCP sem via aérea: 30:2.
+- Ventilação difícil: reposicionar, aspirar, cânulas, 2 mãos, PEEP; considerar dispositivo supraglótico.
+pos:
+- Avaliar elevação torácica, SpO₂ e capnografia.
+- Passar sonda gástrica se distensão importante.
+dica:
+- O erro mais comum é ventilar com força e frequência excessivas: conte em voz alta.
+- Pacientes sem dentes: manter a prótese durante a ventilação melhora a vedação (retirar para intubar).
+
+## Máscara laríngea (dispositivo supraglótico)
+reg: Via aérea
+def: Dispositivo inserido às cegas na hipofaringe que veda a entrada da laringe, permitindo ventilação; resgate na via aérea difícil e alternativa em anestesia/reanimação.
+ind:
+- Falha de intubação com necessidade de oxigenação (plano B).
+- Ventilação difícil com máscara facial.
+- Reanimação cardiopulmonar por socorristas sem treinamento em intubação.
+- Procedimentos anestésicos eletivos curtos (jejum adequado).
+ci:
+- Abertura de boca < 2 cm, obstrução glótica ou subglótica, trauma de orofaringe.
+- Relativas: alto risco de aspiração (estômago cheio), pressões de ventilação muito elevadas (complacência baixa).
+comp:
+- Vazamento e ventilação inadequada, insuflação gástrica.
+- Laringoespasmo, broncoaspiração, dor de garganta, lesão de nervos (lingual, hipoglosso).
+mat:
+- Máscara laríngea (preferir 2ª geração, com canal gástrico: i-gel, Supreme, ProSeal).
+- Tamanho por peso: 1 (< 5 kg), 1,5 (5–10 kg), 2 (10–20 kg), 2,5 (20–30 kg), 3 (30–50 kg), 4 (50–70 kg), 5 (70–100 kg).
+- Seringa para o cuff (volume máximo inscrito no dispositivo; i-gel não tem cuff), lubrificante hidrossolúvel, fixador, sonda gástrica compatível.
+anest:
+- Exige plano anestésico profundo ou paciente inconsciente sem reflexos (ex.: propofol 2–3 mg/kg para inserção eletiva).
+tec:
+- Desinsuflar totalmente o cuff (formato de colher) e lubrificar a face posterior.
+- Posição olfativa; abrir a boca.
+- Segurar como uma caneta, com o indicador na junção tubo-máscara; pressionar a ponta contra o palato duro e deslizar ao longo do palato até sentir resistência na hipofaringe.
+- i-gel: segurar pela porção proximal e deslizar até que os dentes repousem na marca de mordida.
+- Insuflar o cuff com metade do volume máximo (pressão ≤ 60 cmH₂O) sem segurar o tubo (ele sobe levemente ao se acomodar).
+- Conectar à bolsa e confirmar com capnografia, expansibilidade e ausência de vazamento.
+- Passar a sonda gástrica pelo canal de drenagem; fixar.
+pos:
+- Planejar via aérea definitiva se o paciente precisar de suporte prolongado ou tiver risco de aspiração.
+- É possível intubar através de alguns modelos (com fibroscópio).
+dica:
+- Se houver vazamento, tente um tamanho maior antes de hiperinsuflar o cuff.
+
+## Cricotireoidostomia cirúrgica
+reg: Via aérea
+def: Abertura cirúrgica da membrana cricotireóidea com inserção de tubo traqueal, via aérea de emergência no cenário "não intubo, não oxigeno".
+ind:
+- Falha de intubação e de oxigenação por máscara e dispositivo supraglótico (NINO).
+- Trauma facial maciço, edema/obstrução de via aérea superior que impeça intubação.
+ci:
+- Crianças < 10–12 anos (preferir cricotireoidotomia por punção).
+- Relativas: transecção laríngea ou traqueal, fratura de laringe, tumor ou infecção local, coagulopatia (mas, se for a única opção, fazer).
+comp:
+- Sangramento, falso trajeto (pré-traqueal), lesão da cartilagem cricoide, laringe ou esôfago.
+- Enfisema subcutâneo, pneumomediastino.
+- Estenose subglótica e alteração da voz (tardias).
+mat:
+- Bisturi lâmina 10 (lâmina larga) — técnica "bisturi-bougie-tubo".
+- Bougie (introdutor) e tubo traqueal 6,0 com cuff (ou cânula de traqueostomia 6,0).
+- Gancho traqueal e dilatador de Trousseau (técnica clássica) — opcionais.
+- Clorexidina (se houver tempo), seringa 10 mL, bolsa-válvula, fixador, capnógrafo.
+anest:
+- Paciente geralmente inconsciente; se consciente e houver tempo, lidocaína 1% com adrenalina 5 mL na pele.
+tec:
+- Posição: extensão cervical (se não houver suspeita de lesão de coluna); operador do lado dominante.
+- Manobra "mão laríngea": com a mão não dominante, estabilizar a laringe entre polegar e dedo médio e localizar a membrana cricotireóidea com o indicador (depressão entre a cartilagem tireoide e a cricoide; ≈ 1 dedo acima da fúrcula em mulheres, abaixo da proeminência laríngea).
+- Membrana palpável: incisão horizontal transversal pela pele e membrana com a lâmina voltada para o operador; girar o bisturi 90° (gume para os pés).
+- Membrana não palpável (obesidade, edema): incisão vertical de 8–10 cm na linha média, dissecção romba digital até identificar a membrana, depois incisão horizontal.
+- Tracionar o bisturi lateralmente em sua direção e deslizar o bougie (ponta angulada) ao longo da lâmina para dentro da traqueia, 10–15 cm (sente-se o atrito dos anéis).
+- Retirar o bisturi; passar o tubo 6,0 lubrificado sobre o bougie, girando, até o cuff ultrapassar a membrana (não introduzir demais: risco de intubação seletiva).
+- Insuflar o cuff, ventilar e confirmar com capnografia; fixar.
+pos:
+- Radiografia de tórax.
+- Converter para traqueostomia formal em 24–72 h (avaliação cirúrgica).
+dica:
+- A decisão é mais difícil que a técnica: declarar NINO cedo, antes da bradicardia hipóxica.
+- Treine a palpação da membrana em todos os pacientes estáveis que for intubar.
+
+## Cricotireoidotomia por punção (ventilação a jato)
+reg: Via aérea
+def: Punção da membrana cricotireóidea com cateter de grosso calibre para oxigenação transtraqueal temporária, especialmente em crianças pequenas.
+ind:
+- NINO em crianças < 10–12 anos.
+- Ponte para via aérea definitiva quando a cricotireoidostomia cirúrgica não é possível.
+ci:
+- Obstrução completa acima da punção sem via de saída do ar (risco de barotrauma: exige saída expiratória pela via aérea superior).
+- Trauma laríngeo direto.
+comp:
+- Barotrauma (pneumotórax, enfisema subcutâneo), hipercapnia progressiva (ventilação limitada a 30–45 min).
+- Dobra/deslocamento do cateter, sangramento, perfuração esofágica.
+mat:
+- Cateter sobre agulha 14G (adulto) ou 16–18G (criança); seringa 5–10 mL com 3 mL de SF.
+- Conector: adaptador de tubo 3,0 (encaixa no cateter) ligado à bolsa, ou sistema de ventilação a jato/fluxo de O₂ com conector em Y.
+- Fonte de O₂ (fluxo em L/min ≈ idade em anos; adulto 15 L/min).
+tec:
+- Localizar a membrana cricotireóidea e estabilizar a laringe.
+- Puncionar na linha média com o cateter acoplado à seringa com SF, angulação de 45° caudal, aspirando: bolhas de ar confirmam a traqueia.
+- Avançar o cateter, retirar a agulha, reaspirar ar e fixar manualmente (alguém segura o tempo todo).
+- Oxigenar: 1 s de insuflação para 4 s de expiração (ou ocluir o Y por 1 s e liberar 4 s), observando a expansão e a desinsuflação do tórax.
+pos:
+- Planejar via aérea definitiva imediatamente: é medida temporária.
+dica:
+- Se o tórax não desinsuflar entre as insuflações, pare: risco de barotrauma grave.
+
+## Troca de cânula de traqueostomia
+reg: Via aérea
+def: Substituição eletiva ou de urgência da cânula de traqueostomia; a 1ª troca de traqueostomia cirúrgica deve ocorrer após maturação do trajeto (≥ 5–7 dias).
+ind:
+- Obstrução da cânula (secreções) não resolvida com aspiração ou troca da cânula interna.
+- Decanulação acidental; cuff rompido; necessidade de mudança de tamanho/tipo.
+- Troca eletiva (geralmente a cada 30–90 dias conforme o fabricante).
+ci:
+- Trajeto imaturo (< 7 dias) sem preparo para reintubação orotraqueal (relativa: troca guiada por bougie/ fibroscópio).
+comp:
+- Falso trajeto (pré-traqueal), perda da via aérea, sangramento, enfisema subcutâneo.
+mat:
+- Cânula do mesmo tamanho e uma menor (meio a 1 número abaixo), com cuff testado e obturador.
+- Lubrificante, seringa 10 mL, aspirador, fixador, bolsa-válvula, O₂, capnógrafo.
+- Material de intubação orotraqueal disponível (plano B), bougie ou cateter trocador.
+tec:
+- Pré-oxigenar e aspirar a cânula e a orofaringe; posicionar com coxim sob os ombros (extensão cervical).
+- Testar o cuff da nova cânula e inserir o obturador; lubrificar.
+- Desinsuflar o cuff da cânula antiga, cortar a fixação e remover em movimento curvo.
+- Inserir a nova cânula com o obturador em movimento de arco (para dentro e para baixo), sem forçar; retirar o obturador e colocar a cânula interna.
+- Insuflar o cuff (20–30 cmH₂O), ventilar e confirmar com capnografia e expansibilidade.
+- Fixar (cabe 1 dedo sob a fita).
+pos:
+- Em caso de falha: tentar a cânula menor; se impossível e via aérea superior pérvia, intubar pela boca; ocluir o estoma e ventilar por máscara se necessário.
+dica:
+- Troca de urgência por obstrução: troque primeiro a cânula interna; se o cateter de aspiração não passar, a cânula está obstruída ou deslocada.
+
+## Descompressão torácica por agulha
+reg: Tórax
+def: Punção do espaço pleural com cateter de grosso calibre para converter um pneumotórax hipertensivo em pneumotórax simples, como medida temporária até a drenagem torácica.
+ind:
+- Pneumotórax hipertensivo: insuficiência respiratória com hipotensão, desvio de traqueia, turgência jugular, ausência de murmúrio unilateral, hipertimpanismo.
+- Parada cardíaca traumática com suspeita de pneumotórax (descompressão bilateral).
+ci:
+- Nenhuma na suspeita clínica de pneumotórax hipertensivo com instabilidade (não esperar radiografia).
+comp:
+- Falha por cateter curto (parede espessa), dobra/obstrução do cateter.
+- Lesão pulmonar, vascular (mamária interna se punção medial) ou cardíaca.
+- Pneumotórax iatrogênico se o diagnóstico estiver errado.
+mat:
+- Cateter sobre agulha 14G (ou 10G), com comprimento mínimo de 8 cm (adulto); criança: 14–18G, 3–5 cm.
+- Clorexidina, seringa de 10 mL com 3–5 mL de SF (opcional).
+tec:
+- Local (ATLS 10ª ed.): 4º ou 5º espaço intercostal entre as linhas axilares anterior e média (adulto). Criança e alternativa: 2º espaço intercostal na linha hemiclavicular.
+- Antissepsia rápida.
+- Inserir perpendicularmente à parede, sobre a borda superior da costela inferior, até ouvir/ver saída de ar (ou bolhas na seringa).
+- Avançar o cateter e retirar a agulha; deixar aberto ao ar e fixar.
+- Reavaliar imediatamente (pressão, SpO₂, ventilação).
+pos:
+- Drenagem torácica obrigatória logo em seguida.
+- Se não houver melhora: repetir com cateter mais longo, ou realizar toracostomia digital.
+dica:
+- Em pacientes musculosos/obesos, a toracostomia digital (incisão no 5º espaço e dissecção romba até a pleura) é mais confiável que a agulha.
+
+## Pericardiocentese
+reg: Tórax
+def: Punção do saco pericárdico para retirada de líquido, de urgência no tamponamento cardíaco ou diagnóstica em derrames de causa indeterminada.
+ind:
+- Tamponamento cardíaco com instabilidade hemodinâmica (tríade de Beck, pulso paradoxal, colapso diastólico do VD ao ecocardiograma).
+- Parada cardíaca em AESP com derrame pericárdico volumoso.
+- Diagnóstica: suspeita de pericardite purulenta, tuberculosa ou neoplásica.
+ci:
+- Tamponamento traumático: toracotomia/janela pericárdica é o tratamento definitivo (punção apenas como ponte).
+- Dissecção de aorta com hemopericárdio (cirurgia imediata).
+- Relativas: coagulopatia, derrame pequeno, posterior ou loculado.
+comp:
+- Punção do ventrículo direito, laceração de artéria coronária, hemopericárdio.
+- Arritmias (ventriculares), pneumotórax, punção de fígado/estômago.
+- Edema pulmonar após descompressão; infecção.
+mat:
+- Ultrassom (transdutor setorial ou convexo) — fortemente recomendado.
+- Clorexidina, campos, luvas estéreis.
+- Agulha de punção 16–18G × 15–20 cm (agulha espinhal longa) ou kit de pericardiocentese com fio-guia em J e cateter pigtail 6–8 Fr.
+- Seringa de 20–60 mL, torneira de 3 vias, monitor de ECG, lidocaína 1%.
+anest:
+- Lidocaína 1%: 5–10 mL no trajeto (se o paciente estiver consciente e houver tempo).
+tec:
+- Monitorização contínua; cabeceira elevada a 30–45° (o líquido se acumula anterior/inferiormente).
+- Ecoguiada (preferida): escolher o ponto onde o derrame é maior e mais próximo da pele, sem estruturas no trajeto (frequentemente apical ou paraesternal esquerda, lateral à mamária interna).
+- Subxifoide (às cegas, na emergência): ponto 1 cm abaixo e à esquerda do apêndice xifoide; agulha a 30–45° em relação à pele, direcionada ao ombro esquerdo.
+- Avançar aspirando continuamente até refluxo de líquido (sangue que não coagula = pericárdico).
+- Confirmar posição: injetar SF agitado e ver bolhas no saco pericárdico ao eco.
+- Passar o fio-guia, dilatar e inserir cateter pigtail para drenagem contínua.
+- Aspirar até melhora hemodinâmica (a retirada de 50–100 mL já pode reverter o tamponamento).
+pos:
+- Ecocardiograma de controle; radiografia de tórax.
+- Manter o pigtail com drenagem intermitente até débito < 25–50 mL/dia.
+- Enviar o líquido para citologia, bioquímica, culturas, ADA.
+dica:
+- Extrassístoles ou corrente de lesão no ECG ao avançar indicam contato com o miocárdio: recuar.
+
+## Cardioversão elétrica sincronizada
+reg: Tórax
+def: Aplicação de choque elétrico sincronizado com a onda R do QRS para reverter taquiarritmias com pulso, evitando choque no período vulnerável da onda T.
+ind:
+- Taquiarritmia com pulso e instabilidade (hipotensão, alteração aguda do estado mental, choque, dor torácica isquêmica, insuficiência cardíaca aguda).
+- Eletiva: fibrilação ou flutter atrial persistente (após anticoagulação adequada ou ecocardiograma transesofágico).
+ci:
+- Taquicardia sinusal; taquicardia atrial multifocal; intoxicação digitálica (relativa).
+- Eletiva em FA > 48 h (ou duração desconhecida) sem anticoagulação de 3 semanas ou ETE.
+comp:
+- FV pós-choque (se não sincronizado), bradiarritmias, assistolia transitória.
+- Embolia sistêmica (AVC) em FA sem anticoagulação.
+- Queimaduras de pele, complicações da sedação.
+mat:
+- Desfibrilador com modo sincronizado; pás autoadesivas (posição anterolateral ou anteroposterior).
+- Monitorização, oxigênio, aspirador, material de via aérea, acesso venoso.
+- Drogas de sedação e de reanimação.
+anest:
+- Sedação breve: etomidato 0,1–0,2 mg/kg IV, ou propofol 0,5–1 mg/kg (titulado), ou midazolam 0,05–0,1 mg/kg + fentanil 0,5–1 mcg/kg.
+- Cetamina 0,5–1 mg/kg é opção no instável.
+tec:
+- Explicar, monitorar, oxigenar e sedar.
+- Aplicar as pás: anterolateral (infraclavicular direita e ápice/linha axilar média esquerda) ou anteroposterior (precórdio e infraescapular esquerda; preferida em FA e portadores de marcapasso).
+- Ativar o modo SINC e conferir as marcações sobre cada QRS (aumentar o ganho ou trocar a derivação se necessário).
+- Energias iniciais (bifásico): FA 120–200 J; flutter e TSV 50–100 J; TV monomórfica com pulso 100 J. Aumentar progressivamente se falhar.
+- Anunciar "afastem-se", checar oxigênio afastado e disparar mantendo o botão pressionado até o choque.
+- Reavaliar ritmo e pulso; se necessário, novo choque (reativar o SINC: muitos aparelhos desligam após cada choque).
+- TV polimórfica/FV: NÃO sincronizar — desfibrilar.
+pos:
+- Monitorização até recuperar da sedação; ECG de 12 derivações.
+- FA: manter anticoagulação por pelo menos 4 semanas após a cardioversão.
+dica:
+- Pressão firme nas pás e posição anteroposterior aumentam o sucesso na FA de longa duração.
+
+## Desfibrilação
+reg: Tórax
+def: Choque elétrico não sincronizado para despolarizar todo o miocárdio e interromper ritmos de parada chocáveis.
+ind:
+- Fibrilação ventricular.
+- Taquicardia ventricular sem pulso.
+- TV polimórfica (torsades) instável com pulso (não é possível sincronizar).
+ci:
+- Assistolia e atividade elétrica sem pulso (ritmos não chocáveis).
+- Paciente consciente com pulso (exceto TV polimórfica instável).
+comp:
+- Queimaduras, lesão miocárdica, risco de choque para a equipe, incêndio em ambiente com O₂.
+mat:
+- Desfibrilador manual ou DEA; pás autoadesivas (adulto; pediátricas < 8 anos/< 25 kg se DEA).
+- Material de RCP.
+tec:
+- Iniciar compressões torácicas enquanto o desfibrilador é preparado.
+- Pás: anterolateral (padrão) ou anteroposterior; evitar sobre marcapasso/CDI (≥ 8 cm) e adesivos de medicação; secar o tórax.
+- Carregar durante as compressões; pausa breve (< 10 s) para analisar.
+- Energia: bifásico 120–200 J (dose do fabricante; se desconhecida, máxima); monofásico 360 J. Criança: 2 J/kg, depois 4 J/kg (máx. 10 J/kg ou dose adulta).
+- "Eu, você, todos afastados; oxigênio afastado" e disparar.
+- Retomar compressões IMEDIATAMENTE por 2 minutos antes de checar ritmo/pulso.
+- Ritmo refratário: adrenalina 1 mg a cada 3–5 min (após o 2º choque) e amiodarona 300 mg IV (após o 3º choque; 2ª dose 150 mg). Considerar troca de vetor das pás ou desfibrilação sequencial dupla.
+pos:
+- Cuidados pós-PCR: via aérea, PAM ≥ 65, SpO₂ 92–98%, ECG, controle de temperatura, investigação da causa (5H e 5T).
+dica:
+- Minimizar a pausa pré-choque (< 5 s) aumenta a sobrevida: carregue enquanto comprime.
+
+## Marcapasso transcutâneo
+reg: Tórax
+def: Estimulação cardíaca temporária por pás na parede torácica, ponte até o marcapasso transvenoso ou a correção da causa da bradicardia.
+ind:
+- Bradicardia sintomática com instabilidade refratária à atropina (BAV de 2º grau tipo II, BAV total, bradicardia sinusal grave).
+- Ponte enquanto se inicia dopamina/adrenalina ou se prepara o marcapasso transvenoso.
+ci:
+- Assistolia (sem benefício na PCR).
+- Hipotermia grave (relativa: bradicardia é fisiológica e o miocárdio irritável).
+comp:
+- Dor e desconforto muscular intensos (exige analgesia/sedação).
+- Falha de captura não reconhecida (artefato da estimulação simulando QRS).
+- Queimaduras de pele.
+mat:
+- Desfibrilador/monitor com função de marcapasso; pás autoadesivas; eletrodos de ECG do próprio aparelho (obrigatórios no modo demanda).
+- Analgesia e sedação; atropina e drogas vasoativas prontas.
+anest:
+- Analgesia: fentanil 0,5–1 mcg/kg IV (repetir); sedação: midazolam 1–2 mg IV, titulado.
+tec:
+- Atropina 1 mg IV a cada 3–5 min (máx. 3 mg) enquanto se prepara; dopamina 5–20 mcg/kg/min ou adrenalina 2–10 mcg/min são alternativas.
+- Posicionar pás anteroposteriores (preferido) ou anterolaterais; monitorizar com os eletrodos do aparelho.
+- Selecionar modo demanda; frequência 60–80 bpm.
+- Aumentar a corrente (mA) a partir de 0 até obter captura elétrica (QRS largo após cada espícula, seguido de onda T) — geralmente 50–100 mA; ajustar 5–10 mA acima do limiar.
+- Confirmar captura MECÂNICA: pulso femoral (não carotídeo, que é confundido pelas contrações musculares) ou oximetria/onda de PA correspondentes à frequência programada.
+pos:
+- Providenciar marcapasso transvenoso (cardiologia) e investigar causas reversíveis (hipercalemia, isquemia, intoxicação por betabloqueador/bloqueador de canal de cálcio/digoxina).
+dica:
+- Sem pulso correspondente na frequência do marcapasso não há captura mecânica: aumente a corrente.
+
+## Acesso venoso periférico
+reg: Vascular
+def: Punção de veia periférica com cateter curto sobre agulha para infusão de fluidos, medicamentos e hemoderivados, ou coleta de sangue.
+ind:
+- Necessidade de terapia intravenosa, hidratação, transfusão ou contraste.
+- Reanimação volêmica (2 acessos calibrosos no trauma/choque).
+ci:
+- Membro com fístula arteriovenosa, linfedema, esvaziamento axilar, queimadura, infecção ou fratura no local.
+- Veia esclerosada ou trombosada.
+comp:
+- Infiltração/extravasamento (grave com vesicantes e vasopressores).
+- Flebite, hematoma, infecção local e de corrente sanguínea.
+- Punção arterial inadvertida, lesão nervosa (fossa cubital).
+mat:
+- Cateter sobre agulha (calibre e fluxo aproximado): 14G laranja (≈ 240–270 mL/min), 16G cinza (≈ 180–200), 18G verde (≈ 90–100), 20G rosa (≈ 60), 22G azul (≈ 35), 24G amarelo (≈ 20).
+- Escolha: trauma/choque/transfusão rápida 14–16G; transfusão/contraste 18–20G; uso geral 20–22G; idosos com veias frágeis e crianças 22–24G.
+- Garrote, álcool 70% ou clorexidina alcoólica, gazes, luvas.
+- Extensor/torneira preenchido com SF, seringa com SF 10 mL, curativo transparente estéril.
+- Ultrassom (veias profundas do braço em acesso difícil) — cateter longo ≥ 4,8 cm.
+anest:
+- Opcional: lidocaína 1% 0,1–0,2 mL intradérmica (agulha 30G) antes de cateteres 14–16G; EMLA em crianças (60 min antes).
+tec:
+- Escolher veias distais do membro superior não dominante (dorso da mão, antebraço); preservar a fossa cubital para urgências e coletas.
+- Garrote 7–10 cm acima do ponto (não manter > 2 min); pedir para abrir e fechar a mão; posicionar o membro abaixo do coração.
+- Antissepsia e aguardar secar; não palpar novamente o local.
+- Tracionar a pele distalmente para fixar a veia; puncionar com bisel para cima, ângulo 15–30°.
+- Ao observar refluxo na câmara, reduzir o ângulo e avançar 2 mm; deslizar o cateter sobre a agulha, mantendo a agulha imóvel.
+- Soltar o garrote, comprimir a veia acima da ponta do cateter, retirar a agulha (ativar a proteção) e conectar o extensor.
+- Lavar com SF 5–10 mL (sem resistência, sem edema) e fixar com curativo transparente; identificar data e calibre.
+pos:
+- Avaliar o sítio a cada turno (escala de flebite).
+- Não há necessidade de troca por tempo fixo se sem complicações (trocar quando indicado clinicamente).
+- Remover cateteres desnecessários.
+dica:
+- Acesso difícil: aquecer o membro, gravidade, tapotagem leve, transiluminação, USG; em emergência, considerar intraóssea após 2 tentativas ou 90 s.
+
+## Acesso venoso central (subclávia)
+reg: Vascular
+def: Cateterização da veia subclávia por via infraclavicular (técnica de Seldinger), com menor taxa de infecção e trombose e mais conforto para o paciente.
+ind:
+- Mesmas do acesso central; preferido para cateteres de longa duração e no trauma com colar cervical.
+- Pacientes com infecção ou queimadura em pescoço/virilha.
+ci:
+- Coagulopatia grave (sítio não compressível).
+- Fratura de clavícula ou costela ipsilateral, trauma da veia subclávia.
+- Relativas: DPOC grave/hiperinsuflação (risco de pneumotórax), ventilação mecânica com PEEP alta (preferir o lado com dreno de tórax, se houver).
+comp:
+- Pneumotórax (1–3%), hemotórax, punção da artéria subclávia (não compressível).
+- Mau posicionamento (jugular ipsilateral), arritmias, embolia gasosa, quilotórax (esquerda).
+mat:
+- Mesmo kit do acesso central (cateter 7 Fr triplo lúmen 20 cm, agulha 18G, fio-guia em J, dilatador).
+- Barreira máxima, clorexidina, lidocaína 1%, SF, nylon 2-0/3-0, curativo transparente.
+- USG linear (abordagem axilar/infraclavicular guiada é preferível).
+anest:
+- Lidocaína 1%: 5 mL na pele e no periósteo da clavícula.
+tec:
+- Trendelenburg; coxim vertical entre as escápulas (opcional); braço junto ao corpo; cabeça neutra.
+- Ponto (anatômico): 1–2 cm abaixo da clavícula, na junção do terço médio com o terço medial (onde a clavícula curva).
+- Agulha quase paralela ao tórax (10–15°), bisel para cima, direcionada à fúrcula esternal (dedo da mão não dominante na fúrcula).
+- Tocar a clavícula e "caminhar" por baixo dela, mantendo a agulha horizontal (não angular para o tórax), aspirando continuamente.
+- Ao refluxo venoso, girar o bisel para caudal (direciona o fio para a cava) e passar o fio-guia.
+- Prosseguir com Seldinger (dilatar e inserir o cateter): subclávia direita 15–17 cm; esquerda 17–20 cm.
+- Guiada por USG: abordagem lateral (veia axilar), eixo longo, visualizando a agulha e a pleura.
+pos:
+- Radiografia de tórax obrigatória (pneumotórax e posição da ponta).
+dica:
+- Não faça tentativas bilaterais sem radiografia entre elas: risco de pneumotórax bilateral.
+
+## Acesso venoso central (femoral)
+reg: Vascular
+def: Cateterização da veia femoral comum, sítio compressível e de rápida execução, útil na emergência e na coagulopatia.
+ind:
+- Acesso central na emergência (RCP: não interrompe compressões nem a via aérea).
+- Coagulopatia grave; impossibilidade de acesso no tórax/pescoço.
+- Cateter de hemodiálise temporário.
+ci:
+- Trauma abdominal/pélvico grave com suspeita de lesão de veia ilíaca ou cava inferior.
+- Infecção, queimadura no local; trombose venosa femoral.
+- Relativa: obesidade mórbida com prega inguinal (maior infecção), deambulação prevista.
+comp:
+- Punção arterial femoral, hematoma retroperitoneal (punção acima do ligamento inguinal).
+- Trombose venosa profunda; infecção (maior que outros sítios).
+- Lesão do nervo femoral.
+mat:
+- Kit de cateter central: adulto 7 Fr × 20–24 cm (triplo lúmen); hemodiálise 12–13,5 Fr × 20–25 cm.
+- Barreira máxima, clorexidina, lidocaína, USG linear.
+anest:
+- Lidocaína 1%: 5 mL.
+tec:
+- Decúbito dorsal, membro estendido e levemente abduzido e rodado externamente; tricotomia com tricótomo se necessário.
+- Mnemônico de lateral para medial: NAVEL — Nervo, Artéria, Veia, Espaço vazio, Linfático: a veia fica medial à artéria.
+- Ponto: 1–2 cm abaixo do ligamento inguinal (linha entre a espinha ilíaca anterossuperior e a sínfise púbica), 0,5–1 cm medial ao pulso femoral (ou guiado por USG).
+- Agulha 30–45° com a pele, em direção cefálica, aspirando.
+- Seldinger: fio-guia, dilatação e introdução do cateter (todo o comprimento, 20–24 cm).
+pos:
+- Não necessita radiografia (confirmar retorno venoso/gasometria).
+- Retirar assim que possível (maior risco de infecção e trombose).
+dica:
+- Na PCR, sem pulso, puncione no ponto médio entre a espinha ilíaca e a sínfise, 1–2 cm abaixo do ligamento, ou use USG.
+
+## Pressão arterial invasiva (cateterismo da artéria radial)
+reg: Vascular
+def: Inserção de cateter na artéria radial conectado a transdutor de pressão para monitorização contínua da pressão arterial e coletas arteriais frequentes.
+ind:
+- Choque e uso de vasopressores; crise hipertensiva com drogas IV tituladas.
+- Instabilidade hemodinâmica, cirurgias de grande porte.
+- Necessidade de gasometrias arteriais repetidas.
+ci:
+- Circulação colateral ulnar inadequada (teste de Allen alterado — valor limitado), doença de Raynaud grave, fístula ou enxerto vascular no membro.
+- Infecção ou queimadura local; coagulopatia grave (relativa).
+comp:
+- Hematoma, trombose/oclusão arterial, isquemia distal, pseudoaneurisma.
+- Infecção, embolia (aérea, trombo), desconexão com sangramento.
+mat:
+- Cateter arterial 20G (adulto; 22G em mulheres pequenas e 22–24G em crianças) — cateter sobre agulha ou kit com fio-guia integrado (Arrow).
+- Transdutor de pressão, sistema pressurizado com SF 0,9% (bolsa a 300 mmHg, fluxo contínuo 3 mL/h), torneira.
+- Coxim para dorsiflexão do punho, clorexidina, luvas estéreis, lidocaína, curativo transparente, USG.
+anest:
+- Lidocaína 1% 0,5–1 mL subcutânea lateral à artéria (reduz espasmo e dor).
+tec:
+- Posicionar o punho em dorsiflexão de 30–45° sobre coxim e fixar a mão.
+- Palpar a artéria radial 2–3 cm proximal à prega do punho (ou USG eixo curto).
+- Puncionar com agulha 30–45°, bisel para cima, até refluxo de sangue vermelho vivo pulsátil.
+- Kit com fio: avançar o fio-guia, depois deslizar o cateter. Cateter simples: reduzir o ângulo, avançar 1–2 mm e deslizar o cateter.
+- Comprimir proximalmente, retirar a agulha e conectar o sistema já preenchido (sem bolhas).
+- Fixar; nivelar o transdutor no eixo flebostático (4º espaço intercostal na linha axilar média) e zerar.
+- Teste de onda quadrada (flush) para verificar o amortecimento.
+pos:
+- Avaliar perfusão da mão a cada turno; retirar ao surgir sinais de isquemia.
+- Rezerar após mudanças de posição; manter o membro visível.
+dica:
+- Curva amortecida (PAS baixa demais): bolhas, dobras, coágulos ou bolsa despressurizada.
+
+## Gasometria arterial (punção)
+reg: Vascular
+def: Punção arterial com seringa heparinizada para análise de pH, gases sanguíneos, lactato e eletrólitos.
+ind:
+- Avaliação de oxigenação, ventilação e distúrbios ácido-base.
+- Insuficiência respiratória, sepse, intoxicações, cetoacidose, ajuste da ventilação mecânica.
+ci:
+- Circulação colateral inadequada; fístula arteriovenosa; infecção ou queimadura no local; cirurgia vascular local.
+- Relativa: coagulopatia grave (preferir radial e comprimir por mais tempo).
+comp:
+- Hematoma, dor, espasmo arterial, reação vasovagal; raramente trombose, pseudoaneurisma, lesão nervosa.
+mat:
+- Seringa de gasometria com heparina de lítio seca (1–3 mL) e agulha 22–25G (radial) ou 20–22G (femoral).
+- Álcool 70%/clorexidina, gazes, luvas, recipiente com gelo se análise > 30 min.
+anest:
+- Opcional: lidocaína 1% 0,3–0,5 mL subcutânea com agulha 27G.
+tec:
+- Preferir a radial (superficial, colateral pela ulnar); alternativas: braquial e femoral.
+- Punho em dorsiflexão de 30°; palpar a artéria com indicador e médio.
+- Inserir a agulha com bisel para cima, ângulo de 45° (radial) ou 90° (femoral), contra o fluxo arterial.
+- O sangue arterial preenche a seringa espontaneamente pela pressão (1 mL é suficiente).
+- Retirar e comprimir firmemente 5 min (10 min se anticoagulado).
+- Expelir bolhas imediatamente, tampar e homogeneizar; anotar FiO₂ e temperatura.
+pos:
+- Analisar em até 15–30 min (ou manter em gelo).
+dica:
+- Bolhas de ar elevam falsamente a PaO₂ e reduzem a PaCO₂.
+
+## Acesso intraósseo
+reg: Vascular
+def: Inserção de agulha na cavidade medular de osso longo, acesso vascular não colapsável de rápida obtenção, equivalente ao venoso para drogas, fluidos e hemoderivados.
+ind:
+- PCR ou choque quando o acesso venoso não é obtido rapidamente (2 tentativas ou 90 s).
+- Crianças graves com acesso difícil; grandes queimados.
+ci:
+- Fratura do osso escolhido ou trauma proximal do membro; punção prévia no mesmo osso (últimas 48 h).
+- Infecção ou queimadura no sítio; osteogênese imperfeita, osteoporose grave (relativas).
+- Prótese articular ou incapacidade de localizar os reparos.
+comp:
+- Extravasamento e síndrome compartimental (principal).
+- Deslocamento da agulha, osteomielite (rara; uso > 24 h), fratura, lesão da placa de crescimento (rara).
+mat:
+- Perfurador elétrico (EZ-IO) com agulhas 15G: rosa 15 mm (3–39 kg), azul 25 mm (≥ 3 kg / adulto), amarela 45 mm (≥ 40 kg, úmero ou tecido mole espesso).
+- Alternativa manual: agulha de Jamshidi/Cook 15–18G (crianças).
+- Clorexidina, extensor preenchido com SF, seringa 10 mL com SF, bolsa pressurizadora (300 mmHg).
+- Lidocaína 2% SEM conservante e sem vasoconstritor.
+anest:
+- Paciente consciente: lidocaína 2% sem conservante 40 mg (2 mL) IO lenta em 2 min, aguardar 60 s, flush com SF 5–10 mL, depois mais 20 mg (1 mL). Criança: 0,5 mg/kg (máx. 40 mg).
+tec:
+- Sítios: tíbia proximal — 2 cm abaixo da patela e 1–2 cm medial à tuberosidade tibial (adulto; na criança, 1–2 cm abaixo e medial à tuberosidade); úmero proximal — tubérculo maior (braço aduzido, mão sobre o abdome); tíbia distal — 3 cm acima do maléolo medial.
+- Antissepsia; estabilizar o membro (não colocar a mão atrás do sítio).
+- Agulha a 90° com a superfície óssea; atravessar a pele até tocar o osso e verificar se a marca de 5 mm fica visível (comprimento suficiente).
+- Perfurar com pressão leve até sentir perda de resistência (entrada na medular).
+- Retirar o mandril; a agulha deve ficar firme sem apoio; aspirar medula (opcional; serve para glicemia, tipagem e eletrólitos, não para gasometria).
+- Flush com SF 10 mL (adulto) / 5 mL (criança) em bolus rápido — sem ele, o fluxo é ruim.
+- Conectar o extensor e infundir sob pressão; fixar.
+pos:
+- Observar o compartimento a cada 15–30 min.
+- Retirar em até 24 h assim que obtido acesso venoso definitivo.
+dica:
+- Úmero proximal tem fluxo maior e chega mais rápido à circulação central em adultos.
+
+## Flebotomia (dissecção venosa)
+reg: Vascular
+def: Exposição cirúrgica de uma veia periférica e cateterização sob visão direta, alternativa quando punções periférica, central e intraóssea não são possíveis.
+ind:
+- Choque hipovolêmico sem outro acesso possível (raro na era do intraósseo e do USG).
+ci:
+- Disponibilidade de acesso menos invasivo; trauma ou infecção no membro.
+comp:
+- Infecção, flebite, hematoma, lesão de nervo (safeno), transecção arterial.
+mat:
+- Bisturi lâmina 15, pinças hemostáticas curvas, tesoura, afastador, fios seda 3-0 (reparo), nylon 4-0 (pele).
+- Cateter calibroso (ou sonda/extensor esterilizado de 14–16G), lidocaína 1%, clorexidina.
+anest:
+- Lidocaína 1% 3–5 mL no local.
+tec:
+- Sítio clássico: veia safena magna, 2 cm anterior e 2 cm superior ao maléolo medial (adulto); alternativas: basílica no cotovelo.
+- Garrote proximal; antissepsia e anestesia.
+- Incisão transversal de 2–3 cm através da pele.
+- Dissecção romba com pinça curva paralela ao vaso até isolar a veia (1–2 cm), separando o nervo safeno.
+- Passar 2 fios: ligar o distal (deixar reparado) e deixar o proximal frouxo para tração.
+- Venotomia transversal pequena (bisturi ou tesoura); inserir o cateter em direção proximal e amarrar o fio proximal sobre ele.
+- Conectar o equipo, verificar o fluxo, fechar a pele e fixar.
+pos:
+- Retirar e substituir por acesso adequado assim que possível (alto risco de infecção).
+dica:
+- Uma minivenotomia com tesoura em "V" facilita a entrada do cateter.
+
+## Cateter de hemodiálise de curta permanência
+reg: Vascular
+def: Inserção de cateter venoso duplo lúmen não tunelizado (tipo Shilley) em veia central para hemodiálise de urgência ou plasmaférese.
+ind:
+- Indicações de diálise de urgência (AEIOU): acidose metabólica grave refratária, distúrbios eletrolíticos (hipercalemia refratária), intoxicações dialisáveis, sobrecarga volêmica refratária, uremia sintomática (pericardite, encefalopatia, sangramento).
+- Plasmaférese, terapias contínuas (CRRT).
+ci:
+- As mesmas do acesso central. Evitar a subclávia (estenose compromete futuras fístulas).
+comp:
+- As do acesso central, com mais sangramento pelo calibre maior; trombose, disfunção do cateter, bacteremia.
+mat:
+- Cateter de duplo lúmen 11,5–13,5 Fr. Comprimentos: jugular interna direita 15–16 cm; jugular interna esquerda 19–20 cm; femoral 20–25 cm (≥ 24 cm reduz recirculação).
+- Kit de Seldinger (agulha 18G, fio-guia, dilatadores progressivos), USG, barreira máxima.
+- Heparina 5.000 UI/mL ou citrato 4% para o selo dos lúmens (volume indicado em cada ramo).
+anest:
+- Lidocaína 1% 5–10 mL.
+tec:
+- Preferência: jugular interna direita > femoral > jugular interna esquerda > subclávia (evitar).
+- Técnica igual ao acesso central guiado por USG; dilatação sequencial cuidadosa no trajeto.
+- Introduzir o cateter sobre o fio, retirar o fio, aspirar e lavar ambos os lúmens com SF (fluxo livre).
+- Selar cada lúmen com o volume exato de heparina ou citrato inscrito no clamp.
+- Fixar e realizar curativo; RX se jugular.
+pos:
+- Identificar "uso exclusivo da diálise" (aspirar o selo antes de usar).
+dica:
+- Fluxo ruim: girar o cateter, inverter as linhas ou checar a posição da ponta (deve ficar no átrio direito na jugular).
+
+## Cateterismo venoso umbilical
+reg: Pediatria e neonatal
+def: Inserção de cateter na veia umbilical do recém-nascido para acesso venoso de emergência (reanimação) ou central (nutrição, drogas).
+ind:
+- Reanimação neonatal na sala de parto (adrenalina, volume).
+- RN prematuro ou grave que necessite de acesso central (nutrição parenteral, drogas vasoativas, exsanguineotransfusão).
+ci:
+- Onfalite, onfalocele, gastrosquise, enterocolite necrosante, peritonite.
+comp:
+- Mau posicionamento (sistema porta/fígado — necrose hepática; átrio esquerdo; arritmias), trombose, infecção, embolia gasosa, hemorragia.
+mat:
+- Cateter umbilical: 3,5 Fr (< 1.500 g) ou 5 Fr (≥ 1.500 g); emergência: 5 Fr ou sonda de 5 Fr preenchida com SF.
+- Torneira de 3 vias, seringa com SF, fio de algodão para amarrar o coto, bisturi lâmina 11/15, pinça íris, dilatador, fio de seda 3-0/4-0, clorexidina aquosa.
+tec:
+- Medir a inserção: emergência = apenas 2–4 cm até haver refluxo (posição baixa). Central = (peso em kg × 1,5) + 5,5 cm (fórmula de Shukla modificada) ou tabela ombro-umbigo.
+- Antissepsia do coto e da pele periumbilical (evitar soluções alcoólicas em prematuros), campos estéreis.
+- Amarrar o fio na base do coto (hemostasia) e cortar o coto 1–2 cm acima da pele.
+- Identificar os vasos: 1 veia (grande, parede fina, às 12 h) e 2 artérias (pequenas, parede espessa).
+- Inserir o cateter preenchido com SF na veia, direcionando-o para a cabeça, até a profundidade desejada, aspirando.
+- Confirmar refluxo fácil; fixar com sutura em bolsa e ponte de fita.
+pos:
+- Radiografia toracoabdominal: ponta na junção da cava inferior com o átrio direito (entre T8–T10).
+- Cateter de emergência (posição baixa) deve ser substituído assim que possível.
+dica:
+- Resistência a 4–5 cm sugere entrada na veia porta: recue e tente novamente com leve rotação.

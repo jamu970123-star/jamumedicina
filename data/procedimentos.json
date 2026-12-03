@@ -1,13 +1,2689 @@
 {
-"versao":"2026.12.02",
-"fonte":"Roteiros resumidos de técnicas padrão. Execute somente com treinamento e supervisão adequados.",
-"itens":[
-{"titulo":"Paracentese","indicacao":"Ascite nova, suspeita de PBE, alívio de ascite tensa.","material":"Clorexidina, campos e luvas estéreis, lidocaína 1–2%, agulha/cateter 14–18G, seringas, frascos para exames, equipo/bolsa coletora.","passos":["Esvaziar a bexiga; decúbito dorsal.","Local: quadrante inferior esquerdo, 2–3 cm medial e cranial à espinha ilíaca anterossuperior (ou guiado por USG).","Antissepsia e campos estéreis.","Anestesia por planos até o peritônio.","Técnica em Z (deslocar a pele 2 cm) e introduzir a agulha aspirando até refluxo de líquido.","Coletar amostras (celularidade, albumina, proteína, cultura em frasco de hemocultura).","Na paracentese de alívio > 5 L: repor albumina 6–8 g por litro retirado.","Retirar e fazer curativo compressivo."],"complicacoes":"Sangramento, vazamento de líquido, perfuração intestinal, hipotensão."},
-{"titulo":"Toracocentese","indicacao":"Derrame pleural de causa desconhecida ou sintomático.","material":"Clorexidina, campos, lidocaína, cateter 14–18G, seringas, torneira de 3 vias, frascos.","passos":["Paciente sentado, inclinado para frente com braços apoiados.","Confirmar nível do derrame por percussão e USG.","Local: linha axilar posterior/escapular, 1–2 espaços abaixo do início da macicez, sem ultrapassar o 8º EIC.","Antissepsia e anestesia.","Introduzir a agulha na BORDA SUPERIOR da costela inferior (evitar feixe vasculonervoso).","Aspirar líquido; coletar exames (LDH, proteína, glicose, pH, celularidade, cultura, citologia).","Esvaziamento terapêutico: no máximo 1–1,5 L por vez.","RX de controle se suspeita de pneumotórax."],"complicacoes":"Pneumotórax, hemotórax, edema de reexpansão, reação vasovagal."},
-{"titulo":"Punção lombar","indicacao":"Suspeita de meningite/encefalite, HSA com TC normal, outras.","material":"Agulha espinhal 20–22G, clorexidina, lidocaína, manômetro, tubos estéreis.","passos":["Considerar TC antes se déficit focal, papiledema, rebaixamento, convulsão recente ou imunossupressão (sem atrasar antibiótico).","Decúbito lateral em posição fetal (ou sentado).","Local: L3–L4 ou L4–L5 (linha entre as cristas ilíacas = L4).","Antissepsia ampla e campos.","Anestesia local.","Introduzir a agulha com bisel paralelo às fibras, em direção à cicatriz umbilical.","Retirar mandril periodicamente até saída do líquor; medir pressão de abertura.","Coletar 3–4 tubos (bioquímica, celularidade, Gram/cultura, outros)."],"complicacoes":"Cefaleia pós-punção, dor lombar, sangramento, herniação (rara)."},
-{"titulo":"Acesso venoso central (jugular interna guiado por USG)","indicacao":"Drogas vasoativas, NPT, acesso periférico impossível, hemodiálise.","material":"Kit de cateter, USG com capa estéril, paramentação completa, clorexidina alcoólica, lidocaína, SF.","passos":["Checklist e paramentação máxima (gorro, máscara, avental, luvas, campo amplo).","Trendelenburg; cabeça levemente rodada para o lado oposto.","Identificar veia (compressível) e artéria com USG.","Anestesia local.","Punção sob visão direta com seringa em aspiração.","Técnica de Seldinger: passar fio-guia (monitorar arritmias), confirmar fio na veia pelo USG.","Dilatar o trajeto e passar o cateter; retirar o fio-guia.","Aspirar e lavar todas as vias; fixar; curativo estéril.","RX para posição e excluir pneumotórax (ou USG)."],"complicacoes":"Punção arterial, pneumotórax, arritmia, infecção, trombose, embolia gasosa."},
-{"titulo":"Sondagem vesical de demora","indicacao":"Retenção urinária, controle de diurese em pacientes graves, pós-operatório selecionado.","material":"Sonda Foley (adulto 14–16 Fr), bolsa coletora, gel de lidocaína, luvas estéreis, antisséptico aquoso, seringa com água destilada 10 mL.","passos":["Higiene íntima; técnica asséptica.","Testar o balonete.","Homem: segurar o pênis a 90°, injetar 10–20 mL de gel de lidocaína na uretra, aguardar 2–3 min.","Mulher: afastar pequenos lábios e localizar o meato.","Introduzir a sonda até a bifurcação (homem) e só insuflar após saída de urina.","Insuflar o balonete com água destilada e tracionar suavemente.","Conectar a bolsa e fixar a sonda (coxa na mulher, hipogástrio no homem)."],"complicacoes":"Trauma uretral, falso trajeto, ITU, parafimose (reposicionar o prepúcio)."},
-{"titulo":"Drenagem torácica","indicacao":"Pneumotórax hipertensivo/volumoso, hemotórax, empiema.","material":"Dreno tubular (adulto 28–32 Fr trauma; 20–24 Fr outros), selo d’água, bisturi, pinça Kelly, fios.","passos":["Local: triângulo de segurança (5º EIC entre linha axilar anterior e média).","Antissepsia, campos e anestesia generosa até a pleura.","Incisão de 2–3 cm paralela à costela.","Dissecção romba sobre a borda superior da costela.","Perfurar a pleura com a Kelly e explorar com o dedo.","Introduzir o dreno em direção posterossuperior (ar) ou posteroinferior (líquido).","Conectar ao selo d’água e verificar oscilação.","Fixar e solicitar RX de controle."],"complicacoes":"Lesão de pulmão/órgãos, sangramento, mau posicionamento, infecção."},
-{"titulo":"Intubação orotraqueal (sequência rápida)","indicacao":"Falha de proteção de via aérea, oxigenação ou ventilação; curso clínico previsto.","material":"Laringoscópio (testar), tubos de tamanhos variados com cuff testado, fio-guia, bougie, aspirador, BVM, capnógrafo, drogas.","passos":["Preparar: material, drogas, monitorização, acesso venoso, plano B (bougie, máscara laríngea, crico).","Pré-oxigenar 3–5 min (O2 100%; considerar VNI ou cateter nasal de alto fluxo).","Otimizar: posição olfativa, cabeceira 20–30°; corrigir hipotensão.","Indução + bloqueador neuromuscular (ver módulo Intubação).","Laringoscopia e passagem do tubo pelas cordas.","Confirmar com capnografia (padrão-ouro), ausculta e expansibilidade.","Fixar; RX; sedação/analgesia contínua."],"complicacoes":"Hipoxemia, hipotensão, intubação esofágica/seletiva, aspiração, PCR peri-intubação."}
-]
+ "versao": "2026.12.03",
+ "fonte": "Roteiros técnicos baseados em ATLS, ACLS/AHA, SBP, ACOG/FEBRASGO e literatura de procedimentos em emergência. Execute somente com treinamento e supervisão adequados; confira doses e protocolos institucionais.",
+ "regioes": [
+  "Via aérea",
+  "Tórax",
+  "Vascular",
+  "Abdome",
+  "Urogenital",
+  "Coluna e SNC",
+  "Pele e partes moles",
+  "Musculoesquelético",
+  "Cabeça e pescoço",
+  "Obstetrícia e ginecologia",
+  "Pediatria e neonatal",
+  "Analgesia e sedação"
+ ],
+ "itens": [
+  {
+   "titulo": "Paracentese",
+   "regiao": "Abdome",
+   "definicao": "Punção da cavidade peritoneal para retirada de líquido ascítico com fim diagnóstico (até 60 mL) ou terapêutico (alívio de grandes volumes).",
+   "indicacoes": [
+    "Ascite de início recente ou de causa indeterminada.",
+    "Paciente cirrótico com ascite internado (excluir peritonite bacteriana espontânea), com febre, dor abdominal, encefalopatia, piora renal ou sangramento digestivo.",
+    "Ascite tensa com desconforto respiratório ou dor (paracentese de alívio).",
+    "Ascite refratária a diuréticos."
+   ],
+   "contraindicacoes": [
+    "Absolutas: abdome agudo cirúrgico; CIVD clinicamente evidente ou fibrinólise ativa.",
+    "Relativas: gestação, distensão intestinal acentuada, aderências extensas/cicatrizes no local, infecção de pele no sítio, bexiga distendida.",
+    "Coagulopatia da cirrose (INR elevado, plaquetas baixas) isoladamente NÃO contraindica; não é necessário transfundir de rotina."
+   ],
+   "complicacoes": [
+    "Vazamento persistente de líquido pelo orifício (mais comum).",
+    "Hematoma de parede, sangramento intraperitoneal (lesão de vasos epigástricos inferiores).",
+    "Perfuração intestinal ou vesical.",
+    "Disfunção circulatória pós-paracentese (hipotensão, lesão renal, hiponatremia) em grandes volumes sem albumina.",
+    "Infecção do sítio."
+   ],
+   "materiais": [
+    "Clorexidina alcoólica 0,5–2%, campos, luvas estéreis, gorro e máscara.",
+    "Lidocaína 1–2% sem vasoconstritor; seringa 10 mL; agulha 25–27G (botão) e 21–22G (planos profundos).",
+    "Diagnóstica: agulha 20–22G ou cateter sobre agulha (jelco) 18–20G + seringa 20–60 mL.",
+    "Alívio: cateter sobre agulha 14–16G (ou kit de paracentese com cateter multiperfurado), torneira de 3 vias, equipo e bolsa/frascos coletores a vácuo.",
+    "Frascos: tubo seco (albumina, proteína total, glicose, LDH, amilase), tubo com EDTA (celularidade e diferencial), 2 frascos de hemocultura (10 mL cada, inoculados à beira do leito).",
+    "Ultrassom (fortemente recomendado), curativo oclusivo."
+   ],
+   "anestesia": [
+    "Lidocaína 1–2%: 5–10 mL infiltrados por planos até o peritônio (dose máxima 4,5 mg/kg sem vasoconstritor; 7 mg/kg com adrenalina)."
+   ],
+   "tecnica": [
+    "Consentimento; esvaziar a bexiga (pedir para urinar ou sondar).",
+    "Decúbito dorsal com cabeceira levemente elevada; inclinar discretamente para o lado da punção.",
+    "Local preferencial: quadrante inferior esquerdo, 2–3 cm medial e 2–3 cm cranial à espinha ilíaca anterossuperior (lateral à bainha do reto, evitando os vasos epigástricos). Alternativa: linha média 2 cm abaixo da cicatriz umbilical.",
+    "Confirmar bolsão de líquido e ausência de alças/vasos com USG (Doppler de parede se disponível); marcar o ponto.",
+    "Paramentação, antissepsia ampla e campos estéreis.",
+    "Botão anestésico e infiltração por planos, aspirando antes de injetar, até obter líquido (confirma profundidade).",
+    "Técnica em Z: tracionar a pele 2 cm caudalmente antes de inserir a agulha/cateter (reduz vazamento).",
+    "Avançar perpendicularmente em incrementos de 5 mm, aspirando, até refluxo de líquido; no cateter, avançar a cânula e retirar a agulha.",
+    "Diagnóstica: coletar 30–60 mL e distribuir nos frascos.",
+    "Alívio: conectar ao sistema de drenagem; se o fluxo parar, reposicionar levemente ou girar o cateter.",
+    "Retirar o cateter, soltar a pele (fecha o trajeto em Z) e aplicar curativo compressivo."
+   ],
+   "pos": [
+    "Retirada > 5 L: albumina 20% 6–8 g por litro retirado (ex.: 8 L → 48–64 g).",
+    "PBE: polimorfonucleares ≥ 250/mm³ → iniciar ceftriaxona 2 g/dia + albumina 1,5 g/kg no D1 e 1 g/kg no D3.",
+    "GASA (albumina sérica − albumina do líquido) ≥ 1,1 g/dL = hipertensão portal.",
+    "Vazamento: curativo compressivo, decúbito contralateral; se persistir, ponto em bolsa.",
+    "Observar sinais vitais e sítio por 1–2 horas."
+   ],
+   "dicas": [
+    "Prefira sempre o lado esquerdo: o ceco é mais fixo e frequentemente distendido à direita.",
+    "Evite cicatrizes cirúrgicas (alças aderidas) e veias colaterais visíveis."
+   ]
+  },
+  {
+   "titulo": "Toracocentese",
+   "regiao": "Tórax",
+   "definicao": "Punção do espaço pleural para retirada de líquido, com fim diagnóstico (caracterização do derrame) ou terapêutico (alívio da dispneia).",
+   "indicacoes": [
+    "Derrame pleural novo de causa indeterminada (> 1 cm na radiografia em decúbito lateral ou ao USG).",
+    "Suspeita de derrame parapneumônico complicado/empiema.",
+    "Derrame volumoso com dispneia (alívio)."
+   ],
+   "contraindicacoes": [
+    "Relativas: coagulopatia grave não corrigida, ventilação mecânica com pressões altas (maior risco de pneumotórax), infecção de pele no sítio, derrame muito pequeno (< 1 cm), paciente não colaborativo.",
+    "Não há valor de INR/plaquetas que contraindique formalmente; avaliar risco-benefício e usar USG."
+   ],
+   "complicacoes": [
+    "Pneumotórax (principal; mais comum sem USG).",
+    "Dor, reação vasovagal (bradicardia, hipotensão).",
+    "Hemotórax por lesão de artéria intercostal.",
+    "Edema pulmonar de reexpansão (retirada rápida > 1,5 L).",
+    "Lesão de fígado ou baço (punção baixa demais).",
+    "Infecção pleural."
+   ],
+   "materiais": [
+    "Clorexidina, campos, luvas estéreis, gorro, máscara.",
+    "Lidocaína 1–2%, seringas de 10 mL, agulhas 25G (botão) e 22G × 40 mm (planos e punção exploradora).",
+    "Cateter sobre agulha 14–18G (ou kit de toracocentese com válvula unidirecional) e torneira de 3 vias.",
+    "Seringa de 50–60 mL, equipo e frasco coletor a vácuo.",
+    "Tubos: seco/bioquímica (proteína, LDH, glicose, pH em seringa heparinizada), EDTA (celularidade), frascos de hemocultura, cultura/Gram, BAAR/ADA, citologia oncótica (volume ≥ 50 mL).",
+    "Ultrassom (recomendado); curativo."
+   ],
+   "anestesia": [
+    "Lidocaína 1–2%: 5–10 mL; infiltrar pele, tecido subcutâneo, periósteo da costela inferior e pleura parietal (região mais dolorosa)."
+   ],
+   "tecnica": [
+    "Paciente sentado, inclinado para frente com braços apoiados em mesa (ou decúbito lateral se acamado).",
+    "Localizar o derrame com USG; o ponto ideal fica 1–2 espaços intercostais abaixo do início da macicez, na linha axilar posterior ou escapular média, nunca abaixo do 8º–9º espaço.",
+    "Marcar o ponto na BORDA SUPERIOR da costela inferior (o feixe vasculonervoso corre na borda inferior de cada costela).",
+    "Antissepsia, campos; botão anestésico e infiltração até a pleura, aspirando de forma intermitente: o refluxo de líquido confirma a profundidade.",
+    "Introduzir o cateter na mesma trajetória, sobre a borda superior da costela, aspirando até obter líquido; avançar o cateter e retirar a agulha, ocluindo o canhão (evita entrada de ar).",
+    "Conectar a torneira de 3 vias; coletar as amostras diagnósticas.",
+    "Alívio: drenar no máximo 1–1,5 L por sessão; interromper se tosse persistente, dor torácica, dispneia ou desconforto.",
+    "Retirar o cateter durante a expiração (ou manobra de Valsalva) e fazer curativo oclusivo."
+   ],
+   "pos": [
+    "Radiografia de tórax apenas se ar aspirado, sintomas, múltiplas punções ou ventilação mecânica (ou USG com deslizamento pleural).",
+    "Critérios de Light para exsudato: proteína líquido/sérica > 0,5; LDH líquido/sérico > 0,6; LDH do líquido > 2/3 do limite superior sérico.",
+    "pH < 7,2, glicose < 60 mg/dL ou pus → drenagem torácica."
+   ],
+   "dicas": [
+    "Na dúvida sobre a altura, não puncione: o diafragma sobe na expiração e o fígado/baço podem estar mais altos do que parece.",
+    "Sem USG, puncionar apenas derrames grandes e livres."
+   ]
+  },
+  {
+   "titulo": "Punção lombar",
+   "regiao": "Coluna e SNC",
+   "definicao": "Introdução de agulha no espaço subaracnóideo lombar, abaixo do cone medular, para coleta de líquor, medida da pressão de abertura ou administração de medicamentos.",
+   "indicacoes": [
+    "Suspeita de meningite ou encefalite.",
+    "Suspeita de hemorragia subaracnóidea com TC normal (> 6 h do início).",
+    "Doenças desmielinizantes/inflamatórias (Guillain-Barré, esclerose múltipla), neoplasias com acometimento meníngeo.",
+    "Hipertensão intracraniana idiopática (diagnóstico e terapêutica).",
+    "Administração intratecal (quimioterapia, anestesia raquidiana, contraste)."
+   ],
+   "contraindicacoes": [
+    "Sinais de hipertensão intracraniana com efeito de massa (fazer TC antes se: déficit focal, papiledema, rebaixamento do nível de consciência, crise convulsiva recente, imunossupressão, > 60 anos).",
+    "Infecção de pele no local.",
+    "Coagulopatia: plaquetas < 50.000/mm³, INR > 1,5, anticoagulação plena (respeitar intervalos de suspensão).",
+    "Instabilidade hemodinâmica ou respiratória.",
+    "Não atrasar antibiótico por causa da punção: coletar hemoculturas e iniciar tratamento empírico."
+   ],
+   "complicacoes": [
+    "Cefaleia pós-punção (10–30%; menor com agulha atraumática de menor calibre).",
+    "Dor lombar, parestesia radicular transitória.",
+    "Punção traumática (sangue no líquor).",
+    "Herniação cerebral (rara; quando há efeito de massa).",
+    "Hematoma espinhal (coagulopatia), meningite iatrogênica, cisto epidermoide (raro)."
+   ],
+   "materiais": [
+    "Clorexidina alcoólica, campos fenestrados, luvas estéreis, máscara (obrigatória: risco de meningite por estreptococos orais).",
+    "Agulha de punção raquidiana com mandril: adulto 20–22G × 90 mm (3,5\"); obesos 22G × 120–150 mm; crianças 22G × 38–64 mm; lactentes 22G × 38 mm.",
+    "Preferir agulha atraumática (ponta de lápis: Whitacre/Sprotte 22–25G) se disponível.",
+    "Manômetro com torneira de 3 vias.",
+    "4 tubos estéreis numerados (1 mL cada; 3–5 mL no tubo de microbiologia se pesquisa de fungos/BK).",
+    "Lidocaína 1–2%, seringa 5 mL, agulhas 25G e 22G."
+   ],
+   "anestesia": [
+    "Lidocaína 1–2%: 2–5 mL em botão e infiltração no trajeto interespinhoso (evitar injetar no espaço subaracnóideo).",
+    "Lactentes: anestésico tópico (EMLA 60 min antes) e sacarose oral."
+   ],
+   "tecnica": [
+    "Posição: decúbito lateral com flexão máxima (posição fetal), coluna paralela à borda da maca, ombros e quadris alinhados e perpendiculares; alternativa: sentado e inclinado para frente.",
+    "Localizar a linha que une as cristas ilíacas (linha de Tuffier ≈ L4); puncionar em L3-L4 ou L4-L5 (L4-L5/L5-S1 em lactentes).",
+    "Antissepsia ampla, campos, anestesia local.",
+    "Introduzir a agulha com mandril na linha média, bisel paralelo ao eixo longitudinal (voltado para o teto em decúbito lateral), angulada 15° em direção à cicatriz umbilical.",
+    "Avançar lentamente; sente-se um \"pop\" ao atravessar o ligamento amarelo e a dura (4–7 cm no adulto).",
+    "Retirar o mandril a cada 2–3 mm para verificar o fluxo de líquor; se tocar osso, recuar até o subcutâneo e redirecionar.",
+    "Medir a pressão de abertura com o paciente em decúbito lateral, pernas estendidas e relaxado (normal 6–20 cmH₂O; obesos até 25).",
+    "Coletar em ordem: tubo 1 bioquímica (glicose, proteína), tubo 2 microbiologia (Gram, cultura, antígenos, PCR), tubo 3 citologia/celularidade, tubo 4 reservas/testes especiais.",
+    "Recolocar o mandril antes de retirar a agulha; curativo."
+   ],
+   "pos": [
+    "Repouso no leito não previne a cefaleia; hidratação e analgésicos comuns.",
+    "Cefaleia pós-punção (piora em ortostase): analgésicos, cafeína; se refratária > 48–72 h, tampão sanguíneo peridural.",
+    "Glicose no líquor: comparar com glicemia simultânea (normal > 60% da sérica)."
+   ],
+   "dicas": [
+    "Sempre recolocar o mandril antes de avançar ou retirar: reduz cefaleia e cisto epidermoide.",
+    "Punção traumática: contagem de hemácias que cai do tubo 1 ao 4 e ausência de xantocromia sugerem trauma da punção."
+   ]
+  },
+  {
+   "titulo": "Acesso venoso central (jugular interna guiado por USG)",
+   "regiao": "Vascular",
+   "definicao": "Inserção de cateter em veia central (jugular interna) pela técnica de Seldinger, com a ponta posicionada na junção da veia cava superior com o átrio direito, guiada por ultrassom em tempo real.",
+   "indicacoes": [
+    "Infusão de vasopressores, soluções hiperosmolares, nutrição parenteral, quimioterapia ou drogas vesicantes.",
+    "Acesso periférico inviável.",
+    "Monitorização de PVC e ScvO₂.",
+    "Hemodiálise, plasmaférese, marcapasso transvenoso (cateteres específicos)."
+   ],
+   "contraindicacoes": [
+    "Infecção ou queimadura no sítio; trombose da veia escolhida.",
+    "Relativas: coagulopatia grave (preferir sítio compressível, como femoral ou jugular), pacientes com colar cervical (trauma)."
+   ],
+   "complicacoes": [
+    "Punção arterial carotídea (e, gravíssimo, dilatação/canulação arterial).",
+    "Pneumotórax (raro com USG na jugular).",
+    "Arritmias pelo fio-guia (atingiu o ventrículo direito).",
+    "Embolia gasosa; perda do fio-guia intravascular.",
+    "Hematoma, infecção da corrente sanguínea associada ao cateter, trombose."
+   ],
+   "materiais": [
+    "Barreira máxima: gorro, máscara, avental e luvas estéreis, campo que cubra todo o paciente.",
+    "Clorexidina alcoólica 0,5–2%.",
+    "Kit de cateter venoso central: cateter 7 Fr triplo lúmen (adulto) 15–20 cm, agulha introdutora 18G, seringa (Raulerson), fio-guia em J 0,035\", dilatador, bisturi lâmina 11.",
+    "Cateter pediátrico: 4–5 Fr (< 10 kg: 4 Fr × 8 cm; 10–20 kg: 5 Fr × 12 cm).",
+    "Ultrassom com transdutor linear (5–13 MHz) e capa estéril com gel estéril.",
+    "Lidocaína 1%, soro fisiológico para lavar as vias, tampas, fio de sutura nylon 2-0 ou 3-0, curativo transparente estéril."
+   ],
+   "anestesia": [
+    "Lidocaína 1%: 3–5 mL na pele e no trajeto subcutâneo, sob visão ultrassonográfica.",
+    "Paciente acordado e ansioso: considerar ansiólise leve."
+   ],
+   "tecnica": [
+    "Checklist (pausa), higiene das mãos, barreira máxima.",
+    "Trendelenburg 10–15° (distende a veia e reduz o risco de embolia gasosa); cabeça rotacionada no máximo 30° para o lado oposto.",
+    "Preferir o lado direito (trajeto retilíneo até o átrio).",
+    "USG: identificar a veia jugular interna (compressível, de parede fina, varia com a respiração) lateral à carótida (pulsátil, não compressível); confirmar perviedade.",
+    "Lavar todas as vias do cateter com SF.",
+    "Anestesiar; puncionar no ápice do triângulo de Sedillot (entre as cabeças do esternocleidomastóideo), agulha 45° em direção ao mamilo ipsilateral, visualizando a ponta da agulha (eixo curto ou longo).",
+    "Aspirar continuamente até refluxo de sangue venoso escuro e não pulsátil; desconectar a seringa e ocluir o canhão.",
+    "Passar o fio-guia (nunca soltá-lo); monitorar o ECG (extrassístoles = recuar o fio). Confirmar o fio dentro da veia ao USG (eixo longo).",
+    "Pequena incisão na pele junto ao fio; passar o dilatador apenas pelo subcutâneo (2–3 cm) e retirá-lo.",
+    "Introduzir o cateter sobre o fio até a marca desejada: VJI direita 13–15 cm; VJI esquerda 16–18 cm (regra: altura em cm ÷ 10 − 2 cm para a direita).",
+    "Retirar o fio-guia; aspirar e lavar todas as vias; fechar.",
+    "Fixar com sutura e curativo estéril transparente; datar."
+   ],
+   "pos": [
+    "Radiografia de tórax: ponta na junção cavoatrial (nível da carina ou 1–2 cm abaixo) e excluir pneumotórax (ou USG com bolhas de SF no átrio direito).",
+    "Registrar sítio, comprimento inserido, número de tentativas, intercorrências.",
+    "Avaliar diariamente a necessidade; não trocar por rotina.",
+    "Trocar o curativo transparente a cada 7 dias (gaze: a cada 48 h) ou se úmido/solto."
+   ],
+   "dicas": [
+    "Antes de dilatar, confirme que o fio está na veia (USG eixo longo) ou que o sangue é venoso (transdutor de pressão ou gasometria): a dilatação arterial é a complicação mais temida.",
+    "Se o fio não avançar, não force: retire agulha e fio juntos."
+   ]
+  },
+  {
+   "titulo": "Sondagem vesical de demora",
+   "regiao": "Urogenital",
+   "definicao": "Inserção estéril de cateter vesical (Foley) pela uretra para drenagem contínua da urina; inclui a técnica de alívio (cateterismo intermitente).",
+   "indicacoes": [
+    "Retenção urinária aguda ou obstrução infravesical.",
+    "Medida acurada da diurese em pacientes graves (choque, cirurgias longas).",
+    "Cirurgias urológicas ou de longa duração; anestesia peridural.",
+    "Cuidados em feridas sacrais/perineais em incontinentes; conforto em cuidados paliativos.",
+    "Alívio: retenção pontual, coleta de urina estéril, resíduo pós-miccional."
+   ],
+   "contraindicacoes": [
+    "Suspeita de lesão uretral no trauma (sangue no meato, hematoma perineal/escrotal, próstata elevada ao toque): fazer uretrocistografia antes.",
+    "Relativa: estenose de uretra conhecida, cirurgia uretral recente, prostatite aguda."
+   ],
+   "complicacoes": [
+    "Infecção urinária associada ao cateter (principal; risco aumenta 3–7% por dia).",
+    "Trauma uretral, falso trajeto, hematúria.",
+    "Insuflação do balonete na uretra (dor intensa, sangramento).",
+    "Parafimose (não recolocar o prepúcio), estenose uretral tardia.",
+    "Hematúria ex vacuo após descompressão de grande retenção."
+   ],
+   "materiais": [
+    "Sonda Foley 2 vias: adulto 14–16 Fr (homem 16 Fr; hematúria com coágulos: 3 vias 20–24 Fr); mulher 12–14 Fr; criança 6–10 Fr (≈ idade em anos ÷ 2 + 8).",
+    "Homens com hiperplasia prostática: sonda de ponta curva (Coudé) 16–18 Fr.",
+    "Bolsa coletora de sistema fechado.",
+    "Gel de lidocaína 2% estéril (10–20 mL homem; 5 mL mulher).",
+    "Luvas estéreis, campo fenestrado, gazes, clorexidina aquosa 0,2% ou PVPI tópico.",
+    "Seringa com 10 mL de água destilada (volume do balonete indicado na sonda)."
+   ],
+   "anestesia": [
+    "Homem: instilar 10–20 mL de gel de lidocaína 2% na uretra e aguardar 3–5 min (ocluir o meato).",
+    "Mulher: lubrificar a sonda com o gel (5 mL)."
+   ],
+   "tecnica": [
+    "Higiene íntima prévia com água e sabão; higienizar as mãos.",
+    "Testar o balonete; conectar a sonda à bolsa coletora antes de inserir (sistema fechado).",
+    "Mulher: posição ginecológica; afastar os pequenos lábios com a mão não dominante (fica contaminada); antissepsia do meato no sentido anteroposterior; introduzir a sonda 5–7 cm até refluxo de urina, mais 2–3 cm.",
+    "Homem: decúbito dorsal; retrair o prepúcio; antissepsia da glande em movimentos circulares do meato para fora; instilar o gel; elevar o pênis a 90° (retifica a uretra) e introduzir até a bifurcação da sonda.",
+    "Insuflar o balonete apenas após refluxo de urina (homem: introduzida até a bifurcação) com o volume indicado (geralmente 10 mL de água destilada).",
+    "Tracionar suavemente até sentir resistência.",
+    "RECOLOCAR o prepúcio. Fixar a sonda: face interna da coxa (mulher) ou hipogástrio (homem).",
+    "Bolsa sempre abaixo do nível da bexiga, sem tocar o chão."
+   ],
+   "pos": [
+    "Retenção volumosa: drenar livremente (a drenagem lenta/clampeamento não reduz complicações), mas monitorar hipotensão e poliúria pós-obstrutiva.",
+    "Retirar o cateter assim que possível (revisar a indicação diariamente).",
+    "Não trocar por rotina; trocar se obstrução, infecção ou mau funcionamento."
+   ],
+   "dicas": [
+    "Resistência na próstata: mais gel, tração do pênis, pedir para o paciente tossir ou usar Coudé com a ponta voltada para cima (12 h). Nunca forçar: após 2 tentativas, chamar urologia ou considerar cistostomia.",
+    "Sonda de menor calibre não é mais fácil na hiperplasia prostática: costuma dobrar."
+   ]
+  },
+  {
+   "titulo": "Drenagem torácica",
+   "regiao": "Tórax",
+   "definicao": "Inserção de dreno no espaço pleural, conectado a um sistema de selo d'água, para drenagem contínua de ar, sangue, pus ou líquido.",
+   "indicacoes": [
+    "Pneumotórax: hipertensivo (após descompressão), em ventilação mecânica, traumático, grande ou sintomático.",
+    "Hemotórax.",
+    "Empiema e derrame parapneumônico complicado (pH < 7,2, glicose < 60, pus).",
+    "Quilotórax, derrame maligno recidivante (pleurodese).",
+    "Pós-operatório de cirurgia torácica."
+   ],
+   "contraindicacoes": [
+    "Necessidade de toracotomia imediata (hemotórax maciço com instabilidade: drenar, mas cirurgia urgente).",
+    "Relativas: coagulopatia, aderências pleurais extensas, bolhas gigantes (pode simular pneumotórax), hérnia diafragmática."
+   ],
+   "complicacoes": [
+    "Mau posicionamento (subcutâneo, intercisural, intrapulmonar, intra-abdominal).",
+    "Lesão de pulmão, fígado, baço, coração, artéria intercostal.",
+    "Enfisema subcutâneo, fuga aérea persistente.",
+    "Edema de reexpansão; infecção (empiema iatrogênico).",
+    "Dor e dobra/obstrução do dreno."
+   ],
+   "materiais": [
+    "Paramentação completa, clorexidina, campos.",
+    "Lidocaína 1–2% (20 mL), seringas, agulhas 25G e 21G.",
+    "Bisturi lâmina 10 ou 11, pinça Kelly curva longa, porta-agulha, tesoura.",
+    "Dreno tubular: trauma/hemotórax 28–32 Fr (adulto); pneumotórax simples 14–20 Fr (ou cateter pigtail 8–14 Fr por Seldinger); empiema 14–28 Fr; crianças: 12–28 Fr conforme o peso (≈ 4 × o tamanho do tubo traqueal).",
+    "Sistema de selo d'água (frasco com 300–500 mL de SF/água, mantendo a extremidade do tubo 2 cm submersa), extensão.",
+    "Fio nylon ou seda 0 ou 2-0, gazes, fita adesiva."
+   ],
+   "anestesia": [
+    "Lidocaína 1%: até 4,5 mg/kg (ex.: 70 kg → até 31 mL de lidocaína 1%; com adrenalina até 7 mg/kg). Infiltrar pele, subcutâneo, periósteo da costela e pleura parietal generosamente.",
+    "Analgesia sistêmica (opioide) e, se necessário, sedação leve (ex.: cetamina 0,5–1 mg/kg IV)."
+   ],
+   "tecnica": [
+    "Posição: decúbito dorsal com o braço do lado acometido abduzido atrás da cabeça.",
+    "Local: \"triângulo de segurança\" — 4º ou 5º espaço intercostal (altura do mamilo/sulco inframamário) entre as linhas axilares anterior e média; delimitado pelo grande dorsal, peitoral maior e linha do mamilo.",
+    "Antissepsia, campos e anestesia generosa.",
+    "Incisão de 2–3 cm paralela à costela, sobre a costela inferior.",
+    "Dissecção romba com a Kelly sobre a BORDA SUPERIOR da costela até a pleura; perfurar a pleura com a pinça fechada (controle da profundidade) e abrir.",
+    "Explorar com o dedo (toracostomia digital): confirmar entrada no espaço pleural e ausência de aderências/órgãos.",
+    "Medir o comprimento a inserir; introduzir o dreno guiado pela Kelly ou pelo dedo: direção apical e anterior para ar; posterior e basal para líquido.",
+    "Confirmar todos os orifícios dentro do tórax (último orifício \"sentinela\" intrapleural), oscilação da coluna e saída de ar/líquido.",
+    "Conectar ao selo d'água; fixar com sutura em U ou bailarina; curativo oclusivo."
+   ],
+   "pos": [
+    "Radiografia de tórax para posição e reexpansão.",
+    "Hemotórax: drenagem inicial > 1.500 mL ou > 200 mL/h por 2–4 h indica toracotomia.",
+    "Selo d'água sempre abaixo do tórax; não clampear ao transportar (exceto troca de frasco).",
+    "Retirada: sem fuga aérea (sem borbulhamento) por 24 h e débito < 200–300 mL/24 h; retirar no final da inspiração profunda ou da expiração com Valsalva, ocluindo imediatamente."
+   ],
+   "dicas": [
+    "Não use o trocarte do dreno para perfurar o tórax: alto risco de lesão de órgãos.",
+    "Borbulhamento contínuo: procure vazamento no sistema antes de concluir que é fístula broncopleural."
+   ]
+  },
+  {
+   "titulo": "Intubação orotraqueal (sequência rápida)",
+   "regiao": "Via aérea",
+   "definicao": "Obtenção de via aérea definitiva com tubo traqueal após indução anestésica e bloqueio neuromuscular praticamente simultâneos, minimizando o tempo de via aérea desprotegida e o risco de broncoaspiração.",
+   "indicacoes": [
+    "Falha em manter ou proteger a via aérea (Glasgow ≤ 8 com perda de reflexos, obstrução iminente).",
+    "Falha de oxigenação ou ventilação apesar de medidas não invasivas.",
+    "Curso clínico previsto (deterioração esperada, transporte, queimaduras de via aérea, choque grave)."
+   ],
+   "contraindicacoes": [
+    "Via aérea difícil prevista com risco de não ventilar (considerar intubação acordado com fibroscópio ou abordagem cirúrgica).",
+    "Trauma facial/laríngeo maciço → via aérea cirúrgica.",
+    "Succinilcolina: hipercalemia, queimados/esmagamento/denervação > 24–72 h, rabdomiólise, doença neuromuscular, história de hipertermia maligna."
+   ],
+   "complicacoes": [
+    "Hipoxemia, intubação esofágica não reconhecida, intubação seletiva.",
+    "Hipotensão pós-intubação e parada cardíaca peri-intubação.",
+    "Broncoaspiração, trauma dental/de via aérea, laringoespasmo, broncoespasmo."
+   ],
+   "materiais": [
+    "SOAP-ME: Sucção (Yankauer ligado), Oxigênio (máscara com reservatório, cateter nasal de alto fluxo), Via aérea (laringoscópio/videolaringoscópio testado, lâminas Macintosh 3–4, bougie, cânulas, máscara laríngea), Posição, Monitorização (capnografia, SpO₂, PA, ECG), Equipamento/drogas.",
+    "Tubo traqueal: mulher 7,0–7,5; homem 7,5–8,0 (com cuff testado e fio-guia moldado em \"taco de hóquei\"). Criança > 2 anos: (idade/4) + 3,5 com cuff.",
+    "Bolsa-válvula-máscara com válvula PEEP, seringa 10 mL, fixador.",
+    "Kit de cricotireoidostomia aberto ao lado (plano D)."
+   ],
+   "anestesia": [
+    "Indução (escolher 1): etomidato 0,3 mg/kg; cetamina 1–2 mg/kg (choque/broncoespasmo: 0,5–1 mg/kg); propofol 1–2 mg/kg (evitar no instável); midazolam 0,1–0,3 mg/kg (indução lenta, hipotensão).",
+    "Bloqueio neuromuscular: rocurônio 1,2 mg/kg (reversível com sugamadex 16 mg/kg) ou succinilcolina 1,5 mg/kg (2 mg/kg em < 10 kg).",
+    "Opcional: fentanil 1–3 mcg/kg 3 min antes (hipertensão intracraniana, dissecção de aorta, SCA) — evitar no choque.",
+    "Hipotensão: preparar push-dose de adrenalina 10–20 mcg ou noradrenalina em bomba antes da indução.",
+    "Pós-intubação: sedoanalgesia contínua (ex.: fentanil 1–2 mcg/kg/h + propofol 1–3 mg/kg/h ou midazolam 0,02–0,1 mg/kg/h)."
+   ],
+   "tecnica": [
+    "Preparação: avaliar via aérea difícil (LEMON / MOANS), definir plano A, B, C e D em voz alta.",
+    "Pré-oxigenação 3–5 min com FiO₂ 100% (máscara com reservatório + cateter nasal 15 L/min para oxigenação apneica; VNI em hipoxêmicos).",
+    "Pré-otimização: cabeceira elevada 20–30°, posição olfativa (meato auditivo alinhado ao esterno), fluidos e vasopressor se instável.",
+    "Indução e bloqueador em bolus, em sequência imediata; aguardar 45–60 s (fasciculações cessarem com succinilcolina).",
+    "Laringoscopia: inserir a lâmina pela direita, deslocar a língua para a esquerda, posicionar na valécula e tracionar para cima e para frente (não usar como alavanca).",
+    "Visualizar as cordas vocais (manipulação laríngea externa BURP se necessário) e passar o tubo até o cuff passar 1–2 cm além das cordas (marca de 21 cm na rima labial na mulher, 23 cm no homem).",
+    "Insuflar o cuff (pressão 20–30 cmH₂O); confirmar com capnografia de forma de onda persistente (padrão-ouro), ausculta (epigástrio e 4 campos) e expansibilidade.",
+    "Tentativa máxima de 30 s ou queda de SpO₂ < 93% → ventilar com bolsa e reoxigenar. Máximo 3 tentativas (trocar operador/dispositivo).",
+    "Falha → dispositivo supraglótico; \"não intubo, não oxigeno\" → cricotireoidostomia imediata.",
+    "Fixar o tubo; ventilação protetora (6–8 mL/kg do peso predito, PEEP 5+)."
+   ],
+   "pos": [
+    "Radiografia de tórax: ponta do tubo 3–5 cm acima da carina.",
+    "Sedoanalgesia imediata (o bloqueador dura mais que o indutor, especialmente o rocurônio): risco de consciência sob paralisia.",
+    "Sonda orogástrica; reavaliar hemodinâmica (hipotensão pós-intubação é comum)."
+   ],
+   "dicas": [
+    "Na dúvida se o tubo está na traqueia, retire: \"na dúvida, tire\" (sem curva de capnografia = esôfago até prova em contrário).",
+    "Use bougie desde a primeira tentativa se a visão for parcial (Cormack-Lehane 2b/3)."
+   ]
+  },
+  {
+   "titulo": "Ventilação com bolsa-válvula-máscara",
+   "regiao": "Via aérea",
+   "definicao": "Ventilação manual com pressão positiva por máscara facial acoplada a bolsa autoinflável, técnica básica e prioritária de oxigenação em apneia ou hipoventilação.",
+   "indicacoes": [
+    "Apneia ou respiração ineficaz (bradipneia, gasping).",
+    "Hipoxemia durante a sequência rápida de intubação (entre tentativas).",
+    "Reanimação cardiopulmonar e neonatal."
+   ],
+   "contraindicacoes": [
+    "Relativas: estômago cheio sem proteção (ventilar com volumes baixos), trauma facial grave, obstrução completa de via aérea superior por corpo estranho (desobstruir antes)."
+   ],
+   "complicacoes": [
+    "Distensão gástrica, vômito e broncoaspiração.",
+    "Hiperventilação com redução do retorno venoso e hipotensão.",
+    "Barotrauma."
+   ],
+   "materiais": [
+    "Bolsa autoinflável: adulto 1.500–1.600 mL; pediátrica 450–500 mL; neonatal 240 mL.",
+    "Máscaras de tamanhos variados (cobrem do dorso do nariz à fenda do queixo, sem pressionar os olhos).",
+    "Reservatório de O₂ e fonte 15 L/min; válvula de PEEP (5–10 cmH₂O).",
+    "Cânula orofaríngea (Guedel): medir do canto da boca ao ângulo da mandíbula; cânula nasofaríngea: da narina ao trago (adulto 6–7 mm).",
+    "Aspirador rígido; capnógrafo (pode ser conectado à máscara)."
+   ],
+   "tecnica": [
+    "Posicionar: alinhamento orelha-esterno (coxim occipital no adulto; coxim sob ombros no lactente); elevação do mento e anteriorização da mandíbula (sem hiperextensão se suspeita de lesão cervical).",
+    "Inserir cânula orofaríngea (paciente sem reflexo de vômito) e/ou nasofaríngea.",
+    "Técnica com 2 pessoas (preferível): um segura a máscara com as duas mãos (polegares e tenares em \"V\" sobre a máscara, demais dedos tracionando a mandíbula para cima); outro comprime a bolsa.",
+    "Técnica com 1 pessoa: \"C-E\" — polegar e indicador em C sobre a máscara, 3 dedos em E na mandíbula.",
+    "Volume: apenas o suficiente para elevar o tórax (~6–7 mL/kg, ≈ 1/3 da bolsa adulta), em 1 s.",
+    "Frequência: 1 a cada 6 s (10/min) com via aérea avançada ou em parada respiratória; RCP sem via aérea: 30:2.",
+    "Ventilação difícil: reposicionar, aspirar, cânulas, 2 mãos, PEEP; considerar dispositivo supraglótico."
+   ],
+   "pos": [
+    "Avaliar elevação torácica, SpO₂ e capnografia.",
+    "Passar sonda gástrica se distensão importante."
+   ],
+   "dicas": [
+    "O erro mais comum é ventilar com força e frequência excessivas: conte em voz alta.",
+    "Pacientes sem dentes: manter a prótese durante a ventilação melhora a vedação (retirar para intubar)."
+   ]
+  },
+  {
+   "titulo": "Máscara laríngea (dispositivo supraglótico)",
+   "regiao": "Via aérea",
+   "definicao": "Dispositivo inserido às cegas na hipofaringe que veda a entrada da laringe, permitindo ventilação; resgate na via aérea difícil e alternativa em anestesia/reanimação.",
+   "indicacoes": [
+    "Falha de intubação com necessidade de oxigenação (plano B).",
+    "Ventilação difícil com máscara facial.",
+    "Reanimação cardiopulmonar por socorristas sem treinamento em intubação.",
+    "Procedimentos anestésicos eletivos curtos (jejum adequado)."
+   ],
+   "contraindicacoes": [
+    "Abertura de boca < 2 cm, obstrução glótica ou subglótica, trauma de orofaringe.",
+    "Relativas: alto risco de aspiração (estômago cheio), pressões de ventilação muito elevadas (complacência baixa)."
+   ],
+   "complicacoes": [
+    "Vazamento e ventilação inadequada, insuflação gástrica.",
+    "Laringoespasmo, broncoaspiração, dor de garganta, lesão de nervos (lingual, hipoglosso)."
+   ],
+   "materiais": [
+    "Máscara laríngea (preferir 2ª geração, com canal gástrico: i-gel, Supreme, ProSeal).",
+    "Tamanho por peso: 1 (< 5 kg), 1,5 (5–10 kg), 2 (10–20 kg), 2,5 (20–30 kg), 3 (30–50 kg), 4 (50–70 kg), 5 (70–100 kg).",
+    "Seringa para o cuff (volume máximo inscrito no dispositivo; i-gel não tem cuff), lubrificante hidrossolúvel, fixador, sonda gástrica compatível."
+   ],
+   "anestesia": [
+    "Exige plano anestésico profundo ou paciente inconsciente sem reflexos (ex.: propofol 2–3 mg/kg para inserção eletiva)."
+   ],
+   "tecnica": [
+    "Desinsuflar totalmente o cuff (formato de colher) e lubrificar a face posterior.",
+    "Posição olfativa; abrir a boca.",
+    "Segurar como uma caneta, com o indicador na junção tubo-máscara; pressionar a ponta contra o palato duro e deslizar ao longo do palato até sentir resistência na hipofaringe.",
+    "i-gel: segurar pela porção proximal e deslizar até que os dentes repousem na marca de mordida.",
+    "Insuflar o cuff com metade do volume máximo (pressão ≤ 60 cmH₂O) sem segurar o tubo (ele sobe levemente ao se acomodar).",
+    "Conectar à bolsa e confirmar com capnografia, expansibilidade e ausência de vazamento.",
+    "Passar a sonda gástrica pelo canal de drenagem; fixar."
+   ],
+   "pos": [
+    "Planejar via aérea definitiva se o paciente precisar de suporte prolongado ou tiver risco de aspiração.",
+    "É possível intubar através de alguns modelos (com fibroscópio)."
+   ],
+   "dicas": [
+    "Se houver vazamento, tente um tamanho maior antes de hiperinsuflar o cuff."
+   ]
+  },
+  {
+   "titulo": "Cricotireoidostomia cirúrgica",
+   "regiao": "Via aérea",
+   "definicao": "Abertura cirúrgica da membrana cricotireóidea com inserção de tubo traqueal, via aérea de emergência no cenário \"não intubo, não oxigeno\".",
+   "indicacoes": [
+    "Falha de intubação e de oxigenação por máscara e dispositivo supraglótico (NINO).",
+    "Trauma facial maciço, edema/obstrução de via aérea superior que impeça intubação."
+   ],
+   "contraindicacoes": [
+    "Crianças < 10–12 anos (preferir cricotireoidotomia por punção).",
+    "Relativas: transecção laríngea ou traqueal, fratura de laringe, tumor ou infecção local, coagulopatia (mas, se for a única opção, fazer)."
+   ],
+   "complicacoes": [
+    "Sangramento, falso trajeto (pré-traqueal), lesão da cartilagem cricoide, laringe ou esôfago.",
+    "Enfisema subcutâneo, pneumomediastino.",
+    "Estenose subglótica e alteração da voz (tardias)."
+   ],
+   "materiais": [
+    "Bisturi lâmina 10 (lâmina larga) — técnica \"bisturi-bougie-tubo\".",
+    "Bougie (introdutor) e tubo traqueal 6,0 com cuff (ou cânula de traqueostomia 6,0).",
+    "Gancho traqueal e dilatador de Trousseau (técnica clássica) — opcionais.",
+    "Clorexidina (se houver tempo), seringa 10 mL, bolsa-válvula, fixador, capnógrafo."
+   ],
+   "anestesia": [
+    "Paciente geralmente inconsciente; se consciente e houver tempo, lidocaína 1% com adrenalina 5 mL na pele."
+   ],
+   "tecnica": [
+    "Posição: extensão cervical (se não houver suspeita de lesão de coluna); operador do lado dominante.",
+    "Manobra \"mão laríngea\": com a mão não dominante, estabilizar a laringe entre polegar e dedo médio e localizar a membrana cricotireóidea com o indicador (depressão entre a cartilagem tireoide e a cricoide; ≈ 1 dedo acima da fúrcula em mulheres, abaixo da proeminência laríngea).",
+    "Membrana palpável: incisão horizontal transversal pela pele e membrana com a lâmina voltada para o operador; girar o bisturi 90° (gume para os pés).",
+    "Membrana não palpável (obesidade, edema): incisão vertical de 8–10 cm na linha média, dissecção romba digital até identificar a membrana, depois incisão horizontal.",
+    "Tracionar o bisturi lateralmente em sua direção e deslizar o bougie (ponta angulada) ao longo da lâmina para dentro da traqueia, 10–15 cm (sente-se o atrito dos anéis).",
+    "Retirar o bisturi; passar o tubo 6,0 lubrificado sobre o bougie, girando, até o cuff ultrapassar a membrana (não introduzir demais: risco de intubação seletiva).",
+    "Insuflar o cuff, ventilar e confirmar com capnografia; fixar."
+   ],
+   "pos": [
+    "Radiografia de tórax.",
+    "Converter para traqueostomia formal em 24–72 h (avaliação cirúrgica)."
+   ],
+   "dicas": [
+    "A decisão é mais difícil que a técnica: declarar NINO cedo, antes da bradicardia hipóxica.",
+    "Treine a palpação da membrana em todos os pacientes estáveis que for intubar."
+   ]
+  },
+  {
+   "titulo": "Cricotireoidotomia por punção (ventilação a jato)",
+   "regiao": "Via aérea",
+   "definicao": "Punção da membrana cricotireóidea com cateter de grosso calibre para oxigenação transtraqueal temporária, especialmente em crianças pequenas.",
+   "indicacoes": [
+    "NINO em crianças < 10–12 anos.",
+    "Ponte para via aérea definitiva quando a cricotireoidostomia cirúrgica não é possível."
+   ],
+   "contraindicacoes": [
+    "Obstrução completa acima da punção sem via de saída do ar (risco de barotrauma: exige saída expiratória pela via aérea superior).",
+    "Trauma laríngeo direto."
+   ],
+   "complicacoes": [
+    "Barotrauma (pneumotórax, enfisema subcutâneo), hipercapnia progressiva (ventilação limitada a 30–45 min).",
+    "Dobra/deslocamento do cateter, sangramento, perfuração esofágica."
+   ],
+   "materiais": [
+    "Cateter sobre agulha 14G (adulto) ou 16–18G (criança); seringa 5–10 mL com 3 mL de SF.",
+    "Conector: adaptador de tubo 3,0 (encaixa no cateter) ligado à bolsa, ou sistema de ventilação a jato/fluxo de O₂ com conector em Y.",
+    "Fonte de O₂ (fluxo em L/min ≈ idade em anos; adulto 15 L/min)."
+   ],
+   "tecnica": [
+    "Localizar a membrana cricotireóidea e estabilizar a laringe.",
+    "Puncionar na linha média com o cateter acoplado à seringa com SF, angulação de 45° caudal, aspirando: bolhas de ar confirmam a traqueia.",
+    "Avançar o cateter, retirar a agulha, reaspirar ar e fixar manualmente (alguém segura o tempo todo).",
+    "Oxigenar: 1 s de insuflação para 4 s de expiração (ou ocluir o Y por 1 s e liberar 4 s), observando a expansão e a desinsuflação do tórax."
+   ],
+   "pos": [
+    "Planejar via aérea definitiva imediatamente: é medida temporária."
+   ],
+   "dicas": [
+    "Se o tórax não desinsuflar entre as insuflações, pare: risco de barotrauma grave."
+   ]
+  },
+  {
+   "titulo": "Troca de cânula de traqueostomia",
+   "regiao": "Via aérea",
+   "definicao": "Substituição eletiva ou de urgência da cânula de traqueostomia; a 1ª troca de traqueostomia cirúrgica deve ocorrer após maturação do trajeto (≥ 5–7 dias).",
+   "indicacoes": [
+    "Obstrução da cânula (secreções) não resolvida com aspiração ou troca da cânula interna.",
+    "Decanulação acidental; cuff rompido; necessidade de mudança de tamanho/tipo.",
+    "Troca eletiva (geralmente a cada 30–90 dias conforme o fabricante)."
+   ],
+   "contraindicacoes": [
+    "Trajeto imaturo (< 7 dias) sem preparo para reintubação orotraqueal (relativa: troca guiada por bougie/ fibroscópio)."
+   ],
+   "complicacoes": [
+    "Falso trajeto (pré-traqueal), perda da via aérea, sangramento, enfisema subcutâneo."
+   ],
+   "materiais": [
+    "Cânula do mesmo tamanho e uma menor (meio a 1 número abaixo), com cuff testado e obturador.",
+    "Lubrificante, seringa 10 mL, aspirador, fixador, bolsa-válvula, O₂, capnógrafo.",
+    "Material de intubação orotraqueal disponível (plano B), bougie ou cateter trocador."
+   ],
+   "tecnica": [
+    "Pré-oxigenar e aspirar a cânula e a orofaringe; posicionar com coxim sob os ombros (extensão cervical).",
+    "Testar o cuff da nova cânula e inserir o obturador; lubrificar.",
+    "Desinsuflar o cuff da cânula antiga, cortar a fixação e remover em movimento curvo.",
+    "Inserir a nova cânula com o obturador em movimento de arco (para dentro e para baixo), sem forçar; retirar o obturador e colocar a cânula interna.",
+    "Insuflar o cuff (20–30 cmH₂O), ventilar e confirmar com capnografia e expansibilidade.",
+    "Fixar (cabe 1 dedo sob a fita)."
+   ],
+   "pos": [
+    "Em caso de falha: tentar a cânula menor; se impossível e via aérea superior pérvia, intubar pela boca; ocluir o estoma e ventilar por máscara se necessário."
+   ],
+   "dicas": [
+    "Troca de urgência por obstrução: troque primeiro a cânula interna; se o cateter de aspiração não passar, a cânula está obstruída ou deslocada."
+   ]
+  },
+  {
+   "titulo": "Descompressão torácica por agulha",
+   "regiao": "Tórax",
+   "definicao": "Punção do espaço pleural com cateter de grosso calibre para converter um pneumotórax hipertensivo em pneumotórax simples, como medida temporária até a drenagem torácica.",
+   "indicacoes": [
+    "Pneumotórax hipertensivo: insuficiência respiratória com hipotensão, desvio de traqueia, turgência jugular, ausência de murmúrio unilateral, hipertimpanismo.",
+    "Parada cardíaca traumática com suspeita de pneumotórax (descompressão bilateral)."
+   ],
+   "contraindicacoes": [
+    "Nenhuma na suspeita clínica de pneumotórax hipertensivo com instabilidade (não esperar radiografia)."
+   ],
+   "complicacoes": [
+    "Falha por cateter curto (parede espessa), dobra/obstrução do cateter.",
+    "Lesão pulmonar, vascular (mamária interna se punção medial) ou cardíaca.",
+    "Pneumotórax iatrogênico se o diagnóstico estiver errado."
+   ],
+   "materiais": [
+    "Cateter sobre agulha 14G (ou 10G), com comprimento mínimo de 8 cm (adulto); criança: 14–18G, 3–5 cm.",
+    "Clorexidina, seringa de 10 mL com 3–5 mL de SF (opcional)."
+   ],
+   "tecnica": [
+    "Local (ATLS 10ª ed.): 4º ou 5º espaço intercostal entre as linhas axilares anterior e média (adulto). Criança e alternativa: 2º espaço intercostal na linha hemiclavicular.",
+    "Antissepsia rápida.",
+    "Inserir perpendicularmente à parede, sobre a borda superior da costela inferior, até ouvir/ver saída de ar (ou bolhas na seringa).",
+    "Avançar o cateter e retirar a agulha; deixar aberto ao ar e fixar.",
+    "Reavaliar imediatamente (pressão, SpO₂, ventilação)."
+   ],
+   "pos": [
+    "Drenagem torácica obrigatória logo em seguida.",
+    "Se não houver melhora: repetir com cateter mais longo, ou realizar toracostomia digital."
+   ],
+   "dicas": [
+    "Em pacientes musculosos/obesos, a toracostomia digital (incisão no 5º espaço e dissecção romba até a pleura) é mais confiável que a agulha."
+   ]
+  },
+  {
+   "titulo": "Pericardiocentese",
+   "regiao": "Tórax",
+   "definicao": "Punção do saco pericárdico para retirada de líquido, de urgência no tamponamento cardíaco ou diagnóstica em derrames de causa indeterminada.",
+   "indicacoes": [
+    "Tamponamento cardíaco com instabilidade hemodinâmica (tríade de Beck, pulso paradoxal, colapso diastólico do VD ao ecocardiograma).",
+    "Parada cardíaca em AESP com derrame pericárdico volumoso.",
+    "Diagnóstica: suspeita de pericardite purulenta, tuberculosa ou neoplásica."
+   ],
+   "contraindicacoes": [
+    "Tamponamento traumático: toracotomia/janela pericárdica é o tratamento definitivo (punção apenas como ponte).",
+    "Dissecção de aorta com hemopericárdio (cirurgia imediata).",
+    "Relativas: coagulopatia, derrame pequeno, posterior ou loculado."
+   ],
+   "complicacoes": [
+    "Punção do ventrículo direito, laceração de artéria coronária, hemopericárdio.",
+    "Arritmias (ventriculares), pneumotórax, punção de fígado/estômago.",
+    "Edema pulmonar após descompressão; infecção."
+   ],
+   "materiais": [
+    "Ultrassom (transdutor setorial ou convexo) — fortemente recomendado.",
+    "Clorexidina, campos, luvas estéreis.",
+    "Agulha de punção 16–18G × 15–20 cm (agulha espinhal longa) ou kit de pericardiocentese com fio-guia em J e cateter pigtail 6–8 Fr.",
+    "Seringa de 20–60 mL, torneira de 3 vias, monitor de ECG, lidocaína 1%."
+   ],
+   "anestesia": [
+    "Lidocaína 1%: 5–10 mL no trajeto (se o paciente estiver consciente e houver tempo)."
+   ],
+   "tecnica": [
+    "Monitorização contínua; cabeceira elevada a 30–45° (o líquido se acumula anterior/inferiormente).",
+    "Ecoguiada (preferida): escolher o ponto onde o derrame é maior e mais próximo da pele, sem estruturas no trajeto (frequentemente apical ou paraesternal esquerda, lateral à mamária interna).",
+    "Subxifoide (às cegas, na emergência): ponto 1 cm abaixo e à esquerda do apêndice xifoide; agulha a 30–45° em relação à pele, direcionada ao ombro esquerdo.",
+    "Avançar aspirando continuamente até refluxo de líquido (sangue que não coagula = pericárdico).",
+    "Confirmar posição: injetar SF agitado e ver bolhas no saco pericárdico ao eco.",
+    "Passar o fio-guia, dilatar e inserir cateter pigtail para drenagem contínua.",
+    "Aspirar até melhora hemodinâmica (a retirada de 50–100 mL já pode reverter o tamponamento)."
+   ],
+   "pos": [
+    "Ecocardiograma de controle; radiografia de tórax.",
+    "Manter o pigtail com drenagem intermitente até débito < 25–50 mL/dia.",
+    "Enviar o líquido para citologia, bioquímica, culturas, ADA."
+   ],
+   "dicas": [
+    "Extrassístoles ou corrente de lesão no ECG ao avançar indicam contato com o miocárdio: recuar."
+   ]
+  },
+  {
+   "titulo": "Cardioversão elétrica sincronizada",
+   "regiao": "Tórax",
+   "definicao": "Aplicação de choque elétrico sincronizado com a onda R do QRS para reverter taquiarritmias com pulso, evitando choque no período vulnerável da onda T.",
+   "indicacoes": [
+    "Taquiarritmia com pulso e instabilidade (hipotensão, alteração aguda do estado mental, choque, dor torácica isquêmica, insuficiência cardíaca aguda).",
+    "Eletiva: fibrilação ou flutter atrial persistente (após anticoagulação adequada ou ecocardiograma transesofágico)."
+   ],
+   "contraindicacoes": [
+    "Taquicardia sinusal; taquicardia atrial multifocal; intoxicação digitálica (relativa).",
+    "Eletiva em FA > 48 h (ou duração desconhecida) sem anticoagulação de 3 semanas ou ETE."
+   ],
+   "complicacoes": [
+    "FV pós-choque (se não sincronizado), bradiarritmias, assistolia transitória.",
+    "Embolia sistêmica (AVC) em FA sem anticoagulação.",
+    "Queimaduras de pele, complicações da sedação."
+   ],
+   "materiais": [
+    "Desfibrilador com modo sincronizado; pás autoadesivas (posição anterolateral ou anteroposterior).",
+    "Monitorização, oxigênio, aspirador, material de via aérea, acesso venoso.",
+    "Drogas de sedação e de reanimação."
+   ],
+   "anestesia": [
+    "Sedação breve: etomidato 0,1–0,2 mg/kg IV, ou propofol 0,5–1 mg/kg (titulado), ou midazolam 0,05–0,1 mg/kg + fentanil 0,5–1 mcg/kg.",
+    "Cetamina 0,5–1 mg/kg é opção no instável."
+   ],
+   "tecnica": [
+    "Explicar, monitorar, oxigenar e sedar.",
+    "Aplicar as pás: anterolateral (infraclavicular direita e ápice/linha axilar média esquerda) ou anteroposterior (precórdio e infraescapular esquerda; preferida em FA e portadores de marcapasso).",
+    "Ativar o modo SINC e conferir as marcações sobre cada QRS (aumentar o ganho ou trocar a derivação se necessário).",
+    "Energias iniciais (bifásico): FA 120–200 J; flutter e TSV 50–100 J; TV monomórfica com pulso 100 J. Aumentar progressivamente se falhar.",
+    "Anunciar \"afastem-se\", checar oxigênio afastado e disparar mantendo o botão pressionado até o choque.",
+    "Reavaliar ritmo e pulso; se necessário, novo choque (reativar o SINC: muitos aparelhos desligam após cada choque).",
+    "TV polimórfica/FV: NÃO sincronizar — desfibrilar."
+   ],
+   "pos": [
+    "Monitorização até recuperar da sedação; ECG de 12 derivações.",
+    "FA: manter anticoagulação por pelo menos 4 semanas após a cardioversão."
+   ],
+   "dicas": [
+    "Pressão firme nas pás e posição anteroposterior aumentam o sucesso na FA de longa duração."
+   ]
+  },
+  {
+   "titulo": "Desfibrilação",
+   "regiao": "Tórax",
+   "definicao": "Choque elétrico não sincronizado para despolarizar todo o miocárdio e interromper ritmos de parada chocáveis.",
+   "indicacoes": [
+    "Fibrilação ventricular.",
+    "Taquicardia ventricular sem pulso.",
+    "TV polimórfica (torsades) instável com pulso (não é possível sincronizar)."
+   ],
+   "contraindicacoes": [
+    "Assistolia e atividade elétrica sem pulso (ritmos não chocáveis).",
+    "Paciente consciente com pulso (exceto TV polimórfica instável)."
+   ],
+   "complicacoes": [
+    "Queimaduras, lesão miocárdica, risco de choque para a equipe, incêndio em ambiente com O₂."
+   ],
+   "materiais": [
+    "Desfibrilador manual ou DEA; pás autoadesivas (adulto; pediátricas < 8 anos/< 25 kg se DEA).",
+    "Material de RCP."
+   ],
+   "tecnica": [
+    "Iniciar compressões torácicas enquanto o desfibrilador é preparado.",
+    "Pás: anterolateral (padrão) ou anteroposterior; evitar sobre marcapasso/CDI (≥ 8 cm) e adesivos de medicação; secar o tórax.",
+    "Carregar durante as compressões; pausa breve (< 10 s) para analisar.",
+    "Energia: bifásico 120–200 J (dose do fabricante; se desconhecida, máxima); monofásico 360 J. Criança: 2 J/kg, depois 4 J/kg (máx. 10 J/kg ou dose adulta).",
+    "\"Eu, você, todos afastados; oxigênio afastado\" e disparar.",
+    "Retomar compressões IMEDIATAMENTE por 2 minutos antes de checar ritmo/pulso.",
+    "Ritmo refratário: adrenalina 1 mg a cada 3–5 min (após o 2º choque) e amiodarona 300 mg IV (após o 3º choque; 2ª dose 150 mg). Considerar troca de vetor das pás ou desfibrilação sequencial dupla."
+   ],
+   "pos": [
+    "Cuidados pós-PCR: via aérea, PAM ≥ 65, SpO₂ 92–98%, ECG, controle de temperatura, investigação da causa (5H e 5T)."
+   ],
+   "dicas": [
+    "Minimizar a pausa pré-choque (< 5 s) aumenta a sobrevida: carregue enquanto comprime."
+   ]
+  },
+  {
+   "titulo": "Marcapasso transcutâneo",
+   "regiao": "Tórax",
+   "definicao": "Estimulação cardíaca temporária por pás na parede torácica, ponte até o marcapasso transvenoso ou a correção da causa da bradicardia.",
+   "indicacoes": [
+    "Bradicardia sintomática com instabilidade refratária à atropina (BAV de 2º grau tipo II, BAV total, bradicardia sinusal grave).",
+    "Ponte enquanto se inicia dopamina/adrenalina ou se prepara o marcapasso transvenoso."
+   ],
+   "contraindicacoes": [
+    "Assistolia (sem benefício na PCR).",
+    "Hipotermia grave (relativa: bradicardia é fisiológica e o miocárdio irritável)."
+   ],
+   "complicacoes": [
+    "Dor e desconforto muscular intensos (exige analgesia/sedação).",
+    "Falha de captura não reconhecida (artefato da estimulação simulando QRS).",
+    "Queimaduras de pele."
+   ],
+   "materiais": [
+    "Desfibrilador/monitor com função de marcapasso; pás autoadesivas; eletrodos de ECG do próprio aparelho (obrigatórios no modo demanda).",
+    "Analgesia e sedação; atropina e drogas vasoativas prontas."
+   ],
+   "anestesia": [
+    "Analgesia: fentanil 0,5–1 mcg/kg IV (repetir); sedação: midazolam 1–2 mg IV, titulado."
+   ],
+   "tecnica": [
+    "Atropina 1 mg IV a cada 3–5 min (máx. 3 mg) enquanto se prepara; dopamina 5–20 mcg/kg/min ou adrenalina 2–10 mcg/min são alternativas.",
+    "Posicionar pás anteroposteriores (preferido) ou anterolaterais; monitorizar com os eletrodos do aparelho.",
+    "Selecionar modo demanda; frequência 60–80 bpm.",
+    "Aumentar a corrente (mA) a partir de 0 até obter captura elétrica (QRS largo após cada espícula, seguido de onda T) — geralmente 50–100 mA; ajustar 5–10 mA acima do limiar.",
+    "Confirmar captura MECÂNICA: pulso femoral (não carotídeo, que é confundido pelas contrações musculares) ou oximetria/onda de PA correspondentes à frequência programada."
+   ],
+   "pos": [
+    "Providenciar marcapasso transvenoso (cardiologia) e investigar causas reversíveis (hipercalemia, isquemia, intoxicação por betabloqueador/bloqueador de canal de cálcio/digoxina)."
+   ],
+   "dicas": [
+    "Sem pulso correspondente na frequência do marcapasso não há captura mecânica: aumente a corrente."
+   ]
+  },
+  {
+   "titulo": "Acesso venoso periférico",
+   "regiao": "Vascular",
+   "definicao": "Punção de veia periférica com cateter curto sobre agulha para infusão de fluidos, medicamentos e hemoderivados, ou coleta de sangue.",
+   "indicacoes": [
+    "Necessidade de terapia intravenosa, hidratação, transfusão ou contraste.",
+    "Reanimação volêmica (2 acessos calibrosos no trauma/choque)."
+   ],
+   "contraindicacoes": [
+    "Membro com fístula arteriovenosa, linfedema, esvaziamento axilar, queimadura, infecção ou fratura no local.",
+    "Veia esclerosada ou trombosada."
+   ],
+   "complicacoes": [
+    "Infiltração/extravasamento (grave com vesicantes e vasopressores).",
+    "Flebite, hematoma, infecção local e de corrente sanguínea.",
+    "Punção arterial inadvertida, lesão nervosa (fossa cubital)."
+   ],
+   "materiais": [
+    "Cateter sobre agulha (calibre e fluxo aproximado): 14G laranja (≈ 240–270 mL/min), 16G cinza (≈ 180–200), 18G verde (≈ 90–100), 20G rosa (≈ 60), 22G azul (≈ 35), 24G amarelo (≈ 20).",
+    "Escolha: trauma/choque/transfusão rápida 14–16G; transfusão/contraste 18–20G; uso geral 20–22G; idosos com veias frágeis e crianças 22–24G.",
+    "Garrote, álcool 70% ou clorexidina alcoólica, gazes, luvas.",
+    "Extensor/torneira preenchido com SF, seringa com SF 10 mL, curativo transparente estéril.",
+    "Ultrassom (veias profundas do braço em acesso difícil) — cateter longo ≥ 4,8 cm."
+   ],
+   "anestesia": [
+    "Opcional: lidocaína 1% 0,1–0,2 mL intradérmica (agulha 30G) antes de cateteres 14–16G; EMLA em crianças (60 min antes)."
+   ],
+   "tecnica": [
+    "Escolher veias distais do membro superior não dominante (dorso da mão, antebraço); preservar a fossa cubital para urgências e coletas.",
+    "Garrote 7–10 cm acima do ponto (não manter > 2 min); pedir para abrir e fechar a mão; posicionar o membro abaixo do coração.",
+    "Antissepsia e aguardar secar; não palpar novamente o local.",
+    "Tracionar a pele distalmente para fixar a veia; puncionar com bisel para cima, ângulo 15–30°.",
+    "Ao observar refluxo na câmara, reduzir o ângulo e avançar 2 mm; deslizar o cateter sobre a agulha, mantendo a agulha imóvel.",
+    "Soltar o garrote, comprimir a veia acima da ponta do cateter, retirar a agulha (ativar a proteção) e conectar o extensor.",
+    "Lavar com SF 5–10 mL (sem resistência, sem edema) e fixar com curativo transparente; identificar data e calibre."
+   ],
+   "pos": [
+    "Avaliar o sítio a cada turno (escala de flebite).",
+    "Não há necessidade de troca por tempo fixo se sem complicações (trocar quando indicado clinicamente).",
+    "Remover cateteres desnecessários."
+   ],
+   "dicas": [
+    "Acesso difícil: aquecer o membro, gravidade, tapotagem leve, transiluminação, USG; em emergência, considerar intraóssea após 2 tentativas ou 90 s."
+   ]
+  },
+  {
+   "titulo": "Acesso venoso central (subclávia)",
+   "regiao": "Vascular",
+   "definicao": "Cateterização da veia subclávia por via infraclavicular (técnica de Seldinger), com menor taxa de infecção e trombose e mais conforto para o paciente.",
+   "indicacoes": [
+    "Mesmas do acesso central; preferido para cateteres de longa duração e no trauma com colar cervical.",
+    "Pacientes com infecção ou queimadura em pescoço/virilha."
+   ],
+   "contraindicacoes": [
+    "Coagulopatia grave (sítio não compressível).",
+    "Fratura de clavícula ou costela ipsilateral, trauma da veia subclávia.",
+    "Relativas: DPOC grave/hiperinsuflação (risco de pneumotórax), ventilação mecânica com PEEP alta (preferir o lado com dreno de tórax, se houver)."
+   ],
+   "complicacoes": [
+    "Pneumotórax (1–3%), hemotórax, punção da artéria subclávia (não compressível).",
+    "Mau posicionamento (jugular ipsilateral), arritmias, embolia gasosa, quilotórax (esquerda)."
+   ],
+   "materiais": [
+    "Mesmo kit do acesso central (cateter 7 Fr triplo lúmen 20 cm, agulha 18G, fio-guia em J, dilatador).",
+    "Barreira máxima, clorexidina, lidocaína 1%, SF, nylon 2-0/3-0, curativo transparente.",
+    "USG linear (abordagem axilar/infraclavicular guiada é preferível)."
+   ],
+   "anestesia": [
+    "Lidocaína 1%: 5 mL na pele e no periósteo da clavícula."
+   ],
+   "tecnica": [
+    "Trendelenburg; coxim vertical entre as escápulas (opcional); braço junto ao corpo; cabeça neutra.",
+    "Ponto (anatômico): 1–2 cm abaixo da clavícula, na junção do terço médio com o terço medial (onde a clavícula curva).",
+    "Agulha quase paralela ao tórax (10–15°), bisel para cima, direcionada à fúrcula esternal (dedo da mão não dominante na fúrcula).",
+    "Tocar a clavícula e \"caminhar\" por baixo dela, mantendo a agulha horizontal (não angular para o tórax), aspirando continuamente.",
+    "Ao refluxo venoso, girar o bisel para caudal (direciona o fio para a cava) e passar o fio-guia.",
+    "Prosseguir com Seldinger (dilatar e inserir o cateter): subclávia direita 15–17 cm; esquerda 17–20 cm.",
+    "Guiada por USG: abordagem lateral (veia axilar), eixo longo, visualizando a agulha e a pleura."
+   ],
+   "pos": [
+    "Radiografia de tórax obrigatória (pneumotórax e posição da ponta)."
+   ],
+   "dicas": [
+    "Não faça tentativas bilaterais sem radiografia entre elas: risco de pneumotórax bilateral."
+   ]
+  },
+  {
+   "titulo": "Acesso venoso central (femoral)",
+   "regiao": "Vascular",
+   "definicao": "Cateterização da veia femoral comum, sítio compressível e de rápida execução, útil na emergência e na coagulopatia.",
+   "indicacoes": [
+    "Acesso central na emergência (RCP: não interrompe compressões nem a via aérea).",
+    "Coagulopatia grave; impossibilidade de acesso no tórax/pescoço.",
+    "Cateter de hemodiálise temporário."
+   ],
+   "contraindicacoes": [
+    "Trauma abdominal/pélvico grave com suspeita de lesão de veia ilíaca ou cava inferior.",
+    "Infecção, queimadura no local; trombose venosa femoral.",
+    "Relativa: obesidade mórbida com prega inguinal (maior infecção), deambulação prevista."
+   ],
+   "complicacoes": [
+    "Punção arterial femoral, hematoma retroperitoneal (punção acima do ligamento inguinal).",
+    "Trombose venosa profunda; infecção (maior que outros sítios).",
+    "Lesão do nervo femoral."
+   ],
+   "materiais": [
+    "Kit de cateter central: adulto 7 Fr × 20–24 cm (triplo lúmen); hemodiálise 12–13,5 Fr × 20–25 cm.",
+    "Barreira máxima, clorexidina, lidocaína, USG linear."
+   ],
+   "anestesia": [
+    "Lidocaína 1%: 5 mL."
+   ],
+   "tecnica": [
+    "Decúbito dorsal, membro estendido e levemente abduzido e rodado externamente; tricotomia com tricótomo se necessário.",
+    "Mnemônico de lateral para medial: NAVEL — Nervo, Artéria, Veia, Espaço vazio, Linfático: a veia fica medial à artéria.",
+    "Ponto: 1–2 cm abaixo do ligamento inguinal (linha entre a espinha ilíaca anterossuperior e a sínfise púbica), 0,5–1 cm medial ao pulso femoral (ou guiado por USG).",
+    "Agulha 30–45° com a pele, em direção cefálica, aspirando.",
+    "Seldinger: fio-guia, dilatação e introdução do cateter (todo o comprimento, 20–24 cm)."
+   ],
+   "pos": [
+    "Não necessita radiografia (confirmar retorno venoso/gasometria).",
+    "Retirar assim que possível (maior risco de infecção e trombose)."
+   ],
+   "dicas": [
+    "Na PCR, sem pulso, puncione no ponto médio entre a espinha ilíaca e a sínfise, 1–2 cm abaixo do ligamento, ou use USG."
+   ]
+  },
+  {
+   "titulo": "Pressão arterial invasiva (cateterismo da artéria radial)",
+   "regiao": "Vascular",
+   "definicao": "Inserção de cateter na artéria radial conectado a transdutor de pressão para monitorização contínua da pressão arterial e coletas arteriais frequentes.",
+   "indicacoes": [
+    "Choque e uso de vasopressores; crise hipertensiva com drogas IV tituladas.",
+    "Instabilidade hemodinâmica, cirurgias de grande porte.",
+    "Necessidade de gasometrias arteriais repetidas."
+   ],
+   "contraindicacoes": [
+    "Circulação colateral ulnar inadequada (teste de Allen alterado — valor limitado), doença de Raynaud grave, fístula ou enxerto vascular no membro.",
+    "Infecção ou queimadura local; coagulopatia grave (relativa)."
+   ],
+   "complicacoes": [
+    "Hematoma, trombose/oclusão arterial, isquemia distal, pseudoaneurisma.",
+    "Infecção, embolia (aérea, trombo), desconexão com sangramento."
+   ],
+   "materiais": [
+    "Cateter arterial 20G (adulto; 22G em mulheres pequenas e 22–24G em crianças) — cateter sobre agulha ou kit com fio-guia integrado (Arrow).",
+    "Transdutor de pressão, sistema pressurizado com SF 0,9% (bolsa a 300 mmHg, fluxo contínuo 3 mL/h), torneira.",
+    "Coxim para dorsiflexão do punho, clorexidina, luvas estéreis, lidocaína, curativo transparente, USG."
+   ],
+   "anestesia": [
+    "Lidocaína 1% 0,5–1 mL subcutânea lateral à artéria (reduz espasmo e dor)."
+   ],
+   "tecnica": [
+    "Posicionar o punho em dorsiflexão de 30–45° sobre coxim e fixar a mão.",
+    "Palpar a artéria radial 2–3 cm proximal à prega do punho (ou USG eixo curto).",
+    "Puncionar com agulha 30–45°, bisel para cima, até refluxo de sangue vermelho vivo pulsátil.",
+    "Kit com fio: avançar o fio-guia, depois deslizar o cateter. Cateter simples: reduzir o ângulo, avançar 1–2 mm e deslizar o cateter.",
+    "Comprimir proximalmente, retirar a agulha e conectar o sistema já preenchido (sem bolhas).",
+    "Fixar; nivelar o transdutor no eixo flebostático (4º espaço intercostal na linha axilar média) e zerar.",
+    "Teste de onda quadrada (flush) para verificar o amortecimento."
+   ],
+   "pos": [
+    "Avaliar perfusão da mão a cada turno; retirar ao surgir sinais de isquemia.",
+    "Rezerar após mudanças de posição; manter o membro visível."
+   ],
+   "dicas": [
+    "Curva amortecida (PAS baixa demais): bolhas, dobras, coágulos ou bolsa despressurizada."
+   ]
+  },
+  {
+   "titulo": "Gasometria arterial (punção)",
+   "regiao": "Vascular",
+   "definicao": "Punção arterial com seringa heparinizada para análise de pH, gases sanguíneos, lactato e eletrólitos.",
+   "indicacoes": [
+    "Avaliação de oxigenação, ventilação e distúrbios ácido-base.",
+    "Insuficiência respiratória, sepse, intoxicações, cetoacidose, ajuste da ventilação mecânica."
+   ],
+   "contraindicacoes": [
+    "Circulação colateral inadequada; fístula arteriovenosa; infecção ou queimadura no local; cirurgia vascular local.",
+    "Relativa: coagulopatia grave (preferir radial e comprimir por mais tempo)."
+   ],
+   "complicacoes": [
+    "Hematoma, dor, espasmo arterial, reação vasovagal; raramente trombose, pseudoaneurisma, lesão nervosa."
+   ],
+   "materiais": [
+    "Seringa de gasometria com heparina de lítio seca (1–3 mL) e agulha 22–25G (radial) ou 20–22G (femoral).",
+    "Álcool 70%/clorexidina, gazes, luvas, recipiente com gelo se análise > 30 min."
+   ],
+   "anestesia": [
+    "Opcional: lidocaína 1% 0,3–0,5 mL subcutânea com agulha 27G."
+   ],
+   "tecnica": [
+    "Preferir a radial (superficial, colateral pela ulnar); alternativas: braquial e femoral.",
+    "Punho em dorsiflexão de 30°; palpar a artéria com indicador e médio.",
+    "Inserir a agulha com bisel para cima, ângulo de 45° (radial) ou 90° (femoral), contra o fluxo arterial.",
+    "O sangue arterial preenche a seringa espontaneamente pela pressão (1 mL é suficiente).",
+    "Retirar e comprimir firmemente 5 min (10 min se anticoagulado).",
+    "Expelir bolhas imediatamente, tampar e homogeneizar; anotar FiO₂ e temperatura."
+   ],
+   "pos": [
+    "Analisar em até 15–30 min (ou manter em gelo)."
+   ],
+   "dicas": [
+    "Bolhas de ar elevam falsamente a PaO₂ e reduzem a PaCO₂."
+   ]
+  },
+  {
+   "titulo": "Acesso intraósseo",
+   "regiao": "Vascular",
+   "definicao": "Inserção de agulha na cavidade medular de osso longo, acesso vascular não colapsável de rápida obtenção, equivalente ao venoso para drogas, fluidos e hemoderivados.",
+   "indicacoes": [
+    "PCR ou choque quando o acesso venoso não é obtido rapidamente (2 tentativas ou 90 s).",
+    "Crianças graves com acesso difícil; grandes queimados."
+   ],
+   "contraindicacoes": [
+    "Fratura do osso escolhido ou trauma proximal do membro; punção prévia no mesmo osso (últimas 48 h).",
+    "Infecção ou queimadura no sítio; osteogênese imperfeita, osteoporose grave (relativas).",
+    "Prótese articular ou incapacidade de localizar os reparos."
+   ],
+   "complicacoes": [
+    "Extravasamento e síndrome compartimental (principal).",
+    "Deslocamento da agulha, osteomielite (rara; uso > 24 h), fratura, lesão da placa de crescimento (rara)."
+   ],
+   "materiais": [
+    "Perfurador elétrico (EZ-IO) com agulhas 15G: rosa 15 mm (3–39 kg), azul 25 mm (≥ 3 kg / adulto), amarela 45 mm (≥ 40 kg, úmero ou tecido mole espesso).",
+    "Alternativa manual: agulha de Jamshidi/Cook 15–18G (crianças).",
+    "Clorexidina, extensor preenchido com SF, seringa 10 mL com SF, bolsa pressurizadora (300 mmHg).",
+    "Lidocaína 2% SEM conservante e sem vasoconstritor."
+   ],
+   "anestesia": [
+    "Paciente consciente: lidocaína 2% sem conservante 40 mg (2 mL) IO lenta em 2 min, aguardar 60 s, flush com SF 5–10 mL, depois mais 20 mg (1 mL). Criança: 0,5 mg/kg (máx. 40 mg)."
+   ],
+   "tecnica": [
+    "Sítios: tíbia proximal — 2 cm abaixo da patela e 1–2 cm medial à tuberosidade tibial (adulto; na criança, 1–2 cm abaixo e medial à tuberosidade); úmero proximal — tubérculo maior (braço aduzido, mão sobre o abdome); tíbia distal — 3 cm acima do maléolo medial.",
+    "Antissepsia; estabilizar o membro (não colocar a mão atrás do sítio).",
+    "Agulha a 90° com a superfície óssea; atravessar a pele até tocar o osso e verificar se a marca de 5 mm fica visível (comprimento suficiente).",
+    "Perfurar com pressão leve até sentir perda de resistência (entrada na medular).",
+    "Retirar o mandril; a agulha deve ficar firme sem apoio; aspirar medula (opcional; serve para glicemia, tipagem e eletrólitos, não para gasometria).",
+    "Flush com SF 10 mL (adulto) / 5 mL (criança) em bolus rápido — sem ele, o fluxo é ruim.",
+    "Conectar o extensor e infundir sob pressão; fixar."
+   ],
+   "pos": [
+    "Observar o compartimento a cada 15–30 min.",
+    "Retirar em até 24 h assim que obtido acesso venoso definitivo."
+   ],
+   "dicas": [
+    "Úmero proximal tem fluxo maior e chega mais rápido à circulação central em adultos."
+   ]
+  },
+  {
+   "titulo": "Flebotomia (dissecção venosa)",
+   "regiao": "Vascular",
+   "definicao": "Exposição cirúrgica de uma veia periférica e cateterização sob visão direta, alternativa quando punções periférica, central e intraóssea não são possíveis.",
+   "indicacoes": [
+    "Choque hipovolêmico sem outro acesso possível (raro na era do intraósseo e do USG)."
+   ],
+   "contraindicacoes": [
+    "Disponibilidade de acesso menos invasivo; trauma ou infecção no membro."
+   ],
+   "complicacoes": [
+    "Infecção, flebite, hematoma, lesão de nervo (safeno), transecção arterial."
+   ],
+   "materiais": [
+    "Bisturi lâmina 15, pinças hemostáticas curvas, tesoura, afastador, fios seda 3-0 (reparo), nylon 4-0 (pele).",
+    "Cateter calibroso (ou sonda/extensor esterilizado de 14–16G), lidocaína 1%, clorexidina."
+   ],
+   "anestesia": [
+    "Lidocaína 1% 3–5 mL no local."
+   ],
+   "tecnica": [
+    "Sítio clássico: veia safena magna, 2 cm anterior e 2 cm superior ao maléolo medial (adulto); alternativas: basílica no cotovelo.",
+    "Garrote proximal; antissepsia e anestesia.",
+    "Incisão transversal de 2–3 cm através da pele.",
+    "Dissecção romba com pinça curva paralela ao vaso até isolar a veia (1–2 cm), separando o nervo safeno.",
+    "Passar 2 fios: ligar o distal (deixar reparado) e deixar o proximal frouxo para tração.",
+    "Venotomia transversal pequena (bisturi ou tesoura); inserir o cateter em direção proximal e amarrar o fio proximal sobre ele.",
+    "Conectar o equipo, verificar o fluxo, fechar a pele e fixar."
+   ],
+   "pos": [
+    "Retirar e substituir por acesso adequado assim que possível (alto risco de infecção)."
+   ],
+   "dicas": [
+    "Uma minivenotomia com tesoura em \"V\" facilita a entrada do cateter."
+   ]
+  },
+  {
+   "titulo": "Cateter de hemodiálise de curta permanência",
+   "regiao": "Vascular",
+   "definicao": "Inserção de cateter venoso duplo lúmen não tunelizado (tipo Shilley) em veia central para hemodiálise de urgência ou plasmaférese.",
+   "indicacoes": [
+    "Indicações de diálise de urgência (AEIOU): acidose metabólica grave refratária, distúrbios eletrolíticos (hipercalemia refratária), intoxicações dialisáveis, sobrecarga volêmica refratária, uremia sintomática (pericardite, encefalopatia, sangramento).",
+    "Plasmaférese, terapias contínuas (CRRT)."
+   ],
+   "contraindicacoes": [
+    "As mesmas do acesso central. Evitar a subclávia (estenose compromete futuras fístulas)."
+   ],
+   "complicacoes": [
+    "As do acesso central, com mais sangramento pelo calibre maior; trombose, disfunção do cateter, bacteremia."
+   ],
+   "materiais": [
+    "Cateter de duplo lúmen 11,5–13,5 Fr. Comprimentos: jugular interna direita 15–16 cm; jugular interna esquerda 19–20 cm; femoral 20–25 cm (≥ 24 cm reduz recirculação).",
+    "Kit de Seldinger (agulha 18G, fio-guia, dilatadores progressivos), USG, barreira máxima.",
+    "Heparina 5.000 UI/mL ou citrato 4% para o selo dos lúmens (volume indicado em cada ramo)."
+   ],
+   "anestesia": [
+    "Lidocaína 1% 5–10 mL."
+   ],
+   "tecnica": [
+    "Preferência: jugular interna direita > femoral > jugular interna esquerda > subclávia (evitar).",
+    "Técnica igual ao acesso central guiado por USG; dilatação sequencial cuidadosa no trajeto.",
+    "Introduzir o cateter sobre o fio, retirar o fio, aspirar e lavar ambos os lúmens com SF (fluxo livre).",
+    "Selar cada lúmen com o volume exato de heparina ou citrato inscrito no clamp.",
+    "Fixar e realizar curativo; RX se jugular."
+   ],
+   "pos": [
+    "Identificar \"uso exclusivo da diálise\" (aspirar o selo antes de usar)."
+   ],
+   "dicas": [
+    "Fluxo ruim: girar o cateter, inverter as linhas ou checar a posição da ponta (deve ficar no átrio direito na jugular)."
+   ]
+  },
+  {
+   "titulo": "Cateterismo venoso umbilical",
+   "regiao": "Pediatria e neonatal",
+   "definicao": "Inserção de cateter na veia umbilical do recém-nascido para acesso venoso de emergência (reanimação) ou central (nutrição, drogas).",
+   "indicacoes": [
+    "Reanimação neonatal na sala de parto (adrenalina, volume).",
+    "RN prematuro ou grave que necessite de acesso central (nutrição parenteral, drogas vasoativas, exsanguineotransfusão)."
+   ],
+   "contraindicacoes": [
+    "Onfalite, onfalocele, gastrosquise, enterocolite necrosante, peritonite."
+   ],
+   "complicacoes": [
+    "Mau posicionamento (sistema porta/fígado — necrose hepática; átrio esquerdo; arritmias), trombose, infecção, embolia gasosa, hemorragia."
+   ],
+   "materiais": [
+    "Cateter umbilical: 3,5 Fr (< 1.500 g) ou 5 Fr (≥ 1.500 g); emergência: 5 Fr ou sonda de 5 Fr preenchida com SF.",
+    "Torneira de 3 vias, seringa com SF, fio de algodão para amarrar o coto, bisturi lâmina 11/15, pinça íris, dilatador, fio de seda 3-0/4-0, clorexidina aquosa."
+   ],
+   "tecnica": [
+    "Medir a inserção: emergência = apenas 2–4 cm até haver refluxo (posição baixa). Central = (peso em kg × 1,5) + 5,5 cm (fórmula de Shukla modificada) ou tabela ombro-umbigo.",
+    "Antissepsia do coto e da pele periumbilical (evitar soluções alcoólicas em prematuros), campos estéreis.",
+    "Amarrar o fio na base do coto (hemostasia) e cortar o coto 1–2 cm acima da pele.",
+    "Identificar os vasos: 1 veia (grande, parede fina, às 12 h) e 2 artérias (pequenas, parede espessa).",
+    "Inserir o cateter preenchido com SF na veia, direcionando-o para a cabeça, até a profundidade desejada, aspirando.",
+    "Confirmar refluxo fácil; fixar com sutura em bolsa e ponte de fita."
+   ],
+   "pos": [
+    "Radiografia toracoabdominal: ponta na junção da cava inferior com o átrio direito (entre T8–T10).",
+    "Cateter de emergência (posição baixa) deve ser substituído assim que possível."
+   ],
+   "dicas": [
+    "Resistência a 4–5 cm sugere entrada na veia porta: recue e tente novamente com leve rotação."
+   ]
+  },
+  {
+   "titulo": "Sondagem nasogástrica",
+   "regiao": "Abdome",
+   "definicao": "Inserção de sonda pela narina até o estômago para descompressão, lavagem, drenagem ou administração de medicamentos/dieta de curto prazo.",
+   "indicacoes": [
+    "Obstrução intestinal, íleo paralítico, vômitos incoercíveis (descompressão).",
+    "Hemorragia digestiva alta (avaliação/lavagem antes da endoscopia — uso seletivo).",
+    "Prevenção de broncoaspiração e distensão gástrica (pós-intubação, ventilação com máscara).",
+    "Administração de carvão ativado, medicamentos e dieta enteral de curta duração."
+   ],
+   "contraindicacoes": [
+    "Trauma de face/base de crânio (fratura de lâmina cribriforme: sinal de Battle, olhos de guaxinim, rinoliquorreia) → usar via oral.",
+    "Obstrução nasal, coagulopatia grave (relativa), cirurgia esofágica/gástrica recente.",
+    "Varizes esofágicas não são contraindicação absoluta (cautela)."
+   ],
+   "complicacoes": [
+    "Posicionamento traqueal/brônquico (grave se infundida dieta), enrolamento na orofaringe.",
+    "Epistaxe, sinusite, lesão de mucosa nasal (necrose de asa nasal).",
+    "Perfuração esofágica, broncoaspiração, distúrbios hidroeletrolíticos (drenagem alta)."
+   ],
+   "materiais": [
+    "Sonda de Levine: adulto 16–18 Fr (descompressão; Salem dupla via 16–18 Fr); criança: RN 5–8 Fr, lactente 8–10 Fr, escolar 10–14 Fr.",
+    "Gel de lidocaína 2%, copo com água e canudo, seringa de 20–60 mL (bico cateter), estetoscópio, fita/fixador, bolsa coletora, luvas, gaze, toalha.",
+    "Fita para teste de pH (pH ≤ 5,5 = gástrico)."
+   ],
+   "anestesia": [
+    "Gel de lidocaína 2% (5 mL) na narina e na sonda; opcional: spray de lidocaína 10% na orofaringe (2–3 jatos)."
+   ],
+   "tecnica": [
+    "Paciente sentado (cabeceira 45–90°), cabeça em posição neutra.",
+    "Medir: ponta do nariz → lóbulo da orelha → apêndice xifoide (NEX), e marcar (para descompressão, acrescentar 10 cm).",
+    "Escolher a narina mais pérvia; lubrificar a sonda.",
+    "Introduzir horizontalmente (paralelo ao assoalho nasal, em direção à orelha), não para cima.",
+    "Ao chegar à orofaringe (resistência leve, ~10–15 cm), pedir flexão do pescoço (queixo no peito) e deglutição de água pelo canudo; avançar a cada deglutição.",
+    "Interromper e recuar se tosse, alteração de voz, cianose ou dessaturação (traqueia).",
+    "Avançar até a marca; confirmar posição: aspirar conteúdo gástrico (pH ≤ 5,5) e radiografia (obrigatória antes de dieta/medicamento).",
+    "Fixar no nariz sem tracionar a asa nasal; conectar à bolsa (drenagem) ou fechar."
+   ],
+   "pos": [
+    "Repor perdas hidroeletrolíticas da drenagem (cloreto e potássio).",
+    "Avaliar diariamente a pele nasal e a necessidade."
+   ],
+   "dicas": [
+    "A ausculta de ar insuflado no epigástrio não confirma posição; use pH e radiografia.",
+    "Paciente intubado: flexionar o pescoço e elevar a laringe ou guiar pela laringoscopia com Magill."
+   ]
+  },
+  {
+   "titulo": "Sondagem nasoenteral",
+   "regiao": "Abdome",
+   "definicao": "Inserção de sonda fina de poliuretano/silicone com fio-guia, com a ponta pós-pilórica (duodeno/jejuno) ou gástrica, para nutrição enteral por semanas.",
+   "indicacoes": [
+    "Necessidade de nutrição enteral > 5–7 dias com trato gastrointestinal funcional e ingestão oral inadequada.",
+    "Gastroparesia, pancreatite grave, alto risco de broncoaspiração (posição pós-pilórica)."
+   ],
+   "contraindicacoes": [
+    "Obstrução intestinal, íleo grave, isquemia mesentérica, fístula de alto débito, choque não controlado.",
+    "Fratura de base de crânio (via oral ou endoscópica), obstrução nasofaríngea/esofágica."
+   ],
+   "complicacoes": [
+    "Inserção em via aérea (pneumotórax por perfuração brônquica com fio-guia), deslocamento, obstrução da sonda.",
+    "Sinusite, lesão nasal, diarreia, broncoaspiração."
+   ],
+   "materiais": [
+    "Sonda enteral com fio-guia: adulto 10–12 Fr, 109–120 cm; criança 6–8 Fr.",
+    "Gel hidrossolúvel, seringa de 20 mL, água destilada, fixador, estetoscópio."
+   ],
+   "anestesia": [
+    "Gel de lidocaína 2% na narina."
+   ],
+   "tecnica": [
+    "Medir NEX e acrescentar 20–30 cm para posição pós-pilórica.",
+    "Injetar 10 mL de água pela sonda para ativar o lubrificante interno e facilitar a retirada do fio-guia.",
+    "Introduzir pela narina como na nasogástrica, com deglutição.",
+    "Após 30–40 cm, confirmar que não está na via aérea (sem tosse, voz preservada); em pacientes intubados, considerar radiografia parcial a 35 cm.",
+    "Avançar até a marca; retirar o fio-guia (nunca reinserir com a sonda no paciente).",
+    "Decúbito lateral direito por 2–4 h e procinético (metoclopramida 10 mg IV ou eritromicina 250 mg IV) favorecem a migração pós-pilórica.",
+    "Fixar; confirmar com radiografia antes de iniciar dieta."
+   ],
+   "pos": [
+    "Lavar com 20–30 mL de água a cada 4 h na dieta contínua e antes/depois de medicamentos."
+   ],
+   "dicas": [
+    "Desobstrução: água morna com seringa de 20 mL em movimentos de vaivém; enzimas pancreáticas + bicarbonato se persistir."
+   ]
+  },
+  {
+   "titulo": "Balão esofágico (Sengstaken-Blakemore)",
+   "regiao": "Abdome",
+   "definicao": "Tamponamento mecânico de varizes esofagogástricas sangrantes por balões gástrico e esofágico, ponte (máx. 24 h) até tratamento endoscópico ou TIPS.",
+   "indicacoes": [
+    "Hemorragia varicosa maciça refratária ao tratamento farmacológico e endoscópico, ou indisponibilidade imediata de endoscopia."
+   ],
+   "contraindicacoes": [
+    "Cirurgia esofágica recente, estenose de esôfago conhecida.",
+    "Via aérea não protegida (intubar sempre antes)."
+   ],
+   "complicacoes": [
+    "Ruptura/perfuração esofágica (balão gástrico insuflado no esôfago), necrose de mucosa.",
+    "Obstrução de via aérea por migração do balão; broncoaspiração.",
+    "Ressangramento ao desinsuflar."
+   ],
+   "materiais": [
+    "Sonda de Sengstaken-Blakemore (3 vias) ou Minnesota (4 vias; aspiração esofágica).",
+    "Manômetro de pressão, seringas de 60 mL, pinças protegidas (clamps), 250–300 mL de ar/SF com contraste.",
+    "Sistema de tração (300–500 g ou capacete de beisebol/fixação facial), tesoura ao lado do leito (desinsuflar em emergência), aspirador."
+   ],
+   "anestesia": [
+    "Paciente sob intubação orotraqueal e sedação (ex.: propofol/fentanil contínuos)."
+   ],
+   "tecnica": [
+    "Intubação orotraqueal prévia e cabeceira 45°.",
+    "Testar os balões (vazamentos), esvaziá-los completamente e lubrificar.",
+    "Introduzir pela boca (ou nariz) até 50 cm ou mais.",
+    "Confirmar a posição gástrica (ausculta + insuflar 50 mL de ar e realizar RX/USG mostrando o balão abaixo do diafragma).",
+    "Insuflar o balão gástrico com 250–300 mL de ar (ou conforme o fabricante) e clampear.",
+    "Tracionar suavemente até sentir resistência na junção esofagogástrica e fixar com tração de ~0,5–1 kg.",
+    "Se persistir o sangramento: insuflar o balão esofágico a 30–45 mmHg (manômetro), clampear.",
+    "Aspirar a via gástrica continuamente."
+   ],
+   "pos": [
+    "Desinsuflar o balão esofágico a cada 6–12 h por 30 min (evitar necrose); retirar em até 24 h.",
+    "Manter terlipressina/octreotide, ceftriaxona e plano de endoscopia/TIPS."
+   ],
+   "dicas": [
+    "Sempre tenha uma tesoura junto ao leito: se o paciente apresentar estridor, corte todas as vias para desinsuflar."
+   ]
+  },
+  {
+   "titulo": "Lavagem gástrica",
+   "regiao": "Abdome",
+   "definicao": "Instilação e aspiração sequencial de líquido no estômago por sonda calibrosa para remover tóxicos ingeridos; indicação hoje muito restrita.",
+   "indicacoes": [
+    "Ingestão recente (< 1 h) de dose potencialmente letal de substância não adsorvida pelo carvão ou sem antídoto eficaz, em paciente com via aérea protegida — decisão individualizada com centro de toxicologia (CIATox)."
+   ],
+   "contraindicacoes": [
+    "Cáusticos (ácidos e álcalis), hidrocarbonetos (risco de pneumonite), via aérea não protegida.",
+    "Risco de hemorragia/perfuração (cirurgia recente, coagulopatia), ingestão de objetos cortantes."
+   ],
+   "complicacoes": [
+    "Broncoaspiração, laringoespasmo, perfuração esofágica/gástrica, hipotermia, distúrbios eletrolíticos (crianças)."
+   ],
+   "materiais": [
+    "Sonda orogástrica calibrosa: adulto 36–40 Fr; criança 22–28 Fr.",
+    "Funil ou seringa de 60 mL, SF 0,9% morno, frasco para resíduos, aspirador.",
+    "Carvão ativado (1 g/kg; máx. 50 g)."
+   ],
+   "tecnica": [
+    "Proteger a via aérea (intubar se rebaixamento).",
+    "Decúbito lateral esquerdo com cabeceira baixa (Trendelenburg 15–20°).",
+    "Medir e introduzir a sonda pela boca; confirmar a posição.",
+    "Instilar alíquotas de SF morno: adulto 200–300 mL; criança 10 mL/kg; aspirar ou drenar por gravidade.",
+    "Repetir até retorno claro (geralmente 2–3 L no adulto).",
+    "Ao final, administrar carvão ativado pela sonda, se indicado."
+   ],
+   "pos": [
+    "Monitorizar eletrólitos e temperatura; manter suporte e antídotos específicos."
+   ],
+   "dicas": [
+    "Ligue para o CIATox (0800 722 6001) antes de indicar: na maioria dos casos o carvão ativado isolado é preferível."
+   ]
+  },
+  {
+   "titulo": "Ultrassom FAST/eFAST no trauma",
+   "regiao": "Abdome",
+   "definicao": "Ultrassom focado à beira do leito para detectar líquido livre (sangue) no peritônio e pericárdio (FAST), ampliado para pneumotórax e hemotórax (eFAST).",
+   "indicacoes": [
+    "Trauma toracoabdominal fechado ou penetrante, especialmente com instabilidade hemodinâmica.",
+    "Hipotensão inexplicada (adaptado como protocolo RUSH)."
+   ],
+   "contraindicacoes": [
+    "Nenhuma; não deve atrasar laparotomia/toracotomia indicada clinicamente."
+   ],
+   "complicacoes": [
+    "Falso-negativo (pequenos volumes < 200 mL, lesões retroperitoneais e de vísceras ocas); falso-positivo (ascite, diálise peritoneal)."
+   ],
+   "materiais": [
+    "Ultrassom com transdutor convexo (3,5–5 MHz) ou setorial; transdutor linear para pleura (opcional).",
+    "Gel."
+   ],
+   "tecnica": [
+    "Paciente em decúbito dorsal.",
+    "1. Pericárdio (subxifoide): transdutor abaixo do xifoide, direcionado ao ombro esquerdo, quase paralelo à pele; buscar líquido anecoico entre o pericárdio e o coração.",
+    "2. Quadrante superior direito (Morison): linha axilar média/posterior, 8º–11º espaço; avaliar o espaço hepatorrenal (local mais sensível), a ponta inferior do fígado e o recesso pleural.",
+    "3. Quadrante superior esquerdo (esplenorrenal): mais posterior e alto (linha axilar posterior, 6º–9º espaço); avaliar o espaço subfrênico e esplenorrenal.",
+    "4. Pelve (suprapúbico): cortes transversal e longitudinal; líquido no fundo de saco retovesical (homem) ou de Douglas (mulher); melhor com bexiga cheia.",
+    "eFAST: transdutor linear/convexo no 2º–3º espaço intercostal hemiclavicular bilateral — ausência de deslizamento pleural e de linhas B, com \"ponto pulmonar\", sugere pneumotórax."
+   ],
+   "pos": [
+    "FAST positivo + instabilidade → centro cirúrgico; FAST negativo + instabilidade → buscar outras fontes (tórax, pelve, ossos longos, retroperitônio).",
+    "Repetir o exame em caso de mudança clínica."
+   ],
+   "dicas": [
+    "O sinal mais precoce de hemoperitônio costuma aparecer na ponta inferior do lobo hepático direito (não só no espaço de Morison)."
+   ]
+  },
+  {
+   "titulo": "Redução manual de hérnia inguinal encarcerada",
+   "regiao": "Abdome",
+   "definicao": "Redução manual (taxe) de hérnia inguinal encarcerada sem sinais de estrangulamento, permitindo cirurgia eletiva precoce.",
+   "indicacoes": [
+    "Hérnia inguinal ou femoral encarcerada há poucas horas (< 6–8 h), sem sinais de sofrimento intestinal."
+   ],
+   "contraindicacoes": [
+    "Sinais de estrangulamento: dor intensa, hiperemia/calor/edema da pele, febre, leucocitose, peritonite, obstrução intestinal prolongada, acidose, lactato elevado.",
+    "Encarceramento > 12 h (relativa)."
+   ],
+   "complicacoes": [
+    "Redução \"em massa\" (o saco e o conteúdo estrangulado voltam juntos para a cavidade, mantendo o anel constritor).",
+    "Redução de alça necrótica com perfuração posterior; lesão do cordão espermático."
+   ],
+   "materiais": [
+    "Analgesia e sedação, monitorização, bolsa de gelo, coxim."
+   ],
+   "anestesia": [
+    "Analgesia: morfina 0,05–0,1 mg/kg IV ou fentanil 1 mcg/kg; sedação leve: midazolam 0,03–0,05 mg/kg IV.",
+    "Criança: midazolam intranasal 0,3 mg/kg ou cetamina conforme protocolo."
+   ],
+   "tecnica": [
+    "Analgesia/sedação; posição de Trendelenburg 15–20° com quadril e joelho fletidos (relaxa a musculatura).",
+    "Bolsa de gelo no saco por 10–15 min (reduz edema).",
+    "Com uma mão, alongar o colo da hérnia junto ao anel (evita o \"efeito cogumelo\"); com a outra, aplicar pressão suave e contínua sobre o saco, direcionada ao longo do canal inguinal (para cima e lateral).",
+    "Manter a pressão por 5–15 min; nunca usar força excessiva.",
+    "No máximo 2 tentativas."
+   ],
+   "pos": [
+    "Observar 4–6 h: dor persistente, febre ou sinais peritoneais = cirurgia urgente.",
+    "Encaminhar para herniorrafia eletiva precoce (dias)."
+   ],
+   "dicas": [
+    "Em crianças, a redução bem-sucedida é a regra e a cirurgia deve ser feita em 24–72 h."
+   ]
+  },
+  {
+   "titulo": "Drenagem de abscesso perianal",
+   "regiao": "Abdome",
+   "definicao": "Incisão e drenagem de abscesso anorretal superficial (perianal) à beira do leito, com alívio imediato da dor.",
+   "indicacoes": [
+    "Abscesso perianal superficial flutuante e bem delimitado."
+   ],
+   "contraindicacoes": [
+    "Abscessos profundos (isquiorretal extenso, interesfincteriano, supraelevador), sepse, imunossupressão grave, diabetes descompensado ou suspeita de gangrena de Fournier → drenagem em centro cirúrgico."
+   ],
+   "complicacoes": [
+    "Recidiva, fístula anal (30–50%), sangramento, lesão esfincteriana (incontinência)."
+   ],
+   "materiais": [
+    "Lidocaína 1–2% com adrenalina, seringa 10 mL, agulhas 25G/30G.",
+    "Bisturi lâmina 11 ou 15, pinça hemostática, gazes, SF, clorexidina aquosa, luvas."
+   ],
+   "anestesia": [
+    "Lidocaína 1% com adrenalina: 5–10 mL em infiltração intradérmica sobre o ponto de flutuação e ao redor (bloqueio de campo). Máx. 7 mg/kg com adrenalina."
+   ],
+   "tecnica": [
+    "Posição: decúbito lateral esquerdo (Sims) ou litotomia.",
+    "Toque retal para descartar componente profundo.",
+    "Antissepsia e anestesia.",
+    "Incisão cruzada ou elíptica sobre o ponto de maior flutuação, o mais próximo possível do ânus (fístula mais curta), sem atingir o esfíncter.",
+    "Romper as loculações com pinça, irrigar com SF.",
+    "Excisar as bordas da pele (evita fechamento precoce); não é necessário tampão em cavidades pequenas.",
+    "Curativo com gaze."
+   ],
+   "pos": [
+    "Banhos de assento 3–4 vezes ao dia e após evacuar; analgésicos; laxante.",
+    "Antibiótico apenas se celulite extensa, sepse, imunossupressão, diabetes ou valvopatia (ex.: amoxicilina-clavulanato 875/125 mg 12/12 h ou ciprofloxacino + metronidazol, 7 dias).",
+    "Retorno em 48–72 h; encaminhar à coloproctologia (fístula)."
+   ],
+   "dicas": [
+    "Incisão próxima à borda anal reduz o comprimento de uma eventual fístula."
+   ]
+  },
+  {
+   "titulo": "Excisão de hemorroida externa trombosada",
+   "regiao": "Abdome",
+   "definicao": "Excisão elíptica do mamilo hemorroidário externo trombosado com retirada do coágulo, para alívio rápido da dor.",
+   "indicacoes": [
+    "Trombose hemorroidária externa dolorosa nas primeiras 72 h."
+   ],
+   "contraindicacoes": [
+    "Mais de 72 h de evolução com dor em melhora (tratamento conservador).",
+    "Hemorroida interna trombosada/prolapsada, coagulopatia, imunossupressão, gestação (relativa)."
+   ],
+   "complicacoes": [
+    "Sangramento, recidiva da trombose, infecção, plicoma residual."
+   ],
+   "materiais": [
+    "Lidocaína 1% com adrenalina, agulha 27–30G, bisturi 15, tesoura Íris, pinça dente-de-rato, gazes, nitrato de prata."
+   ],
+   "anestesia": [
+    "Lidocaína 1% com adrenalina 3–5 mL infiltrada lentamente na base do mamilo."
+   ],
+   "tecnica": [
+    "Decúbito lateral esquerdo; antissepsia.",
+    "Anestesia infiltrativa na base do trombo.",
+    "Excisão elíptica radial da pele sobre o trombo (não apenas incisão: reduz recidiva).",
+    "Retirar todos os coágulos (frequentemente múltiplos).",
+    "Deixar aberta; hemostasia com compressão ou nitrato de prata; curativo."
+   ],
+   "pos": [
+    "Banhos de assento, fibras, laxante, analgésico; retorno se sangramento."
+   ],
+   "dicas": [
+    "Após 72 h a dor costuma ceder espontaneamente: o tratamento clínico tem resultado semelhante."
+   ]
+  },
+  {
+   "titulo": "Cistostomia suprapúbica por punção",
+   "regiao": "Urogenital",
+   "definicao": "Inserção percutânea de cateter na bexiga através da parede abdominal, acima da sínfise púbica, para drenagem urinária quando a via uretral é impossível ou contraindicada.",
+   "indicacoes": [
+    "Retenção urinária com falha de cateterismo uretral (estenose, falso trajeto, hiperplasia prostática).",
+    "Trauma uretral (sangue no meato).",
+    "Prostatite aguda/abscesso prostático com retenção; necessidade de drenagem prolongada."
+   ],
+   "contraindicacoes": [
+    "Bexiga não palpável ou não visível ao USG (não distendida).",
+    "Cirurgia pélvica/abdominal inferior prévia com aderências (relativa; guiar por USG), câncer de bexiga, coagulopatia, gestação."
+   ],
+   "complicacoes": [
+    "Perfuração intestinal (grave), hematúria, sangramento, infecção, extravasamento urinário, deslocamento do cateter."
+   ],
+   "materiais": [
+    "Kit de cistostomia percutânea (Cystofix) com trocarte e cateter 10–14 Fr, ou kit de Seldinger com cateter tipo Foley 12–16 Fr.",
+    "USG, clorexidina, campos, luvas, lidocaína 1%, agulha 21G × 80 mm (punção exploradora), bisturi 11, nylon 2-0, bolsa coletora."
+   ],
+   "anestesia": [
+    "Lidocaína 1%: 10 mL infiltrados na pele, subcutâneo, aponeurose e até a parede vesical."
+   ],
+   "tecnica": [
+    "Confirmar bexiga distendida (USG: > 300–500 mL) e ausência de alças no trajeto.",
+    "Decúbito dorsal; tricotomia se necessário; antissepsia.",
+    "Ponto: linha média, 2–3 cm (2 dedos) acima da sínfise púbica.",
+    "Anestesia com agulha longa, avançando perpendicular (ou 10–20° caudal) e aspirando até obter urina (confirma profundidade).",
+    "Pequena incisão na pele; inserir o trocarte com o cateter no mesmo trajeto até jato de urina; avançar o cateter e retirar o trocarte (ou Seldinger: fio, dilatação, cateter).",
+    "Insuflar o balão/fixar o cateter com sutura; conectar à bolsa."
+   ],
+   "pos": [
+    "Curativo diário; primeira troca em 4–6 semanas (trajeto maduro).",
+    "Encaminhar à urologia."
+   ],
+   "dicas": [
+    "Sem USG, só puncione bexigas claramente palpáveis e percutíveis."
+   ]
+  },
+  {
+   "titulo": "Redução de parafimose",
+   "regiao": "Urogenital",
+   "definicao": "Redução manual do prepúcio retraído e edemaciado atrás da glande, emergência urológica pelo risco de isquemia da glande.",
+   "indicacoes": [
+    "Parafimose (prepúcio que não retorna à posição normal, com anel constritor e edema)."
+   ],
+   "contraindicacoes": [
+    "Necrose ou gangrena da glande (cirurgia)."
+   ],
+   "complicacoes": [
+    "Recidiva, lesão da glande, isquemia/necrose se tardia, infecção."
+   ],
+   "materiais": [
+    "Luvas, gaze, lidocaína 1% SEM adrenalina (bloqueio peniano), agulha 27G, gelo, açúcar granulado (opcional), lubrificante, agulha 25G (punção do edema)."
+   ],
+   "anestesia": [
+    "Bloqueio dorsal do pênis: lidocaína 1% SEM adrenalina 5–10 mL — injetar 2–5 mL às 10 h e às 2 h na base do pênis (abaixo da fáscia de Buck) e completar em anel subcutâneo na base (bloqueio em anel). Criança: até 3–4,5 mg/kg.",
+    "Alternativa: analgesia e gel de lidocaína tópico."
+   ],
+   "tecnica": [
+    "Analgesia/bloqueio.",
+    "Reduzir o edema: compressão manual firme e circunferencial da glande e do prepúcio por 5–10 min com gaze; ou gelo por 5 min; ou açúcar granulado por 1–2 h (osmótico); ou múltiplas punções do edema com agulha 25G.",
+    "Redução: colocar os polegares sobre a glande e os indicadores e médios atrás do anel prepucial; empurrar a glande para dentro enquanto os dedos tracionam o prepúcio para frente sobre ela.",
+    "Falha: incisão dorsal do anel constritor (urologia)."
+   ],
+   "pos": [
+    "Orientar a não retrair o prepúcio por alguns dias; higiene.",
+    "Encaminhar à urologia (postectomia eletiva)."
+   ],
+   "dicas": [
+    "Em homens sondados, a principal causa é esquecer de recolocar o prepúcio após a sondagem."
+   ]
+  },
+  {
+   "titulo": "Raquianestesia",
+   "regiao": "Coluna e SNC",
+   "definicao": "Injeção de anestésico local no espaço subaracnóideo lombar, produzindo bloqueio sensitivo, motor e simpático dos segmentos inferiores do corpo.",
+   "indicacoes": [
+    "Cirurgias de abdome inferior, períneo, membros inferiores, cesariana, urológicas e ortopédicas com duração de até 2–3 h."
+   ],
+   "contraindicacoes": [
+    "Recusa do paciente; infecção no sítio; hipertensão intracraniana.",
+    "Coagulopatia ou anticoagulação (respeitar intervalos: ex. enoxaparina profilática 12 h; plena 24 h; clopidogrel 5–7 dias).",
+    "Hipovolemia grave não corrigida; estenose aórtica grave (relativa); deformidades de coluna (relativa)."
+   ],
+   "complicacoes": [
+    "Hipotensão e bradicardia (bloqueio simpático), náuseas.",
+    "Raquianestesia total (apneia, perda de consciência), bloqueio alto.",
+    "Cefaleia pós-punção, retenção urinária, prurido (opioides), hematoma espinhal, meningite."
+   ],
+   "materiais": [
+    "Agulha espinhal atraumática (Whitacre ou Sprotte) 25–27G × 90 mm com introdutor; ou Quincke 25–27G.",
+    "Clorexidina, campos, luvas estéreis, máscara, seringas de 3 e 5 mL, lidocaína 1–2% para pele.",
+    "Monitorização, O₂, vasopressores (efedrina, fenilefrina), atropina, material de via aérea."
+   ],
+   "anestesia": [
+    "Bupivacaína 0,5% hiperbárica (pesada): 10–15 mg (2–3 mL) para cirurgias infraumbilicais; cesariana 8–12 mg (1,6–2,4 mL).",
+    "Adjuvantes: morfina 50–100 mcg (analgesia pós-operatória 12–24 h); fentanil 10–25 mcg.",
+    "Hipotensão: fenilefrina 50–100 mcg IV ou efedrina 5–10 mg IV; bradicardia: atropina 0,5 mg IV."
+   ],
+   "tecnica": [
+    "Monitorização, acesso venoso, pré-carga/cocarga de cristaloide (500–1.000 mL).",
+    "Paciente sentado (curvar as costas, \"posição de gato bravo\") ou decúbito lateral.",
+    "Puncionar L3-L4 ou L4-L5 (abaixo do cone medular), linha média ou paramediana.",
+    "Antissepsia ampla, anestesia da pele, introdutor e agulha espinhal até sentir o \"clique\" da dura.",
+    "Retirar o mandril e confirmar líquor claro e livre (girar a agulha 90° se não fluir).",
+    "Aspirar levemente (confirma) e injetar lentamente (10–20 s); reaspirar líquor no final.",
+    "Posicionar o paciente conforme o nível desejado (hiperbárica: cabeceira alta limita a dispersão).",
+    "Testar o nível do bloqueio com frio/agulha (T10 para membros inferiores; T4 para cesariana)."
+   ],
+   "pos": [
+    "Monitorar PA a cada 2–3 min nos primeiros 15–20 min.",
+    "Verificar retorno da função motora e diurese antes da alta da recuperação."
+   ],
+   "dicas": [
+    "Bloqueio acima de T4 com bradicardia e hipotensão súbita: tratar agressivamente (adrenalina 10–100 mcg IV)."
+   ]
+  },
+  {
+   "titulo": "Sutura de ferimentos (pontos simples)",
+   "regiao": "Pele e partes moles",
+   "definicao": "Fechamento primário de lacerações cutâneas com fios de sutura, restaurando a anatomia e favorecendo a cicatrização por primeira intenção.",
+   "indicacoes": [
+    "Ferimentos com bordas viáveis, até 12–24 h (face e couro cabeludo: até 24 h ou mais), sem contaminação grosseira."
+   ],
+   "contraindicacoes": [
+    "Ferimentos com grande contaminação, mordeduras de alto risco (mãos, pés, gato, humano) e punctórias (cicatrização por segunda intenção ou fechamento retardado em 3–5 dias).",
+    "Ferimentos tardios (> 12–18 h no tronco/membros), lesão de estruturas nobres (tendão, nervo, vaso, articulação) → especialista."
+   ],
+   "complicacoes": [
+    "Infecção, deiscência, hematoma, cicatriz hipertrófica/queloide, marcas de pontos, corpo estranho retido."
+   ],
+   "materiais": [
+    "Porta-agulha, pinça Adson com dente, tesoura, campos e luvas estéreis, gazes, SF para irrigação (seringa 20–60 mL com cateter 18–19G).",
+    "Fios (monofilamento nylon) por região: face 5-0/6-0; couro cabeludo 3-0/4-0 (ou grampos); tronco e membros 4-0; mãos 4-0/5-0; regiões de tensão (joelho, sola) 3-0. Subcutâneo/derme: absorvível Vicryl/Monocryl 3-0 a 5-0. Mucosa oral: Vicryl rapid/catgut 4-0.",
+    "Lidocaína 1–2% com ou sem adrenalina, agulha 27–30G."
+   ],
+   "anestesia": [
+    "Lidocaína 1% (10 mg/mL): máx. 4,5 mg/kg sem adrenalina (adulto 70 kg ≈ 31 mL) e 7 mg/kg com adrenalina (≈ 49 mL).",
+    "Bupivacaína 0,25%: máx. 2,5 mg/kg (efeito longo, útil em ferimentos extensos).",
+    "Adrenalina pode ser usada em dedos, nariz e orelha em pessoas saudáveis (evitar em doença vascular periférica).",
+    "Reduzir a dor: tamponar com bicarbonato 8,4% (1 mL para 9 mL de lidocaína), aquecer, injetar lentamente pela borda da ferida com agulha fina.",
+    "Crianças: anestésico tópico LET (lidocaína-adrenalina-tetracaína) 20–30 min antes."
+   ],
+   "tecnica": [
+    "Avaliar a ferida (função nervosa distal, tendões, vasos, corpo estranho; RX se vidro/metal).",
+    "Anestesiar pela borda da ferida.",
+    "Irrigar com SF 50–100 mL por cm de ferida sob pressão (seringa com cateter); água potável é alternativa.",
+    "Explorar sob boa luz e campo exangue; desbridar tecido desvitalizado.",
+    "Aproximar o subcutâneo com pontos absorvíveis invertidos se houver espaço morto ou tensão.",
+    "Ponto simples: agulha entra perpendicular à pele a 2–5 mm da borda (1–2 mm na face), mesma profundidade e distância nos dois lados, everter as bordas; nó cirúrgico deslocado para um lado.",
+    "Espaçamento entre pontos igual à distância da borda; começar pelo meio ou pelos pontos de referência (linha do vermelhão do lábio, sobrancelha: nunca raspar).",
+    "Variantes: Donati (ponto vertical) para bordas que invertem; intradérmico para estética.",
+    "Curativo com gaze ou filme."
+   ],
+   "pos": [
+    "Retirada dos pontos: face 3–5 dias; couro cabeludo 7–10; tronco e membros superiores 7–10; membros inferiores e mãos 10–14; articulações e dorso 14.",
+    "Manter seco por 24–48 h, depois lavar com água e sabão.",
+    "Profilaxia do tétano conforme a vacinação (dT/dTpa e imunoglobulina se indicado).",
+    "Antibiótico profilático apenas em mordeduras, feridas muito contaminadas ou em imunossuprimidos (ex.: amoxicilina-clavulanato 875/125 mg 12/12 h por 3–5 dias)."
+   ],
+   "dicas": [
+    "Lábio: o primeiro ponto deve alinhar a borda do vermelhão — 1 mm de desnível é visível."
+   ]
+  },
+  {
+   "titulo": "Anestesia local e bloqueio digital",
+   "regiao": "Pele e partes moles",
+   "definicao": "Bloqueio anestésico dos nervos digitais na base do dedo para procedimentos em dedos das mãos e dos pés.",
+   "indicacoes": [
+    "Sutura de lacerações, drenagem de paroníquia, cantoplastia, redução de luxações digitais, retirada de anéis e corpos estranhos."
+   ],
+   "contraindicacoes": [
+    "Infecção no sítio de punção; alergia ao anestésico.",
+    "Adrenalina: relativa em doença vascular periférica grave/Raynaud (em pessoas saudáveis é segura)."
+   ],
+   "complicacoes": [
+    "Injeção intravascular, lesão nervosa, hematoma, isquemia (volume excessivo em anel, garrote esquecido)."
+   ],
+   "materiais": [
+    "Lidocaína 1–2% (com ou sem adrenalina) ou bupivacaína 0,5%; seringa 5 mL; agulha 27–30G; clorexidina."
+   ],
+   "anestesia": [
+    "Volume total por dedo: 2–4 mL (adulto); nunca mais de 5 mL por dedo.",
+    "Lidocaína 2% sem adrenalina: máx. 4,5 mg/kg. Bupivacaína 0,5%: máx. 2,5 mg/kg (bloqueio de 6–8 h)."
+   ],
+   "tecnica": [
+    "Técnica transtecal palmar (1 punção): agulha na prega palmar digital proximal, na linha média, até tocar o osso; recuar 1–2 mm e injetar 2–3 mL na bainha do flexor.",
+    "Técnica dorsal (2 punções): na base do dedo, inserir pela face dorsolateral, infiltrar 0,5 mL no dorso e avançar em direção palmar, injetando 1 mL junto ao nervo digital palmar (sem transfixar a pele palmar). Repetir no outro lado.",
+    "Aguardar 5–10 min (testar sensibilidade na polpa)."
+   ],
+   "pos": [
+    "Orientar a proteger o dedo dormente (queimaduras, traumas) até o retorno da sensibilidade."
+   ],
+   "dicas": [
+    "Hálux: considerar bloqueio em \"H\" (4 pontos) pela maior inervação."
+   ]
+  },
+  {
+   "titulo": "Drenagem de abscesso cutâneo",
+   "regiao": "Pele e partes moles",
+   "definicao": "Incisão e drenagem de coleção purulenta subcutânea, tratamento principal dos abscessos cutâneos.",
+   "indicacoes": [
+    "Abscesso flutuante ou coleção confirmada ao USG (> 1 cm)."
+   ],
+   "contraindicacoes": [
+    "Abscessos em face profunda (triângulo perigoso), mama (preferir punção aspirativa guiada), mão (espaços profundos), região perirretal profunda ou próximos a grandes vasos (pulsáteis: excluir aneurisma com Doppler) → especialista."
+   ],
+   "complicacoes": [
+    "Recidiva, drenagem incompleta, sangramento, bacteremia transitória, cicatriz."
+   ],
+   "materiais": [
+    "Lidocaína 1–2% (com adrenalina), seringa 10 mL, agulhas 25–27G e 18G (aspirar).",
+    "Bisturi lâmina 11, pinça hemostática curva, cureta (opcional), SF e seringa de 20 mL com cateter, gazes, swab para cultura, curativo."
+   ],
+   "anestesia": [
+    "Bloqueio de campo ao redor (anel) com lidocaína 1% 5–10 mL e intradérmica sobre o ponto de incisão (o anestésico funciona mal dentro do pus ácido).",
+    "Abscessos grandes ou crianças: sedoanalgesia (ex.: cetamina 1–1,5 mg/kg IV)."
+   ],
+   "tecnica": [
+    "Confirmar a coleção (flutuação, USG ou punção com agulha 18G).",
+    "Antissepsia e anestesia.",
+    "Incisão linear única sobre o ponto de maior flutuação, seguindo as linhas de tensão da pele, com extensão de cerca de 1/2 a 2/3 do diâmetro do abscesso (ou técnica de alça/\"loop\" com 2 incisões de 4–5 mm e dreno de silicone).",
+    "Coletar material para cultura.",
+    "Romper as loculações com pinça hemostática em movimentos circulares; irrigar com SF até retorno claro.",
+    "Tamponamento com gaze apenas em cavidades > 5 cm (opcional); curativo absorvente."
+   ],
+   "pos": [
+    "Antibiótico se: celulite associada, abscesso > 2 cm, múltiplos, sinais sistêmicos, imunossupressão, extremos de idade, face/mão/genitália, falha de drenagem. Opções para MRSA comunitário: sulfametoxazol-trimetoprima 800/160 mg 1–2 cp 12/12 h ou clindamicina 300–450 mg 8/8 h, 5–7 dias.",
+    "Compressas mornas; reavaliar em 48 h."
+   ],
+   "dicas": [
+    "O USG evita incisar celulite sem coleção e mostra a extensão real."
+   ]
+  },
+  {
+   "titulo": "Cantoplastia (unha encravada)",
+   "regiao": "Pele e partes moles",
+   "definicao": "Ressecção parcial da lâmina ungueal encravada (borda lateral), com ou sem matricectomia química, para tratamento da onicocriptose.",
+   "indicacoes": [
+    "Unha encravada estágio 2–3 (granuloma, secreção) ou recorrente; falha do tratamento conservador."
+   ],
+   "contraindicacoes": [
+    "Doença arterial periférica grave, diabetes com neuropatia/vasculopatia descompensada (relativas; avaliar perfusão), infecção profunda (osteomielite)."
+   ],
+   "complicacoes": [
+    "Recidiva (menor com fenol), infecção, sangramento, deformidade ungueal, necrose (garrote esquecido)."
+   ],
+   "materiais": [
+    "Bloqueio digital (lidocaína 2% sem adrenalina ou com), garrote digital (dedo de luva/Penrose), espátula/descolador, tesoura reta de unha (ou alicate), pinça hemostática reta, cureta.",
+    "Fenol 88% e cotonetes, álcool 70% (neutralizar) — opcional para matricectomia.",
+    "Gaze, pomada antibiótica, atadura."
+   ],
+   "anestesia": [
+    "Bloqueio digital do hálux: 3–5 mL de lidocaína 2% (bloqueio em \"H\" ou dorsal)."
+   ],
+   "tecnica": [
+    "Bloqueio digital e garrote na base do dedo (máx. 20 min).",
+    "Descolar a borda lateral da unha (cerca de 3–5 mm, 1/4 da largura) do leito e da prega ungueal com a espátula.",
+    "Cortar longitudinalmente da borda livre até sob a cutícula com a tesoura reta.",
+    "Remover a espícula com a pinça, em movimento de rotação em direção à borda.",
+    "Curetar o granuloma e o sulco.",
+    "Matricectomia química (casos recorrentes): aplicar fenol 88% com cotonete no canto da matriz por 3 × 30 s; neutralizar com álcool.",
+    "Retirar o garrote, curativo compressivo com pomada."
+   ],
+   "pos": [
+    "Repouso com o membro elevado no 1º dia; troca do curativo em 24–48 h; lavagem diária.",
+    "Orientar corte reto da unha e calçados largos."
+   ],
+   "dicas": [
+    "Nunca esqueça o garrote: anote o horário e retire antes do curativo."
+   ]
+  },
+  {
+   "titulo": "Drenagem de hematoma subungueal",
+   "regiao": "Pele e partes moles",
+   "definicao": "Trepanação da lâmina ungueal para drenar hematoma subungueal doloroso.",
+   "indicacoes": [
+    "Hematoma subungueal doloroso e recente (< 48 h), com unha íntegra e presa."
+   ],
+   "contraindicacoes": [
+    "Lâmina ungueal fraturada ou descolada, lesão das bordas (pode requerer retirada da unha e reparo do leito)."
+   ],
+   "complicacoes": [
+    "Infecção, lesão do leito ungueal, queimadura (cauterizador)."
+   ],
+   "materiais": [
+    "Cautério de baixa temperatura (descartável) ou agulha 18G (girada como broca), clorexidina, gaze.",
+    "Radiografia se suspeita de fratura da falange distal."
+   ],
+   "anestesia": [
+    "Geralmente dispensável; bloqueio digital se paciente ansioso."
+   ],
+   "tecnica": [
+    "Antissepsia da unha.",
+    "Cautério: encostar perpendicularmente no centro do hematoma (ou em 2 pontos) até perfurar a lâmina (sensação de perda de resistência e saída de sangue).",
+    "Agulha 18G: girar entre os dedos com pressão leve até atravessar a unha.",
+    "Comprimir levemente para drenar; curativo."
+   ],
+   "pos": [
+    "Manter seco 24–48 h; retorno se sinais de infecção.",
+    "Fratura associada da falange distal (tufo) não requer antibiótico de rotina."
+   ],
+   "dicas": [
+    "O alívio da dor é imediato — se não houver, reavalie fratura ou lesão do leito."
+   ]
+  },
+  {
+   "titulo": "Retirada de corpo estranho de pele (anzol e farpas)",
+   "regiao": "Pele e partes moles",
+   "definicao": "Remoção de corpos estranhos superficiais de partes moles com técnica adequada ao objeto.",
+   "indicacoes": [
+    "Corpo estranho palpável ou visível, reativo (madeira, espinhos), doloroso ou com risco de infecção."
+   ],
+   "contraindicacoes": [
+    "Objetos profundos próximos a estruturas nobres, intra-articulares, em face/olho ou de difícil localização → especialista e imagem."
+   ],
+   "complicacoes": [
+    "Fragmentação e retenção parcial, infecção, lesão de nervo/tendão."
+   ],
+   "materiais": [
+    "Lidocaína 1%, agulhas 18G e 25G, bisturi 11, pinça fina, alicate cortador (anzol), fio ou cordão (técnica do fio), USG (madeira e vidro)."
+   ],
+   "anestesia": [
+    "Lidocaína 1% 2–5 mL infiltrada ao redor; bloqueio digital nos dedos."
+   ],
+   "tecnica": [
+    "Localizar: RX para metal e vidro (> 2 mm); USG para madeira, espinhos e plástico.",
+    "Farpa superficial: incisão linear sobre o eixo do objeto e remoção com pinça, sem fragmentar.",
+    "Anzol — técnica do fio (string-yank): passar um fio na curva do anzol, pressionar a haste para baixo (desengata a farpa) e puxar o fio rapidamente paralelo à haste.",
+    "Anzol — técnica do avanço e corte: avançar a ponta até atravessar a pele, cortar a ponta com a farpa com alicate e retirar o restante pelo caminho de entrada.",
+    "Anzol — técnica da agulha: introduzir agulha 18G ao longo do trajeto, cobrir a farpa com o bisel e retirar juntos.",
+    "Irrigar o trajeto."
+   ],
+   "pos": [
+    "Profilaxia do tétano; antibiótico se contaminação importante (anzol em ambiente marinho: considerar cobertura para Vibrio — ex.: doxiciclina)."
+   ],
+   "dicas": [
+    "Corpos estranhos de madeira não aparecem no RX: use o USG."
+   ]
+  },
+  {
+   "titulo": "Escarotomia",
+   "regiao": "Pele e partes moles",
+   "definicao": "Incisão da escara de queimadura de espessura total para liberar a constrição circunferencial e restaurar a perfusão distal ou a expansibilidade torácica.",
+   "indicacoes": [
+    "Queimadura circunferencial de espessura total em membro com sinais de comprometimento circulatório (dor, parestesia, enchimento capilar lento, perda de Doppler, pressão compartimental elevada).",
+    "Queimadura circunferencial do tórax/abdome com restrição ventilatória (pressão de pico crescente, hipercapnia)."
+   ],
+   "contraindicacoes": [
+    "Queimaduras não circunferenciais ou de espessura parcial sem comprometimento (avaliação especializada)."
+   ],
+   "complicacoes": [
+    "Sangramento, infecção, lesão de nervos e vasos superficiais (ulnar no cotovelo, fibular na cabeça da fíbula), descompressão inadequada."
+   ],
+   "materiais": [
+    "Bisturi elétrico (preferencial) ou lâmina 10/15, pinças, compressas, material hemostático, curativos."
+   ],
+   "anestesia": [
+    "A escara de espessura total é insensível, mas as bordas não: analgesia sistêmica (morfina 0,1 mg/kg IV ou cetamina 0,3–0,5 mg/kg) e lidocaína local nas bordas."
+   ],
+   "tecnica": [
+    "Em conjunto com o centro de queimados, idealmente.",
+    "Membros: incisões mediolateral e mediomedial ao longo de todo o segmento acometido, estendendo-se 1 cm além da área queimada, com o membro em posição anatômica.",
+    "Profundidade: apenas através da escara até o subcutâneo (as bordas se afastam).",
+    "Mão: incisões dorsais entre os metacarpos e mediolaterais nos dedos (lado não dominante de preensão).",
+    "Tórax: incisões bilaterais nas linhas axilares anteriores, unidas por uma incisão transversal subcostal (formato de escudo).",
+    "Reavaliar a perfusão; se persistir, investigar síndrome compartimental (fasciotomia)."
+   ],
+   "pos": [
+    "Curativos com antimicrobiano tópico; elevação do membro; monitorar perfusão horária."
+   ],
+   "dicas": [
+    "Escarotomia não é fasciotomia: lesões elétricas e esmagamentos geralmente precisam de fasciotomia."
+   ]
+  },
+  {
+   "titulo": "Biópsia de pele por punch",
+   "regiao": "Pele e partes moles",
+   "definicao": "Retirada de cilindro de pele de espessura total com instrumento circular cortante (punch) para diagnóstico histopatológico.",
+   "indicacoes": [
+    "Lesões cutâneas inflamatórias, infecciosas ou neoplásicas de diagnóstico incerto.",
+    "Lesões pigmentadas pequenas (excisão total); vasculites (lesões de 24–48 h)."
+   ],
+   "contraindicacoes": [
+    "Suspeita de melanoma em lesão grande (preferir biópsia excisional com margem estreita).",
+    "Infecção local, coagulopatia grave (relativa)."
+   ],
+   "complicacoes": [
+    "Sangramento, infecção, cicatriz, lesão de estruturas subjacentes (face, dorso da mão, sobre nervos superficiais)."
+   ],
+   "materiais": [
+    "Punch descartável de 3–6 mm (4 mm é o padrão), lidocaína 1% com adrenalina, agulha 30G, pinça fina, tesoura Íris, frasco com formol 10% (ou SF para imunofluorescência/cultura), fio nylon 4-0/5-0."
+   ],
+   "anestesia": [
+    "Lidocaína 1% com adrenalina: 1–2 mL intradérmica."
+   ],
+   "tecnica": [
+    "Escolher a área mais representativa (borda ativa; para bolhas, a borda da bolha com pele perilesional).",
+    "Antissepsia e anestesia.",
+    "Esticar a pele perpendicularmente às linhas de tensão (gera defeito elíptico mais fácil de suturar).",
+    "Girar o punch com pressão firme até o subcutâneo (sensação de perda de resistência).",
+    "Elevar o cilindro delicadamente pela base (não esmagar com a pinça) e cortar na base com tesoura.",
+    "Colocar no fixador adequado; hemostasia com compressão; 1–2 pontos simples (punch ≥ 4 mm)."
+   ],
+   "pos": [
+    "Retirada dos pontos conforme a região; informar o patologista sobre a hipótese clínica."
+   ],
+   "dicas": [
+    "Vasculite e paniculite precisam de amostra profunda (punch ≥ 4–6 mm ou incisional)."
+   ]
+  },
+  {
+   "titulo": "Artrocentese do joelho",
+   "regiao": "Musculoesquelético",
+   "definicao": "Punção da articulação do joelho para aspiração de líquido sinovial (diagnóstico de artrite séptica, cristais, hemartrose) ou infiltração terapêutica.",
+   "indicacoes": [
+    "Monoartrite aguda (excluir artrite séptica e gota/pseudogota).",
+    "Derrame volumoso doloroso, hemartrose tensa (alívio).",
+    "Infiltração de corticoide ou anestésico."
+   ],
+   "contraindicacoes": [
+    "Celulite, psoríase ou infecção da pele sobre o local de punção.",
+    "Prótese articular (fazer com ortopedia), bacteremia (relativa para infiltração).",
+    "Coagulopatia grave e anticoagulação não são contraindicações absolutas (agulha fina, compressão)."
+   ],
+   "complicacoes": [
+    "Infecção iatrogênica (rara: < 1/10.000), hemartrose, lesão de cartilagem, reação vasovagal.",
+    "Corticoide: artrite por cristais pós-injeção, atrofia cutânea, hiperglicemia transitória."
+   ],
+   "materiais": [
+    "Clorexidina, luvas estéreis, campos.",
+    "Lidocaína 1%, agulha 25G (pele) e agulha 18–20G × 40 mm (aspiração), seringa de 20–60 mL, torneira de 3 vias.",
+    "Tubos: EDTA/heparina (celularidade), estéril/frasco de hemocultura (Gram e cultura), seco (cristais — análise a fresco em até 1 h).",
+    "Infiltração: triancinolona hexacetonida 40 mg ou metilprednisolona acetato 40–80 mg + lidocaína 1% 2–4 mL."
+   ],
+   "anestesia": [
+    "Lidocaína 1%: 2–5 mL na pele e cápsula."
+   ],
+   "tecnica": [
+    "Decúbito dorsal com o joelho estendido e o quadríceps relaxado (ou com coxim sob o joelho em flexão de 15–20°).",
+    "Abordagem suprapatelar lateral (preferida): ponto 1 cm lateral e 1 cm superior ao polo superolateral da patela.",
+    "Antissepsia, anestesia.",
+    "Inserir a agulha 18G apontando para o espaço entre a patela e o fêmur (direção medial e levemente inferior), aspirando continuamente.",
+    "Comprimir o recesso suprapatelar com a outra mão (ordenhar o líquido para o ponto de punção).",
+    "Aspirar todo o líquido possível; trocar a seringa mantendo a agulha pela torneira.",
+    "Infiltração: após aspirar, injetar o corticoide pela mesma agulha.",
+    "Curativo; mobilizar o joelho."
+   ],
+   "pos": [
+    "Líquido sinovial: > 50.000 leucócitos/mm³ com > 90% de neutrófilos sugere artrite séptica (Gram/cultura); cristais de urato (agulha, birrefringência negativa) ou pirofosfato de cálcio (romboides, positiva).",
+    "Após infiltração: repouso relativo 24–48 h."
+   ],
+   "dicas": [
+    "A presença de cristais não exclui infecção: aguarde a cultura se o quadro for sugestivo."
+   ]
+  },
+  {
+   "titulo": "Redução de luxação anterior do ombro",
+   "regiao": "Musculoesquelético",
+   "definicao": "Redução fechada da cabeça umeral deslocada anteriormente em relação à glenoide (95% das luxações de ombro).",
+   "indicacoes": [
+    "Luxação anterior glenoumeral confirmada (clínica + radiografia pré-redução, especialmente no 1º episódio ou trauma de alta energia)."
+   ],
+   "contraindicacoes": [
+    "Fratura-luxação com fratura do colo umeral (redução cirúrgica/ortopedia).",
+    "Luxação com lesão vascular (urgência ortopédica/vascular)."
+   ],
+   "complicacoes": [
+    "Fratura iatrogênica, lesão do nervo axilar, lesão do manguito rotador, falha da redução, recidiva."
+   ],
+   "materiais": [
+    "Analgesia e sedação, monitorização, lençol (tração-contratração), tipoia."
+   ],
+   "anestesia": [
+    "Sem sedação, muitas técnicas funcionam (Cunningham, rotação externa) em pacientes colaborativos.",
+    "Lidocaína intra-articular: 20 mL de lidocaína 1% com agulha 20G 2 cm abaixo da borda lateral do acrômio (aguardar 15 min).",
+    "Sedação: propofol 0,5–1 mg/kg + fentanil 0,5–1 mcg/kg, ou cetamina 1 mg/kg IV."
+   ],
+   "tecnica": [
+    "Avaliar e documentar pulsos e sensibilidade na região deltoide (nervo axilar) antes e depois.",
+    "Rotação externa (Hennepin): paciente sentado ou deitado, braço aduzido e cotovelo a 90°; rodar lentamente o antebraço externamente (5–10 min, parando se houver espasmo) até 70–110°, quando costuma reduzir.",
+    "Manobra de Cunningham (sem sedação): paciente sentado, mão do lado afetado no ombro do médico; massagear trapézio, deltoide e bíceps enquanto o paciente relaxa os ombros (encolher para trás).",
+    "FARES: tração longitudinal com o braço estendido e oscilações verticais (5 cm, 2–3 por s) enquanto abduz progressivamente; em 90° acrescentar rotação externa.",
+    "Stimson: decúbito ventral com o braço pendente e peso de 2–5 kg no punho por 20–30 min.",
+    "Tração-contratração: tração axial no membro com lençol na axila exercendo contratração (último recurso; risco de lesão).",
+    "Sinal de redução: \"clunk\", retorno do contorno arredondado do ombro e capacidade de tocar o ombro oposto."
+   ],
+   "pos": [
+    "Radiografia pós-redução (AP e axilar/Y); reavaliar neurovascular.",
+    "Tipoia por 1–3 semanas (menos em idosos para evitar rigidez); ortopedia ambulatorial."
+   ],
+   "dicas": [
+    "Rodar lentamente: a pressa provoca espasmo; a paciência é a melhor anestesia."
+   ]
+  },
+  {
+   "titulo": "Redução de pronação dolorosa (subluxação da cabeça do rádio)",
+   "regiao": "Musculoesquelético",
+   "definicao": "Redução do ligamento anular deslocado sobre a cabeça do rádio em crianças pequenas (\"cotovelo de babá\").",
+   "indicacoes": [
+    "Criança de 1–5 anos que deixou de usar o braço após tração longitudinal, segurando-o junto ao corpo, em pronação e leve flexão, sem edema ou deformidade."
+   ],
+   "contraindicacoes": [
+    "Mecanismo de queda/trauma direto, edema, equimose, dor à palpação óssea (fazer radiografia antes para excluir fratura)."
+   ],
+   "complicacoes": [
+    "Falha de redução, recidiva; fratura não diagnosticada."
+   ],
+   "materiais": [
+    "Nenhum (avaliação clínica)."
+   ],
+   "tecnica": [
+    "Hiperpronação (preferida, mais eficaz): segurar o cotovelo com o polegar sobre a cabeça do rádio; com a outra mão, pronar forçadamente o antebraço.",
+    "Supinação-flexão: supinar o antebraço e, em seguida, fletir totalmente o cotovelo.",
+    "Sente-se um clique sobre a cabeça do rádio.",
+    "Observar por 10–15 min: a criança volta a usar o braço (pegar um brinquedo acima da cabeça).",
+    "Falha: repetir ou alternar a técnica; após 2–3 falhas, radiografia."
+   ],
+   "pos": [
+    "Não necessita de imobilização; orientar os pais a evitar tração pelas mãos."
+   ],
+   "dicas": [
+    "Ofereça um adesivo ou brinquedo após 10 min para testar o uso do braço."
+   ]
+  },
+  {
+   "titulo": "Redução de luxação interfalângica dos dedos",
+   "regiao": "Musculoesquelético",
+   "definicao": "Redução fechada de luxação dorsal da articulação interfalângica proximal (IFP) ou distal, lesão comum em esportes com bola.",
+   "indicacoes": [
+    "Luxação dorsal da IFP/IFD sem fratura significativa ou ferida aberta."
+   ],
+   "contraindicacoes": [
+    "Luxação exposta (lavagem e antibiótico; redução com ortopedia), fratura-luxação instável, luxação volar (lesão da banda central — maior chance de cirurgia), irredutibilidade (interposição da placa volar)."
+   ],
+   "complicacoes": [
+    "Instabilidade, rigidez, deformidade em botoeira ou pescoço de cisne, fratura iatrogênica."
+   ],
+   "materiais": [
+    "Bloqueio digital, tala de alumínio ou esparadrapo (buddy taping)."
+   ],
+   "anestesia": [
+    "Bloqueio digital: lidocaína 1–2% 2–3 mL."
+   ],
+   "tecnica": [
+    "Radiografia pré-redução (frente e perfil).",
+    "Bloqueio digital.",
+    "Hiperestender levemente a falange luxada, aplicar tração longitudinal e empurrar a base da falange distal para volar (sobre a cabeça da falange proximal), depois fletir.",
+    "Testar a estabilidade ativa e passiva (flexão-extensão completa).",
+    "Radiografia pós-redução."
+   ],
+   "pos": [
+    "Imobilização: esparadrapo ao dedo vizinho (buddy taping) por 3–6 semanas ou tala em leve flexão (IFP 20–30°) por 1–2 semanas para luxações instáveis; mobilização precoce.",
+    "Encaminhar à ortopedia/cirurgia de mão."
+   ],
+   "dicas": [
+    "Não imobilize a IFP em extensão total por longo tempo: rigidez é a complicação mais comum."
+   ]
+  },
+  {
+   "titulo": "Imobilização com tala gessada",
+   "regiao": "Musculoesquelético",
+   "definicao": "Confecção de tala (goteira) de gesso ou fibra para imobilização provisória de fraturas, luxações reduzidas e entorses graves, permitindo acomodar o edema.",
+   "indicacoes": [
+    "Fraturas e entorses agudas antes da avaliação definitiva (gesso circular).",
+    "Imobilização após redução de fraturas/luxações."
+   ],
+   "contraindicacoes": [
+    "Feridas abertas não tratadas, síndrome compartimental (fasciotomia), lesões que exigem cirurgia de urgência."
+   ],
+   "complicacoes": [
+    "Síndrome compartimental (tala apertada ou edema), úlceras de pressão, lesão nervosa (fibular na cabeça da fíbula), queimadura térmica (água quente/espessura excessiva), rigidez."
+   ],
+   "materiais": [
+    "Ataduras gessadas ou tala de fibra (comprimentos: membro superior 10–15 cm de largura; membro inferior 15–20 cm).",
+    "Malha tubular, algodão ortopédico (2–3 camadas), atadura de crepe, água em temperatura ambiente, tesoura.",
+    "Espessura: membro superior 8–10 camadas; membro inferior 12–15 camadas."
+   ],
+   "tecnica": [
+    "Avaliar e documentar o status neurovascular.",
+    "Medir a tala no membro contralateral; posicionar o membro em posição funcional.",
+    "Malha tubular e algodão (camada extra nas proeminências ósseas).",
+    "Molhar o gesso (água fria/morna — nunca quente), retirar o excesso e alisar as camadas.",
+    "Aplicar a tala e moldar com as palmas (sem pontas de dedo); fixar com atadura de crepe sem apertar.",
+    "Exemplos: antebraquiopalmar volar (fratura distal do rádio, punho a 20° de extensão); pinça de confeiteiro (sugar-tong) para rádio distal instável; tala ulnar (fraturas do 4º/5º metacarpo, MF a 70–90°); suropodálica posterior (tornozelo a 90°); inguinopodálica posterior (joelho/tíbia)."
+   ],
+   "pos": [
+    "Elevar o membro, mobilizar os dedos, gelo sobre a tala.",
+    "Orientar sinais de alarme: dor desproporcional, dormência, palidez, edema progressivo dos dedos → retorno imediato.",
+    "Retorno à ortopedia em 5–7 dias."
+   ],
+   "dicas": [
+    "Dor que piora com estiramento passivo dos dedos = síndrome compartimental até prova em contrário: afrouxe tudo."
+   ]
+  },
+  {
+   "titulo": "Bloqueio de hematoma (fratura distal do rádio)",
+   "regiao": "Musculoesquelético",
+   "definicao": "Injeção de anestésico local diretamente no hematoma da fratura para analgesia durante a redução fechada.",
+   "indicacoes": [
+    "Redução de fratura distal do rádio (Colles/Smith) no pronto-socorro."
+   ],
+   "contraindicacoes": [
+    "Fratura exposta, infecção cutânea local, alergia ao anestésico."
+   ],
+   "complicacoes": [
+    "Analgesia insuficiente, conversão teórica de fratura fechada em exposta (infecção — rara), toxicidade sistêmica (raro)."
+   ],
+   "materiais": [
+    "Lidocaína 1–2% sem adrenalina, seringa 10 mL, agulha 21–22G, clorexidina."
+   ],
+   "anestesia": [
+    "Lidocaína 2%: 5–10 mL no hematoma (adulto; máx. 4,5 mg/kg). Bupivacaína 0,25% 5–10 mL prolonga a analgesia."
+   ],
+   "tecnica": [
+    "Localizar o traço de fratura dorsalmente pela radiografia e palpação (degrau).",
+    "Antissepsia.",
+    "Inserir a agulha no dorso do punho sobre a fratura, aspirando até refluxo de sangue escuro (confirma o hematoma).",
+    "Injetar lentamente o anestésico; algumas gotas também no estiloide ulnar se fraturado.",
+    "Aguardar 10–15 min antes da redução (tração longitudinal, desimpactação e correção do desvio)."
+   ],
+   "pos": [
+    "Tala pós-redução, radiografia de controle e reavaliação neurovascular (nervo mediano)."
+   ],
+   "dicas": [
+    "Sem aspirar sangue, o anestésico não está no hematoma: reposicione."
+   ]
+  },
+  {
+   "titulo": "Bloqueio do compartimento da fáscia ilíaca",
+   "regiao": "Musculoesquelético",
+   "definicao": "Bloqueio regional com grande volume de anestésico abaixo da fáscia ilíaca, atingindo os nervos femoral e cutâneo femoral lateral, para analgesia de fraturas do quadril e do fêmur.",
+   "indicacoes": [
+    "Fratura de colo/transtrocantérica do fêmur e fratura diafisária do fêmur (analgesia no pronto-socorro, reduz opioides e delirium em idosos)."
+   ],
+   "contraindicacoes": [
+    "Infecção local, enxerto/cirurgia vascular femoral prévia, alergia, recusa.",
+    "Coagulopatia grave (relativa: bloqueio superficial e compressível)."
+   ],
+   "complicacoes": [
+    "Toxicidade sistêmica de anestésico local (convulsão, arritmia — ter emulsão lipídica 20%), punção vascular, falha de bloqueio, lesão nervosa (rara)."
+   ],
+   "materiais": [
+    "USG linear, agulha de bloqueio 20–22G × 50–100 mm (ponta romba), extensor, clorexidina, luvas.",
+    "Bupivacaína 0,25% ou ropivacaína 0,2–0,375%; emulsão lipídica 20% disponível."
+   ],
+   "anestesia": [
+    "Volume 30–40 mL: ex. ropivacaína 0,375% 30 mL (112 mg) ou bupivacaína 0,25% 30–40 mL (75–100 mg). Doses máximas: bupivacaína 2,5 mg/kg; ropivacaína 3 mg/kg; lidocaína 4,5 mg/kg.",
+    "Toxicidade: emulsão lipídica 20% 1,5 mL/kg em bolus, depois 0,25 mL/kg/min."
+   ],
+   "tecnica": [
+    "Monitorização (SpO₂, ECG, PA); decúbito dorsal.",
+    "Linha entre a espinha ilíaca anterossuperior e o tubérculo púbico: dividir em terços; ponto 1 cm abaixo da junção do terço lateral com o médio (técnica infrainguinal sem USG — \"duplo clique\" ao atravessar a fáscia lata e a fáscia ilíaca).",
+    "Guiado por USG (preferido): transdutor no eixo transverso abaixo do ligamento inguinal; identificar artéria femoral (medial), músculo iliopsoas e a fáscia ilíaca (linha hiperecoica sobre o iliopsoas).",
+    "Inserir em plano, de lateral para medial, até atravessar a fáscia ilíaca; aspirar e injetar 5 mL observando a fáscia descolar do músculo em direção medial.",
+    "Injetar o restante em alíquotas de 5 mL, aspirando entre elas.",
+    "Avaliar a analgesia em 15–30 min."
+   ],
+   "pos": [
+    "Monitorar por 30–60 min (toxicidade); risco de queda (bloqueio motor do quadríceps)."
+   ],
+   "dicas": [
+    "A distribuição em direção ao nervo femoral (medial) e sob a fáscia é o sinal de sucesso; se o anestésico ficar acima da fáscia, reposicione."
+   ]
+  },
+  {
+   "titulo": "Sedação e analgesia para procedimentos",
+   "regiao": "Analgesia e sedação",
+   "definicao": "Administração de sedativos e analgésicos para permitir procedimentos dolorosos ou desconfortáveis mantendo, idealmente, ventilação espontânea e reflexos de proteção.",
+   "indicacoes": [
+    "Redução de fraturas e luxações, cardioversão elétrica, drenagem de abscessos grandes, suturas complexas em crianças, exames de imagem em pacientes agitados."
+   ],
+   "contraindicacoes": [
+    "Via aérea difícil prevista sem equipe e material de via aérea avançada.",
+    "ASA ≥ IV (avaliar ambiente mais controlado), instabilidade hemodinâmica não corrigida.",
+    "Jejum não é obrigatório na urgência, mas pesar o risco de broncoaspiração.",
+    "Cetamina: < 3 meses, psicose ativa; cautela em hipertensão grave/doença coronariana."
+   ],
+   "complicacoes": [
+    "Depressão respiratória, apneia, obstrução de via aérea, laringoespasmo (cetamina), hipotensão (propofol), vômitos, agitação na emergência (cetamina), broncoaspiração."
+   ],
+   "materiais": [
+    "Monitorização contínua: SpO₂, capnografia, PA, ECG.",
+    "Oxigênio, aspirador, bolsa-válvula-máscara, cânulas, material de intubação, acesso venoso.",
+    "Antagonistas: naloxona 0,4 mg/mL e flumazenil 0,1 mg/mL.",
+    "Profissional dedicado exclusivamente à sedação e monitorização."
+   ],
+   "anestesia": [
+    "Cetamina (dissociativa; mantém reflexos): 1–1,5 mg/kg IV em 30–60 s (+ 0,5 mg/kg se necessário); IM 4–5 mg/kg.",
+    "Propofol: 0,5–1 mg/kg IV, depois 0,25–0,5 mg/kg a cada 1–3 min (cautela: apneia/hipotensão).",
+    "Cetofol (cetamina + propofol 1:1): 0,5 mg/kg de cada.",
+    "Etomidato: 0,1–0,15 mg/kg IV (cardioversão, instáveis; mioclonias).",
+    "Midazolam: 0,02–0,05 mg/kg IV (máx. 2–2,5 mg por dose, titular a cada 2–3 min); intranasal 0,3–0,5 mg/kg (máx. 10 mg) em crianças.",
+    "Fentanil: 0,5–1 mcg/kg IV (titular a cada 3–5 min); intranasal 1,5 mcg/kg.",
+    "Dexmedetomidina: 0,5–1 mcg/kg em 10 min, depois 0,2–0,7 mcg/kg/h (sedação leve, sem depressão respiratória).",
+    "Reversão: naloxona 0,04–0,1 mg IV titulada (até 0,4 mg); flumazenil 0,2 mg IV (repetir até 1 mg; evitar em usuários crônicos de benzodiazepínicos)."
+   ],
+   "tecnica": [
+    "Avaliar: ASA, via aérea (Mallampati, abertura de boca, pescoço), jejum, alergias; obter consentimento.",
+    "Escolher o fármaco conforme o procedimento (dor intensa e curta: cetamina ou cetofol; sem dor e curto: propofol/etomidato; ansiólise: midazolam).",
+    "Pré-oxigenar; posicionar com cabeceira elevada se possível.",
+    "Titular doses pequenas até o nível desejado; registrar sinais vitais a cada 5 min.",
+    "Intervir precocemente: elevação do mento, anteriorização da mandíbula, cânulas, ventilação com bolsa.",
+    "Laringoespasmo (cetamina): pressão no ponto de Larson, CPAP com bolsa; se refratário, succinilcolina 0,1–0,5 mg/kg (ou dose de intubação)."
+   ],
+   "pos": [
+    "Recuperação monitorizada até o retorno ao estado basal (escala de Aldrete ≥ 9).",
+    "Alta acompanhado, sem dirigir por 24 h."
+   ],
+   "dicas": [
+    "A capnografia detecta hipoventilação minutos antes da queda de SpO₂ — especialmente com O₂ suplementar."
+   ]
+  },
+  {
+   "titulo": "Tamponamento nasal anterior (epistaxe)",
+   "regiao": "Cabeça e pescoço",
+   "definicao": "Controle de epistaxe anterior por compressão, cauterização ou tampão intranasal.",
+   "indicacoes": [
+    "Epistaxe anterior persistente após 10–15 min de compressão digital contínua."
+   ],
+   "contraindicacoes": [
+    "Fratura de base de crânio suspeita (cuidado com material intranasal), epistaxe posterior (necessita tamponamento posterior/balão e otorrino)."
+   ],
+   "complicacoes": [
+    "Sinusite, otite, necrose de septo/asa nasal, deslocamento posterior do tampão com obstrução de via aérea, síndrome do choque tóxico (rara), reação vagal."
+   ],
+   "materiais": [
+    "Fotóforo/espéculo nasal, aspirador com ponta de Frazier, cuba rim, avental e proteção ocular.",
+    "Algodão embebido em vasoconstritor (oximetazolina 0,05% ou adrenalina 1:10.000) + lidocaína 2–4% tópica.",
+    "Bastão de nitrato de prata.",
+    "Tampão de esponja expansível (Merocel 8–10 cm) ou cateter balão anterior (Rapid Rhino); gaze vaselinada em fita (alternativa).",
+    "Ácido tranexâmico 500 mg/5 mL (tópico — embeber algodão)."
+   ],
+   "anestesia": [
+    "Algodão com lidocaína 2–4% + vasoconstritor por 10 min."
+   ],
+   "tecnica": [
+    "Paciente sentado inclinado para frente; compressão firme da porção mole do nariz por 10–15 min sem soltar; gelo na nuca/região.",
+    "Assoar para retirar coágulos; aplicar spray de oximetazolina; nova compressão.",
+    "Avaliar PA e anticoagulação/coagulopatia.",
+    "Inspecionar com espéculo: ponto sangrante no plexo de Kiesselbach (septo anterior) → cauterizar com nitrato de prata por 5–10 s, do redor para o centro, somente de um lado do septo (risco de perfuração).",
+    "Alternativa: algodão embebido em ácido tranexâmico por 10 min.",
+    "Persistência: tampão de Merocel lubrificado, introduzido paralelo ao assoalho nasal (horizontalmente, não para cima) em toda a extensão; hidratar com 5–10 mL de SF para expandir.",
+    "Balão anterior: imergir em água, inserir ao longo do assoalho e insuflar com ar até ficar firme.",
+    "Observar 15–30 min a orofaringe (sangramento posterior persistente → tamponamento posterior/otorrino)."
+   ],
+   "pos": [
+    "Retirar o tampão em 24–72 h (otorrino); antibiótico profilático não é rotineiro.",
+    "Orientar umidificação nasal (SF, vaselina), evitar assoar e esforço."
+   ],
+   "dicas": [
+    "Compressão no lugar errado (osso nasal) é a causa mais comum de falha: comprima as asas nasais."
+   ]
+  },
+  {
+   "titulo": "Remoção de corpo estranho de ouvido e nariz",
+   "regiao": "Cabeça e pescoço",
+   "definicao": "Retirada de objetos introduzidos no conduto auditivo externo ou na fossa nasal, frequente em crianças.",
+   "indicacoes": [
+    "Corpo estranho visível em conduto auditivo ou narina anterior.",
+    "Bateria de botão em nariz/ouvido = urgência (necrose em horas)."
+   ],
+   "contraindicacoes": [
+    "Objeto posterior, impactado, com lesão timpânica ou paciente não colaborativo → otorrino/sedação.",
+    "Irrigação contraindicada: perfuração timpânica, bateria, materiais orgânicos que incham (sementes, feijão)."
+   ],
+   "complicacoes": [
+    "Lesão do conduto (sangramento), perfuração timpânica, aspiração de corpo estranho nasal (via aérea), deslocamento posterior."
+   ],
+   "materiais": [
+    "Fotóforo, otoscópio, espéculo nasal, pinça jacaré (Hartmann), gancho rombo/cureta de cerúmen, cateter de aspiração fino.",
+    "Seringa de 20 mL com cateter 18–20G (irrigação com água morna), lidocaína 2% (insetos), oximetazolina, sonda de Foley 6–8 Fr (técnica do balão)."
+   ],
+   "anestesia": [
+    "Insetos vivos no ouvido: instilar lidocaína 2% ou óleo mineral para imobilizar antes da retirada.",
+    "Nariz: vasoconstritor + lidocaína tópica."
+   ],
+   "tecnica": [
+    "Boa iluminação, contenção adequada da criança (lençol ou colo dos pais).",
+    "Ouvido: objetos rígidos esféricos → gancho rombo passado além do objeto e puxado para fora (a pinça pode empurrar); objetos irregulares/macios → pinça jacaré; irrigação com água morna direcionada à parede superior do conduto (sem perfuração/bateria).",
+    "Nariz — \"beijo da mãe\" (pressão positiva): ocluir a narina contralateral e a mãe sopra firmemente na boca da criança.",
+    "Nariz — insuflar ar por bolsa-válvula (máscara sobre a boca, narina oposta ocluída).",
+    "Nariz — cateter de Foley 6–8 Fr passado além do objeto, insuflar 1–2 mL e tracionar.",
+    "Após a retirada, examinar ambas as narinas e os dois ouvidos (corpos estranhos múltiplos)."
+   ],
+   "pos": [
+    "Gotas otológicas antibióticas se lesão do conduto; retorno se otalgia ou secreção."
+   ],
+   "dicas": [
+    "Bateria de botão: remova imediatamente e não irrigue — a corrente provoca necrose em poucas horas."
+   ]
+  },
+  {
+   "titulo": "Irrigação ocular",
+   "regiao": "Cabeça e pescoço",
+   "definicao": "Lavagem copiosa da superfície ocular para remoção de substâncias químicas, emergência oftalmológica cujo prognóstico depende do início imediato.",
+   "indicacoes": [
+    "Queimadura química ocular (álcalis são mais graves que ácidos).",
+    "Corpos estranhos múltiplos não aderidos (areia, poeira)."
+   ],
+   "contraindicacoes": [
+    "Suspeita de perfuração do globo ocular (não comprimir, proteger com escudo rígido e encaminhar)."
+   ],
+   "complicacoes": [
+    "Abrasão corneana, desconforto; irrigação insuficiente."
+   ],
+   "materiais": [
+    "SF 0,9% ou Ringer lactato (1–2 L por olho, ou mais), equipo, lente de irrigação de Morgan (opcional), anestésico tópico (tetracaína/proximetacaína 0,5–1%), fita de pH, blefarostato ou afastador de pálpebras, cotonetes, fluoresceína."
+   ],
+   "anestesia": [
+    "Colírio anestésico (tetracaína 1% ou proximetacaína 0,5%), 1–2 gotas, repetir a cada 10–15 min se necessário."
+   ],
+   "tecnica": [
+    "Iniciar imediatamente (antes da história detalhada e da acuidade visual).",
+    "Instilar anestésico tópico; paciente deitado com a cabeça inclinada para o lado afetado.",
+    "Afastar as pálpebras e irrigar com fluxo contínuo do canto medial para o lateral, pedindo para o paciente olhar em todas as direções.",
+    "Everter a pálpebra superior e limpar os fórnices com cotonete úmido (partículas de cal/cimento).",
+    "Medir o pH do fundo de saco após 1–2 L e 5 min de pausa: continuar até pH 7,0–7,5.",
+    "Avaliar acuidade visual, fluoresceína (lesões epiteliais) e isquemia límbica."
+   ],
+   "pos": [
+    "Encaminhar com urgência à oftalmologia (queimaduras por álcali, opacidade de córnea, isquemia límbica).",
+    "Colírio antibiótico, cicloplégico e analgesia oral conforme orientação."
+   ],
+   "dicas": [
+    "Na queimadura química, irrigue com o que estiver disponível (até água da torneira): cada minuto conta."
+   ]
+  },
+  {
+   "titulo": "Cantotomia lateral e cantólise",
+   "regiao": "Cabeça e pescoço",
+   "definicao": "Secção do tendão cantal lateral para descompressão da órbita na síndrome compartimental orbitária (hematoma retrobulbar), salvando a visão.",
+   "indicacoes": [
+    "Síndrome compartimental orbitária (geralmente trauma) com perda visual aguda ou defeito pupilar aferente, proptose tensa, oftalmoplegia, pressão intraocular > 40 mmHg."
+   ],
+   "contraindicacoes": [
+    "Ruptura do globo ocular."
+   ],
+   "complicacoes": [
+    "Sangramento, lesão do globo, da glândula lacrimal ou do músculo reto lateral; infecção; ectrópio/deformidade cantal."
+   ],
+   "materiais": [
+    "Pinça hemostática reta (mosquito), tesoura reta romba (Íris/Stevens), pinça dente-de-rato, lidocaína 1% com adrenalina, agulha 27G, SF."
+   ],
+   "anestesia": [
+    "Lidocaína 1% com adrenalina 1–2 mL no canto lateral (sem penetrar a órbita)."
+   ],
+   "tecnica": [
+    "Antissepsia leve com SF/clorexidina aquosa (evitar soluções alcoólicas no olho).",
+    "Infiltrar o canto lateral.",
+    "Clampear com pinça hemostática o canto lateral horizontalmente até a borda orbitária por 1 min (hemostasia e marcação).",
+    "Cantotomia: incisão horizontal de 1–2 cm com a tesoura do canto lateral até a borda orbitária.",
+    "Cantólise inferior: tracionar a pálpebra inferior para frente, identificar o ramo inferior do tendão cantal (sente-se como uma corda) e seccioná-lo com a tesoura apontada para baixo e para trás, sem atingir o globo.",
+    "A pálpebra inferior deve ficar frouxa; se a pressão não ceder, cantólise superior.",
+    "Reavaliar acuidade visual, pupila e pressão intraocular."
+   ],
+   "pos": [
+    "Encaminhar imediatamente à oftalmologia; a ferida cicatriza por segunda intenção ou é reparada depois."
+   ],
+   "dicas": [
+    "A janela para salvar a visão é de cerca de 90–120 minutos: não atrase pela TC se a clínica for clara."
+   ]
+  },
+  {
+   "titulo": "Drenagem de abscesso periamigdaliano",
+   "regiao": "Cabeça e pescoço",
+   "definicao": "Punção aspirativa ou incisão do abscesso entre a cápsula amigdaliana e o músculo constritor superior da faringe.",
+   "indicacoes": [
+    "Abscesso periamigdaliano: odinofagia intensa, trismo, voz \"de batata quente\", abaulamento do palato mole com desvio da úvula para o lado oposto."
+   ],
+   "contraindicacoes": [
+    "Trismo grave impedindo exame/acesso, paciente não colaborativo (otorrino/centro cirúrgico).",
+    "Coagulopatia (relativa); suspeita de abscesso parafaríngeo/retrofaríngeo ou de aneurisma (TC)."
+   ],
+   "complicacoes": [
+    "Punção da artéria carótida interna (posterolateral), aspiração de sangue ou pus, sangramento, recidiva."
+   ],
+   "materiais": [
+    "Fotóforo, abaixador de língua, aspirador de Yankauer.",
+    "Lidocaína 10% spray e lidocaína 1–2% com adrenalina, seringa 10 mL, agulha 18G × 40 mm (com a ponta protegida: cortar a capa deixando 1 cm de agulha exposta).",
+    "Bisturi lâmina 11 ou 15 com proteção (fita deixando 1 cm), pinça hemostática curva."
+   ],
+   "anestesia": [
+    "Spray de lidocaína 10% na orofaringe + infiltração da mucosa com lidocaína 1–2% com adrenalina 1–2 mL.",
+    "Analgesia sistêmica (cetorolaco 30 mg IV ou opioide) e corticoide (dexametasona 10 mg IV) reduzem dor e trismo."
+   ],
+   "tecnica": [
+    "Paciente sentado com a cabeça apoiada; USG intraoral ajuda a localizar.",
+    "Punção aspirativa: inserir a agulha protegida no ponto de maior flutuação (geralmente polo superior, acima da amígdala), no máximo 1 cm de profundidade, sem direcionar lateralmente; aspirar.",
+    "Se não houver pus, tentar mais inferiormente (polo médio e inferior).",
+    "Incisão (alternativa): incisão de 1 cm na mucosa no ponto de flutuação, dilatação romba com pinça curva e aspiração.",
+    "Aspirar o pus continuamente com Yankauer."
+   ],
+   "pos": [
+    "Antibiótico: amoxicilina-clavulanato 875/125 mg 12/12 h ou clindamicina 300–450 mg 6/6 h por 10–14 dias (IV se intolerância oral).",
+    "Analgésicos, hidratação; retorno em 24 h; encaminhar à otorrino (recidivas → amigdalectomia)."
+   ],
+   "dicas": [
+    "Nunca ultrapasse 1 cm de profundidade nem direcione lateralmente: a carótida interna fica 2,5 cm posterolateral à amígdala."
+   ]
+  },
+  {
+   "titulo": "Redução de luxação da articulação temporomandibular",
+   "regiao": "Cabeça e pescoço",
+   "definicao": "Redução manual do côndilo mandibular luxado anteriormente à eminência articular.",
+   "indicacoes": [
+    "Luxação anterior da ATM (boca aberta sem conseguir fechar, após bocejo, riso, vômito ou procedimento odontológico)."
+   ],
+   "contraindicacoes": [
+    "Fratura de mandíbula associada (radiografia se trauma)."
+   ],
+   "complicacoes": [
+    "Mordida no polegar do examinador, fratura, recidiva."
+   ],
+   "materiais": [
+    "Gazes para proteger os polegares, luvas, analgesia/relaxante."
+   ],
+   "anestesia": [
+    "Muitas vezes desnecessária; se espasmo: midazolam 1–2 mg IV ou bloqueio do nervo massetérico/ATM com lidocaína 1% 2 mL bilateral."
+   ],
+   "tecnica": [
+    "Paciente sentado com a cabeça apoiada na parede (occipício encostado); médico à frente.",
+    "Polegares protegidos com gaze sobre os molares inferiores (ou na face externa do ramo mandibular — técnica extraoral), demais dedos sob o ângulo da mandíbula.",
+    "Pressionar firmemente para baixo (desencaixar o côndilo da eminência) e depois para trás, enquanto os dedos elevam o mento.",
+    "Reduzir um lado por vez se bilateral.",
+    "Técnica extraoral (sem risco de mordida): pressão no processo coronoide deslocado de um lado para trás e no ângulo mandibular do outro para frente.",
+    "Técnica da espátula: apoiar a espátula sobre os molares e pedir para o paciente morder e rolar (provoca relaxamento reflexo)."
+   ],
+   "pos": [
+    "Orientar a evitar abertura bucal excessiva por 1–2 semanas (apoiar o queixo ao bocejar), dieta pastosa, AINE."
+   ],
+   "dicas": [
+    "Retire as mãos rapidamente ao sentir o encaixe: a mandíbula fecha com força."
+   ]
+  },
+  {
+   "titulo": "Parto vaginal assistido (apresentação cefálica)",
+   "regiao": "Obstetrícia e ginecologia",
+   "definicao": "Assistência ao período expulsivo, ao desprendimento fetal e à dequitação no parto vaginal espontâneo de feto único em apresentação cefálica.",
+   "indicacoes": [
+    "Trabalho de parto em período expulsivo (dilatação completa) — parto iminente no pronto-socorro ou maternidade."
+   ],
+   "contraindicacoes": [
+    "Situações que exigem cesariana: placenta prévia total, apresentação córnica, prolapso de cordão com feto vivo (posição genupeitoral e cesariana imediata), sofrimento fetal com parto distante."
+   ],
+   "complicacoes": [
+    "Laceração perineal, hemorragia pós-parto (atonia — principal), distocia de ombro, retenção placentária, inversão uterina (tração excessiva do cordão).",
+    "Neonatais: depressão respiratória, hipotermia."
+   ],
+   "materiais": [
+    "Kit de parto: luvas e campos estéreis, 2 pinças Kelly, tesoura (cordão), clamp umbilical, gazes, bacia para placenta.",
+    "Ocitocina 10 UI IM (ou 5–10 UI IV lenta), material de reanimação neonatal (berço aquecido, bolsa neonatal 240 mL, máscaras 0 e 1, aspirador), campos aquecidos.",
+    "Material de sutura (Vicryl rapid 2-0/3-0), lidocaína 1%."
+   ],
+   "anestesia": [
+    "Lidocaína 1% para episiotomia/sutura: 10–20 mL de infiltração perineal; bloqueio pudendo (10 mL de cada lado)."
+   ],
+   "tecnica": [
+    "Posição de escolha da mulher (semissentada, lateral, quatro apoios); incentivar puxos espontâneos.",
+    "Proteção perineal: compressas mornas no períneo; uma mão controla a deflexão da cabeça (evitar desprendimento explosivo), a outra apoia o períneo.",
+    "Episiotomia apenas seletiva (não de rotina): mediolateral a 60° da linha média, se necessário.",
+    "Após desprendimento da cabeça: verificar circular de cordão (afrouxar ou passar sobre a cabeça; se apertada, clampear e cortar) e aguardar a rotação externa.",
+    "Ombro anterior: tração suave para baixo; ombro posterior: tração para cima. Apoiar o corpo do RN.",
+    "RN vigoroso: colocar sobre o abdome da mãe (pele a pele), secar e cobrir; clampear o cordão após 1–3 min (clampeamento tardio).",
+    "RN não vigoroso (sem choro ou respiração, hipotônico): clampear e levar à reanimação neonatal.",
+    "Manejo ativo do 3º período: ocitocina 10 UI IM logo após o nascimento; tração controlada do cordão com contratração suprapúbica (manobra de Brandt-Andrews) após sinais de descolamento.",
+    "Examinar a placenta (integridade dos cotilédones e membranas) e o canal de parto; massagem uterina se útero amolecido."
+   ],
+   "pos": [
+    "Observar sangramento, tônus uterino e sinais vitais a cada 15 min na 1ª hora (4º período).",
+    "Hemorragia pós-parto: massagem uterina bimanual, ocitocina 20–40 UI em 500 mL de SF, ácido tranexâmico 1 g IV em até 3 h, misoprostol 800 mcg retal.",
+    "Amamentação na 1ª hora; vitamina K 1 mg IM no RN."
+   ],
+   "dicas": [
+    "Sangramento pós-parto: pense nos 4 T — Tônus, Trauma, Tecido (retenção), Trombina."
+   ]
+  },
+  {
+   "titulo": "Manobras para distocia de ombro",
+   "regiao": "Obstetrícia e ginecologia",
+   "definicao": "Sequência de manobras para liberar o ombro anterior impactado atrás da sínfise púbica após o desprendimento da cabeça fetal.",
+   "indicacoes": [
+    "Sinal da tartaruga (cabeça retrai contra o períneo) e falha do desprendimento dos ombros com tração suave."
+   ],
+   "contraindicacoes": [
+    "Nenhuma (emergência). Evitar tração forte da cabeça, pressão no fundo uterino e rotação do pescoço."
+   ],
+   "complicacoes": [
+    "Maternas: laceração perineal grave, hemorragia pós-parto.",
+    "Fetais: lesão do plexo braquial (Erb), fratura de clavícula/úmero, asfixia, óbito."
+   ],
+   "materiais": [
+    "Equipe (chamar ajuda: obstetra, neonatologista, anestesista), material de reanimação neonatal."
+   ],
+   "tecnica": [
+    "Anotar o horário do desprendimento da cabeça; chamar ajuda; NÃO tracionar com força, NÃO empurrar o fundo uterino.",
+    "1. McRoberts: hiperflexão das coxas sobre o abdome (2 assistentes) — resolve 40–50% dos casos.",
+    "2. Pressão suprapúbica: assistente pressiona acima do púbis, do lado do dorso fetal, empurrando o ombro anterior para baixo e para a linha média (contínua ou em pulsos, por 30 s).",
+    "3. Considerar episiotomia para ganhar espaço para as manobras internas.",
+    "4. Remoção do braço posterior: introduzir a mão pela concavidade sacral, fletir o cotovelo do feto e deslizar o braço posterior sobre o tórax para fora.",
+    "5. Manobras rotacionais (Rubin II e Woods): pressionar a face posterior do ombro anterior (aduzir) ou a face anterior do ombro posterior, girando o feto 180° como um parafuso.",
+    "6. Gaskin: posição de quatro apoios e tentar desprender o ombro posterior.",
+    "Últimos recursos: fratura intencional da clavícula, manobra de Zavanelli (recolocação da cabeça e cesariana), sinfisiotomia."
+   ],
+   "pos": [
+    "Reanimação neonatal, avaliação do plexo braquial, revisão do canal de parto, prevenção de hemorragia pós-parto.",
+    "Registrar detalhadamente as manobras e os tempos."
+   ],
+   "dicas": [
+    "Mnemônico ALEERTA: Ajuda, Levantar as pernas (McRoberts), Externa (pressão suprapúbica), Episiotomia, Remover o braço posterior, Toque para rotação interna, Alterar posição (quatro apoios)."
+   ]
+  },
+  {
+   "titulo": "Sutura de laceração perineal",
+   "regiao": "Obstetrícia e ginecologia",
+   "definicao": "Reparo das lacerações perineais de 1º e 2º grau (e da episiotomia) após o parto vaginal.",
+   "indicacoes": [
+    "Laceração de 1º grau com sangramento ou distorção anatômica; laceração de 2º grau; episiotomia."
+   ],
+   "contraindicacoes": [
+    "Lacerações de 3º e 4º grau (esfíncter anal e mucosa retal) → reparo por obstetra experiente em centro cirúrgico."
+   ],
+   "complicacoes": [
+    "Hematoma, infecção, deiscência, dispareunia, fístula retovaginal (ponto transfixando o reto)."
+   ],
+   "materiais": [
+    "Fio absorvível sintético de absorção rápida (Vicryl rapid 2-0 ou 3-0) com agulha cilíndrica 26–36 mm.",
+    "Porta-agulha, pinça, tesoura, gazes, tampão vaginal (contar e retirar), lidocaína 1%, agulha 21G."
+   ],
+   "anestesia": [
+    "Lidocaína 1%: 10–20 mL infiltrada nas bordas da laceração (máx. 4,5 mg/kg) ou bloqueio pudendo; usar a analgesia peridural se presente."
+   ],
+   "tecnica": [
+    "Posição de litotomia, boa iluminação; inspecionar e classificar a laceração (toque retal para avaliar o esfíncter).",
+    "Introduzir tampão vaginal com fio de reparo (contar gazes) para melhorar a visualização.",
+    "Mucosa vaginal: primeiro ponto 1 cm acima do ápice da laceração; sutura contínua (não ancorada) até o anel himenal.",
+    "Músculos perineais: pontos separados ou sutura contínua, aproximando os músculos sem deixar espaço morto.",
+    "Pele: sutura subcuticular (intradérmica) contínua — menos dor que pontos separados.",
+    "Retirar o tampão; toque retal para confirmar que nenhum ponto transfixou o reto; contar as gazes."
+   ],
+   "pos": [
+    "Analgesia (paracetamol, AINE), gelo nas primeiras 24 h, higiene com água; os pontos absorvem.",
+    "Reavaliar se dor intensa (hematoma)."
+   ],
+   "dicas": [
+    "Sempre faça o toque retal antes e depois: lesões de esfíncter não reconhecidas causam incontinência."
+   ]
+  },
+  {
+   "titulo": "Drenagem de abscesso da glândula de Bartholin",
+   "regiao": "Obstetrícia e ginecologia",
+   "definicao": "Incisão e drenagem do abscesso da glândula de Bartholin com colocação de cateter de Word para formar um trajeto epitelizado e prevenir recidiva.",
+   "indicacoes": [
+    "Abscesso de Bartholin sintomático e flutuante."
+   ],
+   "contraindicacoes": [
+    "Massa sólida ou mulher > 40 anos com massa persistente (biópsia: excluir carcinoma)."
+   ],
+   "complicacoes": [
+    "Recidiva (10–15% com cateter; mais sem ele), sangramento, celulite, dispareunia."
+   ],
+   "materiais": [
+    "Lidocaína 1–2% com adrenalina, bisturi lâmina 11, pinça hemostática fina, SF, cateter de Word 10 Fr (balão 2–3 mL) ou sonda de Foley 8–10 Fr, seringa com 2–3 mL de água, swab para cultura."
+   ],
+   "anestesia": [
+    "Lidocaína 1% com adrenalina 3–5 mL infiltrada na mucosa sobre o abscesso."
+   ],
+   "tecnica": [
+    "Posição de litotomia; antissepsia.",
+    "Incisão de 5 mm na face MUCOSA (interna) do vestíbulo, por fora do anel himenal, na altura do abscesso (não pela pele).",
+    "Drenar, coletar cultura (Neisseria/Chlamydia se risco), romper loculações com pinça.",
+    "Inserir o cateter de Word e insuflar o balão com 2–3 mL de água; a extremidade fica dentro da vagina.",
+    "Alternativa: marsupialização (sutura das bordas da cavidade à mucosa) — preferida em recidivas."
+   ],
+   "pos": [
+    "Manter o cateter 4 semanas; banhos de assento.",
+    "Antibiótico apenas se celulite ou IST (ex.: ceftriaxona + doxiciclina conforme cultura)."
+   ],
+   "dicas": [
+    "Incisões na face cutânea deixam fístula aparente e dolorosa: use sempre a face mucosa."
+   ]
+  },
+  {
+   "titulo": "Punção vesical suprapúbica em lactentes",
+   "regiao": "Pediatria e neonatal",
+   "definicao": "Aspiração de urina diretamente da bexiga por punção suprapúbica, padrão-ouro para urocultura em lactentes sem controle esfincteriano.",
+   "indicacoes": [
+    "Coleta de urina para cultura em lactentes < 2 anos com febre sem foco ou suspeita de ITU, quando a sondagem não é possível (fimose acentuada, sinéquia labial) ou como método preferencial."
+   ],
+   "contraindicacoes": [
+    "Bexiga vazia ao USG (micção < 1 h), distensão abdominal, malformações urogenitais/abdominais, infecção de pele local, coagulopatia."
+   ],
+   "complicacoes": [
+    "Hematúria microscópica transitória (comum), punção intestinal (rara), infecção de parede."
+   ],
+   "materiais": [
+    "USG (aumenta muito o sucesso), clorexidina aquosa, luvas estéreis, agulha 22–23G × 25–40 mm, seringa de 3–5 mL, frasco estéril."
+   ],
+   "anestesia": [
+    "EMLA 60 min antes ou lidocaína 1% 0,5 mL subcutânea; sacarose oral 24% 0,5–2 mL e amamentação/sucção não nutritiva."
+   ],
+   "tecnica": [
+    "Confirmar volume vesical ao USG (diâmetro anteroposterior ≥ 2 cm); aguardar 1 h após a última micção ou hidratar.",
+    "Decúbito dorsal em posição de rã; assistente ocluindo o pênis ou a uretra feminina (evita micção reflexa).",
+    "Antissepsia da região suprapúbica.",
+    "Ponto: linha média, 1–2 cm acima da sínfise púbica.",
+    "Inserir a agulha perpendicularmente (ou 10–20° em direção cefálica), aspirando suavemente, até 2–3 cm; obter urina.",
+    "Retirar e comprimir; enviar ao laboratório."
+   ],
+   "pos": [
+    "Qualquer crescimento bacteriano de uropatógeno é significativo na punção suprapúbica."
+   ],
+   "dicas": [
+    "Sem USG, a taxa de sucesso cai para cerca de 50%: use a sondagem vesical se o USG não estiver disponível."
+   ]
+  },
+  {
+   "titulo": "Intubação traqueal em pediatria e neonatologia",
+   "regiao": "Pediatria e neonatal",
+   "definicao": "Particularidades da intubação em recém-nascidos e crianças: tamanhos de material, posicionamento e doses ajustados ao peso e à idade.",
+   "indicacoes": [
+    "Falha de ventilação com máscara, necessidade de ventilação prolongada, aspiração traqueal, administração de surfactante, hérnia diafragmática congênita, reanimação."
+   ],
+   "contraindicacoes": [
+    "As da intubação no adulto; no RN, ventilação com máscara eficaz pode dispensar a intubação imediata."
+   ],
+   "complicacoes": [
+    "Hipoxemia e bradicardia rápidas (menor reserva), intubação seletiva (traqueia curta), trauma de via aérea, extubação acidental."
+   ],
+   "materiais": [
+    "Tubo sem cuff (RN): < 1.000 g ou < 28 sem → 2,5; 1.000–2.000 g ou 28–34 sem → 3,0; > 2.000 g ou > 34 sem → 3,5.",
+    "Criança > 1 ano: tubo com cuff = (idade ÷ 4) + 3,5 (sem cuff = idade ÷ 4 + 4); lactente < 1 ano: 3,0–3,5 com cuff.",
+    "Lâmina reta (Miller): 00 (RN pré-termo extremo), 0 (pré-termo), 1 (termo e lactente), 2 (criança); curva (Macintosh) 2–3 a partir de 2–8 anos.",
+    "Profundidade (cm no lábio): RN = peso (kg) + 6 (ou tabela por idade gestacional); criança = 3 × diâmetro do tubo (ou idade ÷ 2 + 12).",
+    "Bolsa-válvula com reservatório e máscaras adequadas, aspirador 6–10 Fr, capnógrafo/detector colorimétrico de CO₂."
+   ],
+   "anestesia": [
+    "RN em sala de parto: geralmente sem drogas.",
+    "Criança: cetamina 1–2 mg/kg ou etomidato 0,3 mg/kg + rocurônio 1–1,2 mg/kg (ou succinilcolina 2 mg/kg em < 10 kg; 1–1,5 mg/kg em > 10 kg).",
+    "Atropina 0,02 mg/kg (sem dose mínima) considerar em < 1 ano ou se succinilcolina/bradicardia."
+   ],
+   "tecnica": [
+    "Posicionar: RN e lactente — coxim sob os ombros (occipício proeminente); criança > 2 anos — coxim occipital.",
+    "Pré-oxigenar; monitorar frequência cardíaca (bradicardia = hipóxia).",
+    "Laringoscopia com lâmina reta elevando a epiglote (no RN); lâmina curva na valécula em crianças maiores.",
+    "Introduzir o tubo até a linha-guia das cordas vocais passar a glote; checar a marca no lábio.",
+    "Confirmar: capnografia/CO₂ colorimétrico, aumento da frequência cardíaca, expansão simétrica e ausculta axilar bilateral.",
+    "Tentativas ≤ 30 s (RN) com ventilação entre elas; fixar."
+   ],
+   "pos": [
+    "Radiografia: ponta entre T1 e T2 no RN (acima da carina).",
+    "Deterioração em intubados: DOPE — Deslocamento, Obstrução, Pneumotórax, Equipamento."
+   ],
+   "dicas": [
+    "No RN, a frequência cardíaca é o melhor indicador de sucesso da ventilação: se não sobe, reavalie a técnica."
+   ]
+  },
+  {
+   "titulo": "Lavagem vesical (hematúria com coágulos)",
+   "regiao": "Urogenital",
+   "definicao": "Irrigação manual e contínua da bexiga por sonda de três vias para remover coágulos e prevenir retenção na hematúria macroscópica.",
+   "indicacoes": [
+    "Hematúria macroscópica com coágulos ou retenção urinária por coágulos (tamponamento vesical), pós-ressecção prostática, cistite hemorrágica."
+   ],
+   "contraindicacoes": [
+    "Suspeita de ruptura vesical ou uretral (trauma)."
+   ],
+   "complicacoes": [
+    "Perfuração vesical (pressão excessiva), infecção, dor, absorção de líquido."
+   ],
+   "materiais": [
+    "Sonda de Foley 3 vias 20–24 Fr (calibrosa, ponta firme), seringa de 60 mL bico cateter, SF 0,9% em temperatura ambiente (bolsas de 3 L para irrigação contínua), equipo de irrigação, gel de lidocaína."
+   ],
+   "anestesia": [
+    "Gel de lidocaína 2% uretral 10–20 mL; analgesia sistêmica se necessário."
+   ],
+   "tecnica": [
+    "Passar a sonda 3 vias calibrosa (técnica estéril) e insuflar o balão com 15–30 mL.",
+    "Irrigação manual: instilar 30–60 mL de SF com a seringa e aspirar vigorosamente; repetir até retorno claro e sem coágulos.",
+    "Irrigação contínua: conectar o SF na via de entrada e a bolsa na via de saída; ajustar o gotejamento para manter o efluente rosado claro.",
+    "Controlar balanço hídrico (volume infundido − volume drenado = diurese)."
+   ],
+   "pos": [
+    "Se a drenagem parar (dor, globo vesical), interromper a infusão e irrigar manualmente.",
+    "Investigação urológica da hematúria; corrigir coagulopatia."
+   ],
+   "dicas": [
+    "Sondas finas (16 Fr) não retiram coágulos: use 20–24 Fr de três vias."
+   ]
+  },
+  {
+   "titulo": "Retirada de capacete e restrição de movimento da coluna cervical",
+   "regiao": "Coluna e SNC",
+   "definicao": "Técnicas para proteger a coluna cervical no trauma: retirada de capacete com estabilização manual e colocação de colar cervical.",
+   "indicacoes": [
+    "Vítima de trauma com capacete que precisa de acesso à via aérea ou avaliação.",
+    "Suspeita de lesão cervical: mecanismo de alta energia, dor cervical, déficit neurológico, alteração de consciência, intoxicação, lesão distrativa (regras NEXUS/Canadense negativas permitem dispensar)."
+   ],
+   "contraindicacoes": [
+    "Colar: trauma penetrante isolado de pescoço (atrasa a avaliação e não traz benefício), dor ou resistência ao posicionamento neutro (imobilizar na posição encontrada)."
+   ],
+   "complicacoes": [
+    "Movimentação da coluna durante a retirada; colar mal ajustado (lesão por pressão, aumento da PIC, dificuldade de via aérea), atraso na intubação."
+   ],
+   "materiais": [
+    "Colar cervical de tamanho adequado (medida em dedos entre o trapézio e o mento), prancha ou maca a vácuo, coxins laterais, fitas, 2 socorristas."
+   ],
+   "tecnica": [
+    "Capacete: socorrista 1 estabiliza a cabeça segurando o capacete e a mandíbula pelos lados; socorrista 2 solta a jugular e assume a estabilização por baixo (uma mão na mandíbula, a outra no occipício).",
+    "Socorrista 1 alarga lateralmente o capacete e o remove em movimento de báscula (inclinar para trás para liberar o nariz, depois para frente para liberar o occipício), enquanto o socorrista 2 mantém a coluna alinhada.",
+    "Após a retirada, manter alinhamento manual (coxim occipital no adulto para posição neutra).",
+    "Colar: medir, montar e posicionar a parte posterior por trás do pescoço, depois a anterior apoiada no mento e no esterno; fechar mantendo estabilização manual.",
+    "Para intubação: abrir a parte anterior do colar e manter estabilização manual em linha (MILS) por um assistente."
+   ],
+   "pos": [
+    "Rolamento em bloco com 3–4 pessoas para examinar o dorso.",
+    "Retirar o colar assim que a coluna for liberada clinicamente ou por imagem (TC)."
+   ],
+   "dicas": [
+    "Prancha rígida é para transporte e extração, não para permanência: retire o paciente da prancha o quanto antes."
+   ]
+  }
+ ]
 }

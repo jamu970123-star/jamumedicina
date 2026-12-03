@@ -1,0 +1,547 @@
+## Sondagem nasogástrica
+reg: Abdome
+def: Inserção de sonda pela narina até o estômago para descompressão, lavagem, drenagem ou administração de medicamentos/dieta de curto prazo.
+ind:
+- Obstrução intestinal, íleo paralítico, vômitos incoercíveis (descompressão).
+- Hemorragia digestiva alta (avaliação/lavagem antes da endoscopia — uso seletivo).
+- Prevenção de broncoaspiração e distensão gástrica (pós-intubação, ventilação com máscara).
+- Administração de carvão ativado, medicamentos e dieta enteral de curta duração.
+ci:
+- Trauma de face/base de crânio (fratura de lâmina cribriforme: sinal de Battle, olhos de guaxinim, rinoliquorreia) → usar via oral.
+- Obstrução nasal, coagulopatia grave (relativa), cirurgia esofágica/gástrica recente.
+- Varizes esofágicas não são contraindicação absoluta (cautela).
+comp:
+- Posicionamento traqueal/brônquico (grave se infundida dieta), enrolamento na orofaringe.
+- Epistaxe, sinusite, lesão de mucosa nasal (necrose de asa nasal).
+- Perfuração esofágica, broncoaspiração, distúrbios hidroeletrolíticos (drenagem alta).
+mat:
+- Sonda de Levine: adulto 16–18 Fr (descompressão; Salem dupla via 16–18 Fr); criança: RN 5–8 Fr, lactente 8–10 Fr, escolar 10–14 Fr.
+- Gel de lidocaína 2%, copo com água e canudo, seringa de 20–60 mL (bico cateter), estetoscópio, fita/fixador, bolsa coletora, luvas, gaze, toalha.
+- Fita para teste de pH (pH ≤ 5,5 = gástrico).
+anest:
+- Gel de lidocaína 2% (5 mL) na narina e na sonda; opcional: spray de lidocaína 10% na orofaringe (2–3 jatos).
+tec:
+- Paciente sentado (cabeceira 45–90°), cabeça em posição neutra.
+- Medir: ponta do nariz → lóbulo da orelha → apêndice xifoide (NEX), e marcar (para descompressão, acrescentar 10 cm).
+- Escolher a narina mais pérvia; lubrificar a sonda.
+- Introduzir horizontalmente (paralelo ao assoalho nasal, em direção à orelha), não para cima.
+- Ao chegar à orofaringe (resistência leve, ~10–15 cm), pedir flexão do pescoço (queixo no peito) e deglutição de água pelo canudo; avançar a cada deglutição.
+- Interromper e recuar se tosse, alteração de voz, cianose ou dessaturação (traqueia).
+- Avançar até a marca; confirmar posição: aspirar conteúdo gástrico (pH ≤ 5,5) e radiografia (obrigatória antes de dieta/medicamento).
+- Fixar no nariz sem tracionar a asa nasal; conectar à bolsa (drenagem) ou fechar.
+pos:
+- Repor perdas hidroeletrolíticas da drenagem (cloreto e potássio).
+- Avaliar diariamente a pele nasal e a necessidade.
+dica:
+- A ausculta de ar insuflado no epigástrio não confirma posição; use pH e radiografia.
+- Paciente intubado: flexionar o pescoço e elevar a laringe ou guiar pela laringoscopia com Magill.
+
+## Sondagem nasoenteral
+reg: Abdome
+def: Inserção de sonda fina de poliuretano/silicone com fio-guia, com a ponta pós-pilórica (duodeno/jejuno) ou gástrica, para nutrição enteral por semanas.
+ind:
+- Necessidade de nutrição enteral > 5–7 dias com trato gastrointestinal funcional e ingestão oral inadequada.
+- Gastroparesia, pancreatite grave, alto risco de broncoaspiração (posição pós-pilórica).
+ci:
+- Obstrução intestinal, íleo grave, isquemia mesentérica, fístula de alto débito, choque não controlado.
+- Fratura de base de crânio (via oral ou endoscópica), obstrução nasofaríngea/esofágica.
+comp:
+- Inserção em via aérea (pneumotórax por perfuração brônquica com fio-guia), deslocamento, obstrução da sonda.
+- Sinusite, lesão nasal, diarreia, broncoaspiração.
+mat:
+- Sonda enteral com fio-guia: adulto 10–12 Fr, 109–120 cm; criança 6–8 Fr.
+- Gel hidrossolúvel, seringa de 20 mL, água destilada, fixador, estetoscópio.
+anest:
+- Gel de lidocaína 2% na narina.
+tec:
+- Medir NEX e acrescentar 20–30 cm para posição pós-pilórica.
+- Injetar 10 mL de água pela sonda para ativar o lubrificante interno e facilitar a retirada do fio-guia.
+- Introduzir pela narina como na nasogástrica, com deglutição.
+- Após 30–40 cm, confirmar que não está na via aérea (sem tosse, voz preservada); em pacientes intubados, considerar radiografia parcial a 35 cm.
+- Avançar até a marca; retirar o fio-guia (nunca reinserir com a sonda no paciente).
+- Decúbito lateral direito por 2–4 h e procinético (metoclopramida 10 mg IV ou eritromicina 250 mg IV) favorecem a migração pós-pilórica.
+- Fixar; confirmar com radiografia antes de iniciar dieta.
+pos:
+- Lavar com 20–30 mL de água a cada 4 h na dieta contínua e antes/depois de medicamentos.
+dica:
+- Desobstrução: água morna com seringa de 20 mL em movimentos de vaivém; enzimas pancreáticas + bicarbonato se persistir.
+
+## Balão esofágico (Sengstaken-Blakemore)
+reg: Abdome
+def: Tamponamento mecânico de varizes esofagogástricas sangrantes por balões gástrico e esofágico, ponte (máx. 24 h) até tratamento endoscópico ou TIPS.
+ind:
+- Hemorragia varicosa maciça refratária ao tratamento farmacológico e endoscópico, ou indisponibilidade imediata de endoscopia.
+ci:
+- Cirurgia esofágica recente, estenose de esôfago conhecida.
+- Via aérea não protegida (intubar sempre antes).
+comp:
+- Ruptura/perfuração esofágica (balão gástrico insuflado no esôfago), necrose de mucosa.
+- Obstrução de via aérea por migração do balão; broncoaspiração.
+- Ressangramento ao desinsuflar.
+mat:
+- Sonda de Sengstaken-Blakemore (3 vias) ou Minnesota (4 vias; aspiração esofágica).
+- Manômetro de pressão, seringas de 60 mL, pinças protegidas (clamps), 250–300 mL de ar/SF com contraste.
+- Sistema de tração (300–500 g ou capacete de beisebol/fixação facial), tesoura ao lado do leito (desinsuflar em emergência), aspirador.
+anest:
+- Paciente sob intubação orotraqueal e sedação (ex.: propofol/fentanil contínuos).
+tec:
+- Intubação orotraqueal prévia e cabeceira 45°.
+- Testar os balões (vazamentos), esvaziá-los completamente e lubrificar.
+- Introduzir pela boca (ou nariz) até 50 cm ou mais.
+- Confirmar a posição gástrica (ausculta + insuflar 50 mL de ar e realizar RX/USG mostrando o balão abaixo do diafragma).
+- Insuflar o balão gástrico com 250–300 mL de ar (ou conforme o fabricante) e clampear.
+- Tracionar suavemente até sentir resistência na junção esofagogástrica e fixar com tração de ~0,5–1 kg.
+- Se persistir o sangramento: insuflar o balão esofágico a 30–45 mmHg (manômetro), clampear.
+- Aspirar a via gástrica continuamente.
+pos:
+- Desinsuflar o balão esofágico a cada 6–12 h por 30 min (evitar necrose); retirar em até 24 h.
+- Manter terlipressina/octreotide, ceftriaxona e plano de endoscopia/TIPS.
+dica:
+- Sempre tenha uma tesoura junto ao leito: se o paciente apresentar estridor, corte todas as vias para desinsuflar.
+
+## Lavagem gástrica
+reg: Abdome
+def: Instilação e aspiração sequencial de líquido no estômago por sonda calibrosa para remover tóxicos ingeridos; indicação hoje muito restrita.
+ind:
+- Ingestão recente (< 1 h) de dose potencialmente letal de substância não adsorvida pelo carvão ou sem antídoto eficaz, em paciente com via aérea protegida — decisão individualizada com centro de toxicologia (CIATox).
+ci:
+- Cáusticos (ácidos e álcalis), hidrocarbonetos (risco de pneumonite), via aérea não protegida.
+- Risco de hemorragia/perfuração (cirurgia recente, coagulopatia), ingestão de objetos cortantes.
+comp:
+- Broncoaspiração, laringoespasmo, perfuração esofágica/gástrica, hipotermia, distúrbios eletrolíticos (crianças).
+mat:
+- Sonda orogástrica calibrosa: adulto 36–40 Fr; criança 22–28 Fr.
+- Funil ou seringa de 60 mL, SF 0,9% morno, frasco para resíduos, aspirador.
+- Carvão ativado (1 g/kg; máx. 50 g).
+tec:
+- Proteger a via aérea (intubar se rebaixamento).
+- Decúbito lateral esquerdo com cabeceira baixa (Trendelenburg 15–20°).
+- Medir e introduzir a sonda pela boca; confirmar a posição.
+- Instilar alíquotas de SF morno: adulto 200–300 mL; criança 10 mL/kg; aspirar ou drenar por gravidade.
+- Repetir até retorno claro (geralmente 2–3 L no adulto).
+- Ao final, administrar carvão ativado pela sonda, se indicado.
+pos:
+- Monitorizar eletrólitos e temperatura; manter suporte e antídotos específicos.
+dica:
+- Ligue para o CIATox (0800 722 6001) antes de indicar: na maioria dos casos o carvão ativado isolado é preferível.
+
+## Ultrassom FAST/eFAST no trauma
+reg: Abdome
+def: Ultrassom focado à beira do leito para detectar líquido livre (sangue) no peritônio e pericárdio (FAST), ampliado para pneumotórax e hemotórax (eFAST).
+ind:
+- Trauma toracoabdominal fechado ou penetrante, especialmente com instabilidade hemodinâmica.
+- Hipotensão inexplicada (adaptado como protocolo RUSH).
+ci:
+- Nenhuma; não deve atrasar laparotomia/toracotomia indicada clinicamente.
+comp:
+- Falso-negativo (pequenos volumes < 200 mL, lesões retroperitoneais e de vísceras ocas); falso-positivo (ascite, diálise peritoneal).
+mat:
+- Ultrassom com transdutor convexo (3,5–5 MHz) ou setorial; transdutor linear para pleura (opcional).
+- Gel.
+tec:
+- Paciente em decúbito dorsal.
+- 1. Pericárdio (subxifoide): transdutor abaixo do xifoide, direcionado ao ombro esquerdo, quase paralelo à pele; buscar líquido anecoico entre o pericárdio e o coração.
+- 2. Quadrante superior direito (Morison): linha axilar média/posterior, 8º–11º espaço; avaliar o espaço hepatorrenal (local mais sensível), a ponta inferior do fígado e o recesso pleural.
+- 3. Quadrante superior esquerdo (esplenorrenal): mais posterior e alto (linha axilar posterior, 6º–9º espaço); avaliar o espaço subfrênico e esplenorrenal.
+- 4. Pelve (suprapúbico): cortes transversal e longitudinal; líquido no fundo de saco retovesical (homem) ou de Douglas (mulher); melhor com bexiga cheia.
+- eFAST: transdutor linear/convexo no 2º–3º espaço intercostal hemiclavicular bilateral — ausência de deslizamento pleural e de linhas B, com "ponto pulmonar", sugere pneumotórax.
+pos:
+- FAST positivo + instabilidade → centro cirúrgico; FAST negativo + instabilidade → buscar outras fontes (tórax, pelve, ossos longos, retroperitônio).
+- Repetir o exame em caso de mudança clínica.
+dica:
+- O sinal mais precoce de hemoperitônio costuma aparecer na ponta inferior do lobo hepático direito (não só no espaço de Morison).
+
+## Redução manual de hérnia inguinal encarcerada
+reg: Abdome
+def: Redução manual (taxe) de hérnia inguinal encarcerada sem sinais de estrangulamento, permitindo cirurgia eletiva precoce.
+ind:
+- Hérnia inguinal ou femoral encarcerada há poucas horas (< 6–8 h), sem sinais de sofrimento intestinal.
+ci:
+- Sinais de estrangulamento: dor intensa, hiperemia/calor/edema da pele, febre, leucocitose, peritonite, obstrução intestinal prolongada, acidose, lactato elevado.
+- Encarceramento > 12 h (relativa).
+comp:
+- Redução "em massa" (o saco e o conteúdo estrangulado voltam juntos para a cavidade, mantendo o anel constritor).
+- Redução de alça necrótica com perfuração posterior; lesão do cordão espermático.
+mat:
+- Analgesia e sedação, monitorização, bolsa de gelo, coxim.
+anest:
+- Analgesia: morfina 0,05–0,1 mg/kg IV ou fentanil 1 mcg/kg; sedação leve: midazolam 0,03–0,05 mg/kg IV.
+- Criança: midazolam intranasal 0,3 mg/kg ou cetamina conforme protocolo.
+tec:
+- Analgesia/sedação; posição de Trendelenburg 15–20° com quadril e joelho fletidos (relaxa a musculatura).
+- Bolsa de gelo no saco por 10–15 min (reduz edema).
+- Com uma mão, alongar o colo da hérnia junto ao anel (evita o "efeito cogumelo"); com a outra, aplicar pressão suave e contínua sobre o saco, direcionada ao longo do canal inguinal (para cima e lateral).
+- Manter a pressão por 5–15 min; nunca usar força excessiva.
+- No máximo 2 tentativas.
+pos:
+- Observar 4–6 h: dor persistente, febre ou sinais peritoneais = cirurgia urgente.
+- Encaminhar para herniorrafia eletiva precoce (dias).
+dica:
+- Em crianças, a redução bem-sucedida é a regra e a cirurgia deve ser feita em 24–72 h.
+
+## Drenagem de abscesso perianal
+reg: Abdome
+def: Incisão e drenagem de abscesso anorretal superficial (perianal) à beira do leito, com alívio imediato da dor.
+ind:
+- Abscesso perianal superficial flutuante e bem delimitado.
+ci:
+- Abscessos profundos (isquiorretal extenso, interesfincteriano, supraelevador), sepse, imunossupressão grave, diabetes descompensado ou suspeita de gangrena de Fournier → drenagem em centro cirúrgico.
+comp:
+- Recidiva, fístula anal (30–50%), sangramento, lesão esfincteriana (incontinência).
+mat:
+- Lidocaína 1–2% com adrenalina, seringa 10 mL, agulhas 25G/30G.
+- Bisturi lâmina 11 ou 15, pinça hemostática, gazes, SF, clorexidina aquosa, luvas.
+anest:
+- Lidocaína 1% com adrenalina: 5–10 mL em infiltração intradérmica sobre o ponto de flutuação e ao redor (bloqueio de campo). Máx. 7 mg/kg com adrenalina.
+tec:
+- Posição: decúbito lateral esquerdo (Sims) ou litotomia.
+- Toque retal para descartar componente profundo.
+- Antissepsia e anestesia.
+- Incisão cruzada ou elíptica sobre o ponto de maior flutuação, o mais próximo possível do ânus (fístula mais curta), sem atingir o esfíncter.
+- Romper as loculações com pinça, irrigar com SF.
+- Excisar as bordas da pele (evita fechamento precoce); não é necessário tampão em cavidades pequenas.
+- Curativo com gaze.
+pos:
+- Banhos de assento 3–4 vezes ao dia e após evacuar; analgésicos; laxante.
+- Antibiótico apenas se celulite extensa, sepse, imunossupressão, diabetes ou valvopatia (ex.: amoxicilina-clavulanato 875/125 mg 12/12 h ou ciprofloxacino + metronidazol, 7 dias).
+- Retorno em 48–72 h; encaminhar à coloproctologia (fístula).
+dica:
+- Incisão próxima à borda anal reduz o comprimento de uma eventual fístula.
+
+## Excisão de hemorroida externa trombosada
+reg: Abdome
+def: Excisão elíptica do mamilo hemorroidário externo trombosado com retirada do coágulo, para alívio rápido da dor.
+ind:
+- Trombose hemorroidária externa dolorosa nas primeiras 72 h.
+ci:
+- Mais de 72 h de evolução com dor em melhora (tratamento conservador).
+- Hemorroida interna trombosada/prolapsada, coagulopatia, imunossupressão, gestação (relativa).
+comp:
+- Sangramento, recidiva da trombose, infecção, plicoma residual.
+mat:
+- Lidocaína 1% com adrenalina, agulha 27–30G, bisturi 15, tesoura Íris, pinça dente-de-rato, gazes, nitrato de prata.
+anest:
+- Lidocaína 1% com adrenalina 3–5 mL infiltrada lentamente na base do mamilo.
+tec:
+- Decúbito lateral esquerdo; antissepsia.
+- Anestesia infiltrativa na base do trombo.
+- Excisão elíptica radial da pele sobre o trombo (não apenas incisão: reduz recidiva).
+- Retirar todos os coágulos (frequentemente múltiplos).
+- Deixar aberta; hemostasia com compressão ou nitrato de prata; curativo.
+pos:
+- Banhos de assento, fibras, laxante, analgésico; retorno se sangramento.
+dica:
+- Após 72 h a dor costuma ceder espontaneamente: o tratamento clínico tem resultado semelhante.
+
+## Cistostomia suprapúbica por punção
+reg: Urogenital
+def: Inserção percutânea de cateter na bexiga através da parede abdominal, acima da sínfise púbica, para drenagem urinária quando a via uretral é impossível ou contraindicada.
+ind:
+- Retenção urinária com falha de cateterismo uretral (estenose, falso trajeto, hiperplasia prostática).
+- Trauma uretral (sangue no meato).
+- Prostatite aguda/abscesso prostático com retenção; necessidade de drenagem prolongada.
+ci:
+- Bexiga não palpável ou não visível ao USG (não distendida).
+- Cirurgia pélvica/abdominal inferior prévia com aderências (relativa; guiar por USG), câncer de bexiga, coagulopatia, gestação.
+comp:
+- Perfuração intestinal (grave), hematúria, sangramento, infecção, extravasamento urinário, deslocamento do cateter.
+mat:
+- Kit de cistostomia percutânea (Cystofix) com trocarte e cateter 10–14 Fr, ou kit de Seldinger com cateter tipo Foley 12–16 Fr.
+- USG, clorexidina, campos, luvas, lidocaína 1%, agulha 21G × 80 mm (punção exploradora), bisturi 11, nylon 2-0, bolsa coletora.
+anest:
+- Lidocaína 1%: 10 mL infiltrados na pele, subcutâneo, aponeurose e até a parede vesical.
+tec:
+- Confirmar bexiga distendida (USG: > 300–500 mL) e ausência de alças no trajeto.
+- Decúbito dorsal; tricotomia se necessário; antissepsia.
+- Ponto: linha média, 2–3 cm (2 dedos) acima da sínfise púbica.
+- Anestesia com agulha longa, avançando perpendicular (ou 10–20° caudal) e aspirando até obter urina (confirma profundidade).
+- Pequena incisão na pele; inserir o trocarte com o cateter no mesmo trajeto até jato de urina; avançar o cateter e retirar o trocarte (ou Seldinger: fio, dilatação, cateter).
+- Insuflar o balão/fixar o cateter com sutura; conectar à bolsa.
+pos:
+- Curativo diário; primeira troca em 4–6 semanas (trajeto maduro).
+- Encaminhar à urologia.
+dica:
+- Sem USG, só puncione bexigas claramente palpáveis e percutíveis.
+
+## Redução de parafimose
+reg: Urogenital
+def: Redução manual do prepúcio retraído e edemaciado atrás da glande, emergência urológica pelo risco de isquemia da glande.
+ind:
+- Parafimose (prepúcio que não retorna à posição normal, com anel constritor e edema).
+ci:
+- Necrose ou gangrena da glande (cirurgia).
+comp:
+- Recidiva, lesão da glande, isquemia/necrose se tardia, infecção.
+mat:
+- Luvas, gaze, lidocaína 1% SEM adrenalina (bloqueio peniano), agulha 27G, gelo, açúcar granulado (opcional), lubrificante, agulha 25G (punção do edema).
+anest:
+- Bloqueio dorsal do pênis: lidocaína 1% SEM adrenalina 5–10 mL — injetar 2–5 mL às 10 h e às 2 h na base do pênis (abaixo da fáscia de Buck) e completar em anel subcutâneo na base (bloqueio em anel). Criança: até 3–4,5 mg/kg.
+- Alternativa: analgesia e gel de lidocaína tópico.
+tec:
+- Analgesia/bloqueio.
+- Reduzir o edema: compressão manual firme e circunferencial da glande e do prepúcio por 5–10 min com gaze; ou gelo por 5 min; ou açúcar granulado por 1–2 h (osmótico); ou múltiplas punções do edema com agulha 25G.
+- Redução: colocar os polegares sobre a glande e os indicadores e médios atrás do anel prepucial; empurrar a glande para dentro enquanto os dedos tracionam o prepúcio para frente sobre ela.
+- Falha: incisão dorsal do anel constritor (urologia).
+pos:
+- Orientar a não retrair o prepúcio por alguns dias; higiene.
+- Encaminhar à urologia (postectomia eletiva).
+dica:
+- Em homens sondados, a principal causa é esquecer de recolocar o prepúcio após a sondagem.
+
+## Raquianestesia
+reg: Coluna e SNC
+def: Injeção de anestésico local no espaço subaracnóideo lombar, produzindo bloqueio sensitivo, motor e simpático dos segmentos inferiores do corpo.
+ind:
+- Cirurgias de abdome inferior, períneo, membros inferiores, cesariana, urológicas e ortopédicas com duração de até 2–3 h.
+ci:
+- Recusa do paciente; infecção no sítio; hipertensão intracraniana.
+- Coagulopatia ou anticoagulação (respeitar intervalos: ex. enoxaparina profilática 12 h; plena 24 h; clopidogrel 5–7 dias).
+- Hipovolemia grave não corrigida; estenose aórtica grave (relativa); deformidades de coluna (relativa).
+comp:
+- Hipotensão e bradicardia (bloqueio simpático), náuseas.
+- Raquianestesia total (apneia, perda de consciência), bloqueio alto.
+- Cefaleia pós-punção, retenção urinária, prurido (opioides), hematoma espinhal, meningite.
+mat:
+- Agulha espinhal atraumática (Whitacre ou Sprotte) 25–27G × 90 mm com introdutor; ou Quincke 25–27G.
+- Clorexidina, campos, luvas estéreis, máscara, seringas de 3 e 5 mL, lidocaína 1–2% para pele.
+- Monitorização, O₂, vasopressores (efedrina, fenilefrina), atropina, material de via aérea.
+anest:
+- Bupivacaína 0,5% hiperbárica (pesada): 10–15 mg (2–3 mL) para cirurgias infraumbilicais; cesariana 8–12 mg (1,6–2,4 mL).
+- Adjuvantes: morfina 50–100 mcg (analgesia pós-operatória 12–24 h); fentanil 10–25 mcg.
+- Hipotensão: fenilefrina 50–100 mcg IV ou efedrina 5–10 mg IV; bradicardia: atropina 0,5 mg IV.
+tec:
+- Monitorização, acesso venoso, pré-carga/cocarga de cristaloide (500–1.000 mL).
+- Paciente sentado (curvar as costas, "posição de gato bravo") ou decúbito lateral.
+- Puncionar L3-L4 ou L4-L5 (abaixo do cone medular), linha média ou paramediana.
+- Antissepsia ampla, anestesia da pele, introdutor e agulha espinhal até sentir o "clique" da dura.
+- Retirar o mandril e confirmar líquor claro e livre (girar a agulha 90° se não fluir).
+- Aspirar levemente (confirma) e injetar lentamente (10–20 s); reaspirar líquor no final.
+- Posicionar o paciente conforme o nível desejado (hiperbárica: cabeceira alta limita a dispersão).
+- Testar o nível do bloqueio com frio/agulha (T10 para membros inferiores; T4 para cesariana).
+pos:
+- Monitorar PA a cada 2–3 min nos primeiros 15–20 min.
+- Verificar retorno da função motora e diurese antes da alta da recuperação.
+dica:
+- Bloqueio acima de T4 com bradicardia e hipotensão súbita: tratar agressivamente (adrenalina 10–100 mcg IV).
+
+## Sutura de ferimentos (pontos simples)
+reg: Pele e partes moles
+def: Fechamento primário de lacerações cutâneas com fios de sutura, restaurando a anatomia e favorecendo a cicatrização por primeira intenção.
+ind:
+- Ferimentos com bordas viáveis, até 12–24 h (face e couro cabeludo: até 24 h ou mais), sem contaminação grosseira.
+ci:
+- Ferimentos com grande contaminação, mordeduras de alto risco (mãos, pés, gato, humano) e punctórias (cicatrização por segunda intenção ou fechamento retardado em 3–5 dias).
+- Ferimentos tardios (> 12–18 h no tronco/membros), lesão de estruturas nobres (tendão, nervo, vaso, articulação) → especialista.
+comp:
+- Infecção, deiscência, hematoma, cicatriz hipertrófica/queloide, marcas de pontos, corpo estranho retido.
+mat:
+- Porta-agulha, pinça Adson com dente, tesoura, campos e luvas estéreis, gazes, SF para irrigação (seringa 20–60 mL com cateter 18–19G).
+- Fios (monofilamento nylon) por região: face 5-0/6-0; couro cabeludo 3-0/4-0 (ou grampos); tronco e membros 4-0; mãos 4-0/5-0; regiões de tensão (joelho, sola) 3-0. Subcutâneo/derme: absorvível Vicryl/Monocryl 3-0 a 5-0. Mucosa oral: Vicryl rapid/catgut 4-0.
+- Lidocaína 1–2% com ou sem adrenalina, agulha 27–30G.
+anest:
+- Lidocaína 1% (10 mg/mL): máx. 4,5 mg/kg sem adrenalina (adulto 70 kg ≈ 31 mL) e 7 mg/kg com adrenalina (≈ 49 mL).
+- Bupivacaína 0,25%: máx. 2,5 mg/kg (efeito longo, útil em ferimentos extensos).
+- Adrenalina pode ser usada em dedos, nariz e orelha em pessoas saudáveis (evitar em doença vascular periférica).
+- Reduzir a dor: tamponar com bicarbonato 8,4% (1 mL para 9 mL de lidocaína), aquecer, injetar lentamente pela borda da ferida com agulha fina.
+- Crianças: anestésico tópico LET (lidocaína-adrenalina-tetracaína) 20–30 min antes.
+tec:
+- Avaliar a ferida (função nervosa distal, tendões, vasos, corpo estranho; RX se vidro/metal).
+- Anestesiar pela borda da ferida.
+- Irrigar com SF 50–100 mL por cm de ferida sob pressão (seringa com cateter); água potável é alternativa.
+- Explorar sob boa luz e campo exangue; desbridar tecido desvitalizado.
+- Aproximar o subcutâneo com pontos absorvíveis invertidos se houver espaço morto ou tensão.
+- Ponto simples: agulha entra perpendicular à pele a 2–5 mm da borda (1–2 mm na face), mesma profundidade e distância nos dois lados, everter as bordas; nó cirúrgico deslocado para um lado.
+- Espaçamento entre pontos igual à distância da borda; começar pelo meio ou pelos pontos de referência (linha do vermelhão do lábio, sobrancelha: nunca raspar).
+- Variantes: Donati (ponto vertical) para bordas que invertem; intradérmico para estética.
+- Curativo com gaze ou filme.
+pos:
+- Retirada dos pontos: face 3–5 dias; couro cabeludo 7–10; tronco e membros superiores 7–10; membros inferiores e mãos 10–14; articulações e dorso 14.
+- Manter seco por 24–48 h, depois lavar com água e sabão.
+- Profilaxia do tétano conforme a vacinação (dT/dTpa e imunoglobulina se indicado).
+- Antibiótico profilático apenas em mordeduras, feridas muito contaminadas ou em imunossuprimidos (ex.: amoxicilina-clavulanato 875/125 mg 12/12 h por 3–5 dias).
+dica:
+- Lábio: o primeiro ponto deve alinhar a borda do vermelhão — 1 mm de desnível é visível.
+
+## Anestesia local e bloqueio digital
+reg: Pele e partes moles
+def: Bloqueio anestésico dos nervos digitais na base do dedo para procedimentos em dedos das mãos e dos pés.
+ind:
+- Sutura de lacerações, drenagem de paroníquia, cantoplastia, redução de luxações digitais, retirada de anéis e corpos estranhos.
+ci:
+- Infecção no sítio de punção; alergia ao anestésico.
+- Adrenalina: relativa em doença vascular periférica grave/Raynaud (em pessoas saudáveis é segura).
+comp:
+- Injeção intravascular, lesão nervosa, hematoma, isquemia (volume excessivo em anel, garrote esquecido).
+mat:
+- Lidocaína 1–2% (com ou sem adrenalina) ou bupivacaína 0,5%; seringa 5 mL; agulha 27–30G; clorexidina.
+anest:
+- Volume total por dedo: 2–4 mL (adulto); nunca mais de 5 mL por dedo.
+- Lidocaína 2% sem adrenalina: máx. 4,5 mg/kg. Bupivacaína 0,5%: máx. 2,5 mg/kg (bloqueio de 6–8 h).
+tec:
+- Técnica transtecal palmar (1 punção): agulha na prega palmar digital proximal, na linha média, até tocar o osso; recuar 1–2 mm e injetar 2–3 mL na bainha do flexor.
+- Técnica dorsal (2 punções): na base do dedo, inserir pela face dorsolateral, infiltrar 0,5 mL no dorso e avançar em direção palmar, injetando 1 mL junto ao nervo digital palmar (sem transfixar a pele palmar). Repetir no outro lado.
+- Aguardar 5–10 min (testar sensibilidade na polpa).
+pos:
+- Orientar a proteger o dedo dormente (queimaduras, traumas) até o retorno da sensibilidade.
+dica:
+- Hálux: considerar bloqueio em "H" (4 pontos) pela maior inervação.
+
+## Drenagem de abscesso cutâneo
+reg: Pele e partes moles
+def: Incisão e drenagem de coleção purulenta subcutânea, tratamento principal dos abscessos cutâneos.
+ind:
+- Abscesso flutuante ou coleção confirmada ao USG (> 1 cm).
+ci:
+- Abscessos em face profunda (triângulo perigoso), mama (preferir punção aspirativa guiada), mão (espaços profundos), região perirretal profunda ou próximos a grandes vasos (pulsáteis: excluir aneurisma com Doppler) → especialista.
+comp:
+- Recidiva, drenagem incompleta, sangramento, bacteremia transitória, cicatriz.
+mat:
+- Lidocaína 1–2% (com adrenalina), seringa 10 mL, agulhas 25–27G e 18G (aspirar).
+- Bisturi lâmina 11, pinça hemostática curva, cureta (opcional), SF e seringa de 20 mL com cateter, gazes, swab para cultura, curativo.
+anest:
+- Bloqueio de campo ao redor (anel) com lidocaína 1% 5–10 mL e intradérmica sobre o ponto de incisão (o anestésico funciona mal dentro do pus ácido).
+- Abscessos grandes ou crianças: sedoanalgesia (ex.: cetamina 1–1,5 mg/kg IV).
+tec:
+- Confirmar a coleção (flutuação, USG ou punção com agulha 18G).
+- Antissepsia e anestesia.
+- Incisão linear única sobre o ponto de maior flutuação, seguindo as linhas de tensão da pele, com extensão de cerca de 1/2 a 2/3 do diâmetro do abscesso (ou técnica de alça/"loop" com 2 incisões de 4–5 mm e dreno de silicone).
+- Coletar material para cultura.
+- Romper as loculações com pinça hemostática em movimentos circulares; irrigar com SF até retorno claro.
+- Tamponamento com gaze apenas em cavidades > 5 cm (opcional); curativo absorvente.
+pos:
+- Antibiótico se: celulite associada, abscesso > 2 cm, múltiplos, sinais sistêmicos, imunossupressão, extremos de idade, face/mão/genitália, falha de drenagem. Opções para MRSA comunitário: sulfametoxazol-trimetoprima 800/160 mg 1–2 cp 12/12 h ou clindamicina 300–450 mg 8/8 h, 5–7 dias.
+- Compressas mornas; reavaliar em 48 h.
+dica:
+- O USG evita incisar celulite sem coleção e mostra a extensão real.
+
+## Cantoplastia (unha encravada)
+reg: Pele e partes moles
+def: Ressecção parcial da lâmina ungueal encravada (borda lateral), com ou sem matricectomia química, para tratamento da onicocriptose.
+ind:
+- Unha encravada estágio 2–3 (granuloma, secreção) ou recorrente; falha do tratamento conservador.
+ci:
+- Doença arterial periférica grave, diabetes com neuropatia/vasculopatia descompensada (relativas; avaliar perfusão), infecção profunda (osteomielite).
+comp:
+- Recidiva (menor com fenol), infecção, sangramento, deformidade ungueal, necrose (garrote esquecido).
+mat:
+- Bloqueio digital (lidocaína 2% sem adrenalina ou com), garrote digital (dedo de luva/Penrose), espátula/descolador, tesoura reta de unha (ou alicate), pinça hemostática reta, cureta.
+- Fenol 88% e cotonetes, álcool 70% (neutralizar) — opcional para matricectomia.
+- Gaze, pomada antibiótica, atadura.
+anest:
+- Bloqueio digital do hálux: 3–5 mL de lidocaína 2% (bloqueio em "H" ou dorsal).
+tec:
+- Bloqueio digital e garrote na base do dedo (máx. 20 min).
+- Descolar a borda lateral da unha (cerca de 3–5 mm, 1/4 da largura) do leito e da prega ungueal com a espátula.
+- Cortar longitudinalmente da borda livre até sob a cutícula com a tesoura reta.
+- Remover a espícula com a pinça, em movimento de rotação em direção à borda.
+- Curetar o granuloma e o sulco.
+- Matricectomia química (casos recorrentes): aplicar fenol 88% com cotonete no canto da matriz por 3 × 30 s; neutralizar com álcool.
+- Retirar o garrote, curativo compressivo com pomada.
+pos:
+- Repouso com o membro elevado no 1º dia; troca do curativo em 24–48 h; lavagem diária.
+- Orientar corte reto da unha e calçados largos.
+dica:
+- Nunca esqueça o garrote: anote o horário e retire antes do curativo.
+
+## Drenagem de hematoma subungueal
+reg: Pele e partes moles
+def: Trepanação da lâmina ungueal para drenar hematoma subungueal doloroso.
+ind:
+- Hematoma subungueal doloroso e recente (< 48 h), com unha íntegra e presa.
+ci:
+- Lâmina ungueal fraturada ou descolada, lesão das bordas (pode requerer retirada da unha e reparo do leito).
+comp:
+- Infecção, lesão do leito ungueal, queimadura (cauterizador).
+mat:
+- Cautério de baixa temperatura (descartável) ou agulha 18G (girada como broca), clorexidina, gaze.
+- Radiografia se suspeita de fratura da falange distal.
+anest:
+- Geralmente dispensável; bloqueio digital se paciente ansioso.
+tec:
+- Antissepsia da unha.
+- Cautério: encostar perpendicularmente no centro do hematoma (ou em 2 pontos) até perfurar a lâmina (sensação de perda de resistência e saída de sangue).
+- Agulha 18G: girar entre os dedos com pressão leve até atravessar a unha.
+- Comprimir levemente para drenar; curativo.
+pos:
+- Manter seco 24–48 h; retorno se sinais de infecção.
+- Fratura associada da falange distal (tufo) não requer antibiótico de rotina.
+dica:
+- O alívio da dor é imediato — se não houver, reavalie fratura ou lesão do leito.
+
+## Retirada de corpo estranho de pele (anzol e farpas)
+reg: Pele e partes moles
+def: Remoção de corpos estranhos superficiais de partes moles com técnica adequada ao objeto.
+ind:
+- Corpo estranho palpável ou visível, reativo (madeira, espinhos), doloroso ou com risco de infecção.
+ci:
+- Objetos profundos próximos a estruturas nobres, intra-articulares, em face/olho ou de difícil localização → especialista e imagem.
+comp:
+- Fragmentação e retenção parcial, infecção, lesão de nervo/tendão.
+mat:
+- Lidocaína 1%, agulhas 18G e 25G, bisturi 11, pinça fina, alicate cortador (anzol), fio ou cordão (técnica do fio), USG (madeira e vidro).
+anest:
+- Lidocaína 1% 2–5 mL infiltrada ao redor; bloqueio digital nos dedos.
+tec:
+- Localizar: RX para metal e vidro (> 2 mm); USG para madeira, espinhos e plástico.
+- Farpa superficial: incisão linear sobre o eixo do objeto e remoção com pinça, sem fragmentar.
+- Anzol — técnica do fio (string-yank): passar um fio na curva do anzol, pressionar a haste para baixo (desengata a farpa) e puxar o fio rapidamente paralelo à haste.
+- Anzol — técnica do avanço e corte: avançar a ponta até atravessar a pele, cortar a ponta com a farpa com alicate e retirar o restante pelo caminho de entrada.
+- Anzol — técnica da agulha: introduzir agulha 18G ao longo do trajeto, cobrir a farpa com o bisel e retirar juntos.
+- Irrigar o trajeto.
+pos:
+- Profilaxia do tétano; antibiótico se contaminação importante (anzol em ambiente marinho: considerar cobertura para Vibrio — ex.: doxiciclina).
+dica:
+- Corpos estranhos de madeira não aparecem no RX: use o USG.
+
+## Escarotomia
+reg: Pele e partes moles
+def: Incisão da escara de queimadura de espessura total para liberar a constrição circunferencial e restaurar a perfusão distal ou a expansibilidade torácica.
+ind:
+- Queimadura circunferencial de espessura total em membro com sinais de comprometimento circulatório (dor, parestesia, enchimento capilar lento, perda de Doppler, pressão compartimental elevada).
+- Queimadura circunferencial do tórax/abdome com restrição ventilatória (pressão de pico crescente, hipercapnia).
+ci:
+- Queimaduras não circunferenciais ou de espessura parcial sem comprometimento (avaliação especializada).
+comp:
+- Sangramento, infecção, lesão de nervos e vasos superficiais (ulnar no cotovelo, fibular na cabeça da fíbula), descompressão inadequada.
+mat:
+- Bisturi elétrico (preferencial) ou lâmina 10/15, pinças, compressas, material hemostático, curativos.
+anest:
+- A escara de espessura total é insensível, mas as bordas não: analgesia sistêmica (morfina 0,1 mg/kg IV ou cetamina 0,3–0,5 mg/kg) e lidocaína local nas bordas.
+tec:
+- Em conjunto com o centro de queimados, idealmente.
+- Membros: incisões mediolateral e mediomedial ao longo de todo o segmento acometido, estendendo-se 1 cm além da área queimada, com o membro em posição anatômica.
+- Profundidade: apenas através da escara até o subcutâneo (as bordas se afastam).
+- Mão: incisões dorsais entre os metacarpos e mediolaterais nos dedos (lado não dominante de preensão).
+- Tórax: incisões bilaterais nas linhas axilares anteriores, unidas por uma incisão transversal subcostal (formato de escudo).
+- Reavaliar a perfusão; se persistir, investigar síndrome compartimental (fasciotomia).
+pos:
+- Curativos com antimicrobiano tópico; elevação do membro; monitorar perfusão horária.
+dica:
+- Escarotomia não é fasciotomia: lesões elétricas e esmagamentos geralmente precisam de fasciotomia.
+
+## Biópsia de pele por punch
+reg: Pele e partes moles
+def: Retirada de cilindro de pele de espessura total com instrumento circular cortante (punch) para diagnóstico histopatológico.
+ind:
+- Lesões cutâneas inflamatórias, infecciosas ou neoplásicas de diagnóstico incerto.
+- Lesões pigmentadas pequenas (excisão total); vasculites (lesões de 24–48 h).
+ci:
+- Suspeita de melanoma em lesão grande (preferir biópsia excisional com margem estreita).
+- Infecção local, coagulopatia grave (relativa).
+comp:
+- Sangramento, infecção, cicatriz, lesão de estruturas subjacentes (face, dorso da mão, sobre nervos superficiais).
+mat:
+- Punch descartável de 3–6 mm (4 mm é o padrão), lidocaína 1% com adrenalina, agulha 30G, pinça fina, tesoura Íris, frasco com formol 10% (ou SF para imunofluorescência/cultura), fio nylon 4-0/5-0.
+anest:
+- Lidocaína 1% com adrenalina: 1–2 mL intradérmica.
+tec:
+- Escolher a área mais representativa (borda ativa; para bolhas, a borda da bolha com pele perilesional).
+- Antissepsia e anestesia.
+- Esticar a pele perpendicularmente às linhas de tensão (gera defeito elíptico mais fácil de suturar).
+- Girar o punch com pressão firme até o subcutâneo (sensação de perda de resistência).
+- Elevar o cilindro delicadamente pela base (não esmagar com a pinça) e cortar na base com tesoura.
+- Colocar no fixador adequado; hemostasia com compressão; 1–2 pontos simples (punch ≥ 4 mm).
+pos:
+- Retirada dos pontos conforme a região; informar o patologista sobre a hipótese clínica.
+dica:
+- Vasculite e paniculite precisam de amostra profunda (punch ≥ 4–6 mm ou incisional).

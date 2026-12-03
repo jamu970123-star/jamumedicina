@@ -1,0 +1,326 @@
+## Paracentese
+reg: Abdome
+def: Punção da cavidade peritoneal para retirada de líquido ascítico com fim diagnóstico (até 60 mL) ou terapêutico (alívio de grandes volumes).
+ind:
+- Ascite de início recente ou de causa indeterminada.
+- Paciente cirrótico com ascite internado (excluir peritonite bacteriana espontânea), com febre, dor abdominal, encefalopatia, piora renal ou sangramento digestivo.
+- Ascite tensa com desconforto respiratório ou dor (paracentese de alívio).
+- Ascite refratária a diuréticos.
+ci:
+- Absolutas: abdome agudo cirúrgico; CIVD clinicamente evidente ou fibrinólise ativa.
+- Relativas: gestação, distensão intestinal acentuada, aderências extensas/cicatrizes no local, infecção de pele no sítio, bexiga distendida.
+- Coagulopatia da cirrose (INR elevado, plaquetas baixas) isoladamente NÃO contraindica; não é necessário transfundir de rotina.
+comp:
+- Vazamento persistente de líquido pelo orifício (mais comum).
+- Hematoma de parede, sangramento intraperitoneal (lesão de vasos epigástricos inferiores).
+- Perfuração intestinal ou vesical.
+- Disfunção circulatória pós-paracentese (hipotensão, lesão renal, hiponatremia) em grandes volumes sem albumina.
+- Infecção do sítio.
+mat:
+- Clorexidina alcoólica 0,5–2%, campos, luvas estéreis, gorro e máscara.
+- Lidocaína 1–2% sem vasoconstritor; seringa 10 mL; agulha 25–27G (botão) e 21–22G (planos profundos).
+- Diagnóstica: agulha 20–22G ou cateter sobre agulha (jelco) 18–20G + seringa 20–60 mL.
+- Alívio: cateter sobre agulha 14–16G (ou kit de paracentese com cateter multiperfurado), torneira de 3 vias, equipo e bolsa/frascos coletores a vácuo.
+- Frascos: tubo seco (albumina, proteína total, glicose, LDH, amilase), tubo com EDTA (celularidade e diferencial), 2 frascos de hemocultura (10 mL cada, inoculados à beira do leito).
+- Ultrassom (fortemente recomendado), curativo oclusivo.
+anest:
+- Lidocaína 1–2%: 5–10 mL infiltrados por planos até o peritônio (dose máxima 4,5 mg/kg sem vasoconstritor; 7 mg/kg com adrenalina).
+tec:
+- Consentimento; esvaziar a bexiga (pedir para urinar ou sondar).
+- Decúbito dorsal com cabeceira levemente elevada; inclinar discretamente para o lado da punção.
+- Local preferencial: quadrante inferior esquerdo, 2–3 cm medial e 2–3 cm cranial à espinha ilíaca anterossuperior (lateral à bainha do reto, evitando os vasos epigástricos). Alternativa: linha média 2 cm abaixo da cicatriz umbilical.
+- Confirmar bolsão de líquido e ausência de alças/vasos com USG (Doppler de parede se disponível); marcar o ponto.
+- Paramentação, antissepsia ampla e campos estéreis.
+- Botão anestésico e infiltração por planos, aspirando antes de injetar, até obter líquido (confirma profundidade).
+- Técnica em Z: tracionar a pele 2 cm caudalmente antes de inserir a agulha/cateter (reduz vazamento).
+- Avançar perpendicularmente em incrementos de 5 mm, aspirando, até refluxo de líquido; no cateter, avançar a cânula e retirar a agulha.
+- Diagnóstica: coletar 30–60 mL e distribuir nos frascos.
+- Alívio: conectar ao sistema de drenagem; se o fluxo parar, reposicionar levemente ou girar o cateter.
+- Retirar o cateter, soltar a pele (fecha o trajeto em Z) e aplicar curativo compressivo.
+pos:
+- Retirada > 5 L: albumina 20% 6–8 g por litro retirado (ex.: 8 L → 48–64 g).
+- PBE: polimorfonucleares ≥ 250/mm³ → iniciar ceftriaxona 2 g/dia + albumina 1,5 g/kg no D1 e 1 g/kg no D3.
+- GASA (albumina sérica − albumina do líquido) ≥ 1,1 g/dL = hipertensão portal.
+- Vazamento: curativo compressivo, decúbito contralateral; se persistir, ponto em bolsa.
+- Observar sinais vitais e sítio por 1–2 horas.
+dica:
+- Prefira sempre o lado esquerdo: o ceco é mais fixo e frequentemente distendido à direita.
+- Evite cicatrizes cirúrgicas (alças aderidas) e veias colaterais visíveis.
+
+## Toracocentese
+reg: Tórax
+def: Punção do espaço pleural para retirada de líquido, com fim diagnóstico (caracterização do derrame) ou terapêutico (alívio da dispneia).
+ind:
+- Derrame pleural novo de causa indeterminada (> 1 cm na radiografia em decúbito lateral ou ao USG).
+- Suspeita de derrame parapneumônico complicado/empiema.
+- Derrame volumoso com dispneia (alívio).
+ci:
+- Relativas: coagulopatia grave não corrigida, ventilação mecânica com pressões altas (maior risco de pneumotórax), infecção de pele no sítio, derrame muito pequeno (< 1 cm), paciente não colaborativo.
+- Não há valor de INR/plaquetas que contraindique formalmente; avaliar risco-benefício e usar USG.
+comp:
+- Pneumotórax (principal; mais comum sem USG).
+- Dor, reação vasovagal (bradicardia, hipotensão).
+- Hemotórax por lesão de artéria intercostal.
+- Edema pulmonar de reexpansão (retirada rápida > 1,5 L).
+- Lesão de fígado ou baço (punção baixa demais).
+- Infecção pleural.
+mat:
+- Clorexidina, campos, luvas estéreis, gorro, máscara.
+- Lidocaína 1–2%, seringas de 10 mL, agulhas 25G (botão) e 22G × 40 mm (planos e punção exploradora).
+- Cateter sobre agulha 14–18G (ou kit de toracocentese com válvula unidirecional) e torneira de 3 vias.
+- Seringa de 50–60 mL, equipo e frasco coletor a vácuo.
+- Tubos: seco/bioquímica (proteína, LDH, glicose, pH em seringa heparinizada), EDTA (celularidade), frascos de hemocultura, cultura/Gram, BAAR/ADA, citologia oncótica (volume ≥ 50 mL).
+- Ultrassom (recomendado); curativo.
+anest:
+- Lidocaína 1–2%: 5–10 mL; infiltrar pele, tecido subcutâneo, periósteo da costela inferior e pleura parietal (região mais dolorosa).
+tec:
+- Paciente sentado, inclinado para frente com braços apoiados em mesa (ou decúbito lateral se acamado).
+- Localizar o derrame com USG; o ponto ideal fica 1–2 espaços intercostais abaixo do início da macicez, na linha axilar posterior ou escapular média, nunca abaixo do 8º–9º espaço.
+- Marcar o ponto na BORDA SUPERIOR da costela inferior (o feixe vasculonervoso corre na borda inferior de cada costela).
+- Antissepsia, campos; botão anestésico e infiltração até a pleura, aspirando de forma intermitente: o refluxo de líquido confirma a profundidade.
+- Introduzir o cateter na mesma trajetória, sobre a borda superior da costela, aspirando até obter líquido; avançar o cateter e retirar a agulha, ocluindo o canhão (evita entrada de ar).
+- Conectar a torneira de 3 vias; coletar as amostras diagnósticas.
+- Alívio: drenar no máximo 1–1,5 L por sessão; interromper se tosse persistente, dor torácica, dispneia ou desconforto.
+- Retirar o cateter durante a expiração (ou manobra de Valsalva) e fazer curativo oclusivo.
+pos:
+- Radiografia de tórax apenas se ar aspirado, sintomas, múltiplas punções ou ventilação mecânica (ou USG com deslizamento pleural).
+- Critérios de Light para exsudato: proteína líquido/sérica > 0,5; LDH líquido/sérico > 0,6; LDH do líquido > 2/3 do limite superior sérico.
+- pH < 7,2, glicose < 60 mg/dL ou pus → drenagem torácica.
+dica:
+- Na dúvida sobre a altura, não puncione: o diafragma sobe na expiração e o fígado/baço podem estar mais altos do que parece.
+- Sem USG, puncionar apenas derrames grandes e livres.
+
+## Punção lombar
+reg: Coluna e SNC
+def: Introdução de agulha no espaço subaracnóideo lombar, abaixo do cone medular, para coleta de líquor, medida da pressão de abertura ou administração de medicamentos.
+ind:
+- Suspeita de meningite ou encefalite.
+- Suspeita de hemorragia subaracnóidea com TC normal (> 6 h do início).
+- Doenças desmielinizantes/inflamatórias (Guillain-Barré, esclerose múltipla), neoplasias com acometimento meníngeo.
+- Hipertensão intracraniana idiopática (diagnóstico e terapêutica).
+- Administração intratecal (quimioterapia, anestesia raquidiana, contraste).
+ci:
+- Sinais de hipertensão intracraniana com efeito de massa (fazer TC antes se: déficit focal, papiledema, rebaixamento do nível de consciência, crise convulsiva recente, imunossupressão, > 60 anos).
+- Infecção de pele no local.
+- Coagulopatia: plaquetas < 50.000/mm³, INR > 1,5, anticoagulação plena (respeitar intervalos de suspensão).
+- Instabilidade hemodinâmica ou respiratória.
+- Não atrasar antibiótico por causa da punção: coletar hemoculturas e iniciar tratamento empírico.
+comp:
+- Cefaleia pós-punção (10–30%; menor com agulha atraumática de menor calibre).
+- Dor lombar, parestesia radicular transitória.
+- Punção traumática (sangue no líquor).
+- Herniação cerebral (rara; quando há efeito de massa).
+- Hematoma espinhal (coagulopatia), meningite iatrogênica, cisto epidermoide (raro).
+mat:
+- Clorexidina alcoólica, campos fenestrados, luvas estéreis, máscara (obrigatória: risco de meningite por estreptococos orais).
+- Agulha de punção raquidiana com mandril: adulto 20–22G × 90 mm (3,5"); obesos 22G × 120–150 mm; crianças 22G × 38–64 mm; lactentes 22G × 38 mm.
+- Preferir agulha atraumática (ponta de lápis: Whitacre/Sprotte 22–25G) se disponível.
+- Manômetro com torneira de 3 vias.
+- 4 tubos estéreis numerados (1 mL cada; 3–5 mL no tubo de microbiologia se pesquisa de fungos/BK).
+- Lidocaína 1–2%, seringa 5 mL, agulhas 25G e 22G.
+anest:
+- Lidocaína 1–2%: 2–5 mL em botão e infiltração no trajeto interespinhoso (evitar injetar no espaço subaracnóideo).
+- Lactentes: anestésico tópico (EMLA 60 min antes) e sacarose oral.
+tec:
+- Posição: decúbito lateral com flexão máxima (posição fetal), coluna paralela à borda da maca, ombros e quadris alinhados e perpendiculares; alternativa: sentado e inclinado para frente.
+- Localizar a linha que une as cristas ilíacas (linha de Tuffier ≈ L4); puncionar em L3-L4 ou L4-L5 (L4-L5/L5-S1 em lactentes).
+- Antissepsia ampla, campos, anestesia local.
+- Introduzir a agulha com mandril na linha média, bisel paralelo ao eixo longitudinal (voltado para o teto em decúbito lateral), angulada 15° em direção à cicatriz umbilical.
+- Avançar lentamente; sente-se um "pop" ao atravessar o ligamento amarelo e a dura (4–7 cm no adulto).
+- Retirar o mandril a cada 2–3 mm para verificar o fluxo de líquor; se tocar osso, recuar até o subcutâneo e redirecionar.
+- Medir a pressão de abertura com o paciente em decúbito lateral, pernas estendidas e relaxado (normal 6–20 cmH₂O; obesos até 25).
+- Coletar em ordem: tubo 1 bioquímica (glicose, proteína), tubo 2 microbiologia (Gram, cultura, antígenos, PCR), tubo 3 citologia/celularidade, tubo 4 reservas/testes especiais.
+- Recolocar o mandril antes de retirar a agulha; curativo.
+pos:
+- Repouso no leito não previne a cefaleia; hidratação e analgésicos comuns.
+- Cefaleia pós-punção (piora em ortostase): analgésicos, cafeína; se refratária > 48–72 h, tampão sanguíneo peridural.
+- Glicose no líquor: comparar com glicemia simultânea (normal > 60% da sérica).
+dica:
+- Sempre recolocar o mandril antes de avançar ou retirar: reduz cefaleia e cisto epidermoide.
+- Punção traumática: contagem de hemácias que cai do tubo 1 ao 4 e ausência de xantocromia sugerem trauma da punção.
+
+## Acesso venoso central (jugular interna guiado por USG)
+reg: Vascular
+def: Inserção de cateter em veia central (jugular interna) pela técnica de Seldinger, com a ponta posicionada na junção da veia cava superior com o átrio direito, guiada por ultrassom em tempo real.
+ind:
+- Infusão de vasopressores, soluções hiperosmolares, nutrição parenteral, quimioterapia ou drogas vesicantes.
+- Acesso periférico inviável.
+- Monitorização de PVC e ScvO₂.
+- Hemodiálise, plasmaférese, marcapasso transvenoso (cateteres específicos).
+ci:
+- Infecção ou queimadura no sítio; trombose da veia escolhida.
+- Relativas: coagulopatia grave (preferir sítio compressível, como femoral ou jugular), pacientes com colar cervical (trauma).
+comp:
+- Punção arterial carotídea (e, gravíssimo, dilatação/canulação arterial).
+- Pneumotórax (raro com USG na jugular).
+- Arritmias pelo fio-guia (atingiu o ventrículo direito).
+- Embolia gasosa; perda do fio-guia intravascular.
+- Hematoma, infecção da corrente sanguínea associada ao cateter, trombose.
+mat:
+- Barreira máxima: gorro, máscara, avental e luvas estéreis, campo que cubra todo o paciente.
+- Clorexidina alcoólica 0,5–2%.
+- Kit de cateter venoso central: cateter 7 Fr triplo lúmen (adulto) 15–20 cm, agulha introdutora 18G, seringa (Raulerson), fio-guia em J 0,035", dilatador, bisturi lâmina 11.
+- Cateter pediátrico: 4–5 Fr (< 10 kg: 4 Fr × 8 cm; 10–20 kg: 5 Fr × 12 cm).
+- Ultrassom com transdutor linear (5–13 MHz) e capa estéril com gel estéril.
+- Lidocaína 1%, soro fisiológico para lavar as vias, tampas, fio de sutura nylon 2-0 ou 3-0, curativo transparente estéril.
+anest:
+- Lidocaína 1%: 3–5 mL na pele e no trajeto subcutâneo, sob visão ultrassonográfica.
+- Paciente acordado e ansioso: considerar ansiólise leve.
+tec:
+- Checklist (pausa), higiene das mãos, barreira máxima.
+- Trendelenburg 10–15° (distende a veia e reduz o risco de embolia gasosa); cabeça rotacionada no máximo 30° para o lado oposto.
+- Preferir o lado direito (trajeto retilíneo até o átrio).
+- USG: identificar a veia jugular interna (compressível, de parede fina, varia com a respiração) lateral à carótida (pulsátil, não compressível); confirmar perviedade.
+- Lavar todas as vias do cateter com SF.
+- Anestesiar; puncionar no ápice do triângulo de Sedillot (entre as cabeças do esternocleidomastóideo), agulha 45° em direção ao mamilo ipsilateral, visualizando a ponta da agulha (eixo curto ou longo).
+- Aspirar continuamente até refluxo de sangue venoso escuro e não pulsátil; desconectar a seringa e ocluir o canhão.
+- Passar o fio-guia (nunca soltá-lo); monitorar o ECG (extrassístoles = recuar o fio). Confirmar o fio dentro da veia ao USG (eixo longo).
+- Pequena incisão na pele junto ao fio; passar o dilatador apenas pelo subcutâneo (2–3 cm) e retirá-lo.
+- Introduzir o cateter sobre o fio até a marca desejada: VJI direita 13–15 cm; VJI esquerda 16–18 cm (regra: altura em cm ÷ 10 − 2 cm para a direita).
+- Retirar o fio-guia; aspirar e lavar todas as vias; fechar.
+- Fixar com sutura e curativo estéril transparente; datar.
+pos:
+- Radiografia de tórax: ponta na junção cavoatrial (nível da carina ou 1–2 cm abaixo) e excluir pneumotórax (ou USG com bolhas de SF no átrio direito).
+- Registrar sítio, comprimento inserido, número de tentativas, intercorrências.
+- Avaliar diariamente a necessidade; não trocar por rotina.
+- Trocar o curativo transparente a cada 7 dias (gaze: a cada 48 h) ou se úmido/solto.
+dica:
+- Antes de dilatar, confirme que o fio está na veia (USG eixo longo) ou que o sangue é venoso (transdutor de pressão ou gasometria): a dilatação arterial é a complicação mais temida.
+- Se o fio não avançar, não force: retire agulha e fio juntos.
+
+## Sondagem vesical de demora
+reg: Urogenital
+def: Inserção estéril de cateter vesical (Foley) pela uretra para drenagem contínua da urina; inclui a técnica de alívio (cateterismo intermitente).
+ind:
+- Retenção urinária aguda ou obstrução infravesical.
+- Medida acurada da diurese em pacientes graves (choque, cirurgias longas).
+- Cirurgias urológicas ou de longa duração; anestesia peridural.
+- Cuidados em feridas sacrais/perineais em incontinentes; conforto em cuidados paliativos.
+- Alívio: retenção pontual, coleta de urina estéril, resíduo pós-miccional.
+ci:
+- Suspeita de lesão uretral no trauma (sangue no meato, hematoma perineal/escrotal, próstata elevada ao toque): fazer uretrocistografia antes.
+- Relativa: estenose de uretra conhecida, cirurgia uretral recente, prostatite aguda.
+comp:
+- Infecção urinária associada ao cateter (principal; risco aumenta 3–7% por dia).
+- Trauma uretral, falso trajeto, hematúria.
+- Insuflação do balonete na uretra (dor intensa, sangramento).
+- Parafimose (não recolocar o prepúcio), estenose uretral tardia.
+- Hematúria ex vacuo após descompressão de grande retenção.
+mat:
+- Sonda Foley 2 vias: adulto 14–16 Fr (homem 16 Fr; hematúria com coágulos: 3 vias 20–24 Fr); mulher 12–14 Fr; criança 6–10 Fr (≈ idade em anos ÷ 2 + 8).
+- Homens com hiperplasia prostática: sonda de ponta curva (Coudé) 16–18 Fr.
+- Bolsa coletora de sistema fechado.
+- Gel de lidocaína 2% estéril (10–20 mL homem; 5 mL mulher).
+- Luvas estéreis, campo fenestrado, gazes, clorexidina aquosa 0,2% ou PVPI tópico.
+- Seringa com 10 mL de água destilada (volume do balonete indicado na sonda).
+anest:
+- Homem: instilar 10–20 mL de gel de lidocaína 2% na uretra e aguardar 3–5 min (ocluir o meato).
+- Mulher: lubrificar a sonda com o gel (5 mL).
+tec:
+- Higiene íntima prévia com água e sabão; higienizar as mãos.
+- Testar o balonete; conectar a sonda à bolsa coletora antes de inserir (sistema fechado).
+- Mulher: posição ginecológica; afastar os pequenos lábios com a mão não dominante (fica contaminada); antissepsia do meato no sentido anteroposterior; introduzir a sonda 5–7 cm até refluxo de urina, mais 2–3 cm.
+- Homem: decúbito dorsal; retrair o prepúcio; antissepsia da glande em movimentos circulares do meato para fora; instilar o gel; elevar o pênis a 90° (retifica a uretra) e introduzir até a bifurcação da sonda.
+- Insuflar o balonete apenas após refluxo de urina (homem: introduzida até a bifurcação) com o volume indicado (geralmente 10 mL de água destilada).
+- Tracionar suavemente até sentir resistência.
+- RECOLOCAR o prepúcio. Fixar a sonda: face interna da coxa (mulher) ou hipogástrio (homem).
+- Bolsa sempre abaixo do nível da bexiga, sem tocar o chão.
+pos:
+- Retenção volumosa: drenar livremente (a drenagem lenta/clampeamento não reduz complicações), mas monitorar hipotensão e poliúria pós-obstrutiva.
+- Retirar o cateter assim que possível (revisar a indicação diariamente).
+- Não trocar por rotina; trocar se obstrução, infecção ou mau funcionamento.
+dica:
+- Resistência na próstata: mais gel, tração do pênis, pedir para o paciente tossir ou usar Coudé com a ponta voltada para cima (12 h). Nunca forçar: após 2 tentativas, chamar urologia ou considerar cistostomia.
+- Sonda de menor calibre não é mais fácil na hiperplasia prostática: costuma dobrar.
+
+## Drenagem torácica
+reg: Tórax
+def: Inserção de dreno no espaço pleural, conectado a um sistema de selo d'água, para drenagem contínua de ar, sangue, pus ou líquido.
+ind:
+- Pneumotórax: hipertensivo (após descompressão), em ventilação mecânica, traumático, grande ou sintomático.
+- Hemotórax.
+- Empiema e derrame parapneumônico complicado (pH < 7,2, glicose < 60, pus).
+- Quilotórax, derrame maligno recidivante (pleurodese).
+- Pós-operatório de cirurgia torácica.
+ci:
+- Necessidade de toracotomia imediata (hemotórax maciço com instabilidade: drenar, mas cirurgia urgente).
+- Relativas: coagulopatia, aderências pleurais extensas, bolhas gigantes (pode simular pneumotórax), hérnia diafragmática.
+comp:
+- Mau posicionamento (subcutâneo, intercisural, intrapulmonar, intra-abdominal).
+- Lesão de pulmão, fígado, baço, coração, artéria intercostal.
+- Enfisema subcutâneo, fuga aérea persistente.
+- Edema de reexpansão; infecção (empiema iatrogênico).
+- Dor e dobra/obstrução do dreno.
+mat:
+- Paramentação completa, clorexidina, campos.
+- Lidocaína 1–2% (20 mL), seringas, agulhas 25G e 21G.
+- Bisturi lâmina 10 ou 11, pinça Kelly curva longa, porta-agulha, tesoura.
+- Dreno tubular: trauma/hemotórax 28–32 Fr (adulto); pneumotórax simples 14–20 Fr (ou cateter pigtail 8–14 Fr por Seldinger); empiema 14–28 Fr; crianças: 12–28 Fr conforme o peso (≈ 4 × o tamanho do tubo traqueal).
+- Sistema de selo d'água (frasco com 300–500 mL de SF/água, mantendo a extremidade do tubo 2 cm submersa), extensão.
+- Fio nylon ou seda 0 ou 2-0, gazes, fita adesiva.
+anest:
+- Lidocaína 1%: até 4,5 mg/kg (ex.: 70 kg → até 31 mL de lidocaína 1%; com adrenalina até 7 mg/kg). Infiltrar pele, subcutâneo, periósteo da costela e pleura parietal generosamente.
+- Analgesia sistêmica (opioide) e, se necessário, sedação leve (ex.: cetamina 0,5–1 mg/kg IV).
+tec:
+- Posição: decúbito dorsal com o braço do lado acometido abduzido atrás da cabeça.
+- Local: "triângulo de segurança" — 4º ou 5º espaço intercostal (altura do mamilo/sulco inframamário) entre as linhas axilares anterior e média; delimitado pelo grande dorsal, peitoral maior e linha do mamilo.
+- Antissepsia, campos e anestesia generosa.
+- Incisão de 2–3 cm paralela à costela, sobre a costela inferior.
+- Dissecção romba com a Kelly sobre a BORDA SUPERIOR da costela até a pleura; perfurar a pleura com a pinça fechada (controle da profundidade) e abrir.
+- Explorar com o dedo (toracostomia digital): confirmar entrada no espaço pleural e ausência de aderências/órgãos.
+- Medir o comprimento a inserir; introduzir o dreno guiado pela Kelly ou pelo dedo: direção apical e anterior para ar; posterior e basal para líquido.
+- Confirmar todos os orifícios dentro do tórax (último orifício "sentinela" intrapleural), oscilação da coluna e saída de ar/líquido.
+- Conectar ao selo d'água; fixar com sutura em U ou bailarina; curativo oclusivo.
+pos:
+- Radiografia de tórax para posição e reexpansão.
+- Hemotórax: drenagem inicial > 1.500 mL ou > 200 mL/h por 2–4 h indica toracotomia.
+- Selo d'água sempre abaixo do tórax; não clampear ao transportar (exceto troca de frasco).
+- Retirada: sem fuga aérea (sem borbulhamento) por 24 h e débito < 200–300 mL/24 h; retirar no final da inspiração profunda ou da expiração com Valsalva, ocluindo imediatamente.
+dica:
+- Não use o trocarte do dreno para perfurar o tórax: alto risco de lesão de órgãos.
+- Borbulhamento contínuo: procure vazamento no sistema antes de concluir que é fístula broncopleural.
+
+## Intubação orotraqueal (sequência rápida)
+reg: Via aérea
+def: Obtenção de via aérea definitiva com tubo traqueal após indução anestésica e bloqueio neuromuscular praticamente simultâneos, minimizando o tempo de via aérea desprotegida e o risco de broncoaspiração.
+ind:
+- Falha em manter ou proteger a via aérea (Glasgow ≤ 8 com perda de reflexos, obstrução iminente).
+- Falha de oxigenação ou ventilação apesar de medidas não invasivas.
+- Curso clínico previsto (deterioração esperada, transporte, queimaduras de via aérea, choque grave).
+ci:
+- Via aérea difícil prevista com risco de não ventilar (considerar intubação acordado com fibroscópio ou abordagem cirúrgica).
+- Trauma facial/laríngeo maciço → via aérea cirúrgica.
+- Succinilcolina: hipercalemia, queimados/esmagamento/denervação > 24–72 h, rabdomiólise, doença neuromuscular, história de hipertermia maligna.
+comp:
+- Hipoxemia, intubação esofágica não reconhecida, intubação seletiva.
+- Hipotensão pós-intubação e parada cardíaca peri-intubação.
+- Broncoaspiração, trauma dental/de via aérea, laringoespasmo, broncoespasmo.
+mat:
+- SOAP-ME: Sucção (Yankauer ligado), Oxigênio (máscara com reservatório, cateter nasal de alto fluxo), Via aérea (laringoscópio/videolaringoscópio testado, lâminas Macintosh 3–4, bougie, cânulas, máscara laríngea), Posição, Monitorização (capnografia, SpO₂, PA, ECG), Equipamento/drogas.
+- Tubo traqueal: mulher 7,0–7,5; homem 7,5–8,0 (com cuff testado e fio-guia moldado em "taco de hóquei"). Criança > 2 anos: (idade/4) + 3,5 com cuff.
+- Bolsa-válvula-máscara com válvula PEEP, seringa 10 mL, fixador.
+- Kit de cricotireoidostomia aberto ao lado (plano D).
+anest:
+- Indução (escolher 1): etomidato 0,3 mg/kg; cetamina 1–2 mg/kg (choque/broncoespasmo: 0,5–1 mg/kg); propofol 1–2 mg/kg (evitar no instável); midazolam 0,1–0,3 mg/kg (indução lenta, hipotensão).
+- Bloqueio neuromuscular: rocurônio 1,2 mg/kg (reversível com sugamadex 16 mg/kg) ou succinilcolina 1,5 mg/kg (2 mg/kg em < 10 kg).
+- Opcional: fentanil 1–3 mcg/kg 3 min antes (hipertensão intracraniana, dissecção de aorta, SCA) — evitar no choque.
+- Hipotensão: preparar push-dose de adrenalina 10–20 mcg ou noradrenalina em bomba antes da indução.
+- Pós-intubação: sedoanalgesia contínua (ex.: fentanil 1–2 mcg/kg/h + propofol 1–3 mg/kg/h ou midazolam 0,02–0,1 mg/kg/h).
+tec:
+- Preparação: avaliar via aérea difícil (LEMON / MOANS), definir plano A, B, C e D em voz alta.
+- Pré-oxigenação 3–5 min com FiO₂ 100% (máscara com reservatório + cateter nasal 15 L/min para oxigenação apneica; VNI em hipoxêmicos).
+- Pré-otimização: cabeceira elevada 20–30°, posição olfativa (meato auditivo alinhado ao esterno), fluidos e vasopressor se instável.
+- Indução e bloqueador em bolus, em sequência imediata; aguardar 45–60 s (fasciculações cessarem com succinilcolina).
+- Laringoscopia: inserir a lâmina pela direita, deslocar a língua para a esquerda, posicionar na valécula e tracionar para cima e para frente (não usar como alavanca).
+- Visualizar as cordas vocais (manipulação laríngea externa BURP se necessário) e passar o tubo até o cuff passar 1–2 cm além das cordas (marca de 21 cm na rima labial na mulher, 23 cm no homem).
+- Insuflar o cuff (pressão 20–30 cmH₂O); confirmar com capnografia de forma de onda persistente (padrão-ouro), ausculta (epigástrio e 4 campos) e expansibilidade.
+- Tentativa máxima de 30 s ou queda de SpO₂ < 93% → ventilar com bolsa e reoxigenar. Máximo 3 tentativas (trocar operador/dispositivo).
+- Falha → dispositivo supraglótico; "não intubo, não oxigeno" → cricotireoidostomia imediata.
+- Fixar o tubo; ventilação protetora (6–8 mL/kg do peso predito, PEEP 5+).
+pos:
+- Radiografia de tórax: ponta do tubo 3–5 cm acima da carina.
+- Sedoanalgesia imediata (o bloqueador dura mais que o indutor, especialmente o rocurônio): risco de consciência sob paralisia.
+- Sonda orogástrica; reavaliar hemodinâmica (hipotensão pós-intubação é comum).
+dica:
+- Na dúvida se o tubo está na traqueia, retire: "na dúvida, tire" (sem curva de capnografia = esôfago até prova em contrário).
+- Use bougie desde a primeira tentativa se a visão for parcial (Cormack-Lehane 2b/3).

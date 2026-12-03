@@ -1,0 +1,104 @@
+## Punção vesical suprapúbica em lactentes
+reg: Pediatria e neonatal
+def: Aspiração de urina diretamente da bexiga por punção suprapúbica, padrão-ouro para urocultura em lactentes sem controle esfincteriano.
+ind:
+- Coleta de urina para cultura em lactentes < 2 anos com febre sem foco ou suspeita de ITU, quando a sondagem não é possível (fimose acentuada, sinéquia labial) ou como método preferencial.
+ci:
+- Bexiga vazia ao USG (micção < 1 h), distensão abdominal, malformações urogenitais/abdominais, infecção de pele local, coagulopatia.
+comp:
+- Hematúria microscópica transitória (comum), punção intestinal (rara), infecção de parede.
+mat:
+- USG (aumenta muito o sucesso), clorexidina aquosa, luvas estéreis, agulha 22–23G × 25–40 mm, seringa de 3–5 mL, frasco estéril.
+anest:
+- EMLA 60 min antes ou lidocaína 1% 0,5 mL subcutânea; sacarose oral 24% 0,5–2 mL e amamentação/sucção não nutritiva.
+tec:
+- Confirmar volume vesical ao USG (diâmetro anteroposterior ≥ 2 cm); aguardar 1 h após a última micção ou hidratar.
+- Decúbito dorsal em posição de rã; assistente ocluindo o pênis ou a uretra feminina (evita micção reflexa).
+- Antissepsia da região suprapúbica.
+- Ponto: linha média, 1–2 cm acima da sínfise púbica.
+- Inserir a agulha perpendicularmente (ou 10–20° em direção cefálica), aspirando suavemente, até 2–3 cm; obter urina.
+- Retirar e comprimir; enviar ao laboratório.
+pos:
+- Qualquer crescimento bacteriano de uropatógeno é significativo na punção suprapúbica.
+dica:
+- Sem USG, a taxa de sucesso cai para cerca de 50%: use a sondagem vesical se o USG não estiver disponível.
+
+## Intubação traqueal em pediatria e neonatologia
+reg: Pediatria e neonatal
+def: Particularidades da intubação em recém-nascidos e crianças: tamanhos de material, posicionamento e doses ajustados ao peso e à idade.
+ind:
+- Falha de ventilação com máscara, necessidade de ventilação prolongada, aspiração traqueal, administração de surfactante, hérnia diafragmática congênita, reanimação.
+ci:
+- As da intubação no adulto; no RN, ventilação com máscara eficaz pode dispensar a intubação imediata.
+comp:
+- Hipoxemia e bradicardia rápidas (menor reserva), intubação seletiva (traqueia curta), trauma de via aérea, extubação acidental.
+mat:
+- Tubo sem cuff (RN): < 1.000 g ou < 28 sem → 2,5; 1.000–2.000 g ou 28–34 sem → 3,0; > 2.000 g ou > 34 sem → 3,5.
+- Criança > 1 ano: tubo com cuff = (idade ÷ 4) + 3,5 (sem cuff = idade ÷ 4 + 4); lactente < 1 ano: 3,0–3,5 com cuff.
+- Lâmina reta (Miller): 00 (RN pré-termo extremo), 0 (pré-termo), 1 (termo e lactente), 2 (criança); curva (Macintosh) 2–3 a partir de 2–8 anos.
+- Profundidade (cm no lábio): RN = peso (kg) + 6 (ou tabela por idade gestacional); criança = 3 × diâmetro do tubo (ou idade ÷ 2 + 12).
+- Bolsa-válvula com reservatório e máscaras adequadas, aspirador 6–10 Fr, capnógrafo/detector colorimétrico de CO₂.
+anest:
+- RN em sala de parto: geralmente sem drogas.
+- Criança: cetamina 1–2 mg/kg ou etomidato 0,3 mg/kg + rocurônio 1–1,2 mg/kg (ou succinilcolina 2 mg/kg em < 10 kg; 1–1,5 mg/kg em > 10 kg).
+- Atropina 0,02 mg/kg (sem dose mínima) considerar em < 1 ano ou se succinilcolina/bradicardia.
+tec:
+- Posicionar: RN e lactente — coxim sob os ombros (occipício proeminente); criança > 2 anos — coxim occipital.
+- Pré-oxigenar; monitorar frequência cardíaca (bradicardia = hipóxia).
+- Laringoscopia com lâmina reta elevando a epiglote (no RN); lâmina curva na valécula em crianças maiores.
+- Introduzir o tubo até a linha-guia das cordas vocais passar a glote; checar a marca no lábio.
+- Confirmar: capnografia/CO₂ colorimétrico, aumento da frequência cardíaca, expansão simétrica e ausculta axilar bilateral.
+- Tentativas ≤ 30 s (RN) com ventilação entre elas; fixar.
+pos:
+- Radiografia: ponta entre T1 e T2 no RN (acima da carina).
+- Deterioração em intubados: DOPE — Deslocamento, Obstrução, Pneumotórax, Equipamento.
+dica:
+- No RN, a frequência cardíaca é o melhor indicador de sucesso da ventilação: se não sobe, reavalie a técnica.
+
+## Lavagem vesical (hematúria com coágulos)
+reg: Urogenital
+def: Irrigação manual e contínua da bexiga por sonda de três vias para remover coágulos e prevenir retenção na hematúria macroscópica.
+ind:
+- Hematúria macroscópica com coágulos ou retenção urinária por coágulos (tamponamento vesical), pós-ressecção prostática, cistite hemorrágica.
+ci:
+- Suspeita de ruptura vesical ou uretral (trauma).
+comp:
+- Perfuração vesical (pressão excessiva), infecção, dor, absorção de líquido.
+mat:
+- Sonda de Foley 3 vias 20–24 Fr (calibrosa, ponta firme), seringa de 60 mL bico cateter, SF 0,9% em temperatura ambiente (bolsas de 3 L para irrigação contínua), equipo de irrigação, gel de lidocaína.
+anest:
+- Gel de lidocaína 2% uretral 10–20 mL; analgesia sistêmica se necessário.
+tec:
+- Passar a sonda 3 vias calibrosa (técnica estéril) e insuflar o balão com 15–30 mL.
+- Irrigação manual: instilar 30–60 mL de SF com a seringa e aspirar vigorosamente; repetir até retorno claro e sem coágulos.
+- Irrigação contínua: conectar o SF na via de entrada e a bolsa na via de saída; ajustar o gotejamento para manter o efluente rosado claro.
+- Controlar balanço hídrico (volume infundido − volume drenado = diurese).
+pos:
+- Se a drenagem parar (dor, globo vesical), interromper a infusão e irrigar manualmente.
+- Investigação urológica da hematúria; corrigir coagulopatia.
+dica:
+- Sondas finas (16 Fr) não retiram coágulos: use 20–24 Fr de três vias.
+
+## Retirada de capacete e restrição de movimento da coluna cervical
+reg: Coluna e SNC
+def: Técnicas para proteger a coluna cervical no trauma: retirada de capacete com estabilização manual e colocação de colar cervical.
+ind:
+- Vítima de trauma com capacete que precisa de acesso à via aérea ou avaliação.
+- Suspeita de lesão cervical: mecanismo de alta energia, dor cervical, déficit neurológico, alteração de consciência, intoxicação, lesão distrativa (regras NEXUS/Canadense negativas permitem dispensar).
+ci:
+- Colar: trauma penetrante isolado de pescoço (atrasa a avaliação e não traz benefício), dor ou resistência ao posicionamento neutro (imobilizar na posição encontrada).
+comp:
+- Movimentação da coluna durante a retirada; colar mal ajustado (lesão por pressão, aumento da PIC, dificuldade de via aérea), atraso na intubação.
+mat:
+- Colar cervical de tamanho adequado (medida em dedos entre o trapézio e o mento), prancha ou maca a vácuo, coxins laterais, fitas, 2 socorristas.
+tec:
+- Capacete: socorrista 1 estabiliza a cabeça segurando o capacete e a mandíbula pelos lados; socorrista 2 solta a jugular e assume a estabilização por baixo (uma mão na mandíbula, a outra no occipício).
+- Socorrista 1 alarga lateralmente o capacete e o remove em movimento de báscula (inclinar para trás para liberar o nariz, depois para frente para liberar o occipício), enquanto o socorrista 2 mantém a coluna alinhada.
+- Após a retirada, manter alinhamento manual (coxim occipital no adulto para posição neutra).
+- Colar: medir, montar e posicionar a parte posterior por trás do pescoço, depois a anterior apoiada no mento e no esterno; fechar mantendo estabilização manual.
+- Para intubação: abrir a parte anterior do colar e manter estabilização manual em linha (MILS) por um assistente.
+pos:
+- Rolamento em bloco com 3–4 pessoas para examinar o dorso.
+- Retirar o colar assim que a coluna for liberada clinicamente ou por imagem (TC).
+dica:
+- Prancha rígida é para transporte e extração, não para permanência: retire o paciente da prancha o quanto antes.
