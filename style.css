@@ -227,3 +227,29 @@ h3.letra{margin:18px 0 6px;color:var(--ac)}
 .dg-circ{border:2px dashed var(--dg);background:var(--dg-s);box-shadow:none;width:150px;height:150px}.dg-circ b{color:var(--dg)}
 .dg-vazio p{margin-top:24px}
 .dg-av:disabled{background:none;color:var(--dg)}
+/* DiagnApp compacto: cada etapa cabe na tela sem rolar */
+.dg-topo h1{font-size:19px;margin:0}
+.dg-reset{font-size:22px;padding:4px}
+.dg-prog{margin:4px 0 10px}
+.dg-card{min-height:0;padding:14px 14px 16px}
+.dg-tit{font-size:21px;margin:0 0 14px}
+.dg-radios{gap:2px;margin:0}
+.dg-radios button{font-size:17px;padding:10px 18px}
+.dg-seg{margin:0 0 10px}.dg-seg button{padding:10px 6px;font-size:16px}
+.dg-roda{margin:0 auto 10px}
+.dg-lista{height:184px;padding:69px 0}
+.dg-faixa{top:calc(40px + 69px)}
+.dg-seta{height:40px}
+.dg-neo{margin-top:4px}
+.dg-vazio{margin:6px 0}
+.dg-circ{width:110px;height:110px}.dg-circ b{font-size:52px}
+.dg-vazio p{font-size:17px;margin:14px 0 4px}
+.dg-centro{padding-top:12px}
+.dg-add{font-size:16px;padding:11px 22px}
+.dg-sel{max-height:38vh}
+.dg-sel li{padding:8px 4px;font-size:16px}
+.dg-nav{margin:10px 0 0}
+.dg-volta{font-size:17px;padding:8px 4px}
+.dg-av{font-size:17px;padding:11px 16px}
+#dgApp ~ *, main:has(#dgApp){padding-bottom:84px}
+@media (max-height:700px){.dg-lista{height:138px;padding:46px 0}.dg-faixa{top:calc(40px + 46px)}.dg-tit{font-size:19px;margin-bottom:10px}.dg-radios button{padding:8px 18px}.dg-card{padding:12px}.dg-seta{height:34px}.dg-faixa{top:calc(34px + 46px)}}
