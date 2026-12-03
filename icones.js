@@ -3,6 +3,8 @@ const ICONES = {
   doencas: '<rect x="5" y="3.5" width="14" height="17.5" rx="2.5" class="d"/><path d="M9 3.5h6v3H9z"/><path d="M12 10.5v6M9 13.5h6"/>',
   especialidades: '<path d="M5 3v5a6 6 0 0 0 12 0V3"/><path d="M11 14v1a5 5 0 0 0 10 0v-2"/><circle cx="21" cy="11" r="2" class="d"/>',
   flashcards: '<rect x="3" y="7" width="14" height="14" rx="2" class="d"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',
+  chevcima: '<path d="m6 15 6-6 6 6"/>',
+  chevbaixo: '<path d="m6 9 6 6 6-6"/>',
   diagnapp: '<circle cx="10" cy="10" r="7" class="d"/><path d="m21 21-5.5-5.5"/><path d="M6 10h1.5l1.2-2.2 2 4.4 1.3-2.2H14"/>',
   bulas: '<rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)" class="d"/><path d="m8.5 8.5 7 7"/>',
   doses: '<path d="M10 2h4"/><path d="M9 5h6l1 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8z" class="d"/><path d="M8 12h4M8 16h4"/>',

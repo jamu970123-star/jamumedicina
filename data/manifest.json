@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T01:12:54",
+ "gerado_em": "2026-12-03T01:35:24",
  "arquivos": {
   "antimicrobianos": {
    "arquivo": "antimicrobianos.json",
@@ -45,9 +45,9 @@
   },
   "diagnapp": {
    "arquivo": "diagnapp.json",
-   "versao": "2026.12.02",
-   "sha1": "76cff48919c8",
-   "tamanho": 15740
+   "versao": "2026.12.03",
+   "sha1": "09cba64d656e",
+   "tamanho": 101496
   },
   "diretrizes": {
    "arquivo": "diretrizes.json",

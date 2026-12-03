@@ -1,0 +1,63 @@
+Hábitos|tabagismo|Tabagismo
+Hábitos|etilismo|Etilismo
+Hábitos|drogas_iv|Uso de drogas injetáveis
+Hábitos|cocaina|Uso de cocaína / estimulantes
+Hábitos|sedentarismo|Sedentarismo
+Hábitos|sexo_desprotegido|Relação sexual desprotegida / múltiplos parceiros
+Hábitos|hsh|Homem que faz sexo com homens
+Doenças crônicas|has|Hipertensão arterial
+Doenças crônicas|dm|Diabetes mellitus
+Doenças crônicas|obesidade|Obesidade
+Doenças crônicas|dislipidemia|Dislipidemia
+Doenças crônicas|dac|Doença coronariana / IAM prévio
+Doenças crônicas|ic|Insuficiência cardíaca
+Doenças crônicas|fa|Fibrilação atrial
+Doenças crônicas|valvopatia|Valvopatia / prótese valvar
+Doenças crônicas|dpoc|DPOC
+Doenças crônicas|asma|Asma / atopia
+Doenças crônicas|drc|Doença renal crônica / diálise
+Doenças crônicas|cirrose|Cirrose / hepatopatia crônica
+Doenças crônicas|cancer|Câncer ativo
+Doenças crônicas|hiv|HIV / aids
+Doenças crônicas|imunossupressao|Imunossupressão (corticoide, quimioterapia, transplante)
+Doenças crônicas|autoimune|Doença autoimune
+Doenças crônicas|falciforme|Doença falciforme
+Doenças crônicas|litiase|Litíase biliar ou renal prévia
+Doenças crônicas|epilepsia|Epilepsia
+Doenças crônicas|psiquiatrico|Transtorno psiquiátrico prévio
+Doenças crônicas|tireoide|Doença tireoidiana
+Eventos recentes|cirurgia_recente|Cirurgia recente
+Eventos recentes|imobilizacao|Imobilização / viagem longa
+Eventos recentes|tvp_previa|TVP / TEP prévios
+Eventos recentes|internacao|Internação / antibiótico recente
+Eventos recentes|cateter|Cateter, sonda ou dispositivo invasivo
+Eventos recentes|procedimento_dentario|Procedimento dentário ou ferida recente
+Eventos recentes|vacina_incompleta|Vacinação incompleta
+Eventos recentes|contato_tb|Contato com tuberculose / prisão / situação de rua
+Eventos recentes|contato_doente|Contato com pessoa doente / creche
+Eventos recentes|surto_alimento|Alimento suspeito / água não tratada
+Eventos recentes|enchente|Enchente / contato com lama ou ratos
+Eventos recentes|mata_rural|Área rural, mata ou rio
+Eventos recentes|animal|Contato com animais (gatos, cães, gado, aves)
+Eventos recentes|carrapato|Picada de carrapato
+Eventos recentes|mosquito|Área com mosquito Aedes (dengue, chikungunya, zika)
+Eventos recentes|barbeiro|Moradia de pau a pique / barbeiro
+Eventos recentes|agua_doce|Banho em lagoas / água doce
+Eventos recentes|calor|Exposição a calor extremo / esforço intenso
+Medicamentos|anticoagulante|Anticoagulante / antiagregante
+Medicamentos|aine|Uso de AINE
+Medicamentos|anticoncepcional|Anticoncepcional hormonal / terapia hormonal
+Medicamentos|antipsicotico|Antipsicótico / antidepressivo
+Medicamentos|insulina|Insulina / sulfonilureia
+Medicamentos|droga_nova|Medicamento novo nas últimas 8 semanas
+Gestação e reprodução|gestante|Gestante
+Gestação e reprodução|diu_dip|DIU / DIP prévia / cirurgia tubária
+Gestação e reprodução|menopausa|Pós-menopausa
+Família|historia_familiar_cancer|História familiar de câncer
+Família|historia_familiar_dac|História familiar de doença cardiovascular precoce
+Família|historia_familiar_autoimune|História familiar de doença autoimune
+Pediatria|prematuridade|Prematuridade / baixo peso ao nascer
+Pediatria|bolsa_rota|Bolsa rota prolongada / febre materna
+Pediatria|creche|Frequenta creche / escola
+Eventos recentes|trauma|Trauma recente
+Gestação e reprodução|puerperio|Pós-parto recente

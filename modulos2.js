@@ -3,41 +3,161 @@
 
 const copiarTexto = (t, msg = 'Copiado') => { try { navigator.clipboard.writeText(t).then(() => toast('📋 ' + msg), () => toast('Não foi possível copiar')); } catch { toast('Não foi possível copiar'); } };
 
-/* ===================== DiagnApp (sem IA: base de regras) ===================== */
+/* ===================== DiagnApp: assistente em etapas (sem IA: base de regras ponderada) ===================== */
+const DG_PASSOS = ['idade', 'sexo', 'raca', 'regiao', 'fatores', 'sintomas', 'resultado'];
+const DG_RACAS = [['BR', 'Branco'], ['NG', 'Negro'], ['PD', 'Pardo'], ['AM', 'Amarelo'], ['IN', 'Indígena']];
+const DG_REG = {nac: [['N', 'Norte'], ['CO', 'Centro-oeste'], ['NE', 'Nordeste'], ['S', 'Sul'], ['SE', 'Sudeste']],
+  int: [['AFR', 'África subsaariana'], ['ASI', 'Sul e Sudeste Asiático'], ['LAT', 'América Latina e Caribe'], ['MED', 'Oriente Médio e Norte da África'], ['EUR', 'Europa e América do Norte']]};
+const dgNovo = () => ({p: 0, n: 30, u: 'anos', neo: false, sexo: '', raca: '', modo: 'nac', reg: '', f: [], s: []});
+let DG = (() => { try { return Object.assign(dgNovo(), JSON.parse(sessionStorage.getItem('dgEstado')) || {}); } catch { return dgNovo(); } })();
+const dgSalvar = () => { try { sessionStorage.setItem('dgEstado', JSON.stringify(DG)); } catch {} };
+const dgAnos = () => DG.neo ? 0.04 : DG.u === 'meses' ? DG.n / 12 : DG.n;
+const dgIdadeTxt = () => DG.neo ? 'menos de 30 dias' : `${DG.n} ${DG.u === 'meses' ? (DG.n === 1 ? 'mês' : 'meses') : (DG.n === 1 ? 'ano' : 'anos')}`;
+const dgOculto = (grupo) => DG.sexo === 'M' && /Ginecol/.test(grupo);
+
+function dgCalcular() {
+  const D = DB.diagnapp || {}, sel = DG.s, fs = new Set(DG.f), a = dgAnos();
+  if (!sel.length) return [];
+  return (D.condicoes || []).map(c => {
+    if (c.sexo === 'F' && DG.sexo === 'M' && /^(N7|N8|N9[1-5]|O|C5[0-8]|D25|E28)/.test(c.cid)) return null;
+    if (c.sexo === 'M' && DG.sexo === 'F' && /^(N4[0-6]|N5|C6[0-3])/.test(c.cid)) return null;
+    const tot = Object.values(c.s).reduce((x, y) => x + y, 0);
+    const ok = sel.filter(k => c.s[k]);
+    if (!ok.length) return null;
+    const hit = ok.reduce((x, k) => x + c.s[k], 0);
+    const cob = hit / tot, prec = ok.length / sel.length;
+    let m = 1;
+    const [lo, hi] = c.idade || [0, 120];
+    if (a < lo) m *= lo - a > 5 || lo < 1 ? 0.08 : 0.35; else if (a > hi) m *= a - hi > 15 ? 0.08 : 0.35;
+    if (c.sexo && DG.sexo && c.sexo !== DG.sexo) m *= 0.75; else if (c.sexo && DG.sexo) m *= 1.15;
+    const fz = DG.f.filter(k => c.f?.[k]);
+    fz.forEach(k => m *= 1 + 0.22 * c.f[k]);
+    if (DG.reg && c.r) m *= c.r[DG.reg] ?? c.r['*'] ?? 1;
+    if (DG.raca && c.raca?.[DG.raca]) m *= c.raca[DG.raca];
+    const base = cob * 0.55 + prec * 0.45;
+    const sc = base * Math.pow(Math.min(m, 5), 0.55);
+    const falta = Object.entries(c.s).filter(([k]) => !sel.includes(k)).sort((x, y) => y[1] - x[1]).map(([k]) => k);
+    return {c, sc, ok, fz, falta};
+  }).filter(Boolean).sort((x, y) => y.sc - x.sc).slice(0, 20);
+}
+
+function dgTela() {
+  const D = DB.diagnapp || {}, S = D.sintomas || {}, F = D.fatores || {}, p = DG.p, passo = DG_PASSOS[p];
+  const prog = `<div class="dg-prog"><div style="width:${Math.round(((p + 1) / DG_PASSOS.length) * 100)}%"></div></div>`;
+  let corpo = '';
+  if (passo === 'idade') {
+    const nums = Array.from({length: 120}, (_, i) => 120 - i);
+    corpo = `<h2 class="dg-tit">Selecione a idade</h2>
+      <div class="dg-roda${DG.neo ? ' off' : ''}">
+        <div class="dg-faixa"></div>
+        <div class="dg-col"><button class="dg-seta" data-col="n" data-d="1" aria-label="Aumentar">${ico('chevcima') || '︿'}</button>
+          <div class="dg-lista" id="dgN">${nums.map(v => `<div class="dg-it${v === DG.n ? ' on' : ''}" data-v="${v}">${v}</div>`).join('')}</div>
+          <button class="dg-seta" data-col="n" data-d="-1" aria-label="Diminuir">${ico('chevbaixo') || '﹀'}</button></div>
+        <div class="dg-col"><button class="dg-seta" data-col="u" data-d="1" aria-label="Meses">${ico('chevcima') || '︿'}</button>
+          <div class="dg-lista" id="dgU">${['meses', 'anos'].map(v => `<div class="dg-it${v === DG.u ? ' on' : ''}" data-v="${v}">${v}</div>`).join('')}</div>
+          <button class="dg-seta" data-col="u" data-d="-1" aria-label="Anos">${ico('chevbaixo') || '﹀'}</button></div>
+      </div>
+      <label class="chk dg-neo"><input type="checkbox" id="dgNeo"${DG.neo ? ' checked' : ''}> Menos de 30 dias de vida</label>`;
+  } else if (passo === 'sexo') {
+    corpo = `<h2 class="dg-tit">Selecione o sexo</h2><div class="dg-seg" id="dgSexo">${[['M', 'Masculino'], ['F', 'Feminino']].map(([k, t]) => `<button data-v="${k}" class="${DG.sexo === k ? 'on' : ''}">${t}</button>`).join('')}</div>`;
+  } else if (passo === 'raca') {
+    corpo = `<h2 class="dg-tit">Selecione a raça ou etnia</h2><div class="dg-radios" id="dgRaca">${DG_RACAS.map(([k, t]) => `<button data-v="${k}" class="${DG.raca === k ? 'on' : ''}"><i></i><span>${t}</span></button>`).join('')}</div>`;
+  } else if (passo === 'regiao') {
+    corpo = `<h2 class="dg-tit">Região ou viagem recente</h2><div class="dg-seg" id="dgModo">${[['nac', 'Nacional'], ['int', 'Internacional']].map(([k, t]) => `<button data-v="${k}" class="${DG.modo === k ? 'on' : ''}">${t}</button>`).join('')}</div>
+      <div class="dg-radios" id="dgReg">${DG_REG[DG.modo].map(([k, t]) => `<button data-v="${k}" class="${DG.reg === k ? 'on' : ''}"><i></i><span>${t}</span></button>`).join('')}</div>`;
+  } else if (passo === 'fatores' || passo === 'sintomas') {
+    const ehS = passo === 'sintomas', lst = ehS ? DG.s : DG.f, M = ehS ? S : F;
+    corpo = `<h2 class="dg-tit">${ehS ? 'Sintomas e sinais' : 'Fatores de risco'}</h2>
+      ${lst.length ? `<ul class="dg-sel">${lst.map(k => `<li><span>${esc(M[k] || k)}</span><button data-x="${esc(k)}" aria-label="Remover">✕</button></li>`).join('')}</ul>`
+        : `<div class="dg-vazio"><div class="dg-circ"><b>+</b></div><p>${ehS ? 'Nenhum sintoma adicionado' : 'Sem fatores de risco'}</p></div>`}
+      <div class="dg-centro"><button class="dg-add" id="dgAdd">${ehS ? 'Adicionar sintomas' : 'Adicionar fatores'} <b>+</b></button></div>`;
+  } else {
+    const res = dgCalcular(), top = res.slice(0, 6);
+    const cont = {}; top.forEach(r => r.falta.slice(0, 5).forEach(k => cont[k] = (cont[k] || 0) + 1));
+    const sug = Object.entries(cont).sort((x, y) => y[1] - x[1]).slice(0, 8).map(([k]) => k);
+    const doeIdx = t => (DB.protocolos?.itens || []).findIndex(p => p.titulo === t);
+    const resumo = [dgIdadeTxt(), DG.sexo === 'M' ? 'masculino' : DG.sexo === 'F' ? 'feminino' : '', DG_RACAS.find(x => x[0] === DG.raca)?.[1].toLowerCase(), [...DG_REG.nac, ...DG_REG.int].find(x => x[0] === DG.reg)?.[1]].filter(Boolean);
+    corpo = `<h2 class="dg-tit">Hipóteses diagnósticas</h2>
+      <div class="dg-resumo">${resumo.map((t, i) => `<button data-ir="${[0, 1, 2, 3][i]}">${esc(t)}</button>`).join('')}<button data-ir="4">${DG.f.length} fator(es) de risco</button><button data-ir="5">${DG.s.length} sintoma(s)</button></div>
+      ${sug.length ? `<div class="card"><b>Refine: algum destes está presente?</b><div class="dg-chips">${sug.map(k => `<button data-addS="${esc(k)}">+ ${esc(S[k])}</button>`).join('')}</div></div>` : ''}
+      ${res.length ? res.map((r, i) => { const pc = Math.max(3, Math.min(99, Math.round(r.sc * 100))), niv = pc >= 60 ? ['Alta', 'var(--ok)'] : pc >= 35 ? ['Moderada', 'var(--warn)'] : ['Baixa', 'var(--tx2)'], di = r.c.doenca ? doeIdx(r.c.doenca) : -1;
+        return `<details class="card dg-res"${i < 3 ? ' open' : ''}><summary><span class="dg-n">${i + 1}</span><span class="dg-nm"><b>${esc(r.c.nome)}</b><small>CID-10 ${esc(r.c.cid)} · <span style="color:${niv[1]}">${niv[0]} compatibilidade</span></small></span><span class="dg-pc">${pc}%</span></summary>
+          <div class="barra" style="margin:8px 0"><div style="width:${pc}%;background:${niv[1]}"></div></div>
+          <p><b>Achados compatíveis:</b> ${r.ok.map(k => esc(S[k])).join(', ')}</p>
+          ${r.fz.length ? `<p><b>Fatores de risco:</b> ${r.fz.map(k => esc(F[k])).join(', ')}</p>` : ''}
+          ${r.falta.length ? `<p><b>Pesquisar também:</b> ${r.falta.slice(0, 6).map(k => esc(S[k])).join(', ')}</p>` : ''}
+          <p><b>⚠️ Sinais de alarme:</b> ${esc(r.c.alarme)}</p><p><b>🔬 Investigação:</b> ${esc(r.c.exames)}</p>
+          ${di >= 0 ? `<a class="bt sec" href="#/m/doencas/d/${di}">Ver resumo completo da doença ›</a>` : ''}</details>`; }).join('') : '<div class="card mut">Nenhuma hipótese compatível. Revise os sintomas.</div>'}
+      <p class="aviso">${esc(D.fonte || '')}</p>`;
+  }
+  const ult = passo === 'resultado', podeAv = passo === 'sexo' ? !!DG.sexo : passo === 'sintomas' ? DG.s.length > 0 : true;
+  const nav = ult ? `<div class="dg-nav"><button class="dg-volta" id="dgVolta">‹ Voltar</button><button class="dg-av" id="dgNovo">Nova consulta ↺</button></div>`
+    : `<div class="dg-nav">${p ? '<button class="dg-volta" id="dgVolta">‹ Voltar</button>' : '<span></span>'}<button class="dg-av" id="dgAv"${podeAv ? '' : ' disabled'}>${passo === 'sintomas' ? 'Ver diagnósticos' : 'Avançar'} <b>›</b></button></div>`;
+  return `<div class="dg-topo"><h1>DiagnApp</h1><button class="icone dg-reset" id="dgReset" title="Recomeçar" aria-label="Recomeçar">↺</button></div>${prog}
+    <div class="${ult ? '' : 'dg-card'}">${corpo}</div>${nav}`;
+}
+
+function dgSeletor(tipo) {
+  const D = DB.diagnapp || {}, M = tipo === 's' ? D.sintomas : D.fatores, G = tipo === 's' ? D.grupos_sintomas : D.grupos_fatores;
+  const sel = new Set(DG[tipo]);
+  const ov = document.createElement('div'); ov.className = 'dg-ov';
+  ov.innerHTML = `<div class="dg-sheet"><div class="dg-sh-topo"><b>${tipo === 's' ? 'Adicionar sintomas e sinais' : 'Adicionar fatores de risco'}</b><button class="bt" id="dgOk">Concluir</button></div>
+    <input type="search" id="dgQ" placeholder="Buscar ${tipo === 's' ? 'sintoma ou sinal' : 'fator de risco'}">
+    <div class="dg-sh-lista">${Object.entries(G || {}).filter(([g]) => !dgOculto(g)).map(([g, ks]) => `<div class="dg-g"><h3>${esc(g)}</h3>${ks.map(k => `<label class="chk" data-t="${esc(norm(M[k] + ' ' + g))}"><input type="checkbox" value="${esc(k)}"${sel.has(k) ? ' checked' : ''}> ${esc(M[k])}</label>`).join('')}</div>`).join('')}</div></div>`;
+  document.body.appendChild(ov); document.body.style.overflow = 'hidden';
+  const q = $('#dgQ', ov); setTimeout(() => q.focus(), 50);
+  q.oninput = () => { const t = norm(q.value); $$('.dg-g', ov).forEach(g => { let v = 0; $$('label', g).forEach(l => { const h = t && !l.dataset.t.includes(t); l.hidden = h; if (!h) v++; }); g.hidden = !v; }); };
+  ov.onchange = e => { if (e.target.type === 'checkbox') e.target.checked ? sel.add(e.target.value) : sel.delete(e.target.value); };
+  const fechar = () => { DG[tipo] = [...sel]; dgSalvar(); ov.remove(); document.body.style.overflow = ''; dgRedesenhar(); };
+  $('#dgOk', ov).onclick = fechar;
+  ov.onclick = e => { if (e.target === ov) fechar(); };
+}
+
+function dgRedesenhar() { const c = $('#dgApp'); if (c) { c.innerHTML = dgTela(); dgLigar(); } }
+
+function dgLigar() {
+  const passo = DG_PASSOS[DG.p], ir = p => { DG.p = p; dgSalvar(); dgRedesenhar(); window.scrollTo(0, 0); };
+  $('#dgReset').onclick = () => { DG = dgNovo(); dgSalvar(); dgRedesenhar(); toast('Consulta reiniciada'); };
+  $('#dgVolta') && ($('#dgVolta').onclick = () => ir(DG.p - 1));
+  $('#dgAv') && ($('#dgAv').onclick = () => ir(DG.p + 1));
+  $('#dgNovo') && ($('#dgNovo').onclick = () => { DG = dgNovo(); dgSalvar(); dgRedesenhar(); });
+  if (passo === 'idade') {
+    const H = 46;
+    const col = (id, chave, conv) => {
+      const el = $('#' + id), its = $$('.dg-it', el);
+      const idx = () => Math.max(0, Math.min(its.length - 1, Math.round(el.scrollTop / H)));
+      const marcar = () => { const i = idx(); its.forEach((x, j) => x.classList.toggle('on', j === i)); DG[chave] = conv(its[i].dataset.v); dgSalvar(); };
+      el.scrollTop = Math.max(0, its.findIndex(x => x.classList.contains('on'))) * H;
+      let tm; el.onscroll = () => { clearTimeout(tm); tm = setTimeout(marcar, 90); };
+      its.forEach((x, j) => x.onclick = () => el.scrollTo({top: j * H, behavior: 'smooth'}));
+      return d => el.scrollTo({top: (idx() - d) * H, behavior: 'smooth'});
+    };
+    const mv = {n: col('dgN', 'n', Number), u: col('dgU', 'u', String)};
+    $$('.dg-seta').forEach(b => b.onclick = () => mv[b.dataset.col](+b.dataset.d));
+    $('#dgNeo').onchange = e => { DG.neo = e.target.checked; dgSalvar(); $('.dg-roda').classList.toggle('off', DG.neo); };
+  }
+  if (passo === 'sexo') $$('#dgSexo button').forEach(b => b.onclick = () => { DG.sexo = b.dataset.v; if (DG.sexo === 'M') { const G = DB.diagnapp?.grupos_sintomas || {}; const gin = new Set(Object.entries(G).filter(([g]) => dgOculto(g)).flatMap(([, k]) => k)); DG.s = DG.s.filter(k => !gin.has(k)); } dgSalvar(); dgRedesenhar(); });
+  if (passo === 'raca') $$('#dgRaca button').forEach(b => b.onclick = () => { DG.raca = DG.raca === b.dataset.v ? '' : b.dataset.v; dgSalvar(); dgRedesenhar(); });
+  if (passo === 'regiao') {
+    $$('#dgModo button').forEach(b => b.onclick = () => { if (DG.modo !== b.dataset.v) { DG.modo = b.dataset.v; DG.reg = ''; } dgSalvar(); dgRedesenhar(); });
+    $$('#dgReg button').forEach(b => b.onclick = () => { DG.reg = DG.reg === b.dataset.v ? '' : b.dataset.v; dgSalvar(); dgRedesenhar(); });
+  }
+  if (passo === 'fatores' || passo === 'sintomas') {
+    const t = passo === 'sintomas' ? 's' : 'f';
+    $('#dgAdd').onclick = () => dgSeletor(t);
+    $$('.dg-circ').forEach(c => c.onclick = () => dgSeletor(t));
+    $$('.dg-sel button').forEach(b => b.onclick = () => { DG[t] = DG[t].filter(k => k !== b.dataset.x); dgSalvar(); dgRedesenhar(); });
+  }
+  if (passo === 'resultado') {
+    $$('.dg-resumo button').forEach(b => b.onclick = () => ir(+b.dataset.ir));
+    $$('[data-adds]').forEach(b => b.onclick = () => { DG.s.push(b.dataset.adds); dgSalvar(); dgRedesenhar(); toast('Sintoma adicionado'); });
+  }
+}
+
 registrar({
   id: 'diagnapp', nome: 'DiagnApp', icone: '🧠', cor: '#ef7d12',
-  render() {
-    const D = DB.diagnapp || {}, S = D.sintomas || {};
-    return `<h1>DiagnApp – diagnóstico diferencial</h1>
-      <p class="mut" style="font-size:13px">Marque os sinais e sintomas presentes. A lista é ordenada pela compatibilidade com cada condição.</p>
-      <input id="dgF" type="search" placeholder="Filtrar sintomas">
-      <div class="card" id="dgS" style="max-height:340px;overflow:auto">${Object.entries(S).map(([k, t]) => `<label class="chk" data-t="${esc(norm(t))}"><input type="checkbox" value="${esc(k)}"> ${esc(t)}</label>`).join('')}</div>
-      <div class="lin"><button class="bt sec" id="dgLimpar">Limpar</button></div>
-      <div id="dgR"></div><p class="aviso">${esc(D.fonte || '')}</p>`;
-  },
-  depois() {
-    const D = DB.diagnapp || {}, S = D.sintomas || {};
-    const calc = () => {
-      const sel = $$('#dgS input:checked').map(i => i.value);
-      if (!sel.length) { $('#dgR').innerHTML = '<div class="card mut">Selecione ao menos um sintoma.</div>'; return; }
-      const res = (D.condicoes || []).map(c => {
-        const tot = Object.values(c.s).reduce((a, b) => a + b, 0);
-        const hit = sel.filter(k => c.s[k]).reduce((a, k) => a + c.s[k], 0);
-        const extras = sel.filter(k => !c.s[k]).length;
-        const sc = hit / tot - extras * 0.04;
-        return {c, sc, hit, ok: sel.filter(k => c.s[k]), falta: Object.keys(c.s).filter(k => !sel.includes(k))};
-      }).filter(r => r.hit > 0).sort((a, b) => b.sc - a.sc).slice(0, 12);
-      $('#dgR').innerHTML = `<h2>Hipóteses (${res.length})</h2>` + res.map(r => `<div class="card">
-        <b>${esc(r.c.nome)}</b> <span class="tag">CID ${esc(r.c.cid)}</span>
-        <div class="barra" style="margin:8px 0"><div style="width:${Math.max(4, Math.min(100, r.sc * 100)).toFixed(0)}%"></div></div>
-        <small class="mut">Presentes: ${r.ok.map(k => esc(S[k])).join(', ')}${r.falta.length ? '<br>Pesquisar também: ' + r.falta.map(k => esc(S[k])).join(', ') : ''}</small>
-        <p style="margin:6px 0"><b>⚠️ Alarme:</b> ${esc(r.c.alarme)}</p><p style="margin:6px 0"><b>Investigação:</b> ${esc(r.c.exames)}</p></div>`).join('');
-    };
-    $('#dgS').onchange = calc;
-    $('#dgF').oninput = e => { const q = norm(e.target.value); $$('#dgS label').forEach(l => l.hidden = q && !l.dataset.t.includes(q)); };
-    $('#dgLimpar').onclick = () => { $$('#dgS input').forEach(i => i.checked = false); calc(); };
-    calc();
-  }
+  render() { return `<div id="dgApp">${dgTela()}</div>`; },
+  depois() { dgLigar(); return () => { $$('.dg-ov').forEach(o => o.remove()); document.body.style.overflow = ''; }; }
 });
 
 /* ===================== Prescrições ===================== */

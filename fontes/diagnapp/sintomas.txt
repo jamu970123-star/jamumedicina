@@ -1,0 +1,225 @@
+Gerais|febre|Febre
+Gerais|febre_prolongada|Febre há mais de 7 dias
+Gerais|calafrios|Calafrios
+Gerais|astenia|Fadiga / astenia
+Gerais|perda_peso|Perda de peso
+Gerais|ganho_peso|Ganho de peso
+Gerais|sudorese_noturna|Sudorese noturna
+Gerais|anorexia|Anorexia / inapetência
+Gerais|mal_estar|Mal-estar geral / prostração
+Gerais|hipotermia|Hipotermia
+Gerais|desidratacao|Sinais de desidratação
+Sinais vitais e exame|taquicardia|Taquicardia
+Sinais vitais e exame|bradicardia|Bradicardia
+Sinais vitais e exame|hipotensao|Hipotensão / choque
+Sinais vitais e exame|hipertensao|Pressão arterial muito elevada
+Sinais vitais e exame|taquipneia|Taquipneia
+Sinais vitais e exame|hipoxemia|Saturação baixa / cianose
+Sinais vitais e exame|hepatomegalia|Hepatomegalia
+Sinais vitais e exame|esplenomegalia|Esplenomegalia
+Sinais vitais e exame|linfonodos|Linfonodomegalia
+Sinais vitais e exame|linfonodo_localizado|Linfonodo cervical/localizado doloroso
+Sinais vitais e exame|sopro|Sopro cardíaco novo
+Sinais vitais e exame|bocio|Bócio / nódulo cervical
+Sinais vitais e exame|massa_abdominal|Massa abdominal palpável
+Sinais vitais e exame|ascite|Ascite / aumento do volume abdominal
+Sinais vitais e exame|turgencia_jugular|Turgência jugular
+Neurológicos|cefaleia|Cefaleia
+Neurológicos|dor_retroorbitaria|Dor retro-orbitária
+Neurológicos|cefaleia_subita|Cefaleia súbita e intensa ("a pior da vida")
+Neurológicos|cefaleia_cronica|Cefaleia recorrente / crônica
+Neurológicos|aura|Aura visual ou sensitiva
+Neurológicos|rigidez_nuca|Rigidez de nuca
+Neurológicos|confusao|Confusão mental / rebaixamento
+Neurológicos|deficit_focal|Déficit motor focal / hemiparesia
+Neurológicos|afasia|Afasia / disartria
+Neurológicos|paralisia_facial|Paralisia facial
+Neurológicos|convulsao|Convulsão
+Neurológicos|tontura|Tontura / vertigem
+Neurológicos|vertigem_posicional|Vertigem ao mudar de posição
+Neurológicos|sincope|Síncope / desmaio
+Neurológicos|parestesia|Parestesias / formigamento
+Neurológicos|fraqueza_ascendente|Fraqueza ascendente simétrica
+Neurológicos|fraqueza_proximal|Fraqueza muscular proximal
+Neurológicos|fatigabilidade|Fraqueza que piora com o esforço / ptose flutuante
+Neurológicos|tremor_repouso|Tremor de repouso / bradicinesia
+Neurológicos|ataxia|Ataxia / desequilíbrio
+Neurológicos|esquecimento|Perda de memória progressiva
+Neurológicos|dor_neuropatica|Dor em queimação / choque em território nervoso
+Neurológicos|lombociatalgia|Dor lombar irradiada para a perna
+Neurológicos|retencao_fecal_urinaria|Retenção urinária / anestesia em sela
+Neurológicos|disfagia_neuro|Diplopia ou disfagia neurológica
+Neurológicos|irritabilidade|Irritabilidade / choro inconsolável
+Olhos, ouvidos, nariz e garganta|olho_vermelho|Olho vermelho
+Olhos, ouvidos, nariz e garganta|dor_ocular|Dor ocular
+Olhos, ouvidos, nariz e garganta|baixa_visual|Baixa visual / perda de visão
+Olhos, ouvidos, nariz e garganta|secrecao_ocular|Secreção ocular
+Olhos, ouvidos, nariz e garganta|fotofobia|Fotofobia
+Olhos, ouvidos, nariz e garganta|otalgia|Otalgia
+Olhos, ouvidos, nariz e garganta|otorreia|Otorreia
+Olhos, ouvidos, nariz e garganta|hipoacusia|Perda auditiva / zumbido
+Olhos, ouvidos, nariz e garganta|coriza|Coriza / congestão nasal
+Olhos, ouvidos, nariz e garganta|espirros|Espirros / prurido nasal
+Olhos, ouvidos, nariz e garganta|dor_facial|Dor / pressão facial
+Olhos, ouvidos, nariz e garganta|epistaxe|Epistaxe
+Olhos, ouvidos, nariz e garganta|odinofagia|Dor de garganta
+Olhos, ouvidos, nariz e garganta|exsudato_amigdala|Exsudato amigdaliano
+Olhos, ouvidos, nariz e garganta|trismo|Trismo / voz abafada
+Olhos, ouvidos, nariz e garganta|rouquidao|Rouquidão
+Olhos, ouvidos, nariz e garganta|estridor|Estridor
+Olhos, ouvidos, nariz e garganta|tosse_ladrante|Tosse ladrante
+Olhos, ouvidos, nariz e garganta|aftas|Úlceras orais / aftas
+Olhos, ouvidos, nariz e garganta|dor_dentaria|Dor dentária / edema de face
+Olhos, ouvidos, nariz e garganta|boca_seca|Boca seca / olhos secos
+Cardiovasculares|dor_toracica|Dor torácica em aperto / opressiva
+Cardiovasculares|dor_toracica_rasgando|Dor torácica lancinante irradiada para o dorso
+Cardiovasculares|dor_pleuritica|Dor torácica ventilatório-dependente
+Cardiovasculares|dor_posicional|Dor torácica que melhora ao inclinar para frente
+Cardiovasculares|palpitacoes|Palpitações
+Cardiovasculares|dispneia_esforco|Dispneia aos esforços
+Cardiovasculares|ortopneia|Ortopneia / DPN
+Cardiovasculares|edema_mmii|Edema de membros inferiores
+Cardiovasculares|edema_unilateral|Edema/dor em panturrilha unilateral
+Cardiovasculares|claudicacao|Claudicação intermitente
+Cardiovasculares|membro_frio|Membro frio, pálido e sem pulso
+Cardiovasculares|pulsos_assimetricos|Pulsos ou PA assimétricos
+Respiratórios|dispneia|Dispneia
+Respiratórios|tosse|Tosse
+Respiratórios|tosse_cronica|Tosse há mais de 3 semanas
+Respiratórios|expectoracao|Expectoração purulenta
+Respiratórios|hemoptise|Hemoptise
+Respiratórios|sibilancia|Sibilância
+Respiratórios|crepitacoes|Estertores crepitantes
+Respiratórios|mv_reduzido|Murmúrio vesicular abolido / macicez
+Respiratórios|tiragem|Tiragem / uso de musculatura acessória
+Respiratórios|roncos_apneia|Roncos e apneias no sono
+Respiratórios|sonolencia_diurna|Sonolência diurna excessiva
+Respiratórios|tosse_paroxistica|Tosse em acessos com guincho
+Gastrointestinais|dor_abd_epigastrio|Dor em epigástrio
+Gastrointestinais|dor_abd_fid|Dor em fossa ilíaca direita
+Gastrointestinais|dor_abd_fie|Dor em fossa ilíaca esquerda
+Gastrointestinais|dor_abd_hd|Dor em hipocôndrio direito
+Gastrointestinais|dor_abd_difusa|Dor abdominal difusa
+Gastrointestinais|dor_desproporcional|Dor abdominal intensa desproporcional ao exame
+Gastrointestinais|dor_faixa|Dor abdominal em faixa irradiada para o dorso
+Gastrointestinais|peritonite|Defesa / descompressão brusca dolorosa
+Gastrointestinais|distensao|Distensão abdominal
+Gastrointestinais|nauseas|Náuseas / vômitos
+Gastrointestinais|vomito_bilioso|Vômitos biliosos / fecaloides
+Gastrointestinais|vomito_jato|Vômitos em jato (lactente)
+Gastrointestinais|diarreia|Diarreia aguda
+Gastrointestinais|diarreia_cronica|Diarreia crônica (> 4 semanas)
+Gastrointestinais|diarreia_sangue|Diarreia com sangue / muco
+Gastrointestinais|esteatorreia|Esteatorreia / fezes gordurosas
+Gastrointestinais|constipacao|Constipação / parada de eliminação
+Gastrointestinais|ictericia|Icterícia
+Gastrointestinais|colura|Colúria / acolia fecal
+Gastrointestinais|hematemese|Hematêmese / melena
+Gastrointestinais|hematoquezia|Sangue vivo nas fezes
+Gastrointestinais|pirose|Pirose / regurgitação
+Gastrointestinais|disfagia|Disfagia
+Gastrointestinais|plenitude|Plenitude pós-prandial / saciedade precoce
+Gastrointestinais|dor_anal|Dor anal / prurido anal
+Gastrointestinais|massa_inguinal|Abaulamento inguinal / umbilical
+Gastrointestinais|alteracao_habito|Alteração recente do hábito intestinal
+Gastrointestinais|meteorismo|Distensão / gases que melhoram ao evacuar
+Urinários e renais|disuria|Disúria
+Urinários e renais|polaciuria|Polaciúria / urgência
+Urinários e renais|hematuria|Hematúria
+Urinários e renais|urina_espumosa|Urina espumosa / edema palpebral
+Urinários e renais|oliguria|Oligúria
+Urinários e renais|dor_lombar|Dor lombar / em flanco
+Urinários e renais|colica_renal|Dor em cólica irradiada para a virilha
+Urinários e renais|jato_fraco|Jato fraco / esforço miccional / noctúria
+Urinários e renais|incontinencia|Incontinência urinária
+Urinários e renais|dor_escrotal|Dor / edema escrotal
+Urinários e renais|massa_testicular|Nódulo testicular indolor
+Urinários e renais|corrimento|Corrimento uretral / vaginal
+Urinários e renais|ulcera_genital|Úlcera genital
+Urinários e renais|verrugas_genitais|Verrugas genitais
+Ginecológicos e obstétricos|atraso_menstrual|Atraso menstrual / gestação
+Ginecológicos e obstétricos|sangramento_vaginal|Sangramento vaginal anormal
+Ginecológicos e obstétricos|dor_pelvica|Dor pélvica / em baixo ventre
+Ginecológicos e obstétricos|dismenorreia|Dismenorreia / dispareunia
+Ginecológicos e obstétricos|amenorreia|Amenorreia
+Ginecológicos e obstétricos|irregularidade_menstrual|Ciclos irregulares
+Ginecológicos e obstétricos|fogachos|Fogachos / secura vaginal
+Ginecológicos e obstétricos|nodulo_mama|Nódulo mamário
+Ginecológicos e obstétricos|dor_mama|Mama dolorosa, quente e vermelha
+Ginecológicos e obstétricos|galactorreia|Galactorreia
+Ginecológicos e obstétricos|prurido_vulvar|Prurido vulvar
+Ginecológicos e obstétricos|gestante_hipertensa|Gestante com PA elevada / edema
+Ginecológicos e obstétricos|contracoes|Contrações / perda de líquido na gestação
+Ginecológicos e obstétricos|puerperio|Pós-parto recente
+Pele e mucosas|exantema|Exantema maculopapular
+Pele e mucosas|exantema_vesicular|Vesículas / bolhas
+Pele e mucosas|vesiculas_dermatomo|Vesículas dolorosas em faixa (dermátomo)
+Pele e mucosas|petequias|Petéquias / púrpura
+Pele e mucosas|sangramento|Sangramentos (gengival, nasal, equimoses)
+Pele e mucosas|prurido|Prurido generalizado
+Pele e mucosas|urticaria|Urticária / angioedema
+Pele e mucosas|celulite|Pele quente, vermelha e dolorosa
+Pele e mucosas|abscesso|Nódulo flutuante doloroso / pus
+Pele e mucosas|lesao_descamativa|Placas eritematodescamativas
+Pele e mucosas|lesao_anular|Lesão anular / micose
+Pele e mucosas|lesao_hipocromica|Mancha com alteração de sensibilidade
+Pele e mucosas|lesao_pigmentada|Lesão pigmentada que mudou
+Pele e mucosas|ulcera_pele|Úlcera cutânea crônica
+Pele e mucosas|eritema_malar|Eritema malar / fotossensibilidade
+Pele e mucosas|alopecia|Queda de cabelo
+Pele e mucosas|acne_hirsutismo|Acne / hirsutismo
+Pele e mucosas|descamacao_maos|Descamação de mãos/pés / lábios fissurados
+Pele e mucosas|conjuntivite_nao_purulenta|Conjuntivite não purulenta
+Pele e mucosas|mordedura|Mordedura / picada / ferida recente
+Musculoesqueléticos|mialgia|Mialgia
+Musculoesqueléticos|panturrilha|Dor intensa em panturrilhas
+Musculoesqueléticos|artralgia|Artralgia
+Musculoesqueléticos|poliartrite|Poliartrite (articulações inchadas)
+Musculoesqueléticos|dor_articular_unica|Monoartrite aguda (articulação quente)
+Musculoesqueléticos|rigidez_matinal|Rigidez matinal > 30 minutos
+Musculoesqueléticos|lombalgia_inflamatoria|Lombalgia inflamatória (melhora com movimento)
+Musculoesqueléticos|lombalgia_mecanica|Lombalgia mecânica
+Musculoesqueléticos|dor_ossea|Dor óssea localizada persistente
+Musculoesqueléticos|dor_cintura|Dor e rigidez em ombros e quadris
+Musculoesqueléticos|dor_difusa|Dor difusa crônica / pontos dolorosos
+Musculoesqueléticos|claudicacao_crianca|Criança mancando / recusa a andar
+Endócrinos e metabólicos|poliuria|Poliúria / polidipsia
+Endócrinos e metabólicos|halito_cetonico|Hálito cetônico / respiração de Kussmaul
+Endócrinos e metabólicos|tremor|Tremor / sudorese fria / fome súbita
+Endócrinos e metabólicos|intolerancia_calor|Intolerância ao calor
+Endócrinos e metabólicos|intolerancia_frio|Intolerância ao frio
+Endócrinos e metabólicos|exoftalmia|Exoftalmia
+Endócrinos e metabólicos|pele_seca|Pele seca / constipação / lentidão
+Endócrinos e metabólicos|estrias_violaceas|Estrias violáceas / obesidade central
+Endócrinos e metabólicos|hiperpigmentacao|Hiperpigmentação de pele e mucosas
+Endócrinos e metabólicos|caimbras|Câimbras / espasmos / parestesia perioral
+Endócrinos e metabólicos|crises_adrenergicas|Crises de cefaleia, sudorese e palpitação
+Endócrinos e metabólicos|baixa_estatura|Baixa estatura / atraso de crescimento
+Endócrinos e metabólicos|ginecomastia|Ginecomastia / disfunção erétil
+Hematológicos|palidez|Palidez
+Hematológicos|infeccoes_repeticao|Infecções de repetição
+Hematológicos|dor_ossea_crise|Crises de dor óssea / dactilite
+Hematológicos|pica|Pica / perversão alimentar
+Hematológicos|glossite|Glossite / queilite
+Psiquiátricos e comportamento|ansiedade|Ansiedade / medo intenso
+Psiquiátricos e comportamento|humor_deprimido|Humor deprimido / anedonia
+Psiquiátricos e comportamento|insonia|Insônia
+Psiquiátricos e comportamento|ideacao_suicida|Ideação suicida
+Psiquiátricos e comportamento|euforia|Euforia / redução da necessidade de sono
+Psiquiátricos e comportamento|alucinacoes|Alucinações / delírios
+Psiquiátricos e comportamento|agitacao|Agitação psicomotora
+Psiquiátricos e comportamento|compulsao|Uso compulsivo de álcool ou drogas
+Psiquiátricos e comportamento|restricao_alimentar|Restrição alimentar / medo de engordar
+Psiquiátricos e comportamento|desatencao|Desatenção / hiperatividade
+Psiquiátricos e comportamento|interacao_social|Dificuldade de interação social / interesses restritos
+Pediatria e neonatologia|recusa_alimentar|Recusa alimentar / sucção débil
+Pediatria e neonatologia|ictericia_neonatal|Icterícia no recém-nascido
+Pediatria e neonatologia|gemido|Gemido / batimento de asa de nariz
+Pediatria e neonatologia|fontanela_abaulada|Fontanela abaulada
+Pediatria e neonatologia|baixo_ganho_peso|Baixo ganho de peso
+Pediatria e neonatologia|choro_colica|Choro em crises com pernas fletidas
+Pediatria e neonatologia|fezes_geleia|Fezes em "geleia de morango"
+Pediatria e neonatologia|regurgitacao|Regurgitações frequentes
+Pediatria e neonatologia|atraso_desenvolvimento|Atraso do desenvolvimento
+Pediatria e neonatologia|sibilancia_lactente|Sibilância em lactente após coriza
+Pediatria e neonatologia|cianose_mamadas|Cianose / cansaço às mamadas
