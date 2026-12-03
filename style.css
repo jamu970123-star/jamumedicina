@@ -441,3 +441,43 @@ h3.letra{margin:18px 0 6px;color:var(--ac)}
 .gs-passo b{font-size:15px}.gs-passo p{margin:4px 0 0;font-size:14px;color:var(--tx2);line-height:1.45}
 .gs-ref{width:100%;border-collapse:collapse;font-size:14px}.gs-ref td{padding:7px 4px;border-top:1px solid var(--bd)}.gs-ref td+td{text-align:right;font-weight:600}
 .atb-res p{color:var(--tx);font-size:14.5px}
+/* Calculadoras v2 — formas próprias: ícones em losango arredondado, opções em lista vertical, resultado em faixa lateral */
+.cl-sub{color:var(--tx2);font-size:13px;margin:-4px 2px 10px}
+.cl-chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}.cl-chips::-webkit-scrollbar{display:none}
+.cl-chips button{flex:none;border:1.5px solid var(--bd,#8883);background:transparent;color:var(--tx);border-radius:8px;padding:6px 11px;font-size:12.5px;font-weight:600;cursor:pointer}
+.cl-chips button.on{background:var(--c,var(--ac));border-color:var(--c,var(--ac));color:#fff}
+.cl-grp h2{display:flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);margin:18px 4px 8px}
+.cl-grp h2 span{font-size:11px;background:var(--bg3);border-radius:6px;padding:1px 7px}
+.cl-lst{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.cl-lst a{display:flex;align-items:center;gap:12px;padding:10px 12px;background:var(--bg2);border-radius:14px 4px 14px 4px;text-decoration:none;color:var(--tx);border:1px solid #8881}
+.cl-lst a:active{transform:scale(.985)}
+.cl-tx{flex:1;min-width:0;display:flex;flex-direction:column}.cl-tx b{font-size:14.5px}
+.cl-tx small{color:var(--tx2);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cl-lst i{font-style:normal;color:var(--tx2);font-size:20px}
+.cl-i{flex:none;width:36px;height:36px;display:grid;place-items:center;color:var(--c);background:color-mix(in srgb,var(--c) 15%,transparent);border-radius:11px;transform:rotate(45deg);font-size:17px}
+.cl-i .svgi{transform:rotate(-45deg)}.cl-i.g{width:46px;height:46px;font-size:22px;border-radius:14px}
+.cl-nada{text-align:center;color:var(--tx2);padding:30px}
+.cl-cab{display:flex;align-items:center;gap:16px;padding:6px 4px 4px}.cl-cab>div{flex:1}
+.cl-cab small{color:var(--c);font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase}.cl-cab h1{margin:2px 0 0;font-size:21px}
+.cl-desc{font-size:14px;line-height:1.5;color:var(--tx2);margin:8px 4px 12px;padding-left:10px;border-left:3px solid var(--c,var(--ac))}
+.cl-form{border-top:4px solid var(--c)}
+.cl-q{margin:4px 0 14px}.cl-q>b{display:block;font-size:13.5px;margin-bottom:6px}
+.cl-ops{display:flex;flex-direction:column;gap:5px}
+.cl-ops button,.cl-tg{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--bg3);color:var(--tx);border:1.5px solid transparent;border-radius:10px;padding:9px 12px;font-size:13.5px;cursor:pointer}
+.cl-ops button span,.cl-tg span{flex:1}
+.cl-ops button em,.cl-tg em{font-style:normal;font-weight:700;font-size:12px;color:var(--tx2);min-width:26px;text-align:right}
+.cl-ops button.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--bg2))}
+.cl-ops button.on em{color:var(--c)}
+.cl-tgs{display:flex;flex-direction:column;gap:6px}
+.cl-tg i{flex:none;width:20px;height:20px;border:2px solid var(--tx2);border-radius:6px;position:relative}
+.cl-tg[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--bg2))}
+.cl-tg[aria-pressed=true] i{background:var(--c);border-color:var(--c)}
+.cl-tg[aria-pressed=true] i::after{content:'';position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cl-res{position:sticky;bottom:calc(70px + env(safe-area-inset-bottom));z-index:5;display:flex;align-items:center;gap:14px;margin:12px 0;padding:12px 14px;background:var(--bg2);border-radius:16px;border-left:7px solid var(--c);box-shadow:0 6px 22px #0003}
+.cl-res .cl-vazio{color:var(--tx2);font-size:13.5px}
+.cl-pts{flex:none;display:flex;flex-direction:column;align-items:center;min-width:56px}
+.cl-pts b{font-size:30px;line-height:1;color:var(--c)}.cl-pts span{font-size:10.5px;color:var(--tx2);text-transform:uppercase;letter-spacing:.05em}
+.cl-int{flex:1;font-size:14.5px;line-height:1.45}.cl-int b{color:var(--c)}
+.cl-ref{font-size:12.5px;color:var(--tx2);margin:6px 4px}
+.cl-h select,.cl-h input:not([type=checkbox]):not([type=radio]){width:100%}
+.cl-lst li{min-width:0}.cl-lst{grid-template-columns:minmax(0,1fr)}

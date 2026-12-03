@@ -1239,6 +1239,105 @@ const CALC = {
   child: {cat: 'Gastroenterologia', t: 'Child-Pugh', h: sel('a', 'Bilirrubina', [[1, '< 2 mg/dL'], [2, '2–3 mg/dL'], [3, '> 3 mg/dL']]) + sel('b', 'Albumina', [[1, '> 3,5 g/dL'], [2, '2,8–3,5 g/dL'], [3, '< 2,8 g/dL']]) + sel('c', 'INR', [[1, '< 1,7'], [2, '1,7–2,3'], [3, '> 2,3']]) + sel('d', 'Ascite', [[1, 'Ausente'], [2, 'Leve'], [3, 'Moderada/grave']]) + sel('e', 'Encefalopatia', [[1, 'Ausente'], [2, 'Grau I–II'], [3, 'Grau III–IV']]),
     c: () => { const s = ['a', 'b', 'c', 'd', 'e'].reduce((t, k) => t + v(k), 0); return `Pontos: <b>${s}</b> — Classe <b>${s <= 6 ? 'A' : s <= 9 ? 'B' : 'C'}</b>`; }}
 };
+/* Descrições (para que serve · como interpretar) e referências das calculadoras */
+const CALC_INFO = {
+  imc: ['Classifica o estado nutricional do adulto. Não diferencia massa magra de gordura; em idosos, aceita-se eutrofia entre 22 e 27.', 'OMS, 2000.'],
+  sc: ['Estima a superfície corporal para doses de quimioterápicos, índice cardíaco e ajustes de função renal.', 'Mosteller RD. N Engl J Med 1987.'],
+  cg: ['Estima o clearance de creatinina para ajuste de dose de medicamentos. Superestima a função em obesos e sarcopênicos (usar peso ajustado).', 'Cockcroft DW, Gault MH. Nephron 1976.'],
+  ckd: ['Estima a TFG para diagnóstico e estadiamento da doença renal crônica (KDIGO G1–G5), sem coeficiente racial.', 'Inker LA et al. N Engl J Med 2021.'],
+  pam: ['Pressão de perfusão orgânica média. Alvo usual no choque séptico: ≥ 65 mmHg.', 'Surviving Sepsis Campaign 2021.'],
+  qtc: ['Corrige o intervalo QT pela frequência cardíaca. QTc > 450 ms (homens) ou > 470 ms (mulheres) é prolongado; > 500 ms tem alto risco de torsades.', 'Bazett 1920; Fridericia 1920; Framingham 1992.'],
+  pi: ['Calcula o peso predito pela altura para ventilação protetora (volume corrente 6 mL/kg do peso predito).', 'ARDSNet. N Engl J Med 2000.'],
+  ig: ['Calcula a idade gestacional e a data provável do parto pela DUM (regra de Naegele). Confirmar com ultrassom do 1º trimestre.', 'Ministério da Saúde. Caderno de Atenção ao Pré-natal.'],
+  meld: ['Estima a mortalidade em 3 meses na cirrose e prioriza a lista de transplante hepático.', 'Kamath PS. Hepatology 2001; Kim WR. N Engl J Med 2008.'],
+  glasgow: ['Avalia o nível de consciência (3–15). Glasgow-P subtrai a reatividade pupilar (0–2) e melhora o valor prognóstico.', 'Teasdale G. Lancet 1974; Brennan PM. J Neurosurg 2018.'],
+  curb: ['Estima a mortalidade da pneumonia comunitária e apoia a decisão do local de tratamento.', 'Lim WS et al. Thorax 2003.'],
+  qsofa: ['Triagem à beira do leito para pacientes com infecção em risco de desfecho ruim. Não substitui o SOFA nem os critérios de sepse.', 'Singer M et al. JAMA 2016 (Sepsis-3).'],
+  cha: ['Estima o risco de AVC na fibrilação atrial. Anticoagular se ≥ 2 (homens) ou ≥ 3 (mulheres); considerar com 1 (homens) ou 2 (mulheres).', 'Lip GY et al. Chest 2010; ESC 2024.'],
+  hasbled: ['Estima o risco de sangramento na anticoagulação. Escore ≥ 3 indica corrigir fatores modificáveis, não contraindica anticoagulação.', 'Pisters R et al. Chest 2010.'],
+  wells: ['Probabilidade clínica pré-teste de tromboembolismo pulmonar, para decidir entre D-dímero e angiotomografia.', 'Wells PS et al. Thromb Haemost 2000.'],
+  child: ['Classifica a gravidade da cirrose (A, B, C) e estima sobrevida e risco cirúrgico.', 'Pugh RN et al. Br J Surg 1973.'],
+  heart: ['Estratifica o risco de eventos cardíacos maiores em 6 semanas na dor torácica do pronto-socorro.', 'Six AJ et al. Neth Heart J 2008.'],
+  timi: ['Risco de morte, IAM ou revascularização urgente em 14 dias na SCA sem supra de ST.', 'Antman EM et al. JAMA 2000.'],
+  killip: ['Classifica a insuficiência cardíaca no IAM e estima a mortalidade hospitalar.', 'Killip T, Kimball JT. Am J Cardiol 1967.'],
+  lee: ['Risco de complicações cardíacas maiores em cirurgia não cardíaca.', 'Lee TH et al. Circulation 1999.'],
+  ldl: ['Estima o LDL-colesterol. Não válida com triglicerídeos > 400 mg/dL.', 'Friedewald WT. Clin Chem 1972.'],
+  wellsTvp: ['Probabilidade clínica de trombose venosa profunda, para decidir entre D-dímero e ultrassom.', 'Wells PS et al. N Engl J Med 2003.'],
+  perc: ['Em pacientes de baixa probabilidade clínica, se todos os critérios forem negativos, o TEP pode ser excluído sem D-dímero.', 'Kline JA et al. J Thromb Haemost 2004.'],
+  padua: ['Risco de tromboembolismo venoso em pacientes clínicos internados; ≥ 4 indica profilaxia farmacológica.', 'Barbar S et al. J Thromb Haemost 2010.'],
+  aa: ['Avalia a oxigenação: gradiente alvéolo-arterial (distúrbio V/Q, shunt) e relação PaO₂/FiO₂ (SDRA).', 'ARDS Definition Task Force. JAMA 2012.'],
+  news2: ['Escore de alerta precoce para deterioração clínica em pacientes internados; ≥ 5 exige avaliação médica urgente.', 'Royal College of Physicians, 2017.'],
+  sirs: ['Critérios de síndrome de resposta inflamatória sistêmica. Sensíveis, porém pouco específicos para sepse.', 'Bone RC et al. Chest 1992.'],
+  sofa: ['Quantifica a disfunção orgânica. Aumento ≥ 2 pontos com infecção define sepse.', 'Vincent JL. Intensive Care Med 1996; Sepsis-3.'],
+  parkland: ['Reposição volêmica nas primeiras 24 h do grande queimado: metade nas primeiras 8 h. Ajustar pela diurese (0,5–1 mL/kg/h).', 'Baxter CR. Ann N Y Acad Sci 1968; ATLS.'],
+  nexus: ['Identifica pacientes com trauma que não precisam de imagem da coluna cervical.', 'Hoffman JR et al. N Engl J Med 2000.'],
+  ottawa: ['Indica radiografia no trauma de tornozelo e pé.', 'Stiell IG et al. JAMA 1993.'],
+  nihss: ['Quantifica o déficit neurológico do AVC; orienta trombólise/trombectomia e acompanha a evolução.', 'Brott T et al. Stroke 1989.'],
+  abcd2: ['Risco de AVC após ataque isquêmico transitório.', 'Johnston SC et al. Lancet 2007.'],
+  alvarado: ['Probabilidade clínica de apendicite aguda: ≤ 4 improvável, 5–6 possível (imagem), ≥ 7 provável.', 'Alvarado A. Ann Emerg Med 1986.'],
+  gbs: ['Risco de necessidade de intervenção na hemorragia digestiva alta; 0–1 permite manejo ambulatorial.', 'Blatchford O et al. Lancet 2000.'],
+  bisap: ['Prediz mortalidade na pancreatite aguda nas primeiras 24 h.', 'Wu BU et al. Gut 2008.'],
+  centor: ['Probabilidade de faringite estreptocócica e conduta (teste ou tratamento).', 'McIsaac WJ et al. CMAJ 1998.'],
+  fena: ['Diferencia IRA pré-renal (FENa < 1%) de necrose tubular aguda (> 2%). Em uso de diurético, preferir FEUreia (< 35% = pré-renal).', 'Espinel CH. JAMA 1976; Carvounis CP. Kidney Int 2002.'],
+  schwartz: ['Estima a TFG em crianças pela estatura e creatinina (Schwartz "bedside", k = 0,413).', 'Schwartz GJ et al. J Am Soc Nephrol 2009.'],
+  hvped: ['Calcula a manutenção hídrica (Holliday-Segar) e a reposição do déficit em crianças.', 'Holliday MA, Segar WE. Pediatrics 1957.'],
+  apgar: ['Avalia a vitalidade do recém-nascido no 1º e 5º minutos; não deve guiar o início da reanimação.', 'Apgar V. 1953; SBP – Reanimação neonatal 2022.'],
+  silverman: ['Avalia o desconforto respiratório do recém-nascido (0 = sem desconforto; ≥ 5 = grave).', 'Silverman WA, Andersen DH. Pediatrics 1956.'],
+  westley: ['Gravidade do crupe viral: ≤ 2 leve, 3–5 moderado, 6–11 grave, ≥ 12 insuficiência respiratória iminente.', 'Westley CR et al. Am J Dis Child 1978.'],
+  capurro: ['Estima a idade gestacional do recém-nascido por características somáticas.', 'Capurro H et al. J Pediatr 1978.'],
+  bishop: ['Avalia a maturidade cervical para indução do parto; ≥ 8 = colo favorável; < 6 = preparo cervical.', 'Bishop EH. Obstet Gynecol 1964.'],
+  phq9: ['Rastreia e gradua a depressão. Pontuação ≥ 10 sugere depressão maior.', 'Kroenke K et al. J Gen Intern Med 2001.'],
+  gad7: ['Rastreia e gradua o transtorno de ansiedade generalizada; ≥ 10 sugere transtorno.', 'Spitzer RL et al. Arch Intern Med 2006.'],
+  cage: ['Rastreio rápido de uso problemático de álcool; ≥ 2 respostas positivas é sugestivo.', 'Ewing JA. JAMA 1984.'],
+  auditc: ['Rastreio de consumo de risco de álcool (≥ 4 homens, ≥ 3 mulheres).', 'Bush K et al. Arch Intern Med 1998.'],
+  braden: ['Risco de lesão por pressão; quanto menor a pontuação, maior o risco.', 'Bergstrom N et al. Nurs Res 1987.'],
+  morse: ['Risco de quedas em pacientes internados: 0–24 baixo, 25–44 moderado, ≥ 45 alto.', 'Morse JM. 1989.'],
+  caCorr: ['Corrige o cálcio total quando a albumina está baixa. Em pacientes graves, prefira o cálcio ionizado.', 'Payne RB et al. BMJ 1973.'],
+  osm: ['Calcula a osmolaridade sérica; o gap osmolar elevado sugere intoxicação por álcoois tóxicos.', 'Kraut JA. Clin J Am Soc Nephrol 2008.'],
+  ag: ['Classifica a acidose metabólica (ânion gap normal ou elevado) e identifica distúrbios mistos (delta/delta).', 'Berend K et al. N Engl J Med 2014.'],
+  naGli: ['Corrige o sódio na hiperglicemia (pseudo-hiponatremia translocacional).', 'Katz MA. 1973; Hillier TA. Am J Med 1999.'],
+  ganzoni: ['Calcula a dose total de ferro parenteral na anemia ferropriva.', 'Ganzoni AM. Schweiz Med Wochenschr 1970.'],
+  pesoIdeal: ['Peso ideal e ajustado para dose de medicamentos e cálculos nutricionais em obesos.', 'Devine BJ. 1974.'],
+  kdigo: ['Diagnostica e estadia a lesão renal aguda pela creatinina e pela diurese.', 'KDIGO Clinical Practice Guideline for AKI, 2012.'],
+  upc: ['Estima a proteinúria de 24 h em amostra isolada de urina.', 'KDIGO 2024; FEBRASGO (pré-eclâmpsia).'],
+  luz: ['Diferencia derrame pleural exsudativo de transudativo.', 'Light RW et al. Ann Intern Med 1972.'],
+  fib4: ['Rastreia fibrose hepática avançada em DHGNA/MASLD e hepatites virais.', 'Sterling RK et al. Hepatology 2006.'],
+  apri: ['Índice simples de fibrose e cirrose, útil sobretudo na hepatite C.', 'Wai CT et al. Hepatology 2003.'],
+  maddrey: ['Identifica hepatite alcoólica grave com indicação de corticoide.', 'Maddrey WC et al. Gastroenterology 1978.'],
+  ranson: ['Prognóstico da pancreatite aguda, na admissão e em 48 h.', 'Ranson JH et al. Surg Gynecol Obstet 1974.'],
+  rockall: ['Risco de ressangramento e morte na hemorragia digestiva alta após a endoscopia.', 'Rockall TA et al. Gut 1996.'],
+  spesi: ['Prognóstico em 30 dias no TEP confirmado; identifica candidatos a alta precoce.', 'Jiménez D et al. Arch Intern Med 2010; ESC 2019.'],
+  geneva: ['Probabilidade clínica pré-teste de TEP, com itens objetivos.', 'Klok FA et al. Arch Intern Med 2008.'],
+  choque: ['Relação FC/PAS: marcador precoce de hipoperfusão e de necessidade de transfusão no trauma e na hemorragia.', 'Allgöwer M, Burri C. 1967; Mutschler M. Crit Care 2013.'],
+  abc: ['Prediz necessidade de transfusão maciça no trauma, sem exames laboratoriais.', 'Nunez TC et al. J Trauma 2009.'],
+  ccthead: ['Indica TC de crânio no traumatismo craniano leve em adultos.', 'Stiell IG et al. Lancet 2001.'],
+  regra9: ['Estima a superfície corporal queimada (2º e 3º graus) em adultos. Em crianças, use a tabela de Lund-Browder.', 'Wallace AB. Lancet 1951; ATLS.'],
+  mascc: ['Identifica pacientes com neutropenia febril de baixo risco, candidatos a tratamento oral/ambulatorial.', 'Klastersky J et al. J Clin Oncol 2000.'],
+  aldrete: ['Critério de alta da sala de recuperação pós-anestésica (≥ 9).', 'Aldrete JA. J Clin Anesth 1995.'],
+  asa: ['Classifica o estado físico pré-anestésico e o risco perioperatório.', 'American Society of Anesthesiologists, 2020.'],
+  stopbang: ['Rastreio de apneia obstrutiva do sono, útil na avaliação pré-operatória.', 'Chung F et al. Anesthesiology 2008.'],
+  hunthess: ['Gravidade clínica da hemorragia subaracnóidea e prognóstico.', 'Hunt WE, Hess RM. J Neurosurg 1968.'],
+  fisher: ['Risco de vasoespasmo na hemorragia subaracnóidea pela TC.', 'Frontera JA et al. Neurosurgery 2006.'],
+  ich: ['Prognóstico de mortalidade em 30 dias na hemorragia intracerebral espontânea.', 'Hemphill JC et al. Stroke 2001.'],
+  rankin: ['Grau de incapacidade funcional após AVC; desfecho padrão de ensaios clínicos.', 'van Swieten JC et al. Stroke 1988.'],
+  rass: ['Nível de agitação e sedação em pacientes de UTI; alvo usual 0 a −2.', 'Sessler CN et al. Am J Respir Crit Care Med 2002.'],
+  meem: ['Rastreio de déficit cognitivo, com pontos de corte ajustados à escolaridade da população brasileira.', 'Folstein MF 1975; Brucki SM et al. Arq Neuropsiquiatr 2003.'],
+  cfs: ['Avalia a fragilidade em idosos; prediz mortalidade e auxilia decisões de cuidado.', 'Rockwood K et al. CMAJ 2005.'],
+  barthel: ['Mede a independência nas atividades básicas de vida diária (0–100).', 'Mahoney FI, Barthel DW. 1965.'],
+  epworth: ['Quantifica a sonolência diurna; > 10 indica sonolência excessiva.', 'Johns MW. Sleep 1991.'],
+  fager: ['Grau de dependência de nicotina, para planejar a cessação do tabagismo.', 'Heatherton TF et al. Br J Addict 1991; INCA.'],
+  cds: ['Gradua a desidratação em crianças de 1 a 36 meses com gastroenterite.', 'Friedman JN et al. J Pediatr 2004.'],
+  flacc: ['Avalia a dor em crianças pequenas ou não verbais (0–10).', 'Merkel SI et al. Pediatr Nurs 1997.'],
+  pesoPed: ['Estimativas rápidas para emergência pediátrica quando o peso real não está disponível.', 'APLS; PALS/AHA 2020.'],
+  igUsg: ['Calcula a idade gestacional atual e a DPP a partir de um ultrassom (preferir o do 1º trimestre).', 'ACOG Committee Opinion 700, 2017.'],
+  cortic: ['Converte doses entre corticoides pela potência glicocorticoide.', 'Liu D et al. Allergy Asthma Clin Immunol 2013.'],
+  opioide: ['Converte opioides em equivalente diário de morfina oral (MME) para rotação e avaliação de risco.', 'CDC Clinical Practice Guideline for Prescribing Opioids, 2022.'],
+  insulina: ['Esquema inicial de insulina basal-bolus em adultos com DM2 hospitalizados ou com hiperglicemia importante.', 'ADA Standards of Care 2025; SBD 2024.']
+};
+const CALC_CAT = {'Geral': ['#0d9488', 'calc'], 'Laboratório': ['#7c3aed', 'exames'], 'Cardiologia': ['#e11d48', 'cardio'], 'Pneumologia/Vascular': ['#0284c7', 'iot'], 'Emergência/UTI': ['#dc2626', 'sirene'], 'Neurologia': ['#9333ea', 'cerebro'],
+  'Gastroenterologia': ['#d97706', 'estomago'], 'Nefrologia': ['#2563eb', 'rim'], 'Infectologia': ['#16a34a', 'bacteria'], 'Pediatria': ['#0891b2', 'bebe'], 'Obstetrícia': ['#db2777', 'utero'], 'Geriatria': ['#64748b', 'maocoracao'],
+  'Anestesia': ['#0f766e', 'bisturi'], 'Farmacologia': ['#4f46e5', 'bulas'], 'Saúde mental': ['#8b5cf6', 'cerebro'], 'Enfermagem': ['#059669', 'curativo']};
+const clCat = c => CALC_CAT[c] || CALC_CAT.Geral;
 registrar({
   id: 'calc', nome: 'Calculadoras', icone: '🧮', cor: '#23495c',
   get subitens() { return Object.entries(CALC).map(([k, x]) => ({t: x.t, rota: '#/m/calc/' + k})); },
@@ -1246,19 +1345,49 @@ registrar({
     const x = CALC[sub[0]];
     if (!x) {
       const g = {}; Object.entries(CALC).forEach(([k, c]) => (g[c.cat || 'Geral'] = g[c.cat || 'Geral'] || []).push([k, c]));
-      return `<h1>Calculadoras e escores</h1><p class="mut" style="font-size:13px">${Object.keys(CALC).length} ferramentas</p><input id="clQ" type="search" placeholder="Filtrar (ex.: HEART, sepse, Apgar)">
-        <div id="clL">${Object.entries(g).map(([cat, l]) => `<h2>${esc(cat)}</h2><ul class="lista card">${l.map(([k, c]) => `<li data-t="${esc(norm(c.t + ' ' + cat))}"><a href="#/m/calc/${k}">${esc(c.t)}</a></li>`).join('')}</ul>`).join('')}</div>`;
+      const cats = Object.keys(CALC_CAT).filter(c => g[c]).concat(Object.keys(g).filter(c => !CALC_CAT[c]));
+      const rec = cfg.get('calcRec', []).filter(k => CALC[k]).slice(0, 6);
+      const item = (k, c) => { const [cor, ic] = clCat(c.cat); return `<li data-t="${esc(norm(c.t + ' ' + c.cat + ' ' + (CALC_INFO[k]?.[0] || '')))}"><a href="#/m/calc/${k}"><span class="cl-i" style="--c:${cor}">${ico(ic)}</span><span class="cl-tx"><b>${esc(c.t)}</b><small>${esc((CALC_INFO[k]?.[0] || c.cat).split('. ')[0])}</small></span><i>›</i></a></li>`; };
+      return `<h1>Calculadoras e escores</h1><p class="cl-sub">${Object.keys(CALC).length} ferramentas com interpretação e referência</p>
+        <div class="buscaMod">${ico('buscar')}<input id="clQ" type="search" placeholder="Buscar (ex.: sepse, TEP, Glasgow, corticoide)" autocomplete="off"></div>
+        <div class="cl-chips" id="clC"><button class="on" data-c="">Todas</button>${cats.map(c => `<button data-c="${esc(c)}" style="--c:${clCat(c)[0]}">${esc(c)}</button>`).join('')}</div>
+        ${rec.length ? `<section class="cl-grp" id="clRec"><h2>Usadas recentemente</h2><ul class="cl-lst">${rec.map(k => item(k, CALC[k])).join('')}</ul></section>` : ''}
+        <div id="clL">${cats.map(cat => `<section class="cl-grp" data-c="${esc(cat)}"><h2>${esc(cat)} <span>${g[cat].length}</span></h2><ul class="cl-lst">${g[cat].map(([k, c]) => item(k, c)).join('')}</ul></section>`).join('')}</div>
+        <p class="cl-nada" id="clN" hidden>Nenhuma calculadora encontrada.</p>`;
     }
-    const corpo = x.s ? x.s.map(([rot, ops], i) => sel('s' + i, esc(rot), ops.map(([p, t]) => [p, `${t} (${p > 0 ? '+' : ''}${p})`]))).join('')
-      : x.e ? x.e.itens.map((it, i) => { const [t, p] = Array.isArray(it) ? it : [it, 1]; return `<label class="chk"><input type="checkbox" data-p="${p}"> ${esc(t)} <span class="mut">(${p > 0 ? '+' : ''}${String(p).replace('.', ',')})</span></label>`; }).join('') : x.h;
-    return `<div class="card">${botaoFav('#/m/calc/' + sub[0], x.t)}<h1>${esc(x.t)}</h1>${corpo}<div class="res" id="r">Preencha os campos.</div></div>`;
+    const [cor, ic] = clCat(x.cat), inf = CALC_INFO[sub[0]];
+    const corpo = x.s ? x.s.map(([rot, ops], i) => `<div class="cl-q"><b>${esc(rot)}</b><div class="cl-ops" data-i="${i}">${ops.map(([p, t], j) => `<button type="button" class="${j ? '' : 'on'}" data-p="${p}"><span>${esc(t)}</span><em>${p > 0 ? '+' : ''}${p}</em></button>`).join('')}</div></div>`).join('')
+      : x.e ? `<div class="cl-tgs">${x.e.itens.map(it => { const [t, p] = Array.isArray(it) ? it : [it, 1]; return `<button type="button" class="cl-tg" data-p="${p}" aria-pressed="false"><i></i><span>${esc(t)}</span><em>${p > 0 ? '+' : ''}${String(p).replace('.', ',')}</em></button>`; }).join('')}</div>` : `<div class="cl-h">${x.h}</div>`;
+    return `<div class="cl-cab" style="--c:${cor}"><span class="cl-i g">${ico(ic)}</span><div><small>${esc(x.cat || 'Geral')}</small><h1>${esc(x.t)}</h1></div>${botaoFav('#/m/calc/' + sub[0], x.t)}</div>
+      ${inf ? `<p class="cl-desc">${esc(inf[0])}</p>` : ''}
+      <div class="card cl-form" style="--c:${cor}">${corpo}</div>
+      <div class="cl-res" id="r" style="--c:${cor}"><span class="cl-vazio">Preencha os campos para ver o resultado.</span></div>
+      ${inf ? `<p class="cl-ref"><b>Referência:</b> ${esc(inf[1])}</p>` : ''}
+      <p class="aviso">Ferramenta de apoio à decisão: interprete sempre no contexto clínico.</p>`;
   },
   depois(sub) {
     const x = CALC[sub[0]];
-    if (!x) { $('#clQ').oninput = e => { const q = norm(e.target.value); $$('#clL li').forEach(l => l.hidden = q && !l.dataset.t.includes(q)); $$('#clL ul').forEach(u => { u.hidden = !$$('li', u).some(l => !l.hidden); u.previousElementSibling.hidden = u.hidden; }); }; return; }
-    if (x.s) { const f = () => { const s = x.s.reduce((t, _, i) => t + +$('#s' + i).value, 0); $('#r').innerHTML = `Pontuação: <b>${s}</b><br>${x.f(s)}`; }; x.s.forEach((_, i) => $('#s' + i).onchange = f); f(); }
-    else if (x.e) { const f = () => { const s = $$('[data-p]').filter(c => c.checked).reduce((t, c) => t + +c.dataset.p, 0); $('#r').innerHTML = `Pontuação: <b>${fmt(s, 1)}</b><br>${x.e.faixas(s)}`; }; $$('[data-p]').forEach(c => c.onchange = f); f(); }
-    else ligar(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'g1', 'g2', 'g3', 'g4'], () => { $('#r').innerHTML = x.c() || 'Preencha os campos.'; });
+    if (!x) {
+      let cat = '';
+      const filtrar = () => { const q = norm($('#clQ').value).trim(); let n = 0; if ($('#clRec')) $('#clRec').hidden = !!(q || cat);
+        $$('#clL .cl-grp').forEach(s => { let k = 0; const ok = !cat || s.dataset.c === cat; $$('li', s).forEach(l => { const h = !ok || (q && !l.dataset.t.includes(q)); l.hidden = h; if (!h) k++; }); s.hidden = !k; n += k; });
+        $('#clN').hidden = !!n; };
+      $('#clQ').oninput = filtrar;
+      $('#clC').onclick = e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; $$('#clC button').forEach(o => o.classList.toggle('on', o === b)); filtrar(); };
+      return;
+    }
+    cfg.set('calcRec', [sub[0], ...cfg.get('calcRec', []).filter(k => k !== sub[0])].slice(0, 8));
+    const R = $('#r');
+    const mostra = (pts, txt) => { R.innerHTML = `${pts !== null ? `<div class="cl-pts"><b>${pts}</b><span>pontos</span></div>` : ''}<div class="cl-int">${txt}</div>`; R.classList.add('ok'); };
+    if (x.s) {
+      const f = () => { const s = $$('.cl-ops').reduce((t, o) => t + +($('.on', o)?.dataset.p || 0), 0); mostra(s, x.f(s)); };
+      $$('.cl-ops').forEach(o => o.onclick = e => { const b = e.target.closest('button'); if (!b) return; $$('button', o).forEach(z => z.classList.toggle('on', z === b)); f(); });
+      f();
+    } else if (x.e) {
+      const f = () => { const s = $$('.cl-tg[aria-pressed="true"]').reduce((t, c) => t + +c.dataset.p, 0); mostra(fmt(s, 1), x.e.faixas(s)); };
+      $$('.cl-tg').forEach(b => b.onclick = () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); f(); });
+      f();
+    } else ligar(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'g1', 'g2', 'g3', 'g4'], () => { const h = x.c(); if (h) mostra(null, h); else { R.classList.remove('ok'); R.innerHTML = '<span class="cl-vazio">Preencha os campos para ver o resultado.</span>'; } });
   }
 });
 
