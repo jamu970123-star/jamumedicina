@@ -348,75 +348,77 @@ registrar({
 
 /* ===================== 4. Doses pediátricas ===================== */
 // tipo 'dose': mg/kg por dose; 'dia': mg/kg/dia dividido em 'div' tomadas. conc = unidade/mL
-const PED = [
-  {g: 'Analgésicos e antitérmicos', n: 'Dipirona gotas 500 mg/mL', t: 'dose', min: 15, max: 25, maxd: 1000, conc: 500, freq: 'até 6/6h', gotas: 20, obs: 'Não usar < 3 meses ou < 5 kg.'},
-  {g: 'Analgésicos e antitérmicos', n: 'Dipirona solução oral 50 mg/mL', t: 'dose', min: 15, max: 25, maxd: 1000, conc: 50, freq: 'até 6/6h'},
-  {g: 'Analgésicos e antitérmicos', n: 'Paracetamol gotas 200 mg/mL', t: 'dose', min: 10, max: 15, maxd: 1000, conc: 200, freq: '4/4h a 6/6h (máx. 75 mg/kg/dia)'},
-  {g: 'Analgésicos e antitérmicos', n: 'Ibuprofeno gotas 50 mg/mL', t: 'dose', min: 5, max: 10, maxd: 400, conc: 50, freq: '6/6h a 8/8h (máx. 40 mg/kg/dia)', obs: '> 6 meses. Evitar na dengue.'},
-  {g: 'Analgésicos e antitérmicos', n: 'Ibuprofeno gotas 100 mg/mL', t: 'dose', min: 5, max: 10, maxd: 400, conc: 100, freq: '6/6h a 8/8h', obs: '> 6 meses.'},
-  {g: 'Antibióticos', n: 'Amoxicilina 250 mg/5 mL', t: 'dia', min: 50, max: 50, div: 3, maxd: 500, conc: 50, freq: '8/8h'},
-  {g: 'Antibióticos', n: 'Amoxicilina alta dose 500 mg/5 mL (OMA/PAC)', t: 'dia', min: 80, max: 90, div: 2, maxd: 2000, conc: 100, freq: '12/12h'},
-  {g: 'Antibióticos', n: 'Amoxicilina + clavulanato 400+57 mg/5 mL', t: 'dia', min: 45, max: 50, div: 2, maxd: 875, conc: 80, freq: '12/12h (dose pela amoxicilina)'},
-  {g: 'Antibióticos', n: 'Azitromicina 200 mg/5 mL', t: 'dia', min: 10, max: 10, div: 1, maxd: 500, conc: 40, freq: '1x/dia por 3 dias'},
-  {g: 'Antibióticos', n: 'Cefalexina 250 mg/5 mL', t: 'dia', min: 50, max: 50, div: 4, maxd: 1000, conc: 50, freq: '6/6h (até 100 mg/kg/dia em infecções graves)'},
-  {g: 'Antibióticos', n: 'Sulfametoxazol+trimetoprima 200+40 mg/5 mL', t: 'dia', min: 8, max: 8, div: 2, maxd: 160, conc: 8, freq: '12/12h (dose pela trimetoprima)', obs: '> 2 meses.'},
-  {g: 'Antibióticos', n: 'Metronidazol (benzoil) 40 mg/mL', t: 'dia', min: 30, max: 30, div: 3, maxd: 500, conc: 40, freq: '8/8h (giardíase: 15 mg/kg/dia)'},
-  {g: 'Antibióticos', n: 'Ceftriaxona IV/IM', t: 'dia', min: 50, max: 100, div: 1, maxd: 4000, conc: 0, freq: '1x/dia (meningite 100 mg/kg/dia)'},
-  {g: 'Outros', n: 'Prednisolona 3 mg/mL', t: 'dia', min: 1, max: 2, div: 1, maxd: 40, conc: 3, freq: '1x/dia, 3–5 dias (asma)'},
-  {g: 'Outros', n: 'Dexametasona (laringite) 4 mg/mL IM/IV', t: 'dose', min: 0.15, max: 0.6, maxd: 10, conc: 4, freq: 'dose única'},
-  {g: 'Outros', n: 'Ondansetrona IV 2 mg/mL', t: 'dose', min: 0.15, max: 0.15, maxd: 4, conc: 2, freq: '8/8h', obs: '> 6 meses. Máx. 4 mg se < 40 kg.'},
-  {g: 'Outros', n: 'Dexclorfeniramina 2 mg/5 mL', t: 'dia', min: 0.15, max: 0.15, div: 3, maxd: 2, conc: 0.4, freq: '8/8h', obs: 'Contraindicada < 2 anos.'},
-  {g: 'Outros', n: 'Salbutamol spray 100 mcg/jato', fn: p => `${Math.min(10, Math.max(2, Math.round(p / 3)))}–${Math.min(10, Math.max(2, Math.round(p / 2)))} jatos com espaçador a cada 20 min (1ª hora)`},
-  {g: 'Emergência', n: 'Adrenalina PCR (1:10.000 = 0,1 mg/mL)', t: 'dose', min: 0.01, max: 0.01, maxd: 1, conc: 0.1, freq: 'a cada 3–5 min IV/IO'},
-  {g: 'Emergência', n: 'Adrenalina anafilaxia IM (1 mg/mL)', t: 'dose', min: 0.01, max: 0.01, maxd: 0.5, conc: 1, freq: 'repetir a cada 5–15 min', obs: 'Máx. 0,3 mg pré-púberes, 0,5 mg adolescentes.'},
-  {g: 'Emergência', n: 'Atropina 0,25 mg/mL', t: 'dose', min: 0.02, max: 0.02, mind: 0.1, maxd: 0.5, conc: 0.25, freq: 'repetir 1x se necessário'},
-  {g: 'Emergência', n: 'Amiodarona 50 mg/mL (PCR)', t: 'dose', min: 5, max: 5, maxd: 300, conc: 50, freq: 'até 3 doses'},
-  {g: 'Emergência', n: 'Adenosina 3 mg/mL – 1ª dose', t: 'dose', min: 0.1, max: 0.1, maxd: 6, conc: 3, freq: 'bolus rápido + flush; 2ª dose 0,2 mg/kg (máx. 12 mg)'},
-  {g: 'Emergência', n: 'Midazolam 5 mg/mL IM/IN (convulsão)', t: 'dose', min: 0.2, max: 0.2, maxd: 10, conc: 5, freq: 'dose única, pode repetir 1x'},
-  {g: 'Emergência', n: 'Diazepam 5 mg/mL IV (convulsão)', t: 'dose', min: 0.2, max: 0.3, maxd: 10, conc: 5, freq: 'pode repetir 1x em 5 min'},
-  {g: 'Emergência', n: 'Fenitoína 50 mg/mL (ataque)', t: 'dose', min: 20, max: 20, maxd: 1500, conc: 50, freq: 'em SF, máx. 1 mg/kg/min'},
-  {g: 'Emergência', n: 'Glicose 10% (hipoglicemia)', t: 'dose', min: 200, max: 500, maxd: 25000, conc: 100, freq: 'IV em bolus'},
-  {g: 'Emergência', n: 'Gluconato de cálcio 10% (100 mg/mL)', t: 'dose', min: 50, max: 100, maxd: 2000, conc: 100, freq: 'IV lento'},
-  {g: 'Emergência', n: 'Bicarbonato de sódio 8,4% (1 mEq/mL)', t: 'dose', min: 1, max: 1, maxd: 50, conc: 1, un: 'mEq', freq: 'diluir 1:1 em lactentes'},
-  {g: 'Emergência', n: 'Naloxona 0,4 mg/mL', t: 'dose', min: 0.1, max: 0.1, maxd: 2, conc: 0.4, freq: 'repetir a cada 2–3 min'},
-  {g: 'Emergência', n: 'Soro fisiológico 0,9% (bolus)', t: 'dose', min: 10, max: 20, maxd: 1000, conc: 1, un: 'mL', freq: 'reavaliar após cada bolus'},
-  {g: 'Emergência', n: 'Desfibrilação', fn: p => `1º choque ${fmt(2 * p, 0)} J · 2º ${fmt(4 * p, 0)} J · seguintes até ${fmt(Math.min(10 * p, 200), 0)} J`},
-  {g: 'Emergência', n: 'Cardioversão sincronizada', fn: p => `${fmt(0.5 * p, 0)}–${fmt(1 * p, 0)} J; se falha ${fmt(2 * p, 0)} J`}
-];
-function calcPed(d, p) {
-  if (d.fn) return d.fn(p);
-  const un = d.un || 'mg';
-  const f = d.t === 'dia' ? 1 / d.div : 1;
-  let a = d.min * p * f, b = d.max * p * f, lim = false;
-  if (d.maxd && b > d.maxd) { b = d.maxd; lim = true; if (a > d.maxd) a = d.maxd; }
-  if (d.mind && a < d.mind) { a = d.mind; if (b < d.mind) b = d.mind; }
-  const rng = (x, y, dd) => Math.abs(x - y) < 1e-9 ? fmt(x, dd) : fmt(x, dd) + '–' + fmt(y, dd);
-  let s = `<b>${rng(a, b, 2)} ${un}</b>/dose`;
-  if (d.conc && un !== 'mL') s += ` = <b>${rng(a / d.conc, b / d.conc, 2)} mL</b>`;
-  if (d.gotas) s += ` (${rng(Math.round(a / d.conc * d.gotas), Math.round(b / d.conc * d.gotas), 0)} gotas)`;
-  s += ` · ${esc(d.freq)}`;
-  if (d.t === 'dia') s += `<br><small class="mut">${d.min === d.max ? d.min : d.min + '–' + d.max} ${un}/kg/dia</small>`;
-  else s += `<br><small class="mut">${d.min === d.max ? d.min : d.min + '–' + d.max} ${un}/kg/dose</small>`;
-  if (lim) s += ' <span class="tag grav-moderada">dose máxima atingida</span>';
-  return s;
+/* Doses pediátricas: lista por classe → ficha com cálculo pelo peso (data/doses_ped.json) */
+const dpFmt = (x, u = 'mg') => u === 'UI' ? Math.round(x).toLocaleString('pt-BR') : fmt(x, x < 1 ? 2 : x < 100 ? 1 : 0);
+const dpVol = x => x < 1 ? fmt(x, 2) : x < 10 ? fmt(x, 1) : fmt(Math.round(x * 2) / 2, 1);
+const dpComp = n => { const r = Math.max(0.5, Math.round(n * 2) / 2), i = Math.floor(r), m = r - i ? '½' : ''; return (i ? i + m : m) + (r > 1 ? ' comprimidos' : ' comprimido'); };
+function dpQtd(a, x) {
+  if (a.comp) return dpComp(x / a.comp);
+  if (a.conc) { const v = x / a.conc; return a.gt ? Math.max(1, Math.round(v * a.gt)) + ' gotas' : dpVol(v) + ' mL'; }
+  return dpFmt(x, a.u) + ' ' + a.u;
 }
+function dpCalc(a, p) {
+  const ok = p > 0 && p < 150;
+  if (a.faixas) {
+    if (a.faixas[0][1] === 'calc:choque') return {chip: ok ? fmt(2 * p, 0) + ' J' : '— J', txt: 'desfibrilação (1º choque)', det: ok ? [`2º choque: ${fmt(4 * p, 0)} J · seguintes até ${fmt(Math.min(10 * p, 200), 0)} J`, `Cardioversão sincronizada: ${fmt(0.5 * p, 1)}–${fmt(p, 0)} J; se falhar, ${fmt(2 * p, 0)} J`] : []};
+    const f = ok ? a.faixas.find(([m]) => p <= m) : null;
+    return {txt: f ? f[1] : 'Informe o peso para ver a dose recomendada.', det: [], faixa: true};
+  }
+  const un = a.u || 'mg', fr = a.tipo === 'dia' ? 1 / a.div : 1;
+  const porKg = `${a.d[0] === a.d[1] ? fmt(a.d[0], 3) : fmt(a.d[0], 3) + '–' + fmt(a.d[1], 3)} ${un}/kg/${a.tipo === 'dia' ? 'dia' : 'dose'}`;
+  const vazio = a.comp ? '— comprimido' : a.conc ? (a.gt ? '— gotas' : '— mL') : '— ' + un;
+  if (!ok) return {chip: vazio, txt: `${a.via} ${a.freq}`, det: [porKg]};
+  let lo = a.d[0] * p * fr, hi = a.d[1] * p * fr, lim = false;
+  if (a.maxd && hi > a.maxd) { hi = a.maxd; lim = true; lo = Math.min(lo, a.maxd); }
+  if (a.mind && lo < a.mind) { lo = a.mind; hi = Math.max(hi, a.mind); }
+  const q1 = dpQtd(a, lo), q2 = dpQtd(a, hi);
+  const chip = q1 === q2 ? q2 : q1.replace(/\s.*$/, '') + '–' + q2;
+  const mg = dpFmt(lo, un) === dpFmt(hi, un) ? dpFmt(hi, un) : dpFmt(lo, un) + '–' + dpFmt(hi, un);
+  const det = [`= ${mg} ${un} por dose (${porKg})`];
+  if (a.tipo === 'dia' && a.div > 1) det.push(`Total diário: ${dpFmt(lo * a.div, un)}${dpFmt(lo, un) === dpFmt(hi, un) ? '' : '–' + dpFmt(hi * a.div, un)} ${un}`);
+  if (a.maxd) det.push(`Dose máxima de ${dpQtd(a, a.maxd)} por dose${a.conc || a.comp ? ` (${dpFmt(a.maxd, un)} ${un})` : ''}${lim ? ' — atingida' : ''}`);
+  return {chip, txt: `${a.via} ${a.freq}`, det, lim};
+}
+const dpMed = d => { if (!d.med) return -1; const k = norm(d.med); return (DB.medicamentos?.itens || []).findIndex(m => (m.chaves || []).some(c => norm(c) === k)); };
 registrar({
   id: 'doses', nome: 'Doses Pediátricas', icone: '🍼', cor: '#f4f1ea',
-  render() {
-    return `<h1>Doses pediátricas</h1><div class="lin">${campo('pPeso', 'Peso (kg)', `value="${esc(pesoGlobal.get())}"`)}</div>
-      <input id="pFiltro" type="search" placeholder="Filtrar medicamento" style="margin-top:10px"><div id="pRes"></div>
-      <p class="aviso">Doses usuais de referência. Verifique concentração da apresentação disponível, função renal/hepática e a bula.</p>`;
+  get subitens() { return (DB.doses_ped?.itens || []).map((d, i) => ({t: d.n + ' – dose pediátrica', rota: '#/m/doses/' + i})); },
+  render(sub) {
+    const L = DB.doses_ped?.itens || [];
+    if (sub[0] !== undefined) {
+      const d = L[+sub[0]]; if (!d) return '<p>Não encontrado.</p>';
+      const mi = dpMed(d), m = mi >= 0 ? DB.medicamentos.itens[mi] : null;
+      const bula = mi >= 0 ? `<a class="dp-bula" href="#/m/bulas/${mi}">${ico('bulas')} Ver bula</a>` : `<a class="dp-bula" target="_blank" rel="noopener" href="${linkBulario(d.n)}">${ico('bulas')} Ver bula (ANVISA)</a>`;
+      return `<div class="dp-cab"><h1>${esc(d.n)}</h1><div class="dp-acoes">${bula}${botaoFav('#/m/doses/' + sub[0], d.n + ' (dose pediátrica)')}</div></div>
+        <div class="dp-peso"><label for="dpP">Peso da criança</label><div class="dp-pc"><button id="dpMenos" aria-label="Diminuir">−</button><input id="dpP" type="number" inputmode="decimal" min="0" step="0.1" placeholder="0" value="${esc(pesoGlobal.get())}"><span>kg</span><button id="dpMais" aria-label="Aumentar">+</button></div></div>
+        <div id="dpR"></div>
+        ${d.obs || m?.pediatrico ? `<div class="card dp-obs">${d.obs ? `<p>⚠️ ${esc(d.obs)}</p>` : ''}${m?.pediatrico ? `<p><b>Posologia pediátrica (ficha clínica):</b> ${esc(m.pediatrico)}</p>` : ''}${m?.contra ? `<p><b>Contraindicações:</b> ${esc(m.contra)}</p>` : ''}</div>` : ''}
+        <p class="aviso">${esc(DB.doses_ped.fonte)}</p>`;
+    }
+    const g = {}; L.forEach((d, i) => (g[d.g] = g[d.g] || []).push([d, i]));
+    return `<h1>Doses pediátricas</h1>
+      <div class="buscaMod dp-busca">${ico('buscar')}<input id="dpQ" type="search" placeholder="Buscar medicamento" autocomplete="off"></div>
+      <p class="mut" style="font-size:12px;margin:6px 2px">${L.length} medicamentos · cálculo automático pelo peso</p>
+      <div id="dpL">${Object.entries(g).map(([k, l]) => `<section class="dp-grp"><h2>${esc(k)}</h2><ul class="dp-lst">${l.map(([d, i]) => `<li data-t="${esc(norm(d.n + ' ' + d.med + ' ' + k))}"><a href="#/m/doses/${i}"><span><b>${esc(d.n)}</b><small>${d.ap.length} ${d.ap.length > 1 ? 'apresentações' : 'apresentação'}</small></span><i>›</i></a></li>`).join('')}</ul></section>`).join('')}</div>
+      <p class="aviso">${esc(DB.doses_ped?.fonte || '')}</p>`;
   },
-  depois() {
-    const f = () => {
-      const p = v('pPeso'), q = norm($('#pFiltro').value);
+  depois(sub) {
+    if (sub[0] === undefined) {
+      $('#dpQ').oninput = e => { const q = norm(e.target.value).trim(); $$('.dp-grp').forEach(s => { let n = 0; $$('li', s).forEach(li => { const h = q && !li.dataset.t.includes(q); li.hidden = h; if (!h) n++; }); s.hidden = !n; }); };
+      return;
+    }
+    const d = DB.doses_ped.itens[+sub[0]]; if (!d) return;
+    const desenhar = () => {
+      const p = parseFloat(String($('#dpP').value).replace(',', '.'));
       if (isFinite(p)) pesoGlobal.set(p);
-      if (!(p > 0 && p < 150)) { $('#pRes').innerHTML = '<div class="card mut">Informe o peso da criança.</div>'; return; }
-      const g = {};
-      PED.filter(d => !q || norm(d.n).includes(q)).forEach(d => (g[d.g] = g[d.g] || []).push(d));
-      $('#pRes').innerHTML = Object.entries(g).map(([k, l]) => `<h2>${esc(k)}</h2><div class="card"><table>${l.map(d => `<tr><td><b>${esc(d.n)}</b><br>${calcPed(d, p)}${d.obs ? `<br><small class="mut">⚠️ ${esc(d.obs)}</small>` : ''}</td></tr>`).join('')}</table></div>`).join('');
+      $('#dpR').innerHTML = d.ap.map(a => { const r = dpCalc(a, p);
+        return `<div class="card dp-ap"><h3>${esc(a.t)}</h3>
+          ${r.faixa ? `<p class="dp-linha">${esc(r.txt)}</p>` : `<p class="dp-linha"><span class="dp-chip${r.lim ? ' lim' : ''}">${esc(r.chip)}</span> ${esc(r.txt)}</p>`}
+          <ul>${r.det.map(t => `<li>${esc(t)}</li>`).join('')}${a.pres ? `<li>Apresentação: ${esc(a.pres)}</li>` : ''}${a.nota ? `<li>${esc(a.nota)}</li>` : ''}</ul></div>`; }).join('');
     };
-    ligar(['pPeso', 'pFiltro'], f);
+    const passo = s => { const el = $('#dpP'), v = parseFloat(String(el.value).replace(',', '.')) || 0; el.value = Math.max(0, Math.round((v + s) * 10) / 10); desenhar(); };
+    $('#dpP').oninput = desenhar; $('#dpMenos').onclick = () => passo(-1); $('#dpMais').onclick = () => passo(1);
+    desenhar();
   }
 });
 
