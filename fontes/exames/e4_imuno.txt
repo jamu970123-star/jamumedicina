@@ -1,0 +1,220 @@
+# Sangue | Inflamação
+## Proteína C reativa | PCR
+r: Adulto: < 0,5 mg/dL (< 5 mg/L)
+r: Risco cardiovascular (PCR-us): < 1 baixo; 1–3 médio; > 3 mg/L alto
++: Infecções bacterianas (geralmente > 10 mg/dL), inflamação, trauma, cirurgia, IAM, doenças reumáticas em atividade, neoplasias
+i: Eleva em 6–8 h e tem meia-vida de 19 h: boa para seguir a resposta ao tratamento. LES costuma ter PCR baixa (exceto serosite/infecção).
+## VHS | velocidade de hemossedimentação
+r: Homem: até (idade ÷ 2) mm/h
+r: Mulher: até (idade + 10) ÷ 2 mm/h
++: Infecção, doenças reumáticas (arterite temporal e polimialgia: geralmente > 50 mm/h), mieloma, anemia, gestação, DRC, idade
+-: Policitemia, anemia falciforme, insuficiência cardíaca, hipofibrinogenemia
+## Procalcitonina | PCT
+r: Normal: < 0,1 ng/mL
+r: Infecção bacteriana provável: > 0,5 ng/mL
+r: Sepse grave/choque: geralmente > 2 ng/mL
++: Sepse bacteriana, pancreatite grave, trauma maior, cirurgia, choque cardiogênico, DRC, carcinoma medular
+i: Útil para suspender antibiótico: queda ≥ 80% do pico ou < 0,5 ng/mL.
+## Ferritina na inflamação | hiperferritinemia
+r: Síndrome hemofagocítica: geralmente > 3.000–10.000 ng/mL
+i: Ferritina muito alta + febre + citopenias + hipertrigliceridemia: pensar em síndrome hemofagocítica ou doença de Still (use o HScore).
+## Interleucina-6 | IL-6
+r: Adulto: < 7 pg/mL
++: Sepse, síndrome de liberação de citocinas, COVID-19 grave, doenças inflamatórias
+
+# Sangue | Imunologia e autoanticorpos
+## FAN | fator antinuclear, ANA, HEp-2
+r: Normal: Não reagente (< 1/80)
++: LES (> 95%), esclerose sistêmica, Sjögren, doença mista, hepatite autoimune, drogas (hidralazina, procainamida); 5–20% de pessoas saudáveis têm FAN positivo em baixo título
+i: Interpretar padrão e título; FAN negativo praticamente exclui LES. Não pedir sem suspeita clínica.
+## Anti-DNA nativo | anti-dsDNA
+r: Normal: Negativo
++: Lúpus eritematoso sistêmico (específico; correlaciona com nefrite e atividade)
+## Anti-Sm | anti-Smith
+r: Normal: Negativo
++: LES (muito específico, baixa sensibilidade)
+## Anti-Ro (SSA) e anti-La (SSB) | anti-SSA, anti-SSB
+r: Normal: Negativo
++: Síndrome de Sjögren, LES, lúpus neonatal e bloqueio cardíaco congênito (gestantes)
+## Fator reumatoide | FR, látex
+r: Adulto: < 14 UI/mL
++: Artrite reumatoide (70–80%), Sjögren, crioglobulinemia, hepatite C, endocardite, tuberculose, idosos saudáveis
+## Anti-CCP | antipeptídeo citrulinado cíclico
+r: Adulto: < 20 U/mL
++: Artrite reumatoide (especificidade ~95%; pode preceder os sintomas e indica doença mais erosiva)
+## Complemento C3 e C4 | complemento sérico, CH50
+r: C3: 90–180 mg/dL
+r: C4: 10–40 mg/dL
+-: LES em atividade (nefrite), glomerulonefrite pós-estreptocócica (C3), crioglobulinemia, deficiências congênitas
++: Inflamação (fase aguda)
+## ANCA | anticorpo anticitoplasma de neutrófilo, c-ANCA, p-ANCA, anti-PR3, anti-MPO
+r: Normal: Negativo
++: c-ANCA/PR3: granulomatose com poliangeíte. p-ANCA/MPO: poliangeíte microscópica, Churg-Strauss, glomerulonefrite rapidamente progressiva; também drogas, RCU, colangite esclerosante
+## Antifosfolípides | anticardiolipina, anti-β2-glicoproteína I
+r: Normal: Negativo (< 40 GPL/MPL)
++: Síndrome antifosfolípide, LES, infecções
+## Anticorpos da doença celíaca | antitransglutaminase IgA, antiendomísio
+r: Antitransglutaminase IgA: < 10 U/mL (conforme o método)
++: Doença celíaca (com dieta contendo glúten)
+i: Dosar IgA total junto: deficiência de IgA dá falso-negativo (usar anti-tTG IgG ou antigliadina deamidada IgG).
+## Imunoglobulinas | IgG, IgA, IgM
+r: IgG: 700–1.600 mg/dL
+r: IgA: 70–400 mg/dL
+r: IgM: 40–230 mg/dL
++: Infecções crônicas, hepatopatias, doenças autoimunes, mieloma (monoclonal)
+-: Imunodeficiências primárias (deficiência de IgA, ICV), síndrome nefrótica, mieloma (supressão das outras), rituximabe
+## IgE total | imunoglobulina E
+r: Adulto: < 100 UI/mL
++: Atopia, asma, dermatite atópica, parasitoses, aspergilose broncopulmonar alérgica (> 1.000), síndrome de hiper-IgE
+## Eletroforese de proteínas | proteinograma
+r: Albumina: 55–65%
+r: Gamaglobulinas: 11–21%
++: Pico monoclonal em gama: mieloma, MGUS, macroglobulinemia de Waldenström. Aumento policlonal: infecções crônicas, hepatopatias, autoimunidade
+i: Complementar com imunofixação e cadeias leves livres no soro.
+## Cadeias leves livres | kappa e lambda livres
+r: Relação kappa/lambda: 0,26–1,65
++: Relação alterada: mieloma, amiloidose AL, doença de cadeias leves
+## HLA-B27 | antígeno leucocitário humano B27
+r: Resultado: Positivo ou negativo
++: Espondiloartrites (espondilite anquilosante ~90%), uveíte anterior; presente em ~8% da população geral
+
+# Sangue | Infecções e sorologias
+## HIV — teste rápido e sorologia | anti-HIV, HIV 1/2
+r: Normal: Não reagente
+i: Reagente: confirmar com 2º teste rápido de fabricante diferente ou fluxograma laboratorial (imunoensaio + Western blot/carga viral). Janela imunológica de cerca de 30 dias.
+## Carga viral do HIV | RNA HIV-1, CV
+r: Indetectável: < 40–50 cópias/mL
+i: Indetectável = intransmissível (I = I). Meta: indetectável 6 meses após início da TARV.
+## Linfócitos T CD4 | contagem de CD4
+r: Adulto: 500–1.500 células/mm³
+-: HIV (< 200: profilaxia para pneumocistose; < 100: toxoplasmose; < 50: MAC/CMV), corticoide, sepse
+## Sífilis — VDRL | VDRL, RPR, teste não treponêmico
+r: Normal: Não reagente
++: Sífilis (título acompanha a atividade), falso-positivo em baixos títulos: gestação, LES, SAF, hanseníase, idade
+i: Controle de cura: queda de 2 títulos (4 vezes) em 6–12 meses. Cicatriz sorológica: título baixo (≤ 1:4) persistente após tratamento adequado.
+## Sífilis — teste treponêmico | teste rápido de sífilis, FTA-Abs, TPHA, quimioluminescência
+r: Normal: Não reagente
+i: Permanece positivo por toda a vida após a infecção: não serve para controle de cura. Gestante com teste rápido reagente: tratar já e coletar VDRL.
+## Hepatite B — HBsAg | antígeno de superfície do HBV
+r: Normal: Não reagente
++: Infecção pelo HBV aguda ou crônica (> 6 meses = crônica)
+## Hepatite B — anti-HBs | anticorpo contra o antígeno de superfície
+r: Imune: ≥ 10 mUI/mL
+i: Positivo isolado: vacinação. Com anti-HBc positivo: cura de infecção prévia. Profissional de saúde: conferir após a vacina.
+## Hepatite B — anti-HBc total e IgM | anticorpo contra o core
+r: Normal: Não reagente
+i: Anti-HBc IgM: infecção aguda (janela imunológica). Anti-HBc total isolado: infecção passada, oculta ou falso-positivo — risco de reativação com imunossupressão/quimioterapia.
+## Hepatite B — HBeAg e anti-HBe | antígeno e do HBV
+r: Normal: Não reagente
+i: HBeAg positivo: alta replicação e transmissibilidade. Soroconversão para anti-HBe: geralmente menor replicação.
+## Hepatite C — anti-HCV | sorologia para hepatite C
+r: Normal: Não reagente
+i: Reagente: solicitar carga viral (HCV-RNA). Anti-HCV positivo com RNA negativo = infecção curada (não protege de reinfecção).
+## Hepatite A — anti-HAV IgM e IgG | sorologia para hepatite A
+r: Normal: Não reagente
+i: IgM: infecção aguda. IgG: imunidade (vacina ou infecção prévia).
+## Toxoplasmose — IgG e IgM | sorologia para toxoplasmose
+r: Suscetível: IgG e IgM não reagentes
+i: IgG+/IgM−: imune. IgM+: pedir teste de avidez de IgG (alta avidez = infecção há > 4 meses). Gestante suscetível: repetir a sorologia a cada trimestre.
+## Rubéola — IgG e IgM | sorologia para rubéola
+r: Imune: IgG reagente
+## Citomegalovírus — IgG e IgM | sorologia CMV
+r: Resultado: IgG reagente = infecção prévia
+i: Transplantados e HIV: preferir PCR quantitativo.
+## Epstein-Barr — anti-VCA IgM | mononucleose, monoteste
+r: Normal: Não reagente
++: Mononucleose infecciosa (monoteste/Paul-Bunnell pode ser falso-negativo em crianças pequenas e na 1ª semana)
+## Dengue — NS1, IgM e IgG | sorologia de dengue
+r: Normal: Não reagente
+i: NS1: positivo do 1º ao 5º dia de febre. IgM: a partir do 6º dia. Negativos não excluem dengue: o manejo é clínico.
+## Chikungunya e zika — PCR e sorologia | arboviroses
+r: Normal: Não reagente/não detectado
+i: RT-PCR até o 5º dia de sintomas; IgM depois. Zika na gestação: notificar e acompanhar o feto.
+## Hemocultura | cultura de sangue
+r: Normal: Sem crescimento em 5 dias
+i: Coletar 2 pares (aeróbio + anaeróbio) de punções diferentes, 8–10 mL por frasco, antes do antibiótico. Staphylococcus coagulase-negativa em 1 de 2 amostras costuma ser contaminação.
+## Antiestreptolisina O | ASLO, ASO
+r: Adulto: < 200 UI/mL
+r: Criança: < 250–300 UI/mL
++: Infecção estreptocócica recente (febre reumática, glomerulonefrite pós-estreptocócica)
+## Galactomanana | antígeno de Aspergillus
+r: Soro: índice < 0,5
++: Aspergilose invasiva (neutropênicos), falso-positivo com piperacilina-tazobactam antigo e alguns alimentos
+## Beta-D-glucana | 1,3-β-D-glucana
+r: Adulto: < 60 pg/mL
++: Infecções fúngicas invasivas (Candida, Aspergillus, Pneumocystis); não detecta Cryptococcus nem Mucorales
+## IGRA | interferon-gama, QuantiFERON
+r: Normal: Negativo
++: Infecção latente ou ativa por M. tuberculosis (não sofre influência da BCG)
+i: Não diferencia infecção latente de doença ativa.
+## COVID-19 — RT-PCR e antígeno | SARS-CoV-2
+r: Normal: Não detectado
+i: RT-PCR ideal entre o 3º e o 7º dia de sintomas; teste rápido de antígeno com melhor desempenho nos primeiros 5–7 dias.
+
+# Sangue | Marcadores tumorais
+## PSA total | antígeno prostático específico
+r: Geral: < 4 ng/mL
+r: Por idade: 40–49 < 2,5; 50–59 < 3,5; 60–69 < 4,5; ≥ 70 < 6,5 ng/mL
++: Câncer de próstata, HPB, prostatite, ITU, manipulação (toque, sondagem, biópsia), ejaculação recente, ciclismo
+-: Finasterida/dutasterida (reduz ~50%: multiplicar por 2)
+i: Rastreamento por decisão compartilhada (50–69 anos; 45 se negro ou história familiar).
+## PSA livre/total | relação PSA livre
+r: Normal: > 25%
+r: Suspeito: < 10–15% (com PSA total 4–10)
+## CEA | antígeno carcinoembrionário
+r: Não fumante: < 5 ng/mL
+r: Fumante: < 10 ng/mL
++: Câncer colorretal (seguimento), outros adenocarcinomas, tabagismo, hepatopatia, DII, pancreatite
+## CA 125 | antígeno carboidrato 125
+r: Adulto: < 35 U/mL
++: Câncer de ovário (seguimento), endometriose, miomas, gestação, menstruação, ascite/derrames de qualquer causa, insuficiência cardíaca
+## CA 15-3 | antígeno carboidrato 15-3
+r: Adulto: < 30 U/mL
++: Câncer de mama metastático (seguimento), hepatopatia
+## Beta-2 microglobulina e mieloma | estadiamento do mieloma
+r: Normal: < 2,2 mg/L
+i: ISS: estádio I < 3,5 mg/L com albumina ≥ 3,5; estádio III ≥ 5,5 mg/L.
+## Desidrogenase lática tumoral | LDH em linfomas
+r: Adulto: 135–225 U/L
++: Linfomas (pior prognóstico), seminoma, Ewing, melanoma metastático
+
+# Sangue | Níveis de fármacos e toxicologia
+## Lítio sérico | litemia
+r: Manutenção: 0,6–1,0 mEq/L
+r: Mania aguda: 0,8–1,2 mEq/L
+r: Tóxico: > 1,5 mEq/L (grave > 2,5)
++: Desidratação, DRC, tiazídicos, IECA/BRA, AINE
+p: Coletar 12 h após a última dose.
+## Ácido valproico | valproemia
+r: Terapêutico: 50–100 mcg/mL
+r: Tóxico: > 150 mcg/mL
+## Carbamazepina sérica | carbamazepinemia
+r: Terapêutico: 4–12 mcg/mL
+## Fenitoína sérica | fenitoinemia
+r: Terapêutico: 10–20 mcg/mL (livre 1–2)
+i: Corrigir para albumina baixa (Sheiner-Tozer): fenitoína ÷ (0,2 × albumina + 0,1).
+## Vancomicina sérica | vale de vancomicina, AUC
+r: Alvo atual: AUC/MIC 400–600 mg·h/L
+r: Vale (se usado): 10–20 mcg/mL
+## Paracetamol sérico | acetaminofeno, nível sérico
+r: Terapêutico: 10–30 mcg/mL
+i: Intoxicação: aplicar o nomograma de Rumack-Matthew com dosagem ≥ 4 h após a ingestão (tratar com NAC se acima da linha de 150 mcg/mL em 4 h).
+## Etanol sérico | alcoolemia
+r: Normal: 0 mg/dL
+r: Intoxicação: > 100 mg/dL; coma/risco de morte: > 300–400 mg/dL
+## Colinesterase | acetilcolinesterase eritrocitária, butirilcolinesterase
+r: Plasmática: 4.000–12.000 U/L (varia com o método)
+-: Intoxicação por organofosforados e carbamatos, hepatopatia, desnutrição, gestação
+## Chumbo | plumbemia
+r: Adulto: < 10 mcg/dL (crianças: ideal < 3,5)
++: Exposição ocupacional (baterias, tintas, soldas), munição retida
+
+# Sangue | Ossos e metabolismo mineral
+## Fosfatase alcalina óssea | FA óssea
+r: Homem: 15–41 U/L
+r: Mulher pré-menopausa: 11–30 U/L
++: Paget, metástases osteoblásticas, hiperparatireoidismo, osteomalácia, crescimento
+## CTX | telopeptídeo C-terminal do colágeno tipo I
+r: Mulher pós-menopausa: < 0,57 ng/mL
++: Aumento da reabsorção óssea (osteoporose de alto remanejamento, Paget, metástases)
+i: Útil para seguir a resposta ao bisfosfonato (queda > 30%). Coletar em jejum pela manhã.

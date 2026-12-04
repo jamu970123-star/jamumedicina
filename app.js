@@ -150,6 +150,7 @@ function indiceBusca() {
   (DB.antimicrobianos.patogenos || []).forEach((x, i) => r.push({t: x.nome, s: 'Patógeno · ' + x.tipo, rota: '#/m/atb/pp/' + i}));
   (DB.procedimentos.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Procedimento', rota: '#/m/proced/' + i}));
   (DB.prescricoes?.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Prescrição · ' + x.grupo, rota: '#/m/prescricoes/' + i, extra: (x.cid || '') + ' prescricao receita'}));
+  (DB.exames?.itens || []).forEach((x, i) => r.push({t: x.n, s: 'Exame · ' + x.s, rota: '#/m/exames/' + i, extra: (x.sin || '') + ' exame'}));
   (DB.cardiologia.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Diretriz · ' + x.soc + ' · ' + x.data.slice(0, 4), rota: '#/m/cardio/' + i}));
   MODULOS.forEach(m => (m.subitens || []).forEach(s => r.push({t: s.t, s: m.nome, rota: s.rota})));
   return r;

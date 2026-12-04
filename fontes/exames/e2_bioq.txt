@@ -1,0 +1,214 @@
+# Sangue | Rins
+## Creatinina | creatinina sérica
+r: Homem: 0,7–1,3 mg/dL
+r: Mulher: 0,6–1,1 mg/dL
++: Lesão renal aguda, DRC, desidratação, rabdomiólise, grande massa muscular, suplemento de creatina, trimetoprima/cimetidina (reduzem secreção)
+-: Baixa massa muscular, idosos, desnutrição, gestação, amputados
+i: LRA (KDIGO): aumento ≥ 0,3 mg/dL em 48 h ou ≥ 1,5 × basal em 7 dias, ou diurese < 0,5 mL/kg/h por 6 h. Usar TFG estimada (CKD-EPI) para estadiar a DRC e ajustar doses.
+## Ureia | nitrogênio ureico, BUN
+r: Ureia: 15–45 mg/dL
+r: BUN (ureia ÷ 2,14): 7–21 mg/dL
++: Insuficiência renal, desidratação, hemorragia digestiva alta, dieta hiperproteica, corticoide, catabolismo, insuficiência cardíaca
+-: Hepatopatia grave, desnutrição, gestação, hiper-hidratação, SIADH
+i: Relação ureia/creatinina > 40 (ou BUN/Cr > 20): causa pré-renal ou HDA.
+## TFG estimada | taxa de filtração glomerular, CKD-EPI, clearance de creatinina
+r: Normal: ≥ 90 mL/min/1,73 m²
+r: DRC G3a/G3b: 45–59 / 30–44
+r: DRC G4: 15–29
+r: DRC G5 (falência renal): < 15
+i: DRC = TFG < 60 ou marcador de lesão (albuminúria) por > 3 meses. Use a calculadora CKD-EPI 2021 do app.
+## Cistatina C | cistatina
+r: Adulto: 0,55–1,15 mg/L
++: Redução da TFG (independe da massa muscular), hipertireoidismo, corticoide
+i: Útil em idosos, sarcopênicos, amputados e cirróticos.
+## Ácido úrico | uricemia
+r: Homem: 3,4–7,0 mg/dL
+r: Mulher: 2,4–6,0 mg/dL
+r: Alvo na gota: < 6 mg/dL (< 5 se tofos)
++: Gota, DRC, diuréticos, síndrome metabólica, lise tumoral, psoríase, álcool, pré-eclâmpsia, jejum prolongado
+-: Alopurinol/febuxostate, SIADH, síndrome de Fanconi, losartana, doença de Wilson
+## Microglobulina beta-2 | β2-microglobulina
+r: Soro: 0,8–2,2 mg/L
++: Mieloma múltiplo (prognóstico), linfomas, DRC, HIV
+
+# Sangue | Eletrólitos e minerais
+## Sódio | Na, natremia
+r: Adulto: 135–145 mEq/L
+r: Crítico: < 120 ou > 160 mEq/L
++: Desidratação, perdas de água livre, diabetes insipidus, sódio exógeno (bicarbonato, salina hipertônica), hiperaldosteronismo
+-: SIADH, diuréticos tiazídicos, insuficiência cardíaca, cirrose, polidipsia, hipotireoidismo, insuficiência adrenal, vômitos, hiperglicemia (pseudo-hiponatremia)
+i: Corrigir para glicemia: Na + 1,6 a 2,4 × (glicemia − 100)/100. Hiponatremia crônica: elevar no máximo 8–10 mEq/L em 24 h (risco de mielinólise).
+## Potássio | K, calemia, potassemia
+r: Adulto: 3,5–5,0 mEq/L
+r: Crítico: < 2,5 ou > 6,5 mEq/L
++: Insuficiência renal, acidose, IECA/BRA, espironolactona, AINE, trimetoprima, heparina, rabdomiólise, lise tumoral, insuficiência adrenal, hemólise da amostra (pseudo)
+-: Diuréticos, vômitos, diarreia, alcalose, insulina, beta-2-agonistas, hipomagnesemia, hiperaldosteronismo, anfotericina
+i: K > 6,0 ou alteração no ECG (T apiculada, QRS largo): gluconato de cálcio + insulina/glicose + beta-2. Hipocalemia refratária: corrigir o magnésio.
+## Cloro | cloreto, Cl
+r: Adulto: 98–107 mEq/L
++: Acidose metabólica hiperclorêmica (diarreia, ATR, soro fisiológico em excesso), desidratação
+-: Vômitos, aspiração gástrica, alcalose metabólica, diuréticos, hiperhidratação
+## Cálcio total | calcemia
+r: Adulto: 8,5–10,5 mg/dL
+r: Crítico: < 6,5 ou > 13 mg/dL
++: Hiperparatireoidismo primário, neoplasias (PTHrP, metástases ósseas, mieloma), intoxicação por vitamina D, tiazídicos, lítio, sarcoidose, imobilização
+-: Hipoalbuminemia (corrigir), hipoparatireoidismo (pós-tireoidectomia), deficiência de vitamina D, DRC, pancreatite, hipomagnesemia, sepse
+i: Cálcio corrigido = Ca medido + 0,8 × (4 − albumina). Em pacientes críticos, preferir o cálcio iônico.
+## Cálcio iônico | cálcio ionizado
+r: Adulto: 1,12–1,32 mmol/L (4,5–5,3 mg/dL)
++: Hiperparatireoidismo, neoplasias, acidose
+-: Hipoparatireoidismo, transfusão maciça (citrato), alcalose, sepse, pancreatite
+## Magnésio | Mg, magnesemia
+r: Adulto: 1,7–2,4 mg/dL
+r: Pré-eclâmpsia em uso de sulfato de Mg — alvo terapêutico: 4,8–8,4 mg/dL
++: Insuficiência renal, sulfato de magnésio (perda de reflexos > 9,6 mg/dL; parada respiratória > 12 mg/dL), antiácidos
+-: Diarreia, álcool, diuréticos, IBP prolongado, desnutrição, aminoglicosídeos, anfotericina, cetoacidose
+i: Hipomagnesemia causa hipocalemia e hipocalcemia refratárias e arritmias (torsades).
+## Fósforo | fosfato, fosfatemia
+r: Adulto: 2,5–4,5 mg/dL
+r: Criança: 4,0–7,0 mg/dL
++: DRC, hipoparatireoidismo, lise tumoral, rabdomiólise, acidose, intoxicação por vitamina D
+-: Síndrome de realimentação, alcoolismo, cetoacidose em tratamento, hiperparatireoidismo, deficiência de vitamina D, antiácidos com alumínio
+i: Desnutridos ao reiniciar a alimentação: dosar fósforo, potássio e magnésio nos primeiros dias (síndrome de realimentação).
+## Osmolalidade sérica | osmolaridade plasmática
+r: Adulto: 275–295 mOsm/kg
+r: Calculada: 2 × Na + glicose/18 + ureia/6
++: Desidratação, hiperglicemia (estado hiperosmolar), hipernatremia, álcoois tóxicos (gap osmolar > 10)
+-: Hiponatremia hipotônica (SIADH, polidipsia)
+i: Gap osmolar (medida − calculada) > 10: metanol, etilenoglicol, etanol, manitol.
+## Ânion gap | AG, hiato aniônico
+r: Adulto: 8–12 mEq/L (sem K)
+r: Corrigido para albumina: AG + 2,5 × (4 − albumina)
++: Acidose metabólica com AG alto: cetoacidose, acidose lática, insuficiência renal, intoxicações (metanol, etilenoglicol, salicilatos)
+-: Hipoalbuminemia, mieloma, intoxicação por lítio/brometo
+i: Cálculo: Na − (Cl + HCO₃). Delta/delta para identificar distúrbio misto — use a calculadora de gasometria.
+## Paratormônio | PTH intacto
+r: Adulto: 15–65 pg/mL
+r: DRC estágio 5D (KDIGO): 2 a 9 vezes o limite superior
++: Hiperparatireoidismo primário (com cálcio alto), secundário (DRC, deficiência de vitamina D), terciário, lítio
+-: Hipoparatireoidismo, hipercalcemia não PTH (neoplasias, vitamina D, sarcoidose), hipomagnesemia grave
+
+# Sangue | Gasometria e ácido-base
+## pH arterial | potencial hidrogeniônico
+r: Arterial: 7,35–7,45
+r: Venoso: 7,31–7,41
+-: Acidemia (< 7,35): acidose metabólica ou respiratória
++: Alcalemia (> 7,45): alcalose metabólica ou respiratória
+i: Para interpretar o distúrbio e a compensação, use o módulo de Gasometria do app.
+## pCO₂ | pressão parcial de CO₂
+r: Arterial: 35–45 mmHg
+r: Venosa: 41–51 mmHg
++: Hipoventilação: DPOC, sedação, doença neuromuscular, compensação de alcalose metabólica
+-: Hiperventilação: ansiedade, dor, sepse, TEP, compensação de acidose metabólica, gestação
+i: Compensação esperada na acidose metabólica (Winter): pCO₂ = 1,5 × HCO₃ + 8 ± 2.
+## pO₂ | pressão parcial de O₂
+r: Arterial (ar ambiente): 80–100 mmHg
+r: Relação PaO₂/FiO₂ normal: > 400
+-: Hipoxemia: pneumonia, SDRA (P/F ≤ 300), TEP, DPOC, edema pulmonar, shunt, hipoventilação
+i: SDRA (Berlim): P/F ≤ 300 leve, ≤ 200 moderada, ≤ 100 grave (com PEEP ≥ 5).
+## Bicarbonato | HCO₃⁻
+r: Arterial: 22–26 mEq/L
++: Alcalose metabólica (vômitos, diuréticos, hipocalemia, hiperaldosteronismo), compensação de acidose respiratória crônica
+-: Acidose metabólica, compensação de alcalose respiratória
+## Excesso de bases | BE, base excess
+r: Adulto: −2 a +2 mEq/L
++: Alcalose metabólica
+-: Acidose metabólica (BE < −2); choque/hipoperfusão
+## Lactato | ácido lático
+r: Arterial: 0,5–2,0 mmol/L (4,5–18 mg/dL)
+r: Choque séptico: > 2 mmol/L com vasopressor
++: Hipoperfusão (choque, sepse), convulsão, exercício intenso, metformina, hepatopatia, isquemia mesentérica, intoxicação por CO/cianeto, beta-2-agonistas
+i: Lactato ≥ 4 mmol/L na sepse: 30 mL/kg de cristaloide. Remensurar em 2–4 h (clearance).
+## Saturação venosa central de O₂ | SvcO₂
+r: Adulto: 70–80%
+-: Baixo débito cardíaco, anemia, hipoxemia, aumento do consumo
++: Sepse com disfunção mitocondrial, shunt, hiperóxia
+## Carboxi-hemoglobina | COHb, monóxido de carbono
+r: Não fumante: < 2%
+r: Fumante: até 10%
++: Intoxicação por monóxido de carbono (incêndio, aquecedor a gás): sintomática geralmente > 10–15%
+i: A oximetria de pulso comum NÃO detecta: superestima a saturação. Tratar com O₂ a 100% (câmara hiperbárica em casos graves).
+## Meta-hemoglobina | MetHb
+r: Adulto: < 1,5%
++: Dapsona, nitritos, benzocaína/prilocaína, nitroglicerina, primaquina, deficiência de citocromo b5 redutase
+i: Cianose com SpO₂ ~85% que não melhora com O₂ e sangue cor de chocolate. Tratar com azul de metileno 1–2 mg/kg se > 20–30% ou sintomático.
+
+# Sangue | Fígado e vias biliares
+## TGO (AST) | aspartato aminotransferase
+r: Homem: até 40 U/L
+r: Mulher: até 32 U/L
++: Hepatites, álcool (TGO/TGP > 2), esteatose, isquemia hepática, drogas, IAM, rabdomiólise, hemólise, hipotireoidismo
+i: Elevações > 1.000 U/L: hepatite viral aguda, isquemia ("fígado de choque"), paracetamol, hepatite autoimune, obstrução biliar aguda.
+## TGP (ALT) | alanina aminotransferase
+r: Homem: até 41 U/L
+r: Mulher: até 33 U/L
++: Hepatites virais, esteatose (DHGNA), drogas (paracetamol, isoniazida, estatinas, amoxicilina-clavulanato), hepatite autoimune, Wilson, hemocromatose, celíaca
+i: Mais específica do fígado que a TGO. Elevação persistente > 6 meses: investigar hepatites B e C, esteatose, autoimunidade.
+## Fosfatase alcalina | FA, ALP
+r: Adulto: 40–130 U/L
+r: Criança/adolescente: até 3–4 vezes o valor do adulto (crescimento ósseo)
++: Colestase (com GGT alta), doença óssea (Paget, metástases, fraturas, hiperparatireoidismo — GGT normal), gestação (placenta), infiltração hepática
+-: Hipofosfatasia, desnutrição, hipotireoidismo, deficiência de zinco
+## GGT | gama-glutamiltransferase, gama-GT
+r: Homem: 8–61 U/L
+r: Mulher: 5–36 U/L
++: Colestase, álcool, esteatose, indutores enzimáticos (fenitoína, carbamazepina), obesidade
+i: Confirma origem hepática de FA elevada.
+## Bilirrubina total | BT
+r: Adulto: 0,3–1,2 mg/dL
+r: Icterícia clínica: > 2,5–3 mg/dL
++: Hemólise, Gilbert, hepatites, cirrose, colestase, obstrução biliar, sepse
+i: Recém-nascido: usar o normograma de Bhutani por horas de vida.
+## Bilirrubina direta | conjugada
+r: Adulto: 0,0–0,3 mg/dL
++: Colestase intra ou extra-hepática (coledocolitíase, tumor de pâncreas, colangite), hepatites, cirrose, Dubin-Johnson, drogas
+i: Predomínio direto (> 50%) com FA/GGT altas: pedir USG de abdome para avaliar dilatação de vias biliares.
+## Bilirrubina indireta | não conjugada
+r: Adulto: 0,2–0,9 mg/dL
++: Hemólise, síndrome de Gilbert (aumenta com jejum e estresse), Crigler-Najjar, eritropoese ineficaz, reabsorção de hematoma
+## Albumina | albumina sérica
+r: Adulto: 3,5–5,2 g/dL
+-: Cirrose, desnutrição, síndrome nefrótica, enteropatia perdedora de proteínas, inflamação, queimaduras
++: Desidratação
+i: Meia-vida de cerca de 20 dias: marcador tardio de síntese hepática e nutrição. Usada no Child-Pugh.
+## Proteínas totais e frações | globulinas
+r: Proteínas totais: 6,0–8,3 g/dL
+r: Globulinas: 2,3–3,5 g/dL
+r: Relação albumina/globulina: 1,2–2,2
++: Mieloma, gamopatias, infecções crônicas, hepatite autoimune, desidratação
+-: Desnutrição, hepatopatia, síndrome nefrótica
+i: Gap proteico (proteínas totais − albumina) > 4 g/dL: investigar mieloma (eletroforese de proteínas).
+## Amônia | amônia plasmática
+r: Adulto: 15–45 µmol/L
++: Encefalopatia hepática, hemorragia digestiva, ácido valproico, erros inatos do ciclo da ureia, shunt portossistêmico
+i: Coletar em gelo e processar em 30 min. Nível não se correlaciona bem com a gravidade da encefalopatia — diagnóstico é clínico.
+## LDH | desidrogenase lática
+r: Adulto: 135–225 U/L
++: Hemólise, linfomas e leucemias (prognóstico), infarto tecidual, pneumocistose, hepatopatia, rabdomiólise, PTT, anemia megaloblástica
+i: Hemólise da amostra eleva falsamente.
+## Alfafetoproteína | AFP
+r: Adulto: < 10 ng/mL
++: Carcinoma hepatocelular (> 400 ng/mL muito sugestivo), tumores germinativos (não seminomatosos), hepatites e cirrose (elevação discreta), gestação
+i: Rastreamento de CHC em cirróticos: USG a cada 6 meses ± AFP.
+## Ceruloplasmina | cobre sérico
+r: Adulto: 20–60 mg/dL
+-: Doença de Wilson (< 20 mg/dL), desnutrição, síndrome nefrótica
++: Inflamação, gestação, estrogênio
+i: Wilson: suspeitar em hepatopatia ou distúrbio neuropsiquiátrico < 40 anos — cobre urinário de 24 h e anel de Kayser-Fleischer.
+
+# Sangue | Pâncreas
+## Lipase | lipase sérica
+r: Adulto: 13–60 U/L
++: Pancreatite aguda (≥ 3 × LSN, mais específica e duradoura que a amilase), insuficiência renal, obstrução intestinal, perfuração, CAD, colecistite
+i: Pancreatite: 2 de 3 — dor típica, lipase/amilase ≥ 3 × LSN, imagem compatível. O nível não indica gravidade.
+## Amilase | amilasemia
+r: Adulto: 28–100 U/L
++: Pancreatite aguda (normaliza em 3–5 dias), parotidite, macroamilasemia, perfuração, obstrução intestinal, gravidez ectópica rota, insuficiência renal, CAD
+## Elastase fecal | elastase-1 pancreática
+r: Normal: > 200 mcg/g de fezes
+r: Insuficiência pancreática grave: < 100 mcg/g
+-: Insuficiência pancreática exócrina (pancreatite crônica, fibrose cística, câncer de pâncreas, pós-pancreatectomia)
+## CA 19-9 | antígeno carboidrato 19-9
+r: Adulto: < 37 U/mL
++: Câncer de pâncreas e vias biliares (seguimento), colangite, colestase benigna, pancreatite, cirrose
+i: Não serve para rastreamento. Indivíduos Lewis-negativos (5–10%) não produzem CA 19-9.

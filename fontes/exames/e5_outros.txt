@@ -1,0 +1,221 @@
+# Urina | Exame de urina
+## Urina tipo 1 (EAS) — físico-químico | sumário de urina, parcial de urina, EAS
+r: Densidade: 1.005–1.030
+r: pH: 5,0–7,5
+r: Proteína, glicose, cetona, bilirrubina, nitrito: negativos
+r: Urobilinogênio: até 1 mg/dL
+i: Densidade alta: desidratação, contraste, glicosúria. Glicosúria com glicemia normal: iSGLT2, gestação, tubulopatia. Nitrito positivo: bactérias gram-negativas.
+p: Primeira urina da manhã ou com ≥ 2 h de retenção, jato médio após higiene.
+## Urina tipo 1 — sedimento | sedimentoscopia
+r: Leucócitos: < 5 por campo (< 10.000/mL)
+r: Hemácias: < 3 por campo (< 10.000/mL)
+r: Cilindros: hialinos raros
+r: Células epiteliais: raras
++: Leucocitúria: ITU, nefrite intersticial, tuberculose renal (piúria estéril), contaminação. Hematúria: litíase, ITU, glomerulopatia, tumor, exercício, menstruação
+i: Hemácias dismórficas e cilindros hemáticos: glomerulonefrite. Cilindros leucocitários: pielonefrite/nefrite intersticial. Cilindros granulosos ("barrentos"): necrose tubular aguda. Muitas células epiteliais: amostra contaminada.
+## Urocultura com antibiograma | cultura de urina
+r: Normal: < 100.000 UFC/mL (ou sem crescimento)
+r: ITU (jato médio): ≥ 100.000 UFC/mL
+r: Sintomática/sondagem: ≥ 1.000–10.000 UFC/mL podem ser significativos
+r: Punção suprapúbica: qualquer crescimento
+i: Não tratar bacteriúria assintomática, exceto em gestantes e antes de procedimento urológico com sangramento de mucosa.
+## Relação albumina/creatinina urinária | RAC, microalbuminúria
+r: Normal (A1): < 30 mg/g
+r: Moderadamente aumentada (A2): 30–300 mg/g
+r: Muito aumentada (A3): > 300 mg/g
++: Nefropatia diabética e hipertensiva, glomerulopatias, exercício, febre, ITU, insuficiência cardíaca
+i: Confirmar com 2 de 3 amostras em 3–6 meses. Rastreamento anual em diabéticos e hipertensos.
+## Relação proteína/creatinina urinária | RPC, índice proteinúria/creatininúria
+r: Normal: < 0,15–0,2 mg/mg
+r: Proteinúria nefrótica: > 3,5 mg/mg
+r: Gestação — pré-eclâmpsia: ≥ 0,3 mg/mg
+## Proteinúria de 24 horas | proteínas na urina de 24 h
+r: Normal: < 150 mg/24 h
+r: Nefrótica: > 3,5 g/24 h
+r: Gestação — pré-eclâmpsia: ≥ 300 mg/24 h
+p: Desprezar a 1ª urina do dia e coletar todas as seguintes, incluindo a 1ª do dia seguinte. Conferir a creatinina urinária (15–25 mg/kg/dia) para validar a coleta.
+## Clearance de creatinina (24 h) | depuração de creatinina
+r: Homem: 97–137 mL/min
+r: Mulher: 88–128 mL/min
+i: Clearance = (creatinina urinária × volume em mL) ÷ (creatinina sérica × 1.440).
+## Sódio urinário e FENa | fração de excreção de sódio
+r: FENa pré-renal: < 1%
+r: FENa necrose tubular aguda: > 2%
+r: Sódio urinário pré-renal: < 20 mEq/L
+i: FENa = (Na urinário × Cr sérica) ÷ (Na sérico × Cr urinária) × 100. Em uso de diurético, usar a fração de excreção de ureia (< 35% = pré-renal).
+## Osmolalidade urinária | osmolaridade da urina
+r: Adulto: 50–1.200 mOsm/kg (varia com a hidratação)
+i: Hiponatremia com osmolalidade urinária < 100: polidipsia/baixa ingestão de solutos; > 100: ADH atuando (SIADH, hipovolemia). Diabetes insipidus: urina diluída com sódio sérico alto.
+## Cálcio urinário de 24 h | calciúria
+r: Homem: < 300 mg/24 h
+r: Mulher: < 250 mg/24 h (< 4 mg/kg/dia)
++: Hipercalciúria idiopática (litíase), hiperparatireoidismo, sarcoidose, excesso de vitamina D
+-: Hipercalcemia hipocalciúrica familiar, tiazídicos
+## Ácido úrico, citrato e oxalato urinários | estudo metabólico da litíase
+r: Ácido úrico: < 800 mg/24 h (homem), < 750 (mulher)
+r: Citrato: > 320 mg/24 h
+r: Oxalato: < 40–45 mg/24 h
+i: Avaliação metabólica indicada em litíase recorrente, crianças, rim único ou cálculo de ácido úrico/cistina.
+## Cortisol livre urinário | cortisol urinário de 24 h
+r: Adulto: < 50 mcg/24 h (varia com o método)
++: Síndrome de Cushing (> 3 × LSN muito sugestivo), estresse, depressão, álcool, obesidade
+## Metanefrinas urinárias fracionadas | catecolaminas urinárias
+r: Metanefrinas totais: < 1.000 mcg/24 h
++: Feocromocitoma/paraganglioma
+## Drogas de abuso na urina | toxicológico urinário
+r: Normal: Negativo para cocaína, maconha (THC), anfetaminas, opioides, benzodiazepínicos
+i: Maconha pode permanecer positiva por semanas em uso crônico; falso-positivo de anfetamina com bupropiona, pseudoefedrina; de opioide com quinolonas e sementes de papoula.
+## Beta-hCG urinário | teste de gravidez de farmácia
+r: Normal: Negativo
+i: Positivo cerca de 10–14 dias após a concepção (próximo ao atraso menstrual). Confirmar com beta-hCG sérico quantitativo se necessário.
+## Cobre urinário de 24 h | cuprúria
+r: Adulto: < 40 mcg/24 h
++: Doença de Wilson (> 100 mcg/24 h), hepatite autoimune, colestase
+
+# Fezes | Exame de fezes
+## Parasitológico de fezes | protoparasitológico, EPF
+r: Normal: Negativo para ovos, cistos e larvas
+i: Coletar 3 amostras em dias alternados aumenta a sensibilidade. Strongyloides: método de Baermann-Moraes (pedir antes de corticoide em quem viveu em área endêmica).
+## Sangue oculto nas fezes | pesquisa de sangue oculto, FIT, teste imunoquímico
+r: Normal: Negativo
++: Câncer colorretal, pólipos, DII, hemorroidas, angiodisplasias
+i: Rastreamento de câncer colorretal (50–75 anos): FIT anual; positivo → colonoscopia. O teste imunoquímico não exige dieta.
+## Calprotectina fecal | calprotectina
+r: Normal: < 50 mcg/g
+r: Indeterminado: 50–200 mcg/g
+r: Inflamação intestinal: > 200 mcg/g
++: Doença inflamatória intestinal (Crohn, RCU), infecções, AINE, neoplasias
+i: Calprotectina normal torna improvável DII em quem tem diarreia crônica — favorece síndrome do intestino irritável.
+## Coprocultura | cultura de fezes
+r: Normal: Flora habitual
++: Salmonella, Shigella, Campylobacter, E. coli enteropatogênica/EHEC, Yersinia
+i: Indicada em diarreia com sangue, febre alta, imunossuprimidos, surtos ou duração > 7 dias.
+## Toxina de Clostridioides difficile | toxina A/B, GDH, C. difficile
+r: Normal: Negativo
++: Colite por C. difficile (uso recente de antibiótico, internação, IBP)
+i: Testar só fezes diarreicas (≥ 3 evacuações líquidas em 24 h); não fazer controle de cura.
+## Leucócitos fecais e lactoferrina | pesquisa de leucócitos nas fezes
+r: Normal: Ausentes
++: Diarreia inflamatória/invasiva (Shigella, Salmonella, Campylobacter, C. difficile, DII)
+## Gordura fecal | Sudan III, esteatócrito
+r: Sudan III: Negativo
+r: Quantitativa (72 h): < 7 g/dia
++: Má absorção: insuficiência pancreática, doença celíaca, colestase, supercrescimento bacteriano
+## Antígeno fecal de H. pylori | pesquisa de Helicobacter pylori nas fezes
+r: Normal: Negativo
+i: Confirmar erradicação ≥ 4 semanas após antibiótico e ≥ 2 semanas sem IBP (falsos-negativos).
+## Rotavírus e adenovírus nas fezes | pesquisa viral
+r: Normal: Negativo
+
+# Líquidos corporais | Líquor
+## Líquor — celularidade | LCR, líquido cefalorraquidiano, citologia
+r: Adulto: 0–5 células/mm³ (mononucleares)
+r: Recém-nascido: até 20–30 células/mm³
++: Meningite bacteriana: centenas a milhares, predomínio de neutrófilos. Viral: 10–500, linfócitos. Tuberculosa/fúngica: 50–500, linfócitos
+i: Punção traumática: descontar 1 leucócito para cada 500–1.000 hemácias.
+## Líquor — proteínas | proteinorraquia
+r: Adulto (lombar): 15–45 mg/dL
++: Meningites (bacteriana > 100), Guillain-Barré (dissociação proteinocitológica), tumores, bloqueio raquimedular, hemorragia
+## Líquor — glicose | glicorraquia
+r: Adulto: 40–70 mg/dL (≈ 60% da glicemia)
+-: Relação LCR/sérica < 0,4: meningite bacteriana, tuberculosa, fúngica, carcinomatose
+## Líquor — microbiologia | bacterioscopia, cultura, látex, tinta da China, PCR
+r: Normal: Gram e cultura negativos
+i: Gram positivo em 60–90% das meningites bacterianas sem antibiótico prévio. Tinta da China e antígeno criptocócico: Cryptococcus (HIV). PCR para herpes simples em encefalite. ADA > 9 U/L sugere tuberculose.
+## Líquor — pressão de abertura | manometria
+r: Adulto (decúbito lateral): 6–20 cmH₂O (< 25 em obesos)
++: Hipertensão intracraniana, meningite criptocócica, hipertensão intracraniana idiopática (> 25 cmH₂O)
+## Líquor — xantocromia | aspecto do LCR
+r: Normal: Límpido e incolor ("água de rocha")
+i: Xantocromia (amarelado) após 12 h: hemorragia subaracnóidea (diferencia de punção traumática). Turvo: meningite bacteriana.
+
+# Líquidos corporais | Líquido pleural
+## Líquido pleural — critérios de Light | transudato x exsudato, toracocentese
+r: Exsudato (≥ 1 critério): proteína pleural/sérica > 0,5
+r: Critério 2: LDH pleural/sérica > 0,6
+r: Critério 3: LDH pleural > 2/3 do limite superior sérico
++: Exsudato: pneumonia, câncer, tuberculose, TEP, doenças autoimunes, pancreatite. Transudato: insuficiência cardíaca, cirrose, síndrome nefrótica, hipoalbuminemia
+i: Insuficiência cardíaca em uso de diurético pode parecer exsudato: gradiente de albumina soro − pleura > 1,2 g/dL confirma transudato.
+## Líquido pleural — pH, glicose e celularidade | parapneumônico complicado
+r: pH: 7,60–7,64
+r: Glicose: semelhante à sérica
++: Linfócitos > 50%: tuberculose, câncer. Eosinófilos > 10%: ar ou sangue na pleura, drogas, parasitas
+-: pH < 7,20 ou glicose < 60 mg/dL: derrame parapneumônico complicado/empiema — drenar. Glicose muito baixa também na artrite reumatoide
+## Líquido pleural — ADA | adenosina deaminase pleural
+r: Normal: < 40 U/L
++: Tuberculose pleural (> 40 U/L com predomínio linfocítico, alta sensibilidade no Brasil), empiema, linfoma
+## Líquido pleural — triglicerídeos | quilotórax
+r: Quilotórax: > 110 mg/dL
+r: Improvável: < 50 mg/dL
++: Lesão do ducto torácico (trauma, cirurgia), linfoma
+
+# Líquidos corporais | Líquido ascítico
+## Líquido ascítico — GASA | gradiente soro-ascite de albumina, paracentese
+r: Hipertensão portal: GASA ≥ 1,1 g/dL
+r: Sem hipertensão portal: GASA < 1,1 g/dL
++: GASA ≥ 1,1: cirrose, insuficiência cardíaca, Budd-Chiari, trombose portal. GASA < 1,1: carcinomatose peritoneal, tuberculose, pancreatite, síndrome nefrótica
+i: Proteína ascítica < 1,5 g/dL na cirrose: maior risco de PBE (considerar profilaxia).
+## Líquido ascítico — celularidade | PBE, peritonite bacteriana espontânea
+r: Normal: < 250 neutrófilos/mm³
+r: PBE: ≥ 250 neutrófilos/mm³
+i: PBE: iniciar ceftriaxona e albumina (1,5 g/kg no D1, 1 g/kg no D3). Peritonite secundária (perfuração): glicose < 50, LDH alta, proteína > 1 g/dL, flora polimicrobiana.
+## Líquido ascítico — cultura | cultura em frasco de hemocultura
+r: Normal: Negativa
+i: Inocular 10 mL em frasco de hemocultura à beira do leito aumenta a positividade.
+## Líquido ascítico — amilase e ADA | ascite pancreática, tuberculose peritoneal
+r: Amilase: menor que a sérica
+r: ADA: < 30–40 U/L
++: Amilase muito alta: ascite pancreática ou perfuração intestinal. ADA alta: tuberculose peritoneal
+
+# Líquidos corporais | Líquido sinovial
+## Líquido sinovial — análise | artrocentese, líquido articular
+r: Normal: < 200 leucócitos/mm³, viscoso, transparente
+r: Não inflamatório (artrose): 200–2.000 leucócitos/mm³
+r: Inflamatório (gota, AR): 2.000–50.000 leucócitos/mm³
+r: Séptico: geralmente > 50.000 leucócitos/mm³, > 90% neutrófilos
+i: Cristais em agulha com birrefringência negativa: gota (urato). Romboides com birrefringência positiva: pseudogota (pirofosfato de cálcio). Cristais não excluem infecção — sempre fazer Gram e cultura.
+
+# Líquidos corporais | Líquido amniótico
+## Líquido amniótico — avaliação | ILA, maior bolsão vertical, amniocentese
+r: ILA normal: 8–18 cm (5–25 cm)
+r: Maior bolsão vertical: 2–8 cm
+-: Oligoâmnio (ILA < 5 cm ou bolsão < 2 cm): rotura de membranas, insuficiência placentária, malformações renais, gestação prolongada
++: Polidrâmnio (ILA > 25 cm ou bolsão > 8 cm): diabetes, malformações do TGI/SNC, gemelaridade, infecções congênitas
+i: Rotura de membranas: teste de cristalização em lâmina, nitrazina (pH alcalino) ou PAMG-1.
+
+# Secreções e outros | Secreções
+## Escarro — baciloscopia e teste rápido molecular | BAAR, TRM-TB, GeneXpert
+r: Normal: Negativo
+i: TRM-TB detecta M. tuberculosis e resistência à rifampicina em ~2 h — exame inicial preferencial do SUS. Coletar 2 amostras (uma pela manhã). Cultura com teste de sensibilidade em retratamentos e populações vulneráveis.
+## Escarro — Gram e cultura | cultura de escarro
+r: Amostra adequada: > 25 leucócitos e < 10 células epiteliais por campo
+i: Indicado em pneumonia grave, internados e suspeita de germes resistentes.
+## Swab nasofaríngeo — vírus respiratórios | painel viral, influenza, VSR, SARS-CoV-2
+r: Normal: Não detectado
+## Secreção vaginal — exame a fresco e pH | bacterioscopia, Gram, critérios de Amsel
+r: pH normal: 3,8–4,5
+i: Vaginose bacteriana (Amsel, 3 de 4): corrimento homogêneo, pH > 4,5, teste das aminas (KOH) positivo, clue cells. Candidíase: pH normal, hifas/pseudo-hifas. Tricomoníase: pH > 4,5, protozoários móveis.
+## Secreção endocervical/uretral — PCR para clamídia e gonococo | NAAT CT/NG
+r: Normal: Não detectado
+i: Pode ser feito na urina de 1º jato ou swab vaginal autocoletado.
+## Citopatológico do colo do útero | Papanicolau, colpocitologia oncótica
+r: Normal: Negativo para lesão intraepitelial ou malignidade
+i: Rastreamento (MS): 25–64 anos, a cada 3 anos após 2 exames anuais normais. O SUS está implantando o teste de DNA-HPV (25–64 anos, a cada 5 anos). ASC-US ≥ 25 anos: repetir em 6 meses; LSIL: repetir; HSIL: colposcopia.
+## Espermograma | análise seminal, sêmen
+r: Volume: ≥ 1,4 mL
+r: Concentração: ≥ 16 milhões/mL
+r: Motilidade progressiva: ≥ 30%
+r: Morfologia normal (Kruger): ≥ 4%
+p: Abstinência sexual de 2 a 7 dias; coleta por masturbação no laboratório.
+i: Valores de referência OMS 2021. Alterado: repetir após 2–3 meses. Azoospermia: avaliar FSH, cariótipo e microdeleções do Y.
+## Saliva — cortisol salivar noturno | cortisol na saliva às 23 h
+r: Adulto: < 0,15 mcg/dL (varia com o método)
++: Síndrome de Cushing (perda do ritmo circadiano)
+## Teste do suor | cloro no suor, iontoforese por pilocarpina
+r: Normal: < 30 mmol/L
+r: Intermediário: 30–59 mmol/L
+r: Fibrose cística: ≥ 60 mmol/L (2 dosagens)
+i: Indicado após teste do pezinho alterado (IRT) ou suspeita clínica.
+## Swab retovaginal para estreptococo do grupo B | GBS, Streptococcus agalactiae
+r: Normal: Negativo
+i: Coleta entre 35 e 37 semanas (36–37 na diretriz mais recente). Positivo: profilaxia intraparto com penicilina cristalina ou ampicilina.

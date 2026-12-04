@@ -1,0 +1,164 @@
+## Hemograma completo | 🩸
+- Hemácias
+- Hemoglobina
+- Hematócrito
+- VCM
+- HCM
+- CHCM
+- RDW
+- Leucócitos
+- Neutrófilos
+- Linfócitos
+- Monócitos
+- Eosinófilos
+- Basófilos
+- Plaquetas
+## Função renal | 🫘
+- Creatinina
+- Ureia
+- TFG estimada
+- Cistatina C
+- Ácido úrico
+- Relação albumina/creatinina urinária
+## Eletrólitos | ⚡
+- Sódio
+- Potássio
+- Cloro
+- Cálcio total
+- Cálcio iônico
+- Magnésio
+- Fósforo
+## Gasometria arterial | 💨
+- pH arterial
+- pCO₂
+- pO₂
+- Bicarbonato
+- Excesso de bases
+- Lactato
+- Ânion gap
+## Marcadores inflamatórios | 🔥
+- Proteína C reativa
+- VHS
+- Procalcitonina
+- Ferritina
+- Interleucina-6
+## Função hepática | 🟫
+- TGO (AST)
+- TGP (ALT)
+- Fosfatase alcalina
+- GGT
+- Bilirrubina total
+- Bilirrubina direta
+- Bilirrubina indireta
+- Albumina
+- Tempo de protrombina (TP/INR)
+## Pâncreas | 🧬
+- Lipase
+- Amilase
+- Elastase fecal
+## Coagulograma | 🧷
+- Tempo de protrombina (TP/INR)
+- TTPa
+- Tempo de trombina
+- Fibrinogênio
+- D-dímero
+- Plaquetas
+## Perfil glicêmico | 🍬
+- Glicemia de jejum
+- Hemoglobina glicada
+- TOTG 75 g
+- Peptídeo C
+- Frutosamina
+## Perfil lipídico | 🧈
+- Colesterol total
+- LDL-colesterol
+- HDL-colesterol
+- Triglicerídeos
+- Colesterol não HDL
+- Lipoproteína(a)
+## Marcadores cardíacos | 🫀
+- Troponina de alta sensibilidade
+- CK-MB massa
+- BNP
+- NT-proBNP
+- Mioglobina
+## Músculo | 💪
+- CPK
+- Aldolase
+- Mioglobina
+- Potássio
+## Tireoide | 🦋
+- TSH
+- T4 livre
+- T3 total e livre
+- Anti-TPO
+- TRAb
+## Cinética do ferro e anemia | 🧲
+- Ferro sérico
+- Ferritina
+- Transferrina
+- Saturação de transferrina
+- Vitamina B12
+- Ácido fólico
+- Reticulócitos
+## Hemólise | 💥
+- LDH
+- Haptoglobina
+- Bilirrubina indireta
+- Reticulócitos
+- Teste de Coombs direto
+- Esfregaço de sangue periférico
+## Urina tipo 1 (EAS) | 🧪
+- Urina tipo 1 (EAS) — físico-químico
+- Urina tipo 1 — sedimento
+- Urocultura com antibiograma
+## Pré-natal — 1ª consulta | 🤰
+- Tipagem sanguínea ABO/Rh
+- Teste de Coombs indireto
+- Hemoglobina
+- Glicemia de jejum
+- HIV — teste rápido e sorologia
+- Sífilis — teste treponêmico
+- Hepatite B — HBsAg
+- Hepatite C — anti-HCV
+- Toxoplasmose — IgG e IgM
+- Urocultura com antibiograma
+- TSH
+## Líquor (LCR) | 🧠
+- Líquor — celularidade
+- Líquor — proteínas
+- Líquor — glicose
+- Líquor — microbiologia
+- Líquor — pressão de abertura
+- Líquor — xantocromia
+## Líquido pleural | 🫁
+- Líquido pleural — critérios de Light
+- Líquido pleural — pH, glicose e celularidade
+- Líquido pleural — ADA
+- Líquido pleural — triglicerídeos
+## Líquido ascítico | 🌊
+- Líquido ascítico — GASA
+- Líquido ascítico — celularidade
+- Líquido ascítico — cultura
+- Líquido ascítico — amilase e ADA
+## Hepatite B — interpretação | 🅱️
+- Hepatite B — HBsAg
+- Hepatite B — anti-HBs
+- Hepatite B — anti-HBc total e IgM
+- Hepatite B — HBeAg e anti-HBe
+## Autoimunidade — rastreio | 🛡️
+- FAN
+- Anti-DNA nativo
+- Fator reumatoide
+- Anti-CCP
+- Complemento C3 e C4
+- ANCA
+## Sepse — exames iniciais | 🚨
+- Lactato
+- Hemocultura
+- Leucócitos
+- Plaquetas
+- Creatinina
+- Bilirrubina total
+- Procalcitonina
+- Tempo de protrombina (TP/INR)

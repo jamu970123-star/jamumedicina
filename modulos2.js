@@ -300,18 +300,80 @@ registrar({
 });
 
 /* ===================== Exames laboratoriais ===================== */
+const EX_MAT = { 'Sangue': ['#9d174d', '🩸', 'Bioquímica, hormônios, sorologias e mais'], 'Urina': ['#a16207', '🧪', 'Urina tipo 1, cultura e urina de 24 h'],
+  'Fezes': ['#7c4a1e', '🧫', 'Parasitológico, sangue oculto, calprotectina'], 'Líquidos corporais': ['#1d4ed8', '💧', 'Líquor, pleural, ascítico, sinovial, amniótico'],
+  'Secreções e outros': ['#7e22ce', '🔬', 'Escarro, secreção vaginal, sêmen, suor'] };
+const EX_SIS = { 'Hematologia': '🔴', 'Coagulação': '🧷', 'Ferro e vitaminas': '🧲', 'Rins': '🫘', 'Eletrólitos e minerais': '⚡', 'Gasometria e ácido-base': '💨',
+  'Fígado e vias biliares': '🟫', 'Pâncreas': '🧬', 'Coração': '🫀', 'Músculo': '💪', 'Glicose e diabetes': '🍬', 'Lípides': '🧈', 'Tireoide': '🦋',
+  'Hipófise e suprarrenal': '🎯', 'Hormônios sexuais e gestação': '⚥', 'Inflamação': '🔥', 'Imunologia e autoanticorpos': '🛡️', 'Infecções e sorologias': '🦠',
+  'Marcadores tumorais': '🎗️', 'Níveis de fármacos e toxicologia': '💊', 'Ossos e metabolismo mineral': '🦴', 'Exame de urina': '🧪', 'Exame de fezes': '🧫',
+  'Líquor': '🧠', 'Líquido pleural': '🫁', 'Líquido ascítico': '🌊', 'Líquido sinovial': '🦵', 'Líquido amniótico': '🤰', 'Secreções': '🔬' };
+const exB = () => DB.exames?.matrizes ? DB.exames : { itens: [], matrizes: [], sistemas: {}, paineis: [] };
+const exLi = (e, i) => `<li data-t="${esc(norm(e.n + ' ' + (e.sin || '') + ' ' + e.s))}"><a href="#/m/exames/${i}" style="--c:${(EX_MAT[e.m] || ['#555'])[0]}">
+  <span class="ex-lt"><b>${esc(e.n)}</b><small>${esc(e.r[0][0])}: ${esc(e.r[0][1])}</small></span><i>›</i></a></li>`;
 registrar({
   id: 'exames', nome: 'Exames Laboratoriais', icone: '🔬', cor: '#7a4bc4',
-  render() {
-    return `<h1>Exames – valores de referência</h1><input id="exQ" type="search" placeholder="Ex.: potássio, TSH, ferritina"><div id="exL"></div><p class="aviso">${esc(DB.exames?.fonte || '')}</p>`;
+  render(sub) {
+    const B = exB(), it = B.itens || [];
+    if (sub[0] === 'p') {
+      if (sub[1] !== undefined) {
+        const p = B.paineis[+sub[1]]; if (!p) return '<p>Painel não encontrado.</p>';
+        return `<div class="ex-cab" style="--c:#4338ca"><span class="ex-bc"><a href="#/m/exames/p">Painéis rápidos</a></span>${botaoFav('#/m/exames/p/' + sub[1], 'Painel: ' + p.t)}<h1>${p.ic} ${esc(p.t)}</h1><p class="mut">${p.e.length} exames · toque em um exame para ver causas e interpretação</p></div>
+          <div class="ex-pn">${p.e.map(k => { const e = it[k]; return `<a class="ex-pi" href="#/m/exames/${k}"><b>${esc(e.n)}</b><table>${e.r.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</table></a>`; }).join('')}</div>
+          <button class="bt sec ex-cp" id="exCp">Copiar valores do painel</button>`;
+      }
+      return `<h1>Painéis rápidos</h1><p class="mut">Grupos de exames pedidos juntos, com os valores de referência lado a lado.</p>
+        <div class="ex-pl">${B.paineis.map((p, k) => `<a href="#/m/exames/p/${k}"><span>${p.ic}</span><b>${esc(p.t)}</b><small>${p.e.length}</small></a>`).join('')}</div>`;
+    }
+    if (sub[0] === 'g') {
+      const m = B.matrizes[+sub[1]]; if (!m) return '<p>Categoria não encontrada.</p>';
+      const [cor, ic] = EX_MAT[m] || ['#555', ''], sis = B.sistemas[m] || [];
+      if (sub[2] !== undefined || sis.length === 1) {
+        const s = sis[sub[2] !== undefined ? +sub[2] : 0]; if (!s) return '<p>Categoria não encontrada.</p>';
+        const l = it.map((e, i) => [e, i]).filter(([e]) => e.m === m && e.s === s);
+        return `<div class="ex-cab" style="--c:${cor}"><span class="ex-bc"><a href="#/m/exames/g/${sub[1]}">${ic} ${esc(m)}</a></span><h1>${EX_SIS[s] || ''} ${esc(s)}</h1><p class="mut">${l.length} exames</p></div>
+          <ul class="ex-lst">${l.map(([e, i]) => exLi(e, i)).join('')}</ul>`;
+      }
+      return `<div class="ex-cab" style="--c:${cor}"><h1>${ic} ${esc(m)}</h1><p class="mut">${it.filter(e => e.m === m).length} exames em ${sis.length} grupos</p></div>
+        <div class="ex-sis" style="--c:${cor}">${sis.map((s, k) => `<a href="#/m/exames/g/${sub[1]}/${k}"><span>${EX_SIS[s] || '•'}</span><b>${esc(s)}</b><small>${it.filter(e => e.m === m && e.s === s).length}</small></a>`).join('')}</div>`;
+    }
+    if (sub[0] !== undefined) {
+      const i = +sub[0], e = it[i]; if (!e) return '<p>Exame não encontrado.</p>';
+      const [cor, ic] = EX_MAT[e.m] || ['#555', ''], mi = B.matrizes.indexOf(e.m), si = (B.sistemas[e.m] || []).indexOf(e.s);
+      const pain = B.paineis.map((p, k) => [p, k]).filter(([p]) => p.e.includes(i));
+      return `<div class="ex-cab" style="--c:${cor}"><span class="ex-bc"><a href="#/m/exames/g/${mi}">${ic} ${esc(e.m)}</a> › <a href="#/m/exames/g/${mi}/${si}">${esc(e.s)}</a></span>${botaoFav('#/m/exames/' + i, e.n)}
+          <h1>${esc(e.n)}</h1>${e.sin ? `<p class="ex-sin">${esc(e.sin)}</p>` : ''}</div>
+        <section class="ex-ref" style="--c:${cor}"><h2>Valores de referência</h2><table>${e.r.map(([a, b]) => `<tr><th>${esc(a)}</th><td>${esc(b)}</td></tr>`).join('')}</table></section>
+        ${e.alta || e.baixa ? `<div class="ex-cs">${e.alta ? `<section class="ex-up"><h3>▲ Aumentado em</h3><ul>${e.alta.split(/,\s(?![^()]*\))/).map(x => `<li>${esc(x[0].toUpperCase() + x.slice(1))}</li>`).join('')}</ul></section>` : ''}${e.baixa ? `<section class="ex-dn"><h3>▼ Diminuído em</h3><ul>${e.baixa.split(/,\s(?![^()]*\))/).map(x => `<li>${esc(x[0].toUpperCase() + x.slice(1))}</li>`).join('')}</ul></section>` : ''}</div>` : ''}
+        ${e.int ? `<section class="ex-bx"><h3>💡 Interpretação</h3><p>${esc(e.int)}</p></section>` : ''}
+        ${e.prep ? `<section class="ex-bx ex-pr"><h3>📋 Preparo e coleta</h3><p>${esc(e.prep)}</p></section>` : ''}
+        ${pain.length ? `<div class="ex-in"><small>Faz parte de</small>${pain.map(([p, k]) => `<a href="#/m/exames/p/${k}">${p.ic} ${esc(p.t)}</a>`).join('')}</div>` : ''}
+        <button class="bt sec ex-cp" id="exCp">Copiar valores de referência</button>
+        <p class="aviso">${esc(B.fonte || '')}</p>`;
+    }
+    return `<div class="rx-top"><h1>Exames</h1><span>${it.length} exames</span></div>
+      <input id="exQ" class="ex-q" type="search" placeholder="Exame, sigla ou sinônimo (ex.: TGO, ferritina, LCR)" autocomplete="off">
+      <div id="exH">
+        <a class="ex-pa" href="#/m/exames/p"><span>⚡</span><span><b>Painéis rápidos</b><small>${B.paineis.length} grupos: hemograma, função renal, eletrólitos, gasometria…</small></span><i>›</i></a>
+        <div class="ex-mats">${B.matrizes.map((m, k) => { const [c, ic, d] = EX_MAT[m] || ['#555', '', '']; return `<a href="#/m/exames/g/${k}" style="--c:${c}"><span class="ex-tubo">${ic}</span><b>${esc(m)}</b><small>${esc(d)}</small><em>${it.filter(e => e.m === m).length}</em></a>`; }).join('')}</div>
+      </div>
+      <ul class="ex-lst" id="exL" hidden></ul><p class="rx-nada" id="exN" hidden>Nenhum exame encontrado.</p>
+      <p class="aviso">${esc(B.fonte || '')}</p>`;
   },
-  depois() {
-    const f = () => {
-      const q = norm($('#exQ').value), g = {};
-      (DB.exames?.itens || []).filter(e => !q || norm(e.n + ' ' + e.g).includes(q)).forEach(e => (g[e.g] = g[e.g] || []).push(e));
-      $('#exL').innerHTML = Object.entries(g).map(([k, l]) => `<h2>${esc(k)}</h2><div class="card"><table>${l.map(e => `<tr><td><b>${esc(e.n)}</b><br>${esc(e.v)}${e.i ? `<br><small class="mut">${esc(e.i)}</small>` : ''}</td></tr>`).join('')}</table></div>`).join('') || '<p class="mut">Nada encontrado.</p>';
+  depois(sub) {
+    const B = exB(), it = B.itens || [];
+    const cp = $('#exCp');
+    if (cp && sub[0] === 'p') { const p = B.paineis[+sub[1]]; cp.onclick = () => copiarTexto(p.t + '\n' + p.e.map(k => it[k].n + ': ' + it[k].r.map(r => r.join(' ')).join('; ')).join('\n'), 'Painel copiado'); }
+    else if (cp) { const e = it[+sub[0]]; cp.onclick = () => copiarTexto(e.n + '\n' + e.r.map(r => r.join(': ')).join('\n'), 'Valores copiados'); }
+    const q = $('#exQ'); if (!q) return;
+    q.oninput = () => {
+      const t = norm(q.value).trim().split(/\s+/).filter(Boolean);
+      $('#exH').hidden = !!t.length; $('#exL').hidden = !t.length;
+      if (!t.length) { $('#exN').hidden = true; return; }
+      const l = it.map((e, i) => [e, i]).filter(([e]) => { const h = norm(e.n + ' ' + (e.sin || '') + ' ' + e.s + ' ' + e.m); return t.every(x => h.includes(x)); })
+        .sort(([a], [b]) => norm(b.n).startsWith(t[0]) - norm(a.n).startsWith(t[0]));
+      $('#exL').innerHTML = l.slice(0, 80).map(([e, i]) => exLi(e, i)).join(''); $('#exN').hidden = l.length > 0;
     };
-    $('#exQ').oninput = f; f();
   }
 });
 

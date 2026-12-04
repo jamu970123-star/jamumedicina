@@ -1,0 +1,243 @@
+# Sangue | Coração
+## Troponina de alta sensibilidade | troponina T/I ultrassensível, hs-cTn
+r: Normal: abaixo do percentil 99 do método (ex.: hs-cTnT < 14 ng/L)
++: IAM (curva de ascensão e/ou queda), miocardite, TEP, insuficiência cardíaca, sepse, DRC, taquiarritmias, contusão cardíaca, Takotsubo, AVC, exercício extremo
+i: Protocolo 0/1 h ou 0/2 h (ESC). IAM tipo 1 exige variação dinâmica + quadro clínico/ECG. Elevação estável e crônica é comum na DRC.
+## CK-MB massa | creatinoquinase MB
+r: Adulto: < 5 ng/mL (ou < 4% da CPK total)
++: IAM (pico 18–24 h, normaliza em 48–72 h — útil para reinfarto), miocardite, cirurgia cardíaca, rabdomiólise (fração < 4%)
+## BNP | peptídeo natriurético tipo B
+r: Insuficiência cardíaca improvável (agudo): < 100 pg/mL
+r: Ambulatorial: < 35 pg/mL
++: Insuficiência cardíaca, disfunção diastólica, TEP, hipertensão pulmonar, FA, DRC, sepse, idade avançada
+-: Obesidade (falsamente baixo), sacubitril (eleva o BNP, mas não o NT-proBNP)
+## NT-proBNP | fragmento N-terminal do pró-BNP
+r: Agudo — IC improvável: < 300 pg/mL
+r: Agudo — IC provável: > 450 (< 50 anos), > 900 (50–75 anos), > 1.800 (> 75 anos)
+r: Ambulatorial: < 125 pg/mL
++: Insuficiência cardíaca, DRC, FA, TEP, idade, sepse
+i: Preferir NT-proBNP em quem usa sacubitril-valsartana.
+## Mioglobina | mioglobina sérica
+r: Adulto: < 70 ng/mL
++: Rabdomiólise, IAM precoce (pouco específico), trauma muscular, insuficiência renal
+## Digoxina sérica | digoxinemia
+r: Faixa terapêutica (IC): 0,5–0,9 ng/mL
+r: Tóxico: > 2,0 ng/mL
++: Insuficiência renal, idosos, amiodarona, verapamil, claritromicina, hipocalemia (potencializa a toxicidade)
+i: Coletar ≥ 6–8 h após a dose. Intoxicação: náuseas, visão amarelada, bradiarritmias, TV bidirecional.
+
+# Sangue | Músculo
+## CPK | creatinofosfoquinase, CK total
+r: Homem: 39–308 U/L
+r: Mulher: 26–192 U/L
+r: Rabdomiólise: > 5 × LSN (geralmente > 1.000 U/L)
++: Rabdomiólise (trauma, esforço, convulsão, imobilização, estatinas, álcool, cocaína), miosites, hipotireoidismo, IM recente, distrofias, hipertermia maligna, síndrome neuroléptica maligna
+i: Rabdomiólise com CPK > 5.000: risco de LRA — hidratação vigorosa, monitorar potássio e diurese.
+## Aldolase | aldolase sérica
+r: Adulto: < 7,6 U/L
++: Miosites (dermatomiosite/polimiosite), distrofias musculares, hepatopatia, hemólise
+
+# Sangue | Glicose e diabetes
+## Glicemia de jejum | glicose plasmática
+r: Normal: < 100 mg/dL
+r: Pré-diabetes: 100–125 mg/dL
+r: Diabetes: ≥ 126 mg/dL (2 ocasiões)
+r: Hipoglicemia: < 70 mg/dL (grave < 54)
+r: Gestação — diabetes gestacional: 92–125 mg/dL
++: Diabetes, estresse agudo, corticoide, tiazídicos, pancreatite, Cushing, feocromocitoma, sepse
+-: Insulina/sulfonilureia em excesso, jejum prolongado, álcool, insuficiência adrenal, insulinoma, sepse, hepatopatia grave
+i: Jejum de 8 h. Glicemia ao acaso ≥ 200 mg/dL com sintomas também diagnostica diabetes.
+## Hemoglobina glicada | HbA1c, A1c
+r: Normal: < 5,7%
+r: Pré-diabetes: 5,7–6,4%
+r: Diabetes: ≥ 6,5%
+r: Meta usual no DM2: < 7% (idosos frágeis: < 8–8,5%)
++: Diabetes, ferropenia, DRC, esplenectomia
+-: Hemólise, perdas sanguíneas, transfusões, gestação, eritropoetina, hemoglobinopatias (dependendo do método)
+i: Reflete a média glicêmica de 2–3 meses. Glicemia média estimada = 28,7 × A1c − 46,7.
+## TOTG 75 g | teste oral de tolerância à glicose, curva glicêmica
+r: 2 h — normal: < 140 mg/dL
+r: 2 h — pré-diabetes: 140–199 mg/dL
+r: 2 h — diabetes: ≥ 200 mg/dL
+r: Gestação (24–28 sem): jejum ≥ 92, 1 h ≥ 180 ou 2 h ≥ 153 mg/dL = diabetes gestacional
+p: Jejum de 8–14 h, dieta habitual com carboidratos nos 3 dias anteriores, repouso durante o teste.
+## Peptídeo C | peptídeo de conexão
+r: Jejum: 0,8–3,5 ng/mL
+-: Diabetes tipo 1, LADA, pancreatectomia — insulina exógena (hipoglicemia factícia: insulina alta com peptídeo C baixo)
++: Insulinoma, sulfonilureia, resistência à insulina, DRC
+## Insulina | insulinemia
+r: Jejum: 2–25 µUI/mL
++: Resistência insulínica, obesidade, insulinoma, sulfonilureia
+i: HOMA-IR = insulina × glicemia ÷ 405 (> 2,7 sugere resistência insulínica). Não é exame de rotina.
+## Frutosamina | proteínas glicadas
+r: Adulto: 205–285 µmol/L
++: Hiperglicemia nas últimas 2–3 semanas
+i: Alternativa à A1c em hemoglobinopatias, anemias hemolíticas e gestação.
+## Anti-GAD | anticorpo antidescarboxilase do ácido glutâmico
+r: Normal: < 5 UI/mL (varia com o método)
++: Diabetes tipo 1 e LADA, síndrome da pessoa rígida
+## Beta-hidroxibutirato | cetonemia
+r: Normal: < 0,6 mmol/L
+r: Cetoacidose: ≥ 3,0 mmol/L
++: Cetoacidose diabética, jejum, cetoacidose alcoólica, iSGLT2 (cetoacidose euglicêmica)
+
+# Sangue | Lípides
+## Colesterol total | CT
+r: Desejável (adulto): < 190 mg/dL
+r: Criança/adolescente: < 170 mg/dL
++: Hipercolesterolemia familiar, hipotireoidismo, síndrome nefrótica, colestase, diabetes, obesidade, corticoide, ciclosporina
+-: Hipertireoidismo, hepatopatia grave, desnutrição, inflamação aguda
+## LDL-colesterol | LDL-c
+r: Muito alto risco: < 50 mg/dL
+r: Alto risco: < 70 mg/dL
+r: Risco intermediário: < 100 mg/dL
+r: Baixo risco: < 130 mg/dL
+r: ≥ 190 mg/dL: suspeitar de hipercolesterolemia familiar
++: Dieta, genética, hipotireoidismo, nefrose, colestase
+i: Metas da Atualização da Diretriz Brasileira de Dislipidemias (SBC 2025) conforme o risco cardiovascular. Friedewald inválido se TG > 400: usar Martin ou dosagem direta.
+## HDL-colesterol | HDL-c
+r: Desejável: > 40 mg/dL
++: Atividade física, álcool moderado, estrogênio
+-: Sedentarismo, tabagismo, obesidade, hipertrigliceridemia, diabetes, androgênios
+## Triglicerídeos | TG, triglicérides
+r: Jejum: < 150 mg/dL
+r: Sem jejum: < 175 mg/dL
+r: Risco de pancreatite: > 500 mg/dL (alto > 1.000)
++: Obesidade, diabetes descompensado, álcool, dieta rica em açúcar, hipotireoidismo, DRC, gestação, estrogênio oral, isotretinoína, antirretrovirais, corticoide
+## Colesterol não HDL | não-HDL-c
+r: Meta: LDL-alvo + 30 mg/dL
+i: Cálculo: CT − HDL. Útil quando TG elevado ou sem jejum.
+## Lipoproteína(a) | Lp(a)
+r: Desejável: < 30 mg/dL (< 75 nmol/L)
+r: Alto risco: > 50 mg/dL (> 125 nmol/L)
++: Determinado geneticamente; fator de risco cardiovascular e de estenose aórtica
+i: Dosar ao menos uma vez na vida (diretrizes atuais), principalmente com história familiar de doença coronariana precoce.
+## Apolipoproteína B | apo B
+r: Adulto: < 90 mg/dL (alto risco: < 80; muito alto: < 65)
++: Excesso de partículas aterogênicas, hiperlipidemia combinada familiar
+
+# Sangue | Tireoide
+## TSH | tireotrofina, hormônio tireoestimulante
+r: Adulto: 0,4–4,5 mUI/L
+r: Gestação 1º trimestre: 0,1–2,5–4,0 mUI/L (conforme o laboratório)
+r: Idosos > 70 anos: até 6–7 mUI/L
++: Hipotireoidismo primário (Hashimoto, pós-iodo radioativo, amiodarona, lítio), subclínico, recuperação de doença grave, adenoma hipofisário produtor de TSH (raro)
+-: Hipertireoidismo (Graves, bócio nodular tóxico, tireoidite), excesso de levotiroxina, corticoide, dopamina, hipotireoidismo central, 1º trimestre da gestação
+i: Ajuste de levotiroxina: dosar 6–8 semanas após mudança de dose. Biotina em altas doses interfere no exame.
+## T4 livre | tiroxina livre, T4L
+r: Adulto: 0,9–1,8 ng/dL
++: Hipertireoidismo, levotiroxina em excesso, amiodarona, heparina (artefato)
+-: Hipotireoidismo (primário com TSH alto; central com TSH baixo/normal)
+## T3 total e livre | tri-iodotironina
+r: T3 total: 80–200 ng/dL
+r: T3 livre: 2,3–4,2 pg/mL
++: Hipertireoidismo (T3-toxicose), Graves
+-: Síndrome do eutireoidiano doente, jejum, amiodarona, propranolol
+## Anti-TPO | antitireoperoxidase
+r: Normal: < 35 UI/mL (conforme o método)
++: Tireoidite de Hashimoto, Graves, tireoidite pós-parto
+i: Positivo no hipotireoidismo subclínico aumenta o risco de progressão.
+## TRAb | anticorpo antirreceptor de TSH
+r: Normal: < 1,75 UI/L (conforme o método)
++: Doença de Graves (diagnóstico e prognóstico); gestante com Graves — risco de tireotoxicose neonatal
+## Tireoglobulina | Tg
+r: Pós-tireoidectomia total por câncer: indetectável (< 0,2 ng/mL) = sem doença
++: Câncer diferenciado de tireoide (seguimento), bócio, tireoidites
+i: Dosar sempre com anti-tireoglobulina (anticorpos interferem).
+## Calcitonina | calcitonina sérica
+r: Homem: < 8,5 pg/mL
+r: Mulher: < 5 pg/mL
++: Carcinoma medular de tireoide, NEM 2, DRC, IBP, hiperplasia de células C
+
+# Sangue | Hipófise e suprarrenal
+## Cortisol sérico | cortisol basal das 8 h
+r: 8 h: 5–25 mcg/dL
+r: Insuficiência adrenal provável: < 3–5 mcg/dL
+r: Insuficiência adrenal improvável: > 15–18 mcg/dL
++: Síndrome de Cushing, estresse, estrogênio/anticoncepcional (aumenta CBG), gestação
+-: Insuficiência adrenal primária ou secundária, corticoide exógeno (supressão)
+i: Teste de supressão com dexametasona 1 mg às 23 h: cortisol às 8 h < 1,8 mcg/dL exclui Cushing.
+## ACTH | corticotrofina
+r: 8 h: 7–63 pg/mL
++: Doença de Addison (primária), doença de Cushing, ACTH ectópico
+-: Insuficiência adrenal secundária, Cushing adrenal, corticoide exógeno
+## Prolactina | PRL
+r: Homem: < 15–20 ng/mL
+r: Mulher: < 25–30 ng/mL
++: Prolactinoma (> 200 ng/mL muito sugestivo), gestação, amamentação, antipsicóticos, metoclopramida/domperidona, hipotireoidismo, DRC, estresse, macroprolactina
+i: Hiperprolactinemia com sintomas: excluir drogas, gestação e hipotireoidismo; pesquisar macroprolactina se assintomática.
+## Aldosterona e renina | relação aldosterona/renina, RAR
+r: Relação aldosterona/atividade de renina: < 30 (ng/dL por ng/mL/h)
++: Hiperaldosteronismo primário (RAR > 30 com aldosterona > 15 ng/dL)
+i: Rastrear em HAS resistente, HAS com hipocalemia, incidentaloma adrenal ou HAS grave. Corrigir potássio e, se possível, suspender espironolactona por 4–6 semanas antes.
+## Metanefrinas plasmáticas | metanefrina e normetanefrina livres
+r: Metanefrina: < 0,5 nmol/L
+r: Normetanefrina: < 0,9 nmol/L
++: Feocromocitoma/paraganglioma (> 3–4 × LSN muito sugestivo), estresse, antidepressivos tricíclicos, IRSN, levodopa
+## IGF-1 | somatomedina C
+r: Adulto: varia com a idade e o sexo (ver laudo)
++: Acromegalia, gestação, puberdade
+-: Deficiência de GH, desnutrição, hepatopatia, hipotireoidismo
+## Hormônio do crescimento | GH
+r: Basal: < 1 ng/mL (pulsátil)
+i: Diagnóstico de acromegalia: GH não suprime para < 1 ng/mL no TOTG.
+
+# Sangue | Hormônios sexuais e gestação
+## Beta-hCG | gonadotrofina coriônica humana, teste de gravidez
+r: Não gestante: < 5 mUI/mL
+r: Gestação: duplica a cada 48–72 h até 8–10 semanas
+r: Zona discriminatória (saco gestacional ao USG-TV): 1.500–3.500 mUI/mL
++: Gestação, gestação ectópica (ascensão lenta < 53% em 48 h), mola hidatiforme e coriocarcinoma (valores muito altos), tumores germinativos
+-: Abortamento (queda), gestação ectópica
+## FSH | hormônio folículo-estimulante
+r: Mulher fase folicular: 3–10 UI/L
+r: Pós-menopausa: > 25–30 UI/L (geralmente > 40)
+r: Homem: 1,5–12 UI/L
++: Menopausa, insuficiência ovariana prematura, falência testicular (Klinefelter), síndrome de Turner
+-: Hipogonadismo hipogonadotrófico, gestação, anticoncepcional
+## LH | hormônio luteinizante
+r: Mulher fase folicular: 2–12 UI/L
+r: Pico ovulatório: 20–100 UI/L
+r: Homem: 1,5–9 UI/L
++: Menopausa, SOP (relação LH/FSH > 2, sem valor diagnóstico isolado), falência gonadal
+-: Hipogonadismo central, anticoncepcional
+## Estradiol | E2
+r: Fase folicular: 20–150 pg/mL
+r: Pós-menopausa: < 30 pg/mL
+r: Homem: 10–40 pg/mL
++: Tumores ovarianos/adrenais, obesidade (homens), hepatopatia, ginecomastia
+-: Menopausa, insuficiência ovariana, hipogonadismo
+## Progesterona | progesterona sérica
+r: Fase lútea (21º dia de ciclo de 28 dias): > 3 ng/mL confirma ovulação
+r: Gestação inicial viável: geralmente > 20 ng/mL
+-: Anovulação, abortamento, gestação ectópica (< 5 ng/mL sugere gestação inviável)
+## Testosterona total | testosterona
+r: Homem (manhã): 300–1.000 ng/dL
+r: Mulher: 15–70 ng/dL
++: Mulher: SOP, hiperplasia adrenal congênita, tumor ovariano/adrenal (> 150–200 ng/dL), uso de anabolizantes
+-: Homem: hipogonadismo (< 300 ng/dL em 2 dosagens matinais), obesidade, diabetes, opioides, idade
+p: Coletar entre 7 e 11 h, em jejum.
+## SHBG | globulina ligadora de hormônios sexuais
+r: Homem: 10–57 nmol/L
+r: Mulher: 18–144 nmol/L
++: Hipertireoidismo, estrogênio, hepatopatia, idade
+-: Obesidade, resistência insulínica, hipotireoidismo, SOP, androgênios
+## Hormônio antimülleriano | AMH
+r: Mulher em idade fértil: 1,0–4,0 ng/mL (varia com a idade)
++: SOP, tumores de células da granulosa
+-: Baixa reserva ovariana, menopausa próxima, pós-quimioterapia
+## DHEA-S | sulfato de deidroepiandrosterona
+r: Mulher 20–40 anos: 65–380 mcg/dL
+r: Homem 20–40 anos: 160–450 mcg/dL
++: Tumor adrenal (> 700 mcg/dL), hiperplasia adrenal congênita, SOP
+## 17-OH-progesterona | 17-hidroxiprogesterona
+r: Fase folicular: < 2 ng/mL
+r: Rastreamento de HAC não clássica: > 2 ng/mL — fazer teste da cortrosina
++: Hiperplasia adrenal congênita por deficiência de 21-hidroxilase
+## PAPP-A e marcadores do 1º trimestre | rastreamento combinado
+r: Resultado: expresso em MoM, combinado com a translucência nucal e a idade materna
+i: PAPP-A baixa associa-se a aneuploidias e pré-eclâmpsia. NIPT (DNA fetal livre) tem maior sensibilidade para trissomias.
+## Relação sFlt-1/PlGF | marcadores angiogênicos da pré-eclâmpsia
+r: ≤ 38: exclui pré-eclâmpsia na semana seguinte (VPN ~99%)
+r: > 85 (< 34 sem) ou > 110 (≥ 34 sem): sugere pré-eclâmpsia
++: Pré-eclâmpsia, insuficiência placentária, restrição de crescimento fetal

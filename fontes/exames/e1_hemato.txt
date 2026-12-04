@@ -1,0 +1,220 @@
+# Sangue | Hematologia
+## Hemácias | eritrócitos, contagem de glóbulos vermelhos
+r: Homem: 4,5–5,9 milhões/mm³
+r: Mulher: 4,0–5,2 milhões/mm³
++: Policitemia vera, hipoxemia crônica (DPOC, altitude, cardiopatia cianótica), tabagismo, desidratação (hemoconcentração), tumores produtores de eritropoetina
+-: Anemias de qualquer causa, hemorragia, hemodiluição, gestação
+i: Interpretar junto com hemoglobina, hematócrito e índices hematimétricos.
+## Hemoglobina | Hb
+r: Homem: 13,5–17,5 g/dL
+r: Mulher: 12,0–15,5 g/dL
+r: Gestante: ≥ 11 g/dL
+r: Criança 6 meses–5 anos: ≥ 11 g/dL
++: Policitemia, desidratação, DPOC, tabagismo, altitude, uso de testosterona/eritropoetina
+-: Anemia: ferropriva, de doença crônica, megaloblástica, hemolítica, perdas, insuficiência renal, aplasia
+i: Anemia (OMS): Hb < 13 g/dL (homem), < 12 g/dL (mulher), < 11 g/dL (gestante). Transfusão geralmente se Hb < 7 g/dL (< 8 em coronariopatas).
+## Hematócrito | Ht
+r: Homem: 41–53%
+r: Mulher: 36–46%
++: Desidratação, policitemia, queimaduras, choque com hemoconcentração (dengue: aumento > 10–20% indica extravasamento plasmático)
+-: Anemias, hemorragia, hiper-hidratação
+i: Aproximadamente 3 × hemoglobina.
+## VCM | volume corpuscular médio
+r: Adulto: 80–100 fL
++: Macrocitose: deficiência de B12 ou folato, álcool, hepatopatia, hipotireoidismo, reticulocitose, mielodisplasia, metotrexato, hidroxiureia, zidovudina
+-: Microcitose: ferropenia, talassemias, anemia de doença crônica, anemia sideroblástica, intoxicação por chumbo
+i: Microcitose com RDW alto sugere ferropenia; com RDW normal e hemácias elevadas (índice de Mentzer < 13), talassemia.
+## HCM | hemoglobina corpuscular média
+r: Adulto: 27–33 pg
++: Macrocitose, esferocitose
+-: Hipocromia: ferropenia, talassemia
+## CHCM | concentração de hemoglobina corpuscular média
+r: Adulto: 32–36 g/dL
++: Esferocitose hereditária, aglutininas a frio, lipemia (artefato)
+-: Ferropenia, talassemia
+## RDW | amplitude de distribuição dos eritrócitos, anisocitose
+r: Adulto: 11,5–14,5%
++: Ferropenia (precoce), deficiência de B12/folato, anemia mista, pós-transfusão, mielodisplasia, hemólise
+i: RDW normal com microcitose favorece talassemia ou doença crônica.
+## Reticulócitos | contagem de reticulócitos
+r: Percentual: 0,5–2,5%
+r: Absoluto: 25.000–100.000/mm³
+r: Índice de produção reticulocitária: > 2 = resposta medular adequada
++: Hemólise, sangramento agudo, resposta ao tratamento (ferro, B12), hiperesplenismo
+-: Aplasia, ferropenia, deficiência de B12/folato, insuficiência renal, infiltração medular, parvovírus B19
+i: IPR = reticulócitos (%) × (Ht/45) ÷ fator de maturação (1 se Ht 45; 1,5 se 35; 2 se 25; 2,5 se 15).
+## Leucócitos | leucograma, glóbulos brancos
+r: Adulto: 4.000–11.000/mm³
+r: Crítico: < 1.000 ou > 50.000/mm³
++: Infecção bacteriana, inflamação, corticoide, estresse, tabagismo, gestação, leucemias, reação leucemoide, esplenectomia
+-: Infecções virais, sepse grave, quimioterapia, drogas (dipirona, metimazol, clozapina), aplasia, LES, hiperesplenismo, deficiência de B12
+## Neutrófilos | segmentados, polimorfonucleares, contagem absoluta de neutrófilos
+r: Absoluto: 1.800–7.700/mm³
+r: Bastões: 0–5% (até 500/mm³)
+r: Neutropenia grave: < 500/mm³
++: Infecção bacteriana, inflamação, corticoide, IAM, cetoacidose, LMC
+-: Quimioterapia, viroses, drogas (dipirona, antitireoidianos, clozapina), aplasia, neutropenia étnica benigna
+i: Desvio à esquerda (> 10% bastões ou formas jovens) sugere infecção bacteriana. Neutropenia febril (< 500 + febre ≥ 38 °C): emergência.
+## Linfócitos | linfocitose, linfopenia
+r: Absoluto: 1.000–4.800/mm³
+r: Percentual: 20–40%
++: Viroses (mononucleose, CMV, coqueluche), tuberculose, LLC, toxoplasmose
+-: HIV, corticoide, sepse, linfomas, imunossupressores, desnutrição, COVID-19
+i: Linfócitos atípicos > 10%: mononucleose, CMV, dengue, reação a drogas.
+## Monócitos | monocitose
+r: Absoluto: 200–800/mm³
+r: Percentual: 2–10%
++: Tuberculose, endocardite, recuperação de neutropenia, doenças inflamatórias intestinais, leucemia mielomonocítica crônica
+-: Aplasia, corticoide, leucemia de células pilosas
+## Eosinófilos | eosinofilia
+r: Absoluto: 0–500/mm³
+r: Percentual: 1–5%
++: Parasitoses (estrongiloidíase, ancilostomíase, toxocaríase, esquistossomose), alergias, asma, reação a drogas (DRESS), insuficiência adrenal, Churg-Strauss, linfoma de Hodgkin
+-: Corticoide, estresse agudo, síndrome de Cushing, infecção bacteriana aguda
+i: Eosinofilia > 1.500/mm³ persistente: síndrome hipereosinofílica — investigar lesão de órgãos.
+## Basófilos | basofilia
+r: Absoluto: 0–200/mm³
+r: Percentual: 0–1%
++: LMC e neoplasias mieloproliferativas, hipotireoidismo, alergias
+## Plaquetas | contagem de plaquetas, plaquetometria
+r: Adulto: 150.000–450.000/mm³
+r: Risco de sangramento espontâneo: < 20.000/mm³
++: Ferropenia, inflamação, infecção, pós-esplenectomia, neoplasias, trombocitemia essencial, sangramento recente
+-: Dengue, PTI, sepse/CIVD, hiperesplenismo, heparina (HIT), álcool, deficiência de B12/folato, aplasia, PTT, HELLP, pseudoplaquetopenia (EDTA)
+i: Plaquetopenia isolada inesperada: repetir em tubo com citrato para excluir agregação por EDTA. Procedimentos: geralmente ≥ 50.000; neurocirurgia ≥ 100.000.
+## VPM | volume plaquetário médio
+r: Adulto: 7–11 fL
++: Destruição periférica (PTI), plaquetas jovens, síndrome de Bernard-Soulier
+-: Hipoplasia medular, Wiskott-Aldrich
+## Esfregaço de sangue periférico | hematoscopia, lâmina
+r: Normal: Hemácias normocíticas e normocrômicas, sem formas anômalas
+i: Esquizócitos (> 1%): anemia hemolítica microangiopática (PTT, SHU, CIVD, HELLP, prótese valvar). Esferócitos: esferocitose, hemólise autoimune. Hemácias em alvo: talassemia, hepatopatia. Neutrófilos hipersegmentados: deficiência de B12/folato. Blastos: leucemia aguda. Corpúsculos de Howell-Jolly: asplenia.
+## Teste de Coombs direto | antiglobulina direto, TAD
+r: Normal: Negativo
++: Anemia hemolítica autoimune, reação transfusional, doença hemolítica do recém-nascido, drogas (metildopa, cefalosporinas)
+## Teste de Coombs indireto | pesquisa de anticorpos irregulares, PAI
+r: Normal: Negativo
++: Aloimunização (gestação, transfusões prévias)
+i: Gestante Rh negativo com Coombs indireto negativo: imunoglobulina anti-D com 28 semanas e até 72 h após o parto.
+## Tipagem sanguínea ABO/Rh | grupo sanguíneo, fator Rh
+r: Resultado: Grupo A, B, AB ou O; Rh positivo ou negativo
+i: Solicitar na 1ª consulta do pré-natal; Rh negativo — Coombs indireto e profilaxia anti-D.
+## Haptoglobina | hemólise
+r: Adulto: 30–200 mg/dL
++: Inflamação aguda (proteína de fase aguda), corticoide
+-: Hemólise intravascular, hepatopatia, anemia megaloblástica
+i: Hemólise: haptoglobina baixa + LDH alta + bilirrubina indireta alta + reticulócitos altos.
+## Eletroforese de hemoglobina | HbA2, HbS, HbF
+r: HbA: 95–98%
+r: HbA2: 2,0–3,3%
+r: HbF: < 1%
++: HbA2 > 3,5%: beta-talassemia menor. HbS: traço ou anemia falciforme. HbF: talassemia, persistência hereditária de HbF, gestação
+i: Fazer com ferro normal (a ferropenia reduz a HbA2). Teste do pezinho detecta hemoglobinopatias no recém-nascido.
+## G6PD | glicose-6-fosfato desidrogenase
+r: Normal: Atividade normal (quantitativo conforme o método)
+-: Deficiência de G6PD — hemólise com primaquina, dapsona, sulfas, nitrofurantoína, rasburicase, fava, infecções
+i: Pode estar falsamente normal durante a crise hemolítica (reticulócitos têm mais G6PD): repetir após 3 meses.
+
+# Sangue | Coagulação
+## Tempo de protrombina (TP/INR) | INR, RNI, TAP
+r: TP: 10–14 s (atividade 70–100%)
+r: INR: 0,8–1,2
+r: Alvo com varfarina: INR 2,0–3,0 (prótese mecânica mitral: 2,5–3,5)
++: Varfarina, hepatopatia, deficiência de vitamina K (desnutrição, antibióticos, colestase), CIVD, deficiência de fatores II, V, VII, X
+i: INR > 9 sem sangramento: suspender varfarina e vitamina K 2,5–5 mg VO. Sangramento grave: vitamina K 10 mg IV + complexo protrombínico (ou plasma).
+## TTPa | tempo de tromboplastina parcial ativada, KPTT
+r: Tempo: 25–35 s
+r: Relação paciente/controle: < 1,25
+r: Alvo com heparina não fracionada: relação 1,5–2,5
++: Heparina não fracionada, hemofilia A/B, doença de von Willebrand, anticoagulante lúpico (sem sangramento, com trombose), CIVD, deficiência de fatores XI, XII
+i: TTPa prolongado que corrige no teste de mistura: deficiência de fator; que não corrige: inibidor (anticoagulante lúpico, anti-fator VIII).
+## Tempo de trombina | TT
+r: Adulto: 14–19 s
++: Heparina, dabigatrana, hipofibrinogenemia, disfibrinogenemia, CIVD
+## Fibrinogênio | fator I
+r: Adulto: 200–400 mg/dL
++: Inflamação, gestação, tabagismo (fator de risco cardiovascular)
+-: CIVD, hepatopatia grave, trombólise, hemorragia maciça, descolamento de placenta
+i: Hemorragia maciça/obstétrica: repor se < 150–200 mg/dL (crioprecipitado ou concentrado de fibrinogênio).
+## D-dímero | dímero D
+r: Adulto: < 500 ng/mL FEU
+r: Ajustado à idade (> 50 anos): idade × 10 ng/mL
++: TVP/TEP, CIVD, gestação, pós-operatório, câncer, infecção, idade, dissecção de aorta, COVID-19
+i: Alto valor preditivo negativo: só deve ser usado em baixa ou intermediária probabilidade clínica (Wells/Genebra). Positivo não confirma trombose.
+## Tempo de sangramento | TS (Ivy, Duke)
+r: Duke: 1–3 min
+r: Ivy: 2–7 min
++: Plaquetopenia, disfunção plaquetária, AAS, doença de von Willebrand, uremia
+i: Exame de baixa reprodutibilidade; substituído por PFA-100 e agregação plaquetária.
+## Anti-Xa | atividade anti-fator Xa
+r: Enoxaparina terapêutica (4 h após a dose): 0,5–1,0 UI/mL (12/12 h)
+r: Profilática: 0,2–0,5 UI/mL
+i: Indicada em obesos, gestantes, insuficiência renal e crianças em uso de HBPM.
+## Fator VIII | fator anti-hemofílico
+r: Adulto: 50–150%
+-: Hemofilia A (grave < 1%, moderada 1–5%, leve 5–40%), doença de von Willebrand, CIVD
++: Inflamação, gestação, trombofilia (fator VIII elevado persistente)
+## Anticoagulante lúpico | inibidor lúpico, dRVVT
+r: Normal: Negativo
++: Síndrome antifosfolípide, LES, infecções, drogas
+i: SAF: anticoagulante lúpico, anticardiolipina ou anti-β2-glicoproteína I positivos em 2 ocasiões com ≥ 12 semanas de intervalo + trombose ou morbidade gestacional. Não dosar em uso de anticoagulante (falso-positivo).
+
+# Sangue | Ferro e vitaminas
+## Ferro sérico | sideremia
+r: Homem: 65–175 mcg/dL
+r: Mulher: 50–170 mcg/dL
++: Hemocromatose, hemólise, transfusões, suplementação recente, hepatite aguda
+-: Ferropenia, inflamação/doença crônica
+i: Varia muito ao longo do dia e com a alimentação: usar ferritina e saturação de transferrina.
+## Ferritina | estoque de ferro
+r: Homem: 30–400 ng/mL
+r: Mulher: 13–150 ng/mL
+r: Ferropenia: < 30 ng/mL (< 100 ng/mL se inflamação ou DRC)
++: Inflamação (fase aguda), infecção, hepatopatia, álcool, hemocromatose, síndrome metabólica, neoplasias, Still, síndrome hemofagocítica (> 10.000)
+-: Ferropenia (é o exame mais específico)
+## Transferrina | siderofilina
+r: Adulto: 200–360 mg/dL
++: Ferropenia, gestação, anticoncepcional
+-: Inflamação, desnutrição, hepatopatia, síndrome nefrótica
+## Capacidade total de ligação do ferro | CTLF, TIBC
+r: Adulto: 250–450 mcg/dL
++: Ferropenia, gestação
+-: Doença crônica, desnutrição, hemocromatose
+## Saturação de transferrina | IST, índice de saturação
+r: Adulto: 20–50%
+r: Ferropenia: < 20%
+r: Sobrecarga de ferro: > 45% (jejum)
++: Hemocromatose hereditária, transfusões, hemólise
+-: Ferropenia, doença crônica
+i: Cálculo: ferro sérico ÷ CTLF × 100. Saturação > 45% com ferritina alta: investigar hemocromatose (HFE).
+## Vitamina B12 | cobalamina, cianocobalamina
+r: Adulto: 200–900 pg/mL
+r: Limítrofe: 200–300 pg/mL (dosar ácido metilmalônico/homocisteína)
+-: Anemia perniciosa, gastrectomia/bariátrica, metformina, IBP prolongado, veganismo, doença ileal, Diphyllobothrium
++: Suplementação, hepatopatia, neoplasias mieloproliferativas
+i: Deficiência causa anemia macrocítica e neuropatia (que pode existir sem anemia).
+## Ácido fólico | folato sérico
+r: Adulto: > 4 ng/mL
+-: Dieta pobre, álcool, gestação, hemólise crônica, metotrexato, fenitoína, má absorção
+## Vitamina D (25-OH) | 25-hidroxivitamina D, calcidiol
+r: População geral saudável: > 20 ng/mL
+r: Grupos de risco (idosos, osteoporose, gestantes, DRC): 30–60 ng/mL
+r: Risco de toxicidade: > 100 ng/mL
+-: Pouca exposição solar, obesidade, má absorção, DRC, anticonvulsivantes, pele escura
+i: Faixas SBPC/ML-SBEM 2017. Não rastrear em população saudável sem fatores de risco.
+## Homocisteína | homocisteinemia
+r: Adulto: 5–15 µmol/L
++: Deficiência de B12, folato ou B6, DRC, hipotireoidismo, metotrexato, homocistinúria
+## Ácido metilmalônico | AMM
+r: Adulto: < 0,4 µmol/L
++: Deficiência de vitamina B12 (específico), DRC
+## Vitamina A | retinol
+r: Adulto: 30–80 mcg/dL
+-: Desnutrição, má absorção, hepatopatia
+## Vitamina B1 | tiamina
+r: Sangue total: 70–180 nmol/L
+-: Etilismo, desnutrição, bariátrica, hiperêmese — risco de Wernicke e beribéri
+i: Não esperar o resultado para tratar suspeita de Wernicke (tiamina IV).
+## Zinco | zinco sérico
+r: Adulto: 70–120 mcg/dL
+-: Desnutrição, diarreia crônica, alcoolismo, DII, queimaduras, acrodermatite enteropática
