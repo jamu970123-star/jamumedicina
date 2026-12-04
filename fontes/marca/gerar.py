@@ -41,7 +41,7 @@ def cruzmed(cx, cy, a, b, r):
     """cruz médica: braço de meia-largura b e meio-comprimento a, cantos r"""
     return (f'<rect x="{cx-b}" y="{cy-a}" width="{2*b}" height="{2*a}" rx="{r}"/>'
             f'<rect x="{cx-a}" y="{cy-b}" width="{2*a}" height="{2*b}" rx="{r}"/>')
-def emblema_med(verde=VERDE, ouro=OURO, g=1):
+def emblema_med(verde=VERDE, ouro=OURO, g=1, jmcor=None, fundo=CREME):
     R0, GAPA = 198, math.radians(30)
     px = lambda t, r=R0: (256 + r * math.sin(t), 256 - r * math.cos(t))
     (xa, ya), (xb, yb_) = px(-GAPA), px(GAPA)
@@ -57,11 +57,11 @@ def emblema_med(verde=VERDE, ouro=OURO, g=1):
     return (f'<g fill="none" stroke="{verde}" stroke-width="{sw}" stroke-linecap="round">'
             f'<path d="{tubo}"/><path d="{h1}"/><path d="{h2}"/><path d="{t3}"/></g>'
             f'<circle cx="{xa+34:.1f}" cy="{ya-71:.1f}" r="{11*g:.1f}" fill="{verde}"/><circle cx="{xb-34:.1f}" cy="{yb_-71:.1f}" r="{11*g:.1f}" fill="{verde}"/>'
-            f'<circle cx="{cx}" cy="{cy}" r="34" fill="{CREME}" stroke="{verde}" stroke-width="{sw}"/><circle cx="{cx}" cy="{cy}" r="{14+2*g:.1f}" fill="{ouro}"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="34" fill="{fundo}" stroke="{verde}" stroke-width="{sw}"/><circle cx="{cx}" cy="{cy}" r="{14+2*g:.1f}" fill="{ouro}"/>'
             f'<path d="{ANEL_INT}" fill="none" stroke="{verde}" stroke-width="{3.5*g}" stroke-linecap="round"/>'
             f'<path d="{ECG_D}" fill="none" stroke="{ouro}" stroke-width="{5*g}" stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<path d="{JM_D}" fill="{verde}"/>'
-            f'<g fill="{ouro}" stroke="{CREME}" stroke-width="{7*g:.1f}" paint-order="stroke">{cruzmed(256, 62, 30*min(g,1.25), 10.5*min(g,1.45), 3)}</g>'
+            f'<path d="{JM_D}" fill="{jmcor or verde}"/>'
+            f'<g fill="{ouro}" stroke="{fundo}" stroke-width="{7*g:.1f}" paint-order="stroke">{cruzmed(256, 62, 30*min(g,1.25), 10.5*min(g,1.45), 3)}</g>'
             f'<g fill="{ouro}">{cruzmed(256, 62, 30*min(g,1.25), 10.5*min(g,1.45), 3)}</g>')
 MED = lambda g=1, k=.84: f'<g transform="translate(256 256) scale({k}) translate(-266 -250)">' + emblema_med(g=g) + '</g>'
 
