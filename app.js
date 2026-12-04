@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.20.0';
+const APP_VERSAO = '2.20.1';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes','doses_ped','scores'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
