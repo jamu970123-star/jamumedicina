@@ -1,0 +1,445 @@
+## Apgar
+id: apgar
+esp: Obstetrícia e neonatologia
+sub: Vitalidade do recém-nascido (1º e 5º minuto)
+s: Frequência cardíaca
+o: 0 | Ausente
+o: 1 | < 100 bpm
+o: 2 | ≥ 100 bpm
+s: Respiração
+o: 0 | Ausente
+o: 1 | Irregular, fraca
+o: 2 | Regular, choro forte
+s: Tônus muscular
+o: 0 | Flácido
+o: 1 | Alguma flexão
+o: 2 | Movimentos ativos
+s: Irritabilidade reflexa
+o: 0 | Ausente
+o: 1 | Careta
+o: 2 | Choro, tosse ou espirro
+s: Cor da pele
+o: 0 | Cianose ou palidez generalizada
+o: 1 | Corpo rosado, extremidades cianóticas
+o: 2 | Completamente rosado
+f: 7-10 | Boa vitalidade | 0 | Cuidados de rotina.
+f: 4-6 | Asfixia moderada | 2 | Reavaliar; continuar Apgar a cada 5 min até 20 min se < 7.
+f: 0-3 | Asfixia grave | 3 | Reanimação em andamento.
+def: Escore de 0 a 10 que avalia a adaptação do recém-nascido à vida extrauterina.
+quando: No 1º e 5º minuto de vida (e a cada 5 min se < 7).
+porque: Registro padronizado da vitalidade; Apgar de 5 minutos tem valor prognóstico.
+interp: 7–10 normal; 4–6 moderadamente baixo; 0–3 baixo.
+lim: NÃO deve ser usado para decidir iniciar a reanimação: a decisão é feita no 1º minuto por respiração, tônus e FC (Programa de Reanimação Neonatal SBP). Prematuridade reduz tônus e reflexos.
+prox: Apgar < 7 no 5º minuto: observação e investigação de asfixia (gasometria de cordão).
+ref: Apgar V. Curr Res Anesth Analg 1953;32:260-7.
+ref: Sociedade Brasileira de Pediatria. Programa de Reanimação Neonatal, 2022.
+
+## Índice de Bishop
+id: bishop
+esp: Obstetrícia e neonatologia
+sub: Favorabilidade do colo uterino para indução do parto
+s: Dilatação (cm)
+o: 0 | Fechado
+o: 1 | 1–2
+o: 2 | 3–4
+o: 3 | ≥ 5
+s: Esvaecimento (apagamento)
+o: 0 | 0–30%
+o: 1 | 40–50%
+o: 2 | 60–70%
+o: 3 | ≥ 80%
+s: Altura da apresentação (De Lee)
+o: 0 | −3
+o: 1 | −2
+o: 2 | −1 / 0
+o: 3 | +1 / +2
+s: Consistência do colo
+o: 0 | Firme
+o: 1 | Média
+o: 2 | Amolecida
+s: Posição do colo
+o: 0 | Posterior
+o: 1 | Intermediária
+o: 2 | Centralizada (anterior)
+f: 0-5 | Colo desfavorável | 2 | Preparo cervical antes da ocitocina (misoprostol 25 mcg vaginal ou sonda de Foley).
+f: 6-7 | Colo intermediário | 1 | Avaliar preparo cervical ou ocitocina.
+f: 8-13 | Colo favorável | 0 | Indução com ocitocina e/ou amniotomia com boa chance de parto vaginal.
+def: Escore de 0 a 13 que avalia o colo uterino antes da indução do parto.
+quando: Gestante com indicação de indução do trabalho de parto.
+porque: Prediz o sucesso da indução e orienta o método.
+interp: ≤ 6 desfavorável (preparo de colo); ≥ 8 favorável.
+lim: Avaliação subjetiva; a ultrassonografia do colo não substitui.
+prox: Misoprostol é contraindicado em cicatriz uterina prévia (usar Foley).
+ref: Bishop EH. Obstet Gynecol 1964;24:266-8.
+ref: Ministério da Saúde. Diretrizes Nacionais de Assistência ao Parto Normal, 2017.
+
+## Silverman-Andersen
+id: silverman
+esp: Obstetrícia e neonatologia
+sub: Desconforto respiratório no recém-nascido
+s: Movimento tórax-abdome
+o: 0 | Sincronizado
+o: 1 | Declínio inspiratório
+o: 2 | Balancim (gangorra)
+s: Tiragem intercostal
+o: 0 | Ausente
+o: 1 | Pouco visível
+o: 2 | Marcada
+s: Retração xifoide
+o: 0 | Ausente
+o: 1 | Pouco visível
+o: 2 | Marcada
+s: Batimento de asa de nariz
+o: 0 | Ausente
+o: 1 | Discreto
+o: 2 | Acentuado
+s: Gemido expiratório
+o: 0 | Ausente
+o: 1 | Audível com estetoscópio
+o: 2 | Audível sem estetoscópio
+f: 0-0 | Sem desconforto | 0 | Normal.
+f: 1-4 | Desconforto leve a moderado | 2 | O₂ e reavaliação; considerar CPAP.
+f: 5-10 | Desconforto grave | 3 | Suporte ventilatório (CPAP/ventilação); UTI neonatal.
+def: Escore de 0 a 10 que quantifica o desconforto respiratório do recém-nascido.
+quando: RN com taquipneia ou sinais de esforço respiratório.
+porque: Padroniza a gravidade e orienta o suporte.
+interp: Quanto maior, mais grave (> 5 indica insuficiência respiratória iminente).
+lim: Avaliação subjetiva; associar oximetria e gasometria.
+prox: Investigar taquipneia transitória, doença da membrana hialina, pneumonia, cardiopatia.
+ref: Silverman WA, Andersen DH. Pediatrics 1956;17:1-10.
+
+## Escore de Westley — crupe
+id: westley
+esp: Pediatria
+sub: Gravidade da laringotraqueíte viral
+s: Estridor
+o: 0 | Ausente
+o: 1 | Com agitação
+o: 2 | Em repouso
+s: Retração
+o: 0 | Ausente
+o: 1 | Leve
+o: 2 | Moderada
+o: 3 | Grave
+s: Entrada de ar
+o: 0 | Normal
+o: 1 | Diminuída
+o: 2 | Muito diminuída
+s: Cianose
+o: 0 | Ausente
+o: 4 | Com agitação
+o: 5 | Em repouso
+s: Nível de consciência
+o: 0 | Normal
+o: 5 | Desorientado
+f: 0-2 | Crupe leve | 0 | Dexametasona 0,15–0,6 mg/kg VO dose única; alta.
+f: 3-7 | Crupe moderado | 2 | Dexametasona + nebulização com adrenalina; observar 2–4 h.
+f: 8-11 | Crupe grave | 3 | Adrenalina nebulizada, dexametasona, O₂; internação.
+f: 12-17 | Insuficiência respiratória iminente | 3 | UTI; preparar via aérea.
+def: Escore de 0 a 17 para gravidade do crupe.
+quando: Criança com tosse ladrante, estridor e rouquidão.
+porque: Orienta o tratamento e o destino do paciente.
+interp: ≤ 2 leve; 3–7 moderado; 8–11 grave; ≥ 12 iminência de falência.
+lim: Agitação piora o escore; examinar a criança no colo dos pais.
+prox: Adrenalina 1:1000 0,5 mL/kg (máx. 5 mL) nebulizada; observar ≥ 2 h após (efeito rebote).
+ref: Westley CR et al. Am J Dis Child 1978;132:484-7.
+ref: SBP. Documento Científico: Crupe viral, 2017.
+
+## FLACC — dor em crianças
+id: flacc
+esp: Pediatria
+sub: Dor em crianças pequenas ou não verbais
+s: Face
+o: 0 | Sem expressão particular ou sorriso
+o: 1 | Careta ou sobrancelhas franzidas ocasionais, retraída
+o: 2 | Queixo trêmulo frequente ou constante, mandíbula cerrada
+s: Pernas
+o: 0 | Posição normal ou relaxadas
+o: 1 | Inquietas, agitadas, tensas
+o: 2 | Chutando ou pernas encolhidas
+s: Atividade
+o: 0 | Quieta, posição normal, move-se facilmente
+o: 1 | Contorcendo-se, para frente e para trás, tensa
+o: 2 | Arqueada, rígida ou com movimentos bruscos
+s: Choro
+o: 0 | Sem choro
+o: 1 | Gemidos ou choramingo, queixa ocasional
+o: 2 | Choro contínuo, gritos, soluços, queixas frequentes
+s: Consolabilidade
+o: 0 | Contente, relaxada
+o: 1 | Tranquilizada por toque, abraço ou conversa
+o: 2 | Difícil de consolar ou confortar
+f: 0-0 | Relaxada e confortável | 0 | Sem dor.
+f: 1-3 | Desconforto leve | 1 | Medidas não farmacológicas e analgésico simples.
+f: 4-6 | Dor moderada | 2 | Analgesia (dipirona/paracetamol/ibuprofeno) e reavaliação.
+f: 7-10 | Dor intensa | 3 | Analgesia potente (considerar opioide) e reavaliar em 30 min.
+def: Escala comportamental de 0 a 10 para dor.
+quando: Crianças de 2 meses a 7 anos ou com deficiência cognitiva.
+porque: Permite tratar a dor de quem não consegue relatá-la.
+interp: 0 sem dor; 1–3 leve; 4–6 moderada; 7–10 intensa.
+lim: Fome, medo e ansiedade alteram o comportamento.
+prox: Crianças maiores: escala de faces ou numérica.
+ref: Merkel SI et al. Pediatr Nurs 1997;23:293-7.
+
+## PHQ-9 — depressão
+id: phq9
+esp: Saúde mental
+sub: Rastreamento e gravidade da depressão (últimas 2 semanas)
+s: 1. Pouco interesse ou prazer em fazer as coisas
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 2. Sentir-se para baixo, deprimido ou sem perspectiva
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 3. Dificuldade para dormir ou dormir demais
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 4. Cansaço ou pouca energia
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 5. Falta de apetite ou comer demais
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 6. Sentir-se mal consigo mesmo, fracassado
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 7. Dificuldade de concentração
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 8. Lentidão ou agitação perceptível por outros
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 9. Pensar em se ferir ou que seria melhor estar morto
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+f: 0-4 | Mínima ou sem depressão | 0 | Sem tratamento específico.
+f: 5-9 | Depressão leve | 1 | Acompanhamento, psicoeducação; repetir o PHQ-9.
+f: 10-14 | Depressão moderada | 2 | Psicoterapia e/ou antidepressivo.
+f: 15-19 | Depressão moderadamente grave | 3 | Antidepressivo e psicoterapia.
+f: 20-27 | Depressão grave | 3 | Tratamento imediato; avaliar risco de suicídio e encaminhamento (CAPS/psiquiatria).
+def: Questionário de 9 itens (0–27) baseado nos critérios do DSM para episódio depressivo.
+quando: Rastreamento na atenção primária, diagnóstico e monitorização da resposta ao tratamento.
+porque: Validado no Brasil, autoaplicável, rápido.
+interp: ≥ 10 sugere depressão maior (sensibilidade ~88%). Resposta: queda ≥ 50%; remissão: < 5.
+lim: Não substitui a entrevista clínica. Qualquer resposta ≠ 0 no item 9 exige avaliação de risco de suicídio, independentemente do total.
+prox: Item 9 positivo: perguntar sobre plano e meios; risco alto — não deixar sozinho, CAPS/emergência psiquiátrica, CVV 188.
+ref: Kroenke K et al. J Gen Intern Med 2001;16:606-13.
+ref: Santos IS et al. Cad Saúde Pública 2013;29:1533-43 (validação brasileira).
+
+## GAD-7 — ansiedade
+id: gad7
+esp: Saúde mental
+sub: Transtorno de ansiedade generalizada (últimas 2 semanas)
+s: 1. Sentir-se nervoso, ansioso ou muito tenso
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 2. Não conseguir parar ou controlar as preocupações
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 3. Preocupar-se muito com diversas coisas
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 4. Dificuldade para relaxar
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 5. Ficar tão agitado que é difícil ficar parado
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 6. Ficar facilmente aborrecido ou irritado
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+s: 7. Sentir medo como se algo horrível fosse acontecer
+o: 0 | Nenhuma vez
+o: 1 | Vários dias
+o: 2 | Mais da metade dos dias
+o: 3 | Quase todos os dias
+f: 0-4 | Ansiedade mínima | 0 | Sem tratamento específico.
+f: 5-9 | Ansiedade leve | 1 | Acompanhamento e psicoeducação.
+f: 10-14 | Ansiedade moderada | 2 | Avaliar TAG e outros transtornos; psicoterapia/ISRS.
+f: 15-21 | Ansiedade grave | 3 | Tratamento ativo (ISRS/IRSN + TCC).
+def: Questionário de 7 itens (0–21) para rastrear e graduar ansiedade.
+quando: Atenção primária, suspeita de transtornos ansiosos, monitorar tratamento.
+porque: Rápido e validado; também rastreia pânico, fobia social e TEPT.
+interp: ≥ 10 = provável transtorno de ansiedade (sensibilidade ~89%).
+lim: Excluir causas orgânicas (hipertireoidismo, cafeína, drogas).
+prox: Confirmar diagnóstico clínico; ISRS (sertralina, escitalopram) e TCC.
+ref: Spitzer RL et al. Arch Intern Med 2006;166:1092-7.
+
+## Escala de Edimburgo — depressão pós-parto (EPDS)
+id: epds
+esp: Saúde mental
+sub: Depressão na gestação e no pós-parto (últimos 7 dias)
+s: 1. Consegui rir e achar graça das coisas
+o: 0 | Como eu sempre fiz
+o: 1 | Não tanto quanto antes
+o: 2 | Sem dúvida, menos que antes
+o: 3 | De jeito nenhum
+s: 2. Senti prazer quando pensava no que ia acontecer
+o: 0 | Como sempre senti
+o: 1 | Talvez menos que antes
+o: 2 | Com certeza menos
+o: 3 | De jeito nenhum
+s: 3. Culpei-me sem necessidade quando as coisas saíram erradas
+o: 3 | Sim, na maioria das vezes
+o: 2 | Sim, algumas vezes
+o: 1 | Não muitas vezes
+o: 0 | Não, nenhuma vez
+s: 4. Fiquei ansiosa ou preocupada sem uma boa razão
+o: 0 | Não, de maneira alguma
+o: 1 | Pouquíssimas vezes
+o: 2 | Sim, algumas vezes
+o: 3 | Sim, muitas vezes
+s: 5. Senti medo ou pânico sem um bom motivo
+o: 3 | Sim, muitas vezes
+o: 2 | Sim, algumas vezes
+o: 1 | Não muitas vezes
+o: 0 | Não, nenhuma vez
+s: 6. Senti que as coisas estavam acontecendo demais para mim
+o: 3 | Sim, quase sempre não consegui lidar
+o: 2 | Sim, algumas vezes não consegui lidar bem
+o: 1 | Não, na maioria das vezes consegui lidar
+o: 0 | Não, consegui lidar como sempre
+s: 7. Tenho me sentido tão infeliz que tenho dificuldade para dormir
+o: 3 | Sim, na maioria das vezes
+o: 2 | Sim, algumas vezes
+o: 1 | Não muitas vezes
+o: 0 | Não, nenhuma vez
+s: 8. Senti-me triste ou arrasada
+o: 3 | Sim, na maioria das vezes
+o: 2 | Sim, muitas vezes
+o: 1 | Não muitas vezes
+o: 0 | Não, de jeito nenhum
+s: 9. Tenho me sentido tão infeliz que choro
+o: 3 | Sim, quase todo o tempo
+o: 2 | Sim, muitas vezes
+o: 1 | De vez em quando
+o: 0 | Não, nenhuma vez
+s: 10. A ideia de fazer mal a mim mesma passou pela minha cabeça
+o: 3 | Sim, muitas vezes
+o: 2 | Algumas vezes
+o: 1 | Pouquíssimas vezes
+o: 0 | Nenhuma vez
+f: 0-9 | Baixa probabilidade | 0 | Repetir no seguimento se fatores de risco.
+f: 10-11 | Possível depressão | 2 | Reavaliar em 2–4 semanas; apoio psicossocial.
+f: 12-30 | Provável depressão | 3 | Avaliação clínica e tratamento; verificar o item 10.
+def: Questionário de 10 itens (0–30) para depressão perinatal, validado no Brasil.
+quando: Pré-natal (pelo menos 1 vez) e puerpério (2–8 semanas e na consulta de puericultura).
+porque: A depressão perinatal é comum (10–20%) e subdiagnosticada; afeta mãe e bebê.
+interp: ≥ 10–12 sugere depressão. Qualquer pontuação no item 10 exige avaliação imediata de risco.
+lim: Rastreamento, não diagnóstico.
+prox: Psicoterapia; sertralina é compatível com a amamentação. Psicose puerperal: emergência.
+ref: Cox JL et al. Br J Psychiatry 1987;150:782-6.
+ref: Santos IS et al. Cad Saúde Pública 2007;23:2577-88.
+
+## AUDIT-C — uso de álcool
+id: auditc
+esp: Saúde mental
+sub: Rastreamento de uso de risco de álcool
+s: Com que frequência consome bebidas alcoólicas?
+o: 0 | Nunca
+o: 1 | Mensalmente ou menos
+o: 2 | 2 a 4 vezes por mês
+o: 3 | 2 a 3 vezes por semana
+o: 4 | 4 ou mais vezes por semana
+s: Quantas doses toma em um dia típico?
+o: 0 | 1 ou 2
+o: 1 | 3 ou 4
+o: 2 | 5 ou 6
+o: 3 | 7 a 9
+o: 4 | 10 ou mais
+s: Com que frequência toma 6 ou mais doses em uma ocasião?
+o: 0 | Nunca
+o: 1 | Menos que mensalmente
+o: 2 | Mensalmente
+o: 3 | Semanalmente
+o: 4 | Diariamente ou quase
+f: 0-3 | Baixo risco | 0 | Homens: < 4; mulheres: < 3 = baixo risco.
+f: 4-7 | Uso de risco | 2 | Intervenção breve (≥ 4 homens, ≥ 3 mulheres).
+f: 8-12 | Uso nocivo / possível dependência | 3 | Aplicar AUDIT completo; encaminhar (CAPS AD).
+def: As 3 primeiras perguntas do AUDIT (0–12) para rastrear uso de risco.
+quando: Rastreamento de rotina em adultos na atenção primária.
+porque: Rápido; permite intervenção breve, que reduz consumo.
+interp: Positivo: ≥ 4 em homens, ≥ 3 em mulheres. 1 dose ≈ 14 g de álcool (1 lata de cerveja, 1 taça de vinho, 1 dose de destilado).
+lim: Não diagnostica dependência.
+prox: Intervenção breve (FRAMES); se dependência, naltrexona/acamprosato e CAPS AD.
+ref: Bush K et al. Arch Intern Med 1998;158:1789-95.
+
+## CAGE — dependência de álcool
+id: cage
+esp: Saúde mental
+sub: Rastreamento de dependência de álcool
+c: 1 | Já sentiu que deveria diminuir (Cut down) a bebida?
+c: 1 | Já ficou incomodado (Annoyed) com críticas ao seu modo de beber?
+c: 1 | Já se sentiu culpado (Guilty) por beber?
+c: 1 | Já bebeu pela manhã para acalmar os nervos ou curar ressaca (Eye-opener)?
+f: 0-1 | Baixa suspeita | 0 | Rastreamento negativo.
+f: 2-4 | Suspeita de dependência | 3 | Avaliação detalhada (AUDIT, critérios DSM).
+def: 4 perguntas sim/não sobre o uso de álcool ao longo da vida.
+quando: Rastreamento rápido em consultas e internações.
+porque: Fácil de memorizar e aplicar.
+interp: ≥ 2 respostas positivas = rastreamento positivo.
+lim: Avalia toda a vida, não o uso atual; menos sensível para uso de risco (preferir AUDIT-C).
+prox: Intervenção breve, tratamento da dependência, prevenção de abstinência se internado.
+ref: Ewing JA. JAMA 1984;252:1905-7.
+
+## Teste de Fagerström — dependência de nicotina
+id: fagerstrom
+esp: Saúde mental
+sub: Grau de dependência à nicotina
+s: Quanto tempo após acordar fuma o 1º cigarro?
+o: 3 | Até 5 minutos
+o: 2 | 6–30 minutos
+o: 1 | 31–60 minutos
+o: 0 | Mais de 60 minutos
+c: 1 | Acha difícil não fumar em lugares proibidos
+c: 1 | O cigarro da manhã é o mais difícil de largar
+s: Quantos cigarros fuma por dia?
+o: 0 | ≤ 10
+o: 1 | 11–20
+o: 2 | 21–30
+o: 3 | ≥ 31
+c: 1 | Fuma mais nas primeiras horas do dia
+c: 1 | Fuma mesmo doente, acamado
+f: 0-2 | Dependência muito baixa | 0 | Abordagem comportamental pode bastar.
+f: 3-4 | Dependência baixa | 1 | Abordagem cognitivo-comportamental ± medicação.
+f: 5-5 | Dependência média | 2 | Indicada farmacoterapia (adesivo + goma/pastilha ou bupropiona).
+f: 6-7 | Dependência elevada | 3 | Farmacoterapia combinada.
+f: 8-10 | Dependência muito elevada | 3 | Farmacoterapia combinada e acompanhamento intensivo.
+def: Questionário de 6 itens (0–10) sobre dependência física da nicotina.
+quando: Fumantes na avaliação para cessação do tabagismo (Programa Nacional de Controle do Tabagismo/INCA).
+porque: Orienta a necessidade e a intensidade da farmacoterapia.
+interp: ≥ 5 dependência média ou maior: farmacoterapia recomendada.
+lim: Não avalia dependência psicológica e comportamental.
+prox: Terapia de reposição de nicotina (adesivo 21 mg se > 20 cigarros/dia), bupropiona 150 mg 2x/dia, grupos de cessação na UBS.
+ref: Heatherton TF et al. Br J Addict 1991;86:1119-27.
+ref: INCA/Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas do Tabagismo, 2020.

@@ -636,3 +636,95 @@ Object.assign(CALC, {
     c: () => { const p = v('a'), f = parseFloat($('#b').value); if (!(p > 0)) return; const t = p * f; return `Dose total diária: <b>${fmt(t, 0)} U</b><br>Basal (50%): <b>${fmt(t / 2, 0)} U</b> de NPH (2/3 manhã + 1/3 noite: ${fmt(t / 3, 0)} + ${fmt(t / 6, 0)} U) ou glargina 1x/dia<br>Prandial (50%): <b>${fmt(t / 6, 0)} U</b> de regular/rápida antes de cada refeição<br>Correção: ~1 U para cada ${fmt(1800 / t, 0)} mg/dL acima do alvo (regra do 1800, análogo rápido)`; }}
 });
 function SN2(q, p) { return [q, [[p, 'Sim'], [0, 'Não']]]; }
+
+/* ===================== Scores ===================== */
+const SC_NIV = [['#15803d', 'Baixo'], ['#a16207', 'Atenção'], ['#ea580c', 'Moderado'], ['#dc2626', 'Alto']];
+const SC_SEC = [['def', '📖', 'Definição'], ['quando', '⏱️', 'Quando usar'], ['porque', '🎯', 'Por que usar'], ['interp', '📊', 'Como interpretar'], ['lim', '⚠️', 'Limitações e armadilhas'], ['prox', '➡️', 'Próximos passos']];
+const scResp = {};
+const scB = () => DB.scores?.itens ? DB.scores : { itens: [], especialidades: {} };
+const scCor = e => scB().especialidades?.[e] || '#475569';
+const scNum = v => Number.isInteger(v) ? String(v) : String(v).replace('.', ',');
+function scCalc(s) {
+  const r = scResp[s.id] || {}; let tot = 0, falta = 0;
+  s.q.forEach((q, k) => { if (q.o) { if (r[k] === undefined) falta++; else tot += q.o[r[k]][0]; } else if (r[k]) tot += q.c; });
+  const f = falta ? null : s.f.find(x => x[0] <= tot && tot <= x[1]);
+  return { tot, falta, f, nq: s.q.filter(q => q.o).length };
+}
+const SC_SIG = { glasgow: 'GCS', glasgowped: 'GCSp', rankin: 'mRS', lee: 'RCRI', epworth: 'ESS', wellstep: 'TEP', wellstvp: 'TVP', cfs: 'CFS', cds: 'CDS', pas: 'PAS', edinburgo: 'EPDS', epds: 'EPDS' };
+const scSig = s => { if (SC_SIG[s.id]) return SC_SIG[s.id]; const w = s.t.replace(/[—(].*$/, '').split(/\s+/).filter(x => x && !/^(escala|escore|score|índice|indice|teste|classificação|de|do|da|e|o|a)$/i.test(x)); const r = (w[0] || s.t).replace(/[^A-Za-zÀ-ú0-9₂²]/g, '').slice(0, 3); return r[0].toUpperCase() + r.slice(1); };
+function scLi(s) {
+  return `<li data-t="${esc(norm(s.t + ' ' + s.sub + ' ' + s.esp + ' ' + s.def + ' ' + s.quando))}"><a href="#/m/scores/${s.id}" style="--c:${scCor(s.esp)}"><span class="sc-in">${esc(scSig(s))}</span>
+    <span class="sc-lt"><b>${esc(s.t)}</b><small>${esc(s.sub)}</small></span><i>›</i></a></li>`;
+}
+registrar({
+  id: 'scores', nome: 'Scores', icone: '🎚️', cor: '#0b6aa2',
+  render(sub) {
+    const B = scB(), it = B.itens;
+    if (sub[0]) {
+      const s = it.find(x => x.id === sub[0]); if (!s) return '<p>Score não encontrado.</p>';
+      const c = scCor(s.esp), r = scResp[s.id] || {}, fix = cfg.get('scFix', []).includes(s.id);
+      const span = Math.max(1e-9, s.max - s.min);
+      return `<div class="sc-cab" style="--c:${c}">${botaoFav('#/m/scores/' + s.id, s.t)}<button class="sc-pin${fix ? ' on' : ''}" id="scPin" aria-label="Fixar no topo" title="Fixar no topo">📌</button>
+          <span class="sc-esp">${esc(s.esp)}</span><h1>${esc(s.t)}</h1><p>${esc(s.sub)}</p></div>
+        <div class="sc-seg" role="tablist" style="--c:${c}"><button data-v="calc" aria-selected="true">Calcular</button><button data-v="guia" aria-selected="false">Guia clínico</button><button data-v="ref" aria-selected="false">Fontes</button></div>
+        <div class="sc-v" id="scVcalc">
+          ${s.q.map((q, k) => q.o ? `<fieldset class="sc-q" data-k="${k}"><legend>${esc(q.t)}</legend>${q.o.map(([p, t], j) => `<button type="button" class="sc-o" data-k="${k}" data-j="${j}" aria-pressed="${r[k] === j}"><span>${esc(t)}</span><em>${p > 0 ? '+' : ''}${scNum(p)}</em></button>`).join('')}</fieldset>`
+            : `<button type="button" class="sc-c" data-k="${k}" aria-pressed="${!!r[k]}"><span class="sc-sw"></span><span>${esc(q.t)}</span><em>${q.c > 0 ? '+' : ''}${scNum(q.c)}</em></button>`).join('')}
+          <div class="sc-escala">${s.f.map(f => `<span style="flex:${Math.max(0.6, (f[1] - f[0] + (Number.isInteger(f[0]) ? 1 : 0.5)))};background:${SC_NIV[f[3]][0]}" title="${esc(f[2])}"><b>${scNum(f[0])}${f[1] !== f[0] ? '–' + scNum(f[1]) : ''}</b></span>`).join('')}<i id="scMk" hidden></i></div>
+          <div class="sc-acts"><button class="bt sec" id="scLimpa">Limpar</button><button class="bt" id="scCopia">Copiar resultado</button></div>
+        </div>
+        <div class="sc-v" id="scVguia" hidden>
+          ${SC_SEC.map(([k, ic, t]) => `<section class="sc-card"><h3><span>${ic}</span>${t}</h3><p>${esc(s[k])}</p>${k === 'interp' ? `<table class="sc-tab">${s.f.map(f => `<tr><td><b style="background:${SC_NIV[f[3]][0]}">${scNum(f[0])}${f[1] !== f[0] ? '–' + scNum(f[1]) : ''}</b></td><td><b>${esc(f[2])}</b><br>${esc(f[4])}</td></tr>`).join('')}</table>` : ''}</section>`).join('')}
+        </div>
+        <div class="sc-v" id="scVref" hidden><ol class="sc-refs">${s.ref.map(x => `<li>${esc(x)}</li>`).join('')}</ol><p class="aviso">${esc(B.fonte || '')}</p></div>
+        <div class="sc-res" id="scRes" style="--c:${c}"></div>`;
+    }
+    const fix = cfg.get('scFix', []).map(id => it.find(x => x.id === id)).filter(Boolean);
+    const g = {}; it.forEach(s => (g[s.esp] = g[s.esp] || []).push(s));
+    return `<div class="rx-top"><h1>Scores</h1><span>${it.length} escores</span></div>
+      <input id="scQ" class="ex-q" type="search" placeholder="Nome, doença ou especialidade (ex.: sepse, AVC)" autocomplete="off">
+      <nav class="sc-esps" id="scE"><button class="on" data-e="">Todos</button>${Object.keys(B.especialidades).filter(e => g[e]).map(e => `<button data-e="${esc(e)}" style="--c:${scCor(e)}">${esc(e)}</button>`).join('')}</nav>
+      ${fix.length ? `<section class="sc-gr" id="scFx"><h3>📌 Fixados</h3><ul class="sc-lst">${fix.map(scLi).join('')}</ul></section>` : `<p class="sc-dica">Dica: toque em 📌 dentro de um score para fixá-lo no topo.</p>`}
+      <div id="scL">${Object.keys(B.especialidades).filter(e => g[e]).map(e => `<section class="sc-gr" data-e="${esc(e)}"><h3 style="color:${scCor(e)}">${esc(e)}</h3><ul class="sc-lst">${g[e].sort((a, b) => a.t.localeCompare(b.t, 'pt')).map(scLi).join('')}</ul></section>`).join('')}</div>
+      <p class="rx-nada" id="scN" hidden>Nenhum score encontrado.</p>`;
+  },
+  depois(sub) {
+    const it = scB().itens;
+    if (sub[0]) {
+      const s = it.find(x => x.id === sub[0]); if (!s) return;
+      const r = scResp[s.id] = scResp[s.id] || {};
+      const res = () => {
+        const { tot, falta, f, nq } = scCalc(s), el = $('#scRes'), mk = $('#scMk');
+        if (falta) { el.className = 'sc-res'; el.innerHTML = `<div class="sc-pend"><b>${nq - falta}/${nq}</b><span>Responda todos os itens com opções para ver o resultado</span></div>`; mk.hidden = true; return; }
+        const [cor, nv] = SC_NIV[f[3]];
+        el.className = 'sc-res ok'; el.style.setProperty('--n', cor);
+        el.innerHTML = `<div class="sc-num"><b>${scNum(tot)}</b><small>pontos</small></div><div class="sc-txt"><span>${esc(nv)}</span><b>${esc(f[2])}</b><p>${esc(f[4])}</p></div>`;
+        mk.hidden = false; mk.style.left = `${Math.min(100, Math.max(0, (tot - s.min) / Math.max(1e-9, s.max - s.min) * 100))}%`;
+      };
+      $('#scVcalc').onclick = e => {
+        const o = e.target.closest('.sc-o'), c = e.target.closest('.sc-c');
+        if (o) { const k = +o.dataset.k, j = +o.dataset.j; r[k] = j; $$(`.sc-o[data-k="${k}"]`).forEach(b => b.setAttribute('aria-pressed', b === o)); res(); }
+        else if (c) { const k = +c.dataset.k; r[k] = !r[k]; c.setAttribute('aria-pressed', !!r[k]); res(); }
+      };
+      $('#scLimpa').onclick = () => { Object.keys(r).forEach(k => delete r[k]); $$('.sc-o,.sc-c').forEach(b => b.setAttribute('aria-pressed', 'false')); res(); window.scrollTo(0, 0); };
+      $('#scCopia').onclick = () => {
+        const { tot, falta, f } = scCalc(s); if (falta) return toast('Responda todos os itens primeiro');
+        const itens = s.q.map((q, k) => q.o ? `• ${q.t}: ${q.o[r[k]][1]} (${scNum(q.o[r[k]][0])})` : r[k] ? `• ${q.t} (${q.c > 0 ? '+' : ''}${scNum(q.c)})` : '').filter(Boolean);
+        copiarTexto(`${s.t}: ${scNum(tot)} pontos — ${f[2]}\n${f[4]}\n\n${itens.join('\n')}`, 'Resultado copiado');
+      };
+      $('#scPin').onclick = () => { let l = cfg.get('scFix', []); const on = !l.includes(s.id); l = on ? [s.id, ...l] : l.filter(x => x !== s.id); cfg.set('scFix', l); $('#scPin').classList.toggle('on', on); toast(on ? 'Fixado no topo da lista' : 'Removido dos fixados'); };
+      $$('.sc-seg button').forEach(b => b.onclick = () => { $$('.sc-seg button').forEach(x => x.setAttribute('aria-selected', x === b)); ['calc', 'guia', 'ref'].forEach(v => $('#scV' + v).hidden = v !== b.dataset.v); $('#scRes').hidden = b.dataset.v !== 'calc'; });
+      res(); return;
+    }
+    let esp = '';
+    const f = () => {
+      const t = norm($('#scQ').value).trim().split(/\s+/).filter(Boolean); let n = 0;
+      $$('#scL li').forEach(li => { const v = t.every(x => li.dataset.t.includes(x)) && (!esp || li.closest('.sc-gr').dataset.e === esp); li.hidden = !v; n += v; });
+      $$('#scL .sc-gr').forEach(g => g.hidden = !$$('li', g).some(li => !li.hidden));
+      const fx = $('#scFx'); if (fx) fx.hidden = !!(t.length || esp);
+      $('#scN').hidden = n > 0;
+    };
+    $('#scQ').oninput = f;
+    $('#scE').onclick = e => { const b = e.target.closest('button'); if (!b) return; esp = b.dataset.e; $$('#scE button').forEach(x => x.classList.toggle('on', x === b)); f(); };
+  }
+});

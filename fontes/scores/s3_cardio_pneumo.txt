@@ -1,0 +1,538 @@
+## CHA₂DS₂-VASc
+id: cha2ds2vasc
+esp: Cardiologia
+sub: Risco de AVC na fibrilação atrial
+c: 1 | Insuficiência cardíaca ou disfunção de VE
+c: 1 | Hipertensão arterial
+s: Idade
+o: 0 | < 65 anos
+o: 1 | 65–74 anos
+o: 2 | ≥ 75 anos
+c: 1 | Diabetes mellitus
+c: 2 | AVC, AIT ou tromboembolismo prévio
+c: 1 | Doença vascular (IAM prévio, doença arterial periférica, placa aórtica)
+c: 1 | Sexo feminino
+f: 0-0 | Risco baixo | 0 | Sem indicação de anticoagulação.
+f: 1-1 | Risco baixo a intermediário | 1 | Homem: considerar anticoagulação. Mulher com 1 ponto (só o sexo): não anticoagular.
+f: 2-2 | Risco intermediário | 2 | Homem: anticoagular. Mulher: considerar.
+f: 3-9 | Risco alto | 3 | Anticoagulação oral indicada (preferir DOAC).
+def: Escore de 0 a 9 que estima o risco anual de AVC isquêmico na fibrilação atrial não valvar.
+quando: Todo paciente com fibrilação ou flutter atrial, exceto estenose mitral moderada/grave ou prótese mecânica (anticoagulação sempre indicada).
+porque: Identifica quem realmente tem baixo risco e pode ficar sem anticoagulante; decisões em quase todas as diretrizes.
+interp: Anticoagular homens ≥ 2 e mulheres ≥ 3; considerar homens 1 e mulheres 2. A ESC 2024 propõe o CHA₂DS₂-VA (sem o sexo): anticoagular ≥ 2, considerar 1.
+lim: Risco individual também depende de outros fatores (DRC, câncer, tamanho do átrio). O escore muda com o tempo: reavaliar periodicamente.
+prox: Calcular HAS-BLED (corrigir fatores de sangramento, não para negar anticoagulação). Preferir apixabana, rivaroxabana, edoxabana ou dabigatrana; varfarina se valvar ou DRC dialítica.
+ref: Lip GY et al. Chest 2010;137:263-72.
+ref: Van Gelder IC et al. 2024 ESC Guidelines for AF. Eur Heart J 2024.
+ref: SBC. Diretrizes Brasileiras de Fibrilação Atrial, 2016 (atualização).
+
+## HAS-BLED
+id: hasbled
+esp: Cardiologia
+sub: Risco de sangramento em anticoagulados
+c: 1 | Hipertensão não controlada (PAS > 160 mmHg)
+c: 1 | Função renal alterada (diálise, transplante, creatinina ≥ 2,26 mg/dL)
+c: 1 | Função hepática alterada (cirrose ou bilirrubina > 2× e TGO/TGP > 3×)
+c: 1 | AVC prévio
+c: 1 | Sangramento prévio ou predisposição (anemia, plaquetopenia)
+c: 1 | RNI lábil (tempo na faixa terapêutica < 60%)
+c: 1 | Idade > 65 anos
+c: 1 | Drogas: antiagregante ou AINE
+c: 1 | Álcool ≥ 8 doses por semana
+f: 0-2 | Risco de sangramento baixo a moderado | 0 | ~1–4 sangramentos maiores por 100 pacientes-ano.
+f: 3-9 | Risco de sangramento alto | 3 | Corrigir fatores modificáveis e acompanhar de perto; não é motivo isolado para suspender anticoagulação.
+def: Escore de 0 a 9 que estima o risco de sangramento maior em pacientes anticoagulados com fibrilação atrial.
+quando: Ao iniciar anticoagulação e periodicamente durante o seguimento.
+porque: Destaca fatores modificáveis de sangramento (PA, AINE, álcool, RNI lábil).
+interp: ≥ 3 = alto risco: reavaliar em 4 semanas e tratar fatores corrigíveis.
+lim: Não deve ser usado para negar anticoagulação, já que o benefício geralmente supera o risco.
+prox: Controlar PA, suspender AINE/antiagregante desnecessário, reduzir álcool, preferir DOAC se RNI lábil.
+ref: Pisters R et al. Chest 2010;138:1093-100.
+
+## HEART — dor torácica
+id: heart
+esp: Cardiologia
+sub: Risco de eventos cardíacos maiores em 6 semanas
+s: História
+o: 0 | Pouco suspeita
+o: 1 | Moderadamente suspeita
+o: 2 | Altamente suspeita
+s: ECG
+o: 0 | Normal
+o: 1 | Alteração inespecífica da repolarização (BRE, HVE, marca-passo)
+o: 2 | Infradesnivelamento de ST significativo
+s: Idade
+o: 0 | < 45 anos
+o: 1 | 45–64 anos
+o: 2 | ≥ 65 anos
+s: Fatores de risco (HAS, DM, dislipidemia, tabagismo, obesidade, HF)
+o: 0 | Nenhum
+o: 1 | 1–2 fatores
+o: 2 | ≥ 3 fatores ou doença aterosclerótica conhecida
+s: Troponina inicial
+o: 0 | ≤ limite normal
+o: 1 | 1–3 × o limite normal
+o: 2 | > 3 × o limite normal
+f: 0-3 | Risco baixo | 0 | Eventos ~1,7%: considerar alta precoce com seguimento ambulatorial.
+f: 4-6 | Risco intermediário | 2 | Eventos ~12–17%: observação, troponina seriada, estratificação não invasiva.
+f: 7-10 | Risco alto | 3 | Eventos ~50–65%: tratar como SCA, estratégia invasiva precoce.
+def: Escore de 0 a 10 para pacientes com dor torácica na emergência.
+quando: Dor torácica suspeita de SCA sem supra de ST.
+porque: Identifica pacientes de baixo risco candidatos a alta segura, reduzindo internações.
+interp: 0–3 baixo; 4–6 intermediário; 7–10 alto. Associar a protocolos de troponina ultrassensível (0/1 h ou 0/2 h).
+lim: Não usar em IAM com supra, instabilidade hemodinâmica ou arritmias. História "suspeita" é subjetiva.
+prox: Baixo risco com troponinas seriadas negativas: alta com seguimento. Alto risco: AAS, anticoagulação, cateterismo.
+ref: Six AJ et al. Neth Heart J 2008;16:191-6.
+ref: Backus BE et al. Int J Cardiol 2013;168:2153-8.
+
+## TIMI — SCA sem supra de ST
+id: timi
+esp: Cardiologia
+sub: Risco em 14 dias na angina instável / IAM sem supra
+c: 1 | Idade ≥ 65 anos
+c: 1 | ≥ 3 fatores de risco para doença coronariana
+c: 1 | Doença coronariana conhecida (estenose ≥ 50%)
+c: 1 | Uso de AAS nos últimos 7 dias
+c: 1 | ≥ 2 episódios de angina nas últimas 24 h
+c: 1 | Desvio do segmento ST ≥ 0,5 mm
+c: 1 | Marcador de necrose miocárdica elevado
+f: 0-2 | Risco baixo | 0 | Eventos em 14 dias ~5–8%.
+f: 3-4 | Risco intermediário | 2 | Eventos ~13–20%.
+f: 5-7 | Risco alto | 3 | Eventos ~26–41%: estratégia invasiva precoce.
+def: Escore de 0 a 7 que estima morte, (re)infarto ou revascularização urgente em 14 dias.
+quando: Angina instável ou IAM sem supra de ST.
+porque: Simples e validado; ajuda a decidir a estratégia invasiva.
+interp: 0–2 baixo; 3–4 intermediário; 5–7 alto.
+lim: Menor discriminação que o GRACE para mortalidade.
+prox: Alto risco: cateterismo em < 24 h, dupla antiagregação, anticoagulação.
+ref: Antman EM et al. JAMA 2000;284:835-42.
+
+## Killip-Kimball
+id: killip
+esp: Cardiologia
+sub: Classe clínica no infarto agudo do miocárdio
+s: Exame clínico
+o: 1 | I — sem sinais de insuficiência cardíaca
+o: 2 | II — estertores em bases, B3, turgência jugular
+o: 3 | III — edema agudo de pulmão
+o: 4 | IV — choque cardiogênico
+f: 1-1 | Killip I | 0 | Mortalidade hospitalar ~6% (era pré-reperfusão; hoje menor).
+f: 2-2 | Killip II | 1 | Mortalidade ~17%.
+f: 3-3 | Killip III | 3 | Mortalidade ~38%.
+f: 4-4 | Killip IV | 3 | Mortalidade ~81% (choque cardiogênico).
+def: Classificação clínica da congestão e perfusão no IAM.
+quando: Na admissão e durante a evolução do IAM.
+porque: Prognóstico simples à beira do leito; integra o escore GRACE.
+interp: Quanto maior a classe, maior a mortalidade.
+lim: Valores de mortalidade originais anteriores à reperfusão moderna.
+prox: Killip III–IV: suporte ventilatório, diuréticos/vasodilatadores, inotrópicos, revascularização de emergência.
+ref: Killip T, Kimball JT. Am J Cardiol 1967;20:457-64.
+
+## Escore de Wells — tromboembolismo pulmonar
+id: wellstep
+esp: Hematologia e trombose
+sub: Probabilidade clínica de TEP
+c: 3 | Sinais clínicos de TVP (edema e dor à palpação venosa)
+c: 3 | TEP é o diagnóstico mais provável
+c: 1.5 | Frequência cardíaca > 100 bpm
+c: 1.5 | Imobilização ≥ 3 dias ou cirurgia nas últimas 4 semanas
+c: 1.5 | TVP ou TEP prévio
+c: 1 | Hemoptise
+c: 1 | Câncer ativo (tratamento nos últimos 6 meses ou paliativo)
+f: 0-4 | TEP improvável | 0 | Dosar D-dímero (ajustado à idade); se normal, TEP excluído.
+f: 4.5-12.5 | TEP provável | 3 | Angiotomografia de tórax (ou cintilografia V/Q).
+def: Escore de 0 a 12,5 que estima a probabilidade pré-teste de tromboembolismo pulmonar.
+quando: Suspeita clínica de TEP em paciente estável.
+porque: Evita exames de imagem desnecessários: com TEP improvável e D-dímero negativo, a investigação termina.
+interp: Modelo de 2 níveis: ≤ 4 improvável, > 4 provável. Modelo de 3 níveis: < 2 baixa, 2–6 moderada, > 6 alta.
+lim: Item "TEP mais provável" é subjetivo. Não usar em gestantes (usar algoritmo YEARS/Pregnancy-Adapted) nem em instáveis (ecocardiograma à beira do leito).
+prox: Baixa probabilidade: aplicar PERC; se positivo, D-dímero. Alta: angio-TC e considerar anticoagulação empírica enquanto aguarda.
+ref: Wells PS et al. Thromb Haemost 2000;83:416-20.
+ref: Konstantinides SV et al. 2019 ESC Guidelines on Acute PE. Eur Heart J 2020.
+
+## Escore de Wells — trombose venosa profunda
+id: wellstvp
+esp: Hematologia e trombose
+sub: Probabilidade clínica de TVP de membro inferior
+c: 1 | Câncer ativo
+c: 1 | Paralisia, paresia ou imobilização gessada recente do membro inferior
+c: 1 | Acamado ≥ 3 dias ou cirurgia maior nas últimas 12 semanas
+c: 1 | Dor à palpação no trajeto do sistema venoso profundo
+c: 1 | Edema de todo o membro inferior
+c: 1 | Panturrilha ≥ 3 cm maior que a contralateral (10 cm abaixo da tuberosidade tibial)
+c: 1 | Edema depressível maior no membro sintomático
+c: 1 | Veias superficiais colaterais (não varicosas)
+c: 1 | TVP prévia documentada
+c: -2 | Diagnóstico alternativo tão ou mais provável que TVP
+f: -2-1 | TVP improvável | 0 | D-dímero: se negativo, TVP excluída.
+f: 2-9 | TVP provável | 3 | Ultrassom Doppler venoso.
+def: Escore que estima a probabilidade pré-teste de trombose venosa profunda.
+quando: Suspeita de TVP em membro inferior.
+porque: Orienta o uso racional de D-dímero e ultrassom.
+interp: ≤ 1 improvável; ≥ 2 provável.
+lim: Menos útil em internados, gestantes e pacientes com câncer (D-dímero frequentemente elevado).
+prox: Provável: Doppler; se negativo e D-dímero positivo, repetir Doppler em 1 semana.
+ref: Wells PS et al. N Engl J Med 2003;349:1227-35.
+
+## Escore de Genebra revisado
+id: genebra
+esp: Hematologia e trombose
+sub: Probabilidade clínica de TEP (objetivo)
+c: 1 | Idade > 65 anos
+c: 3 | TVP ou TEP prévio
+c: 2 | Cirurgia sob anestesia geral ou fratura de membro inferior em 1 mês
+c: 2 | Câncer ativo (ou curado há < 1 ano)
+c: 3 | Dor unilateral em membro inferior
+c: 2 | Hemoptise
+s: Frequência cardíaca
+o: 0 | < 75 bpm
+o: 3 | 75–94 bpm
+o: 5 | ≥ 95 bpm
+c: 4 | Dor à palpação venosa profunda e edema unilateral do membro inferior
+f: 0-3 | Probabilidade baixa | 0 | Prevalência de TEP ~8%.
+f: 4-10 | Probabilidade intermediária | 2 | Prevalência ~28%.
+f: 11-25 | Probabilidade alta | 3 | Prevalência ~74%.
+def: Escore de 0 a 25 baseado apenas em dados objetivos para probabilidade de TEP.
+quando: Alternativa ao Wells, especialmente quando se quer evitar o item subjetivo.
+porque: Padronizável entre avaliadores.
+interp: 0–3 baixa; 4–10 intermediária; ≥ 11 alta.
+lim: Mesmo uso que o Wells: não aplicar em instáveis ou gestantes.
+prox: Baixa/intermediária: D-dímero. Alta: angio-TC.
+ref: Le Gal G et al. Ann Intern Med 2006;144:165-71.
+
+## PERC — regra de exclusão de TEP
+id: perc
+esp: Hematologia e trombose
+sub: Excluir TEP sem exames em baixa probabilidade
+c: 1 | Idade ≥ 50 anos
+c: 1 | Frequência cardíaca ≥ 100 bpm
+c: 1 | SpO₂ < 95% em ar ambiente
+c: 1 | Edema unilateral de membro inferior
+c: 1 | Hemoptise
+c: 1 | Cirurgia ou trauma nas últimas 4 semanas
+c: 1 | TVP ou TEP prévio
+c: 1 | Uso de estrogênio (anticoncepcional, reposição hormonal)
+f: 0-0 | PERC negativo | 0 | Em baixa probabilidade clínica, TEP excluído sem D-dímero (risco < 2%).
+f: 1-8 | PERC positivo | 2 | Não exclui: prosseguir com D-dímero.
+def: 8 critérios; se todos ausentes em paciente de baixa probabilidade clínica, dispensa investigação.
+quando: Somente quando a impressão clínica de TEP já é baixa (< 15%).
+porque: Reduz D-dímeros e tomografias desnecessárias na emergência.
+interp: Todos negativos = PERC negativo.
+lim: Não aplicar em probabilidade intermediária/alta nem em populações de alta prevalência.
+prox: PERC positivo: D-dímero ajustado à idade.
+ref: Kline JA et al. J Thromb Haemost 2004;2:1247-55.
+
+## sPESI — TEP simplificado
+id: spesi
+esp: Hematologia e trombose
+sub: Mortalidade em 30 dias no TEP confirmado
+c: 1 | Idade > 80 anos
+c: 1 | Câncer
+c: 1 | Insuficiência cardíaca ou doença pulmonar crônica
+c: 1 | Frequência cardíaca ≥ 110 bpm
+c: 1 | PAS < 100 mmHg
+c: 1 | SpO₂ < 90%
+f: 0-0 | Baixo risco | 0 | Mortalidade em 30 dias ~1%: considerar tratamento ambulatorial.
+f: 1-6 | Risco não baixo | 2 | Mortalidade ~10,9%: internar; avaliar VD e troponina (risco intermediário).
+def: Versão simplificada do PESI, com 6 itens, para TEP confirmado.
+quando: Após o diagnóstico de TEP em paciente hemodinamicamente estável.
+porque: Identifica candidatos a alta precoce e tratamento domiciliar.
+interp: 0 = baixo risco; ≥ 1 = não baixo risco.
+lim: Considerar também critérios de Hestia e contexto social para alta.
+prox: Risco intermediário-alto (disfunção de VD + troponina): monitorizar, trombólise de resgate se deterioração.
+ref: Jiménez D et al. Arch Intern Med 2010;170:1383-9.
+
+## Escore de Pádua — tromboprofilaxia clínica
+id: padua
+esp: Hematologia e trombose
+sub: Risco de TEV em pacientes clínicos internados
+c: 3 | Câncer ativo
+c: 3 | TEV prévio (exceto trombose superficial)
+c: 3 | Mobilidade reduzida (≥ 3 dias)
+c: 3 | Trombofilia conhecida
+c: 2 | Trauma ou cirurgia recente (≤ 1 mês)
+c: 1 | Idade ≥ 70 anos
+c: 1 | Insuficiência cardíaca ou respiratória
+c: 1 | IAM ou AVC isquêmico agudo
+c: 1 | Infecção aguda ou doença reumatológica
+c: 1 | Obesidade (IMC ≥ 30)
+c: 1 | Tratamento hormonal
+f: 0-3 | Baixo risco | 0 | Profilaxia farmacológica não indicada; deambulação precoce.
+f: 4-20 | Alto risco | 3 | Profilaxia: enoxaparina 40 mg SC 1x/dia (ajustar para TFG < 30) ou heparina 5.000 UI SC 8/8–12/12 h, se sem risco alto de sangramento.
+def: Escore de 0 a 20 para indicar profilaxia de tromboembolismo venoso em internação clínica.
+quando: Na admissão de pacientes clínicos (não cirúrgicos).
+porque: TEV é causa evitável de morte hospitalar.
+interp: ≥ 4 = alto risco.
+lim: Para pacientes cirúrgicos usar Caprini. Avaliar risco de sangramento (IMPROVE) antes de prescrever.
+prox: Contraindicação a anticoagulante: compressão pneumática intermitente.
+ref: Barbar S et al. J Thromb Haemost 2010;8:2450-7.
+
+## Escore 4T — trombocitopenia induzida por heparina
+id: quatrot
+esp: Hematologia e trombose
+sub: Probabilidade pré-teste de HIT
+s: Trombocitopenia
+o: 2 | Queda > 50% e nadir ≥ 20.000
+o: 1 | Queda 30–50% ou nadir 10.000–19.000
+o: 0 | Queda < 30% ou nadir < 10.000
+s: Tempo da queda de plaquetas
+o: 2 | Entre 5 e 10 dias de heparina (ou ≤ 1 dia com exposição nos últimos 30 dias)
+o: 1 | Após 10 dias, tempo incerto, ou ≤ 1 dia com exposição há 30–100 dias
+o: 0 | < 4 dias sem exposição recente
+s: Trombose ou outras sequelas
+o: 2 | Trombose nova, necrose de pele ou reação sistêmica após bolus
+o: 1 | Trombose progressiva/recorrente, lesões eritematosas ou suspeita
+o: 0 | Nenhuma
+s: Outras causas de plaquetopenia
+o: 2 | Nenhuma aparente
+o: 1 | Possíveis
+o: 0 | Definidas
+f: 0-3 | Probabilidade baixa | 0 | HIT improvável (VPN ~99%): não é necessário testar.
+f: 4-5 | Probabilidade intermediária | 2 | Suspender heparina, anticoagulante alternativo e dosar anticorpo anti-PF4.
+f: 6-8 | Probabilidade alta | 3 | Suspender toda heparina, iniciar argatrobana/fondaparinux/DOAC e testar.
+def: Escore de 0 a 8 que estima a probabilidade de trombocitopenia induzida por heparina.
+quando: Queda de plaquetas em paciente exposto a heparina não fracionada ou HBPM.
+porque: Evita testes e trocas de anticoagulante desnecessárias quando a probabilidade é baixa.
+interp: 0–3 baixa; 4–5 intermediária; 6–8 alta.
+lim: Variabilidade entre observadores; em pós-operatório de cirurgia cardíaca a acurácia é menor.
+prox: Não transfundir plaquetas profilaticamente; não usar varfarina até plaquetas > 150.000.
+ref: Lo GK et al. J Thromb Haemost 2006;4:759-65.
+
+## Escore de Khorana — TEV no câncer
+id: khorana
+esp: Hematologia e trombose
+sub: Risco de trombose em pacientes em quimioterapia
+s: Local do tumor
+o: 2 | Muito alto risco: estômago, pâncreas
+o: 1 | Alto risco: pulmão, linfoma, ginecológico, bexiga, testículo
+o: 0 | Outros
+c: 1 | Plaquetas pré-quimioterapia ≥ 350.000/mm³
+c: 1 | Hemoglobina < 10 g/dL ou uso de eritropoetina
+c: 1 | Leucócitos pré-quimioterapia > 11.000/mm³
+c: 1 | IMC ≥ 35 kg/m²
+f: 0-0 | Risco baixo | 0 | TEV em 6 meses ~0,3–1,5%.
+f: 1-2 | Risco intermediário | 1 | TEV ~1,8–4,8%.
+f: 3-6 | Risco alto | 3 | TEV ~6,7–7,1%: considerar profilaxia (apixabana 2,5 mg 12/12 h ou rivaroxabana 10 mg/dia).
+def: Escore de 0 a 6 que estima o risco de tromboembolismo venoso em pacientes ambulatoriais iniciando quimioterapia.
+quando: Antes de iniciar quimioterapia sistêmica.
+porque: Seleciona pacientes que se beneficiam de tromboprofilaxia (estudos AVERT e CASSINI).
+interp: ≥ 2 (ASCO) ou ≥ 3 indicam risco alto.
+lim: Avaliar risco de sangramento (tumores gastrointestinais intraluminais, plaquetopenia).
+prox: Discutir profilaxia com o oncologista.
+ref: Khorana AA et al. Blood 2008;111:4902-7.
+ref: Key NS et al. ASCO VTE Guideline. J Clin Oncol 2023.
+
+## Escore ISTH — CIVD
+id: isth
+esp: Hematologia e trombose
+sub: Coagulação intravascular disseminada manifesta
+s: Plaquetas (/mm³)
+o: 0 | > 100.000
+o: 1 | 50.000–100.000
+o: 2 | < 50.000
+s: D-dímero / produtos de degradação da fibrina
+o: 0 | Sem aumento
+o: 2 | Aumento moderado
+o: 3 | Aumento importante
+s: Prolongamento do TP
+o: 0 | < 3 segundos
+o: 1 | 3–6 segundos
+o: 2 | > 6 segundos
+s: Fibrinogênio
+o: 0 | ≥ 100 mg/dL
+o: 1 | < 100 mg/dL
+f: 0-4 | Não sugestivo de CIVD manifesta | 0 | Repetir em 1–2 dias se condição de risco persistir.
+f: 5-8 | Compatível com CIVD manifesta | 3 | Tratar a causa; repor plaquetas/plasma/fibrinogênio se sangramento.
+def: Escore de 0 a 8 para diagnóstico de CIVD manifesta.
+quando: Somente na presença de doença associada a CIVD (sepse, trauma, neoplasia, complicação obstétrica).
+porque: Padroniza o diagnóstico e tem valor prognóstico.
+interp: ≥ 5 compatível com CIVD; < 5 sugestivo de CIVD não manifesta.
+lim: Valores dependem do método laboratorial; em sepse considerar o escore SIC (coagulopatia induzida por sepse).
+prox: Tratamento da causa base; heparina apenas em CIVD com trombose predominante.
+ref: Taylor FB et al. Thromb Haemost 2001;86:1327-30.
+
+## Índice de risco cardíaco revisado (Lee)
+id: lee
+esp: Cirurgia e perioperatório
+sub: Risco cardíaco em cirurgia não cardíaca
+c: 1 | Cirurgia de alto risco (intraperitoneal, intratorácica ou vascular suprainguinal)
+c: 1 | Doença coronariana (IAM, angina, teste positivo, uso de nitrato, onda Q)
+c: 1 | Insuficiência cardíaca
+c: 1 | Doença cerebrovascular (AVC ou AIT)
+c: 1 | Diabetes em uso de insulina
+c: 1 | Creatinina pré-operatória > 2,0 mg/dL
+f: 0-0 | Classe I | 0 | Risco de evento cardíaco maior ~3,9%.
+f: 1-1 | Classe II | 1 | Risco ~6,0%.
+f: 2-2 | Classe III | 2 | Risco ~10,1%.
+f: 3-6 | Classe IV | 3 | Risco ≥ 15%.
+def: Escore de 0 a 6 que estima o risco de complicações cardíacas maiores em cirurgia não cardíaca.
+quando: Avaliação pré-operatória de cirurgias não cardíacas eletivas.
+porque: Simples e amplamente validado; orienta a necessidade de investigação adicional.
+interp: Riscos atualizados (validação de 2017) são maiores que os originais.
+lim: Não considera capacidade funcional nem tipo exato de cirurgia; usar junto com METs e biomarcadores (BNP/troponina) conforme diretriz.
+prox: ≥ 2 pontos com baixa capacidade funcional (< 4 METs): considerar BNP/troponina e teste de isquemia se mudar conduta.
+ref: Lee TH et al. Circulation 1999;100:1043-9.
+ref: SBC. 3ª Diretriz de Avaliação Cardiovascular Perioperatória, 2017.
+
+## CURB-65 — pneumonia
+id: curb65
+esp: Pneumologia
+sub: Gravidade da pneumonia adquirida na comunidade
+c: 1 | Confusão mental (nova)
+c: 1 | Ureia > 43 mg/dL (BUN > 19)
+c: 1 | Frequência respiratória ≥ 30 irpm
+c: 1 | PAS < 90 ou PAD ≤ 60 mmHg
+c: 1 | Idade ≥ 65 anos
+f: 0-1 | Baixo risco | 0 | Mortalidade ~1,5%: tratamento ambulatorial.
+f: 2-2 | Risco intermediário | 2 | Mortalidade ~9%: internação ou observação.
+f: 3-5 | Alto risco | 3 | Mortalidade 15–40%: internação; avaliar UTI se 4–5.
+def: Escore de 0 a 5 para gravidade da PAC.
+quando: Adulto com pneumonia comunitária na emergência ou ambulatório.
+porque: Ajuda a decidir o local de tratamento; recomendado pela SBPT.
+interp: 0–1 ambulatorial; 2 internação curta/observação; ≥ 3 internação (UTI se critérios ATS/IDSA).
+lim: Considerar também SpO₂ < 92%, comorbidades, condições sociais e capacidade de tomar medicação oral.
+prox: Iniciar antibiótico conforme gravidade; reavaliação em 48–72 h.
+ref: Lim WS et al. Thorax 2003;58:377-82.
+ref: SBPT. Diretrizes brasileiras para pneumonia adquirida na comunidade, 2018.
+
+## CRB-65 — pneumonia (sem laboratório)
+id: crb65
+esp: Pneumologia
+sub: Gravidade da PAC na atenção primária
+c: 1 | Confusão mental
+c: 1 | Frequência respiratória ≥ 30 irpm
+c: 1 | PAS < 90 ou PAD ≤ 60 mmHg
+c: 1 | Idade ≥ 65 anos
+f: 0-0 | Baixo risco | 0 | Mortalidade < 1%: tratamento domiciliar.
+f: 1-2 | Risco aumentado | 2 | Avaliar encaminhamento ao hospital.
+f: 3-4 | Alto risco | 3 | Internação urgente.
+def: Versão do CURB-65 sem ureia, para uso fora do hospital.
+quando: UBS, consultório, atendimento domiciliar.
+porque: Dispensa exames e permite decisão imediata.
+interp: 0 tratamento ambulatorial; ≥ 1 considerar avaliação hospitalar.
+lim: Mesmas limitações do CURB-65.
+prox: Sinais de gravidade ou hipoxemia: encaminhar.
+ref: Bauer TT et al. J Intern Med 2006;260:93-101.
+
+## mMRC — dispneia
+id: mmrc
+esp: Pneumologia
+sub: Escala de dispneia do Medical Research Council modificada
+s: Grau de falta de ar
+o: 0 | Só tenho falta de ar com exercício intenso
+o: 1 | Falta de ar ao andar rápido no plano ou subir ladeira leve
+o: 2 | Ando mais devagar que pessoas da minha idade ou preciso parar para respirar no plano
+o: 3 | Paro para respirar após andar ~100 m ou poucos minutos no plano
+o: 4 | Falta de ar para sair de casa ou para me vestir
+f: 0-1 | Poucos sintomas | 0 | GOLD: grupo A (se poucas exacerbações).
+f: 2-4 | Muitos sintomas | 2 | GOLD: grupo B/E — broncodilatador de longa ação dupla (LAMA + LABA).
+def: Escala de 0 a 4 que gradua a dispneia nas atividades diárias.
+quando: DPOC e outras doenças respiratórias crônicas, na avaliação inicial e no seguimento.
+porque: Classifica a DPOC (GOLD ABE) e tem valor prognóstico (índice BODE).
+interp: mMRC ≥ 2 = muito sintomático.
+lim: Avalia só a dispneia; complementar com CAT.
+prox: Ajustar o tratamento inalatório, reabilitação pulmonar, vacinação.
+ref: Bestall JC et al. Thorax 1999;54:581-6.
+ref: GOLD Report 2025.
+
+## STOP-BANG — apneia obstrutiva do sono
+id: stopbang
+esp: Pneumologia
+sub: Rastreamento de apneia obstrutiva do sono
+c: 1 | Ronco alto (ouvido através de porta fechada)
+c: 1 | Cansaço ou sonolência diurna frequente
+c: 1 | Alguém observou pausas respiratórias durante o sono
+c: 1 | Hipertensão arterial (tratada ou não)
+c: 1 | IMC > 35 kg/m²
+c: 1 | Idade > 50 anos
+c: 1 | Circunferência do pescoço > 40 cm
+c: 1 | Sexo masculino
+f: 0-2 | Baixo risco | 0 | AOS moderada/grave pouco provável.
+f: 3-4 | Risco intermediário | 2 | Considerar polissonografia.
+f: 5-8 | Alto risco | 3 | Alta probabilidade de AOS moderada a grave: polissonografia; cuidado com sedativos e na anestesia.
+def: Questionário de 8 itens (0–8) para rastrear apneia obstrutiva do sono.
+quando: Pré-operatório, hipertensão resistente, sonolência diurna, obesidade.
+porque: Alta sensibilidade; reduz complicações anestésicas não previstas.
+interp: ≥ 3 risco intermediário; ≥ 5 alto (ou 2 itens STOP + homem/IMC > 35/pescoço > 40).
+lim: Baixa especificidade; diagnóstico exige polissonografia.
+prox: Polissonografia; CPAP se confirmada AOS moderada/grave.
+ref: Chung F et al. Anesthesiology 2008;108:812-21.
+
+## Escala de sonolência de Epworth
+id: epworth
+esp: Pneumologia
+sub: Sonolência diurna excessiva
+s: Sentado e lendo
+o: 0 | Nenhuma chance de cochilar
+o: 1 | Pequena chance
+o: 2 | Moderada chance
+o: 3 | Alta chance
+s: Assistindo TV
+o: 0 | Nenhuma chance de cochilar
+o: 1 | Pequena chance
+o: 2 | Moderada chance
+o: 3 | Alta chance
+s: Sentado, quieto, em lugar público (cinema, reunião)
+o: 0 | Nenhuma chance de cochilar
+o: 1 | Pequena chance
+o: 2 | Moderada chance
+o: 3 | Alta chance
+s: Como passageiro de carro por 1 hora sem parar
+o: 0 | Nenhuma chance de cochilar
+o: 1 | Pequena chance
+o: 2 | Moderada chance
+o: 3 | Alta chance
+s: Deitado à tarde para descansar
+o: 0 | Nenhuma chance de cochilar
+o: 1 | Pequena chance
+o: 2 | Moderada chance
+o: 3 | Alta chance
+s: Sentado conversando com alguém
+o: 0 | Nenhuma chance de cochilar
+o: 1 | Pequena chance
+o: 2 | Moderada chance
+o: 3 | Alta chance
+s: Sentado após o almoço, sem álcool
+o: 0 | Nenhuma chance de cochilar
+o: 1 | Pequena chance
+o: 2 | Moderada chance
+o: 3 | Alta chance
+s: No carro parado por alguns minutos no trânsito
+o: 0 | Nenhuma chance de cochilar
+o: 1 | Pequena chance
+o: 2 | Moderada chance
+o: 3 | Alta chance
+f: 0-10 | Normal | 0 | Sem sonolência excessiva.
+f: 11-14 | Sonolência leve | 1 | Investigar causas (privação de sono, AOS, medicamentos).
+f: 15-17 | Sonolência moderada | 2 | Investigação indicada.
+f: 18-24 | Sonolência grave | 3 | Risco de acidentes: orientar a não dirigir até tratamento.
+def: Questionário de 8 situações (0–24) sobre a chance de cochilar.
+quando: Suspeita de apneia do sono, narcolepsia, sonolência excessiva.
+porque: Quantifica a sonolência e acompanha a resposta ao tratamento (CPAP).
+interp: > 10 = sonolência excessiva.
+lim: Autorrelato: pacientes podem subestimar.
+prox: Polissonografia conforme suspeita.
+ref: Johns MW. Sleep 1991;14:540-5.
+
+## Centor modificado (McIsaac)
+id: centor
+esp: Infectologia
+sub: Faringite estreptocócica
+c: 1 | Temperatura > 38 °C
+c: 1 | Ausência de tosse
+c: 1 | Linfonodos cervicais anteriores aumentados e dolorosos
+c: 1 | Exsudato ou edema amigdaliano
+s: Idade
+o: 1 | 3–14 anos
+o: 0 | 15–44 anos
+o: -1 | ≥ 45 anos
+f: -1-1 | Risco baixo | 0 | Probabilidade de estreptococo 1–10%: sem teste nem antibiótico.
+f: 2-3 | Risco intermediário | 2 | Probabilidade 11–35%: teste rápido/cultura; tratar se positivo.
+f: 4-5 | Risco alto | 3 | Probabilidade 51–53%: teste rápido; tratamento empírico aceitável se teste indisponível.
+def: Escore de −1 a 5 que estima a probabilidade de faringite por Streptococcus do grupo A.
+quando: Dor de garganta aguda em crianças ≥ 3 anos e adultos.
+porque: Reduz prescrição desnecessária de antibióticos.
+interp: ≥ 4 alta probabilidade; ≤ 1 baixa.
+lim: Em locais sem teste rápido, a decisão é clínica; atenção a mononucleose (evitar amoxicilina).
+prox: Tratar estreptococo com amoxicilina 10 dias ou penicilina benzatina dose única.
+ref: McIsaac WJ et al. CMAJ 1998;158:75-83.

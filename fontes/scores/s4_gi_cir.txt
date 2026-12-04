@@ -1,0 +1,222 @@
+## Child-Pugh
+id: childpugh
+esp: Gastroenterologia
+sub: Gravidade da cirrose hepática
+s: Bilirrubina total
+o: 1 | < 2 mg/dL
+o: 2 | 2–3 mg/dL
+o: 3 | > 3 mg/dL
+s: Albumina
+o: 1 | > 3,5 g/dL
+o: 2 | 2,8–3,5 g/dL
+o: 3 | < 2,8 g/dL
+s: INR
+o: 1 | < 1,7
+o: 2 | 1,7–2,3
+o: 3 | > 2,3
+s: Ascite
+o: 1 | Ausente
+o: 2 | Leve (controlada com diurético)
+o: 3 | Moderada a grave (refratária)
+s: Encefalopatia hepática
+o: 1 | Ausente
+o: 2 | Graus I–II (ou controlada com medicação)
+o: 3 | Graus III–IV (ou refratária)
+f: 5-6 | Classe A | 0 | Doença compensada: sobrevida em 1 ano ~100%, em 2 anos ~85%.
+f: 7-9 | Classe B | 2 | Comprometimento significativo: sobrevida em 1 ano ~80%, em 2 anos ~60%.
+f: 10-15 | Classe C | 3 | Doença descompensada: sobrevida em 1 ano ~45%, em 2 anos ~35%. Avaliar transplante.
+def: Escore de 5 a 15 pontos que classifica a reserva funcional hepática na cirrose.
+quando: Todo paciente com cirrose, no diagnóstico e no seguimento; antes de cirurgias e para ajustar doses de medicamentos.
+porque: Prognóstico simples à beira do leito; usado em bulas para ajuste de dose e para indicar risco cirúrgico.
+interp: A (5–6), B (7–9), C (10–15). Mortalidade cirúrgica abdominal aproximada: A 10%, B 30%, C 80%.
+lim: Ascite e encefalopatia são subjetivas; não considera função renal. Para lista de transplante usar MELD-Na (disponível em Calculadoras).
+prox: Rastreio de varizes e de carcinoma hepatocelular (USG a cada 6 meses), vacinação, encaminhar para transplante se MELD ≥ 15 ou descompensação.
+ref: Pugh RN et al. Br J Surg 1973;60:646-9.
+
+## Glasgow-Blatchford — hemorragia digestiva alta
+id: blatchford
+esp: Gastroenterologia
+sub: Necessidade de intervenção na HDA (pré-endoscopia)
+s: Ureia (mg/dL)
+o: 0 | < 39
+o: 2 | 39–47
+o: 3 | 48–59
+o: 4 | 60–149
+o: 6 | ≥ 150
+s: Hemoglobina (g/dL)
+o: 0 | Homem ≥ 13 · mulher ≥ 12
+o: 1 | Homem 12–12,9 · mulher 10–11,9
+o: 3 | Homem 10–11,9
+o: 6 | < 10 (ambos os sexos)
+s: PAS (mmHg)
+o: 0 | ≥ 110
+o: 1 | 100–109
+o: 2 | 90–99
+o: 3 | < 90
+c: 1 | Frequência cardíaca ≥ 100 bpm
+c: 1 | Melena
+c: 2 | Síncope
+c: 2 | Doença hepática
+c: 2 | Insuficiência cardíaca
+f: 0-1 | Muito baixo risco | 0 | Considerar alta com endoscopia ambulatorial (GBS ≤ 1).
+f: 2-7 | Risco moderado | 2 | Internação e endoscopia em até 24 h.
+f: 8-23 | Alto risco | 3 | Alta chance de transfusão/intervenção: ressuscitação e endoscopia precoce.
+def: Escore de 0 a 23 que estima a necessidade de transfusão, endoscopia terapêutica ou cirurgia na HDA.
+quando: Na admissão, antes da endoscopia.
+porque: Melhor escore para identificar pacientes de muito baixo risco que podem ser manejados ambulatorialmente.
+interp: 0–1 = muito baixo risco. Valores maiores indicam maior necessidade de intervenção.
+lim: Não estima mortalidade tão bem quanto AIMS65/Rockall completo.
+prox: IBP IV, transfusão restritiva (Hb alvo 7–8 g/dL), terlipressina + antibiótico se suspeita de varizes, endoscopia em 24 h (12 h se instável).
+ref: Blatchford O et al. Lancet 2000;356:1318-21.
+ref: Laine L et al. ACG Guideline: Upper GI Bleeding. Am J Gastroenterol 2021.
+
+## AIMS65 — hemorragia digestiva alta
+id: aims65
+esp: Gastroenterologia
+sub: Mortalidade hospitalar na HDA
+c: 1 | Albumina < 3,0 g/dL
+c: 1 | INR > 1,5
+c: 1 | Alteração do estado mental (Glasgow < 14)
+c: 1 | PAS ≤ 90 mmHg
+c: 1 | Idade ≥ 65 anos
+f: 0-1 | Risco baixo | 0 | Mortalidade ~0,3–1,2%.
+f: 2-2 | Risco intermediário | 2 | Mortalidade ~5%.
+f: 3-5 | Risco alto | 3 | Mortalidade 10–25%: considerar UTI.
+def: Escore de 0 a 5 que estima a mortalidade hospitalar na hemorragia digestiva alta.
+quando: Na admissão de pacientes com HDA.
+porque: Simples, com dados disponíveis na emergência.
+interp: ≥ 2 = alto risco de mortalidade.
+lim: Pior para prever necessidade de intervenção (usar Glasgow-Blatchford).
+prox: Estabilização, IBP, endoscopia precoce.
+ref: Saltzman JR et al. Gastrointest Endosc 2011;74:1215-24.
+
+## BISAP — pancreatite aguda
+id: bisap
+esp: Gastroenterologia
+sub: Mortalidade na pancreatite aguda (primeiras 24 h)
+c: 1 | Ureia > 53 mg/dL (BUN > 25)
+c: 1 | Alteração do estado mental (Glasgow < 15)
+c: 1 | SIRS (≥ 2 critérios)
+c: 1 | Idade > 60 anos
+c: 1 | Derrame pleural na imagem
+f: 0-2 | Risco baixo | 0 | Mortalidade < 2%.
+f: 3-5 | Risco alto | 3 | Mortalidade 5–20%: monitorização intensiva.
+def: Escore de 0 a 5 calculado nas primeiras 24 h da pancreatite aguda.
+quando: Na admissão do paciente com pancreatite aguda.
+porque: Mais simples que Ranson e APACHE II, com acurácia semelhante.
+interp: ≥ 3 associa-se a falência orgânica e necrose.
+lim: Gravidade real é definida pela classificação de Atlanta (falência orgânica > 48 h).
+prox: Hidratação com Ringer lactato moderada (evitar excesso), analgesia, dieta oral precoce, investigar causa (USG, triglicerídeos, cálcio).
+ref: Wu BU et al. Gut 2008;57:1698-703.
+ref: Tenner S et al. ACG Guideline: Acute Pancreatitis. Am J Gastroenterol 2024.
+
+## Ranson — pancreatite aguda
+id: ranson
+esp: Gastroenterologia
+sub: Gravidade da pancreatite (não biliar), admissão e 48 h
+c: 1 | Admissão: idade > 55 anos
+c: 1 | Admissão: leucócitos > 16.000/mm³
+c: 1 | Admissão: glicemia > 200 mg/dL
+c: 1 | Admissão: LDH > 350 U/L
+c: 1 | Admissão: TGO > 250 U/L
+c: 1 | 48 h: queda do hematócrito > 10%
+c: 1 | 48 h: aumento da ureia > 10 mg/dL (BUN > 5)
+c: 1 | 48 h: cálcio < 8 mg/dL
+c: 1 | 48 h: PaO₂ < 60 mmHg
+c: 1 | 48 h: déficit de bases > 4 mEq/L
+c: 1 | 48 h: sequestro de líquidos > 6 L
+f: 0-2 | Pancreatite leve | 0 | Mortalidade ~0–3%.
+f: 3-4 | Pancreatite grave | 2 | Mortalidade ~15%.
+f: 5-6 | Pancreatite grave | 3 | Mortalidade ~40%.
+f: 7-11 | Pancreatite muito grave | 3 | Mortalidade ~100%.
+def: 11 critérios (5 na admissão e 6 em 48 h) que estimam a gravidade da pancreatite aguda.
+quando: Pancreatite aguda, completando a avaliação após 48 h.
+porque: Escore clássico, ainda citado em provas e protocolos.
+interp: ≥ 3 = pancreatite grave.
+lim: Só completo após 48 h; critérios originais são para pancreatite alcoólica (a versão biliar tem cortes diferentes).
+prox: Considerar UTI, TC com contraste após 72 h se piora ou dúvida diagnóstica.
+ref: Ranson JH et al. Surg Gynecol Obstet 1974;139:69-81.
+
+## Escore de Alvarado — apendicite
+id: alvarado
+esp: Cirurgia e perioperatório
+sub: Probabilidade de apendicite aguda
+c: 1 | Dor migratória para fossa ilíaca direita
+c: 1 | Anorexia
+c: 1 | Náuseas ou vômitos
+c: 2 | Dor à palpação em fossa ilíaca direita
+c: 1 | Descompressão brusca dolorosa (Blumberg)
+c: 1 | Temperatura ≥ 37,3 °C
+c: 2 | Leucocitose > 10.000/mm³
+c: 1 | Desvio à esquerda (neutrófilos > 75%)
+f: 0-4 | Apendicite improvável | 0 | Considerar outros diagnósticos; observação/alta com retorno.
+f: 5-6 | Apendicite possível | 2 | Imagem (USG ou TC) e observação.
+f: 7-8 | Apendicite provável | 3 | Avaliação cirúrgica.
+f: 9-10 | Apendicite muito provável | 3 | Cirurgia indicada.
+def: Escore de 0 a 10 (MANTRELS) para apendicite aguda.
+quando: Dor abdominal em fossa ilíaca direita.
+porque: Escore ≤ 4 tem alto valor preditivo negativo, reduzindo tomografias.
+interp: ≤ 4 improvável; 5–6 possível; ≥ 7 provável.
+lim: Menor acurácia em mulheres em idade fértil, idosos e crianças (usar PAS pediátrico).
+prox: Escores intermediários: USG (crianças, gestantes) ou TC.
+ref: Alvarado A. Ann Emerg Med 1986;15:557-64.
+
+## Classificação ASA
+id: asa
+esp: Cirurgia e perioperatório
+sub: Estado físico pré-anestésico
+s: Condição do paciente
+o: 1 | ASA I — saudável, não fumante, sem ou com mínimo uso de álcool
+o: 2 | ASA II — doença sistêmica leve (HAS/DM controlados, tabagista, gestante, IMC 30–40)
+o: 3 | ASA III — doença sistêmica grave (DM/HAS mal controlados, DPOC, IMC ≥ 40, diálise, IAM > 3 meses)
+o: 4 | ASA IV — doença sistêmica grave, ameaça constante à vida (IAM/AVC < 3 meses, sepse, IC grave)
+o: 5 | ASA V — moribundo, não sobrevive sem a operação (aneurisma roto, trauma maciço)
+o: 6 | ASA VI — morte encefálica, doador de órgãos
+f: 1-2 | ASA I–II | 0 | Baixo risco anestésico.
+f: 3-3 | ASA III | 2 | Risco aumentado: otimizar comorbidades.
+f: 4-5 | ASA IV–V | 3 | Alto risco: discutir benefício, UTI pós-operatória.
+f: 6-6 | ASA VI | 3 | Doador de órgãos.
+def: Classificação do estado físico do paciente antes da anestesia (acrescentar "E" se emergência).
+quando: Toda avaliação pré-anestésica.
+porque: Linguagem universal de risco anestésico; associa-se a morbimortalidade perioperatória.
+interp: Quanto maior a classe, maior o risco.
+lim: Subjetiva; não considera o porte da cirurgia.
+prox: Combinar com Lee/RCRI, capacidade funcional e avaliação de via aérea.
+ref: American Society of Anesthesiologists. ASA Physical Status Classification System, 2020.
+
+## Caprini — tromboprofilaxia cirúrgica (simplificado)
+id: caprini
+esp: Cirurgia e perioperatório
+sub: Risco de TEV em pacientes cirúrgicos
+s: Idade
+o: 0 | ≤ 40 anos
+o: 1 | 41–60 anos
+o: 2 | 61–74 anos
+o: 3 | ≥ 75 anos
+s: Tipo de cirurgia
+o: 0 | Nenhuma / procedimento ambulatorial sem anestesia geral
+o: 1 | Cirurgia menor
+o: 2 | Cirurgia maior (> 45 min), laparoscópica > 45 min ou artroscópica
+o: 5 | Artroplastia eletiva de quadril/joelho
+c: 1 | IMC > 25 kg/m²
+c: 1 | Edema de membros inferiores ou varizes
+c: 1 | Gestação, puerpério ou uso de estrogênio
+c: 1 | Sepse, pneumonia, DPOC ou IAM/IC recente
+c: 1 | Paciente clínico acamado
+c: 2 | Câncer (atual ou prévio)
+c: 2 | Imobilização gessada ou acesso venoso central
+c: 3 | TEV prévio ou história familiar de TEV
+c: 3 | Trombofilia conhecida
+c: 5 | Fratura de quadril, pelve ou perna, AVC ou trauma raquimedular (< 1 mês)
+f: 0-0 | Risco muito baixo | 0 | Deambulação precoce.
+f: 1-2 | Risco baixo | 0 | Profilaxia mecânica (compressão pneumática).
+f: 3-4 | Risco moderado | 2 | HBPM ou heparina, ou mecânica se risco de sangramento.
+f: 5-40 | Risco alto | 3 | HBPM/heparina + profilaxia mecânica; considerar profilaxia estendida (4 semanas) em cirurgia oncológica abdominal/pélvica.
+def: Modelo de avaliação de risco de tromboembolismo venoso em pacientes cirúrgicos (versão resumida dos principais fatores).
+quando: Pré-operatório de cirurgias gerais, ginecológicas, urológicas e plásticas.
+porque: Recomendado pelo ACCP para indicar profilaxia em cirurgia não ortopédica.
+interp: 0 muito baixo; 1–2 baixo; 3–4 moderado; ≥ 5 alto.
+lim: Esta versão reúne os itens de maior peso; o Caprini completo tem cerca de 40 itens. Sempre avaliar o risco de sangramento.
+prox: Enoxaparina 40 mg SC 1x/dia (iniciar 12 h antes ou 6–12 h depois da cirurgia) ou heparina 5.000 UI SC 8/8 h.
+ref: Caprini JA. Dis Mon 2005;51:70-8.
+ref: Gould MK et al. Chest 2012;141(2 Suppl):e227S-77S.

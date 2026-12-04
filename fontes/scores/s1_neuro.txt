@@ -1,0 +1,364 @@
+## Escala de coma de Glasgow
+id: glasgow
+esp: Neurologia
+sub: Nível de consciência (coma e TCE)
+s: Abertura ocular
+o: 4 | Espontânea
+o: 3 | Ao estímulo sonoro (voz)
+o: 2 | Ao estímulo de pressão (dor)
+o: 1 | Ausente
+s: Resposta verbal
+o: 5 | Orientada
+o: 4 | Confusa
+o: 3 | Palavras inapropriadas
+o: 2 | Sons incompreensíveis
+o: 1 | Ausente
+s: Resposta motora
+o: 6 | Obedece a comandos
+o: 5 | Localiza o estímulo
+o: 4 | Flexão normal (retirada)
+o: 3 | Flexão anormal (decorticação)
+o: 2 | Extensão anormal (descerebração)
+o: 1 | Ausente
+f: 13-15 | TCE leve | 0 | Consciência preservada ou pouco alterada.
+f: 9-12 | TCE moderado | 2 | Rebaixamento moderado: observação rigorosa e TC de crânio.
+f: 3-8 | TCE grave / coma | 3 | Via aérea definitiva geralmente indicada (Glasgow ≤ 8).
+def: Escala de 3 a 15 pontos que mede o nível de consciência pela melhor resposta ocular, verbal e motora. Atualizada em 2014 (estímulo de pressão, termos "ao som") e complementada pela reatividade pupilar (Glasgow-P).
+quando: Trauma cranioencefálico, rebaixamento do nível de consciência de qualquer causa, monitorização neurológica seriada na emergência e na UTI.
+porque: Linguagem comum entre equipes, classifica a gravidade do TCE, orienta a proteção de via aérea e tem valor prognóstico quando feita de forma seriada.
+interp: 13–15 leve, 9–12 moderado, ≤ 8 grave. Registrar os componentes separadamente (ex.: O2V3M5 = 10), pois o motor é o que mais prediz o prognóstico. Queda de ≥ 2 pontos é sinal de deterioração.
+lim: Não avaliável em paciente intubado (registrar "VT"), com edema palpebral, afasia, surdez ou sob sedação/intoxicação. Avaliar após correção de hipóxia, hipotensão e hipoglicemia. Estímulo deve ser de pressão no leito ungueal, trapézio ou supraorbital.
+prox: Glasgow ≤ 8: intubação orotraqueal. TCE moderado/grave: TC de crânio, neurocirurgia, evitar hipotensão (PAS ≥ 110) e hipóxia. Registrar pupilas: Glasgow-P = Glasgow − (0 a 2 pupilas não reativas).
+ref: Teasdale G, Jennett B. Lancet 1974;2:81-4.
+ref: Teasdale G et al. The Glasgow Coma Scale at 40 years. Lancet Neurol 2014;13:844-54.
+ref: Brennan PM et al. Glasgow Coma Scale-Pupils. J Neurosurg 2018;128:1612-20.
+
+## NIHSS — escala de AVC do NIH
+id: nihss
+esp: Neurologia
+sub: Gravidade do AVC isquêmico agudo
+s: 1a. Nível de consciência
+o: 0 | Alerta
+o: 1 | Sonolento, desperta com estímulo leve
+o: 2 | Obnubilado, precisa de estímulo repetido/doloroso
+o: 3 | Coma, só respostas reflexas
+s: 1b. Perguntas (mês e idade)
+o: 0 | Responde ambas corretamente
+o: 1 | Responde uma corretamente
+o: 2 | Nenhuma correta
+s: 1c. Comandos (abrir/fechar olhos, apertar a mão)
+o: 0 | Realiza ambos
+o: 1 | Realiza um
+o: 2 | Nenhum
+s: 2. Olhar conjugado
+o: 0 | Normal
+o: 1 | Paralisia parcial do olhar
+o: 2 | Desvio forçado
+s: 3. Campos visuais
+o: 0 | Sem perda
+o: 1 | Hemianopsia parcial
+o: 2 | Hemianopsia completa
+o: 3 | Hemianopsia bilateral (cegueira)
+s: 4. Paralisia facial
+o: 0 | Normal
+o: 1 | Leve (apagamento do sulco nasolabial)
+o: 2 | Parcial (paralisia da face inferior)
+o: 3 | Completa (face superior e inferior)
+s: 5a. Motor — braço esquerdo
+o: 0 | Sem queda por 10 s
+o: 1 | Queda antes de 10 s, sem tocar a cama
+o: 2 | Algum esforço contra a gravidade
+o: 3 | Sem esforço contra a gravidade
+o: 4 | Nenhum movimento
+s: 5b. Motor — braço direito
+o: 0 | Sem queda por 10 s
+o: 1 | Queda antes de 10 s, sem tocar a cama
+o: 2 | Algum esforço contra a gravidade
+o: 3 | Sem esforço contra a gravidade
+o: 4 | Nenhum movimento
+s: 6a. Motor — perna esquerda
+o: 0 | Sem queda por 5 s
+o: 1 | Queda antes de 5 s, sem tocar a cama
+o: 2 | Algum esforço contra a gravidade
+o: 3 | Sem esforço contra a gravidade
+o: 4 | Nenhum movimento
+s: 6b. Motor — perna direita
+o: 0 | Sem queda por 5 s
+o: 1 | Queda antes de 5 s, sem tocar a cama
+o: 2 | Algum esforço contra a gravidade
+o: 3 | Sem esforço contra a gravidade
+o: 4 | Nenhum movimento
+s: 7. Ataxia de membros
+o: 0 | Ausente
+o: 1 | Em um membro
+o: 2 | Em dois membros
+s: 8. Sensibilidade
+o: 0 | Normal
+o: 1 | Perda leve a moderada
+o: 2 | Perda grave ou total
+s: 9. Linguagem
+o: 0 | Normal
+o: 1 | Afasia leve a moderada
+o: 2 | Afasia grave
+o: 3 | Mutismo ou afasia global
+s: 10. Disartria
+o: 0 | Normal
+o: 1 | Leve a moderada
+o: 2 | Grave (ininteligível) ou anartria
+s: 11. Extinção / negligência
+o: 0 | Ausente
+o: 1 | Em uma modalidade sensorial
+o: 2 | Profunda ou em mais de uma modalidade
+f: 0-0 | Sem déficit | 0 | Exame neurológico normal pela escala.
+f: 1-4 | AVC leve | 1 | Avaliar trombólise se déficit incapacitante.
+f: 5-15 | AVC moderado | 2 | Candidato a trombólise se dentro da janela; investigar oclusão de grande vaso se ≥ 6.
+f: 16-20 | AVC moderado a grave | 3 | Alta probabilidade de oclusão de grande vaso: angio-TC e trombectomia.
+f: 21-42 | AVC grave | 3 | Alto risco de transformação hemorrágica e de morte.
+def: Escala de 0 a 42 pontos, com 15 itens, que quantifica o déficit neurológico no AVC agudo.
+quando: Todo paciente com suspeita de AVC na chegada, antes e depois da trombólise/trombectomia e na evolução (24 h e alta).
+porque: Padroniza a gravidade, ajuda a indicar trombólise e trombectomia (NIHSS ≥ 6 sugere oclusão de grande vaso) e prediz o desfecho funcional.
+interp: 0 sem déficit; 1–4 leve; 5–15 moderado; 16–20 moderado a grave; > 20 grave. Piora ≥ 4 pontos após trombólise: suspeitar de transformação hemorrágica (TC imediata).
+lim: Subestima AVC de circulação posterior (vertigem, ataxia de marcha, disfagia não são pontuados) e valoriza mais o hemisfério esquerdo (linguagem). Pontuar o que o paciente faz, não o que se acha que ele faria.
+prox: Glicemia capilar, TC de crânio sem contraste em até 20 min, angio-TC se NIHSS ≥ 6. Alteplase até 4,5 h (tenecteplase como alternativa) e trombectomia até 6–24 h conforme imagem.
+ref: Brott T et al. Stroke 1989;20:864-70.
+ref: Powers WJ et al. Guidelines for the Early Management of Acute Ischemic Stroke. Stroke 2019.
+ref: Ministério da Saúde. Linha de Cuidado do AVC no adulto, 2020.
+
+## ABCD² — risco de AVC após AIT
+id: abcd2
+esp: Neurologia
+sub: Risco de AVC nos 2 dias após ataque isquêmico transitório
+s: Idade
+o: 0 | < 60 anos
+o: 1 | ≥ 60 anos
+s: Pressão arterial na avaliação
+o: 0 | < 140/90 mmHg
+o: 1 | PAS ≥ 140 ou PAD ≥ 90 mmHg
+s: Clínica
+o: 0 | Outros sintomas
+o: 1 | Distúrbio da fala sem fraqueza
+o: 2 | Fraqueza unilateral
+s: Duração dos sintomas
+o: 0 | < 10 minutos
+o: 1 | 10–59 minutos
+o: 2 | ≥ 60 minutos
+c: 1 | Diabetes
+f: 0-3 | Baixo risco | 0 | Risco de AVC em 2 dias ≈ 1%.
+f: 4-5 | Risco moderado | 2 | Risco de AVC em 2 dias ≈ 4%.
+f: 6-7 | Alto risco | 3 | Risco de AVC em 2 dias ≈ 8%.
+def: Escore de 0 a 7 que estima o risco precoce de AVC após um AIT.
+quando: Paciente com déficit neurológico focal transitório que regrediu completamente.
+porque: Ajuda a priorizar investigação e internação, especialmente onde não há acesso imediato a imagem vascular.
+interp: 0–3 baixo, 4–5 moderado, 6–7 alto risco. Diretrizes atuais recomendam investigar todos os AITs em até 24 h, independentemente do escore.
+lim: Sensibilidade limitada: escore baixo não exclui fibrilação atrial ou estenose carotídea grave, que mudam a conduta. Não substitui a avaliação neurológica.
+prox: Imagem cerebral (RM com difusão ideal), angio-TC ou Doppler de carótidas, ECG/Holter. Iniciar antiagregação (dupla com AAS + clopidogrel por 21 dias se ABCD² ≥ 4), estatina e controle de fatores de risco.
+ref: Johnston SC et al. Lancet 2007;369:283-92.
+ref: Kleindorfer DO et al. AHA/ASA Secondary Prevention Guideline. Stroke 2021.
+
+## ICH Score — hemorragia intracerebral
+id: ich
+esp: Neurologia
+sub: Mortalidade em 30 dias na hemorragia intraparenquimatosa
+s: Glasgow
+o: 0 | 13–15
+o: 1 | 5–12
+o: 2 | 3–4
+s: Volume do hematoma (ABC/2)
+o: 0 | < 30 mL
+o: 1 | ≥ 30 mL
+s: Hemorragia intraventricular
+o: 0 | Não
+o: 1 | Sim
+s: Origem infratentorial
+o: 0 | Não
+o: 1 | Sim
+s: Idade
+o: 0 | < 80 anos
+o: 1 | ≥ 80 anos
+f: 0-0 | Mortalidade ~0% | 0 | Mortalidade em 30 dias muito baixa.
+f: 1-1 | Mortalidade ~13% | 1 | Risco baixo.
+f: 2-2 | Mortalidade ~26% | 2 | Risco intermediário.
+f: 3-3 | Mortalidade ~72% | 3 | Risco alto.
+f: 4-4 | Mortalidade ~97% | 3 | Risco muito alto.
+f: 5-6 | Mortalidade ~100% | 3 | Prognóstico extremamente reservado.
+def: Escore de 0 a 6 que estima a mortalidade em 30 dias da hemorragia intracerebral espontânea.
+quando: Na admissão do paciente com hemorragia intraparenquimatosa à TC.
+porque: Padroniza a comunicação de gravidade e a estratificação em estudos.
+interp: Cada ponto aumenta muito a mortalidade. Volume pela fórmula ABC/2 (maiores diâmetros em cm × número de cortes × espessura ÷ 2).
+lim: Não deve ser usado isoladamente para limitar suporte: decisões precoces de não reanimar viram profecia autorrealizável. Recomenda-se tratamento pleno nas primeiras 24–48 h.
+prox: Controle pressórico (PAS 130–150 mmHg), reverter anticoagulação, neurocirurgia se hematoma cerebelar > 3 cm ou hidrocefalia, UTI neurológica.
+ref: Hemphill JC et al. Stroke 2001;32:891-7.
+ref: Greenberg SM et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022.
+
+## Hunt-Hess — hemorragia subaracnóidea
+id: hunthess
+esp: Neurologia
+sub: Gravidade clínica da HSA aneurismática
+s: Quadro clínico
+o: 1 | Assintomático ou cefaleia leve e leve rigidez de nuca
+o: 2 | Cefaleia moderada a grave, rigidez de nuca, sem déficit além de paralisia de nervo craniano
+o: 3 | Sonolência, confusão ou déficit focal leve
+o: 4 | Torpor, hemiparesia moderada a grave, rigidez de descerebração precoce
+o: 5 | Coma profundo, descerebração, aspecto moribundo
+f: 1-2 | Grau baixo | 1 | Bom prognóstico com tratamento precoce do aneurisma.
+f: 3-3 | Grau intermediário | 2 | Mortalidade intermediária.
+f: 4-5 | Grau alto | 3 | Alta mortalidade; UTI e avaliação neurocirúrgica.
+def: Classificação clínica de I a V da hemorragia subaracnóidea aneurismática.
+quando: Na admissão do paciente com HSA confirmada.
+porque: Prediz mortalidade e orienta o momento do tratamento do aneurisma.
+interp: Graus I–II têm bom prognóstico; IV–V, mortalidade elevada. A escala WFNS (baseada no Glasgow) é mais reprodutível.
+lim: Critérios subjetivos (cefaleia "leve", "moderada"); reclassificar após tratar hidrocefalia e convulsões.
+prox: Angio-TC, tratamento do aneurisma em 24–72 h (clipagem ou embolização), nimodipino 60 mg 4/4 h por 21 dias, PAS < 160 até o tratamento, vigiar vasoespasmo (dias 3–14).
+ref: Hunt WE, Hess RM. J Neurosurg 1968;28:14-20.
+ref: Hoh BL et al. 2023 AHA/ASA Guideline for aSAH. Stroke 2023.
+
+## Escala de Rankin modificada
+id: rankin
+esp: Neurologia
+sub: Grau de incapacidade após AVC
+s: Situação funcional
+o: 0 | Sem sintomas
+o: 1 | Sem incapacidade significativa: realiza todas as atividades habituais apesar dos sintomas
+o: 2 | Incapacidade leve: não realiza tudo o que fazia, mas cuida de si sem ajuda
+o: 3 | Incapacidade moderada: precisa de alguma ajuda, mas caminha sem assistência
+o: 4 | Incapacidade moderada a grave: não caminha nem cuida do corpo sem ajuda
+o: 5 | Incapacidade grave: acamado, incontinente, cuidados constantes
+o: 6 | Óbito
+f: 0-2 | Independente | 0 | Bom desfecho funcional (mRS 0–2).
+f: 3-3 | Dependência moderada | 2 | Precisa de alguma ajuda.
+f: 4-5 | Dependência grave | 3 | Dependente para atividades básicas.
+f: 6-6 | Óbito | 3 | —
+def: Escala de 0 a 6 que mede a incapacidade global após AVC.
+quando: Avaliar o estado prévio (pré-mórbido) e o desfecho em 90 dias após AVC.
+porque: Principal desfecho dos ensaios de AVC; o mRS prévio influencia a indicação de trombectomia (geralmente mRS 0–2).
+interp: 0–2 independência funcional; 3–5 dependência; 6 óbito.
+lim: Variabilidade entre avaliadores; usar entrevista estruturada.
+prox: Planejar reabilitação, cuidador e prevenção secundária.
+ref: van Swieten JC et al. Stroke 1988;19:604-7.
+
+## RASS — agitação e sedação de Richmond
+id: rass
+esp: Emergência e UTI
+sub: Nível de sedação e agitação no paciente crítico
+s: Comportamento observado
+o: 4 | Combativo: violento, perigo imediato para a equipe
+o: 3 | Muito agitado: puxa ou remove tubos e cateteres
+o: 2 | Agitado: movimentos sem propósito, briga com o ventilador
+o: 1 | Inquieto: ansioso, sem movimentos agressivos
+o: 0 | Alerta e calmo
+o: -1 | Sonolento: desperta e mantém contato visual > 10 s à voz
+o: -2 | Sedação leve: desperta com contato visual < 10 s à voz
+o: -3 | Sedação moderada: movimento ou abertura ocular à voz, sem contato visual
+o: -4 | Sedação profunda: sem resposta à voz, movimento ao estímulo físico
+o: -5 | Não desperta: sem resposta à voz nem ao estímulo físico
+f: 1-4 | Agitação | 2 | Avaliar dor, delirium e causas orgânicas antes de sedar.
+f: 0-0 | Alerta e calmo | 0 | Alvo habitual.
+f: -2--1 | Sedação leve | 0 | Alvo recomendado para a maioria dos pacientes em ventilação mecânica.
+f: -3--3 | Sedação moderada | 1 | Reavaliar a necessidade; despertar diário.
+f: -5--4 | Sedação profunda | 2 | Indicada apenas em SDRA grave com bloqueio neuromuscular, HIC, estado de mal.
+def: Escala de +4 a −5 que gradua agitação (positivos) e sedação (negativos).
+quando: Pacientes de UTI, especialmente em ventilação mecânica ou com sedativos, a cada turno.
+porque: Permite titular sedativos para um alvo (geralmente RASS 0 a −2), reduzindo tempo de ventilação e delirium. É pré-requisito do CAM-ICU (RASS ≥ −3).
+interp: Observar 30 s; se não alerta, chamar pelo nome; se sem resposta, estímulo físico.
+lim: Não avalia dor (usar CPOT/BPS) nem delirium.
+prox: Fora do alvo: ajustar analgesia primeiro (analgossedação), depois sedativos. RASS ≥ −3: aplicar CAM-ICU.
+ref: Sessler CN et al. Am J Respir Crit Care Med 2002;166:1338-44.
+ref: Devlin JW et al. PADIS Guidelines. Crit Care Med 2018.
+
+## CIWA-Ar — abstinência alcoólica
+id: ciwa
+esp: Emergência e UTI
+sub: Gravidade da síndrome de abstinência alcoólica
+s: Náuseas e vômitos
+o: 0 | Ausentes
+o: 1 | Náusea leve sem vômito
+o: 4 | Náusea intermitente com ânsia
+o: 7 | Náusea constante, vômitos frequentes
+s: Tremor (braços estendidos)
+o: 0 | Ausente
+o: 1 | Não visível, sentido na ponta dos dedos
+o: 4 | Moderado com braços estendidos
+o: 7 | Intenso, mesmo com braços relaxados
+s: Sudorese paroxística
+o: 0 | Ausente
+o: 1 | Palmas levemente úmidas
+o: 4 | Gotas de suor visíveis na testa
+o: 7 | Sudorese profusa
+s: Ansiedade
+o: 0 | Calmo
+o: 1 | Levemente ansioso
+o: 4 | Moderadamente ansioso, reservado
+o: 7 | Pânico, equivalente a delirium agudo
+s: Agitação
+o: 0 | Atividade normal
+o: 1 | Um pouco mais ativo que o normal
+o: 4 | Inquieto, mexe-se muito
+o: 7 | Anda de um lado para o outro ou se debate
+s: Alterações táteis (coceira, formigamento, insetos)
+o: 0 | Nenhuma
+o: 2 | Leves
+o: 4 | Alucinações táteis moderadas
+o: 7 | Alucinações contínuas
+s: Alterações auditivas
+o: 0 | Nenhuma
+o: 2 | Leves
+o: 4 | Alucinações moderadas
+o: 7 | Alucinações contínuas
+s: Alterações visuais (fotossensibilidade, visões)
+o: 0 | Nenhuma
+o: 2 | Leves
+o: 4 | Alucinações moderadas
+o: 7 | Alucinações contínuas
+s: Cefaleia / cabeça pesada
+o: 0 | Ausente
+o: 2 | Leve
+o: 4 | Moderada a intensa
+o: 7 | Extremamente intensa
+s: Orientação
+o: 0 | Orientado
+o: 1 | Incerto sobre a data
+o: 2 | Desorientado na data (≤ 2 dias)
+o: 3 | Desorientado na data (> 2 dias)
+o: 4 | Desorientado no lugar ou pessoa
+f: 0-9 | Abstinência leve | 0 | Sem necessidade de medicação; reavaliar a cada 4–8 h.
+f: 10-18 | Abstinência moderada | 2 | Benzodiazepínico (ex.: diazepam 10–20 mg) e reavaliar em 1 h.
+f: 19-67 | Abstinência grave | 3 | Alto risco de convulsão e delirium tremens: benzodiazepínico em doses repetidas, considerar UTI.
+def: Escala de 10 itens (0–67) que mede a intensidade da síndrome de abstinência alcoólica.
+quando: Pacientes com uso pesado de álcool internados ou em observação, nas primeiras 72 h de abstinência.
+porque: Permite tratamento guiado por sintomas, reduzindo a dose total de benzodiazepínicos e a duração do tratamento.
+interp: < 10 leve; 10–18 moderada; ≥ 19 grave. Medicar quando ≥ 10 (algumas referências ≥ 8) e repetir a escala de hora em hora até < 10.
+lim: Exige que o paciente se comunique; não usar em intubados ou com delirium já instalado. Sintomas podem vir de outras doenças (sepse, hipoglicemia, TCE).
+prox: Tiamina 100–300 mg IV antes de glicose, hidratação, magnésio e potássio. Delirium tremens: UTI, diazepam IV em bolus, considerar fenobarbital.
+ref: Sullivan JT et al. Br J Addict 1989;84:1353-7.
+ref: ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020.
+
+## CPOT — dor em paciente crítico
+id: cpot
+esp: Emergência e UTI
+sub: Dor em paciente que não se comunica
+s: Expressão facial
+o: 0 | Relaxada, neutra
+o: 1 | Tensa (testa franzida, sobrancelhas abaixadas)
+o: 2 | Careta (todos os anteriores + pálpebras fechadas com força)
+s: Movimentos corporais
+o: 0 | Ausência de movimentos ou posição normal
+o: 1 | Proteção (movimentos lentos, toca o local da dor)
+o: 2 | Inquietação (puxa o tubo, tenta sentar, agitado)
+s: Tensão muscular (flexão passiva dos braços)
+o: 0 | Relaxado
+o: 1 | Tenso, rígido
+o: 2 | Muito tenso ou rígido
+s: Adaptação ao ventilador (intubado) ou vocalização (extubado)
+o: 0 | Tolera o ventilador / fala em tom normal
+o: 1 | Tosse, mas tolera / suspira, geme
+o: 2 | Briga com o ventilador / chora, grita
+f: 0-2 | Dor improvável | 0 | Manter reavaliação periódica.
+f: 3-8 | Dor provável | 2 | Tratar a dor (analgesia) e reavaliar em 15–30 min.
+def: Ferramenta comportamental de 0 a 8 pontos para avaliar dor em pacientes críticos incapazes de relatá-la.
+quando: Pacientes intubados ou com rebaixamento que não conseguem usar escala numérica, em repouso e durante procedimentos (aspiração, mudança de decúbito).
+porque: A dor não tratada aumenta agitação, delirium e tempo de ventilação. Recomendada pelas diretrizes PADIS.
+interp: ≥ 3 indica dor significativa.
+lim: Menos válida em pacientes com bloqueio neuromuscular, tetraplegia ou lesão cerebral grave.
+prox: Analgesia primeiro (opioide IV, multimodal), depois avaliar sedação (RASS).
+ref: Gélinas C et al. Am J Crit Care 2006;15:420-7.
+ref: Devlin JW et al. PADIS Guidelines. Crit Care Med 2018.

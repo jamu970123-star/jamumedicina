@@ -1,7 +1,7 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.18.0';
-const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes','doses_ped'];
+const APP_VERSAO = '2.19.0';
+const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes','doses_ped','scores'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -150,6 +150,7 @@ function indiceBusca() {
   (DB.antimicrobianos.patogenos || []).forEach((x, i) => r.push({t: x.nome, s: 'Patógeno · ' + x.tipo, rota: '#/m/atb/pp/' + i}));
   (DB.procedimentos.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Procedimento', rota: '#/m/proced/' + i}));
   (DB.prescricoes?.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Prescrição · ' + x.grupo, rota: '#/m/prescricoes/' + i, extra: (x.cid || '') + ' prescricao receita'}));
+  (DB.scores?.itens || []).forEach(x => r.push({t: x.t, s: 'Score · ' + x.esp, rota: '#/m/scores/' + x.id, extra: x.sub + ' escore score'}));
   (DB.exames?.itens || []).forEach((x, i) => r.push({t: x.n, s: 'Exame · ' + x.s, rota: '#/m/exames/' + i, extra: (x.sin || '') + ' exame'}));
   (DB.cardiologia.itens || []).forEach((x, i) => r.push({t: x.titulo, s: 'Diretriz · ' + x.soc + ' · ' + x.data.slice(0, 4), rota: '#/m/cardio/' + i}));
   MODULOS.forEach(m => (m.subitens || []).forEach(s => r.push({t: s.t, s: m.nome, rota: s.rota})));
@@ -295,7 +296,7 @@ async function iniciar() {
   $('#btTema').onclick = () => { const o = Object.keys(TEMAS), t = o[(o.indexOf(temaAtual()) + 1) % 3]; cfg.set('tema', t); aplicarTema(); toast('Tema: ' + TEMAS[t]); if (location.hash === '#/ajustes') rotear(); };
   $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') location.hash = '#/buscar/' + encodeURIComponent(e.target.value); });
   $('#q').addEventListener('focus', () => { if (!location.hash.startsWith('#/buscar')) location.hash = '#/buscar'; setTimeout(() => $('#qBusca')?.focus(), 50); });
-  const ORDEM = ['especialidades','diagnapp','bulas','doses','hidro','infusoes','crescimento','gaso','atb','proced','noticias','interacoes','calc','prescricoes','exames','cid','cardio','precos','vacinas','checklists','notas'];
+  const ORDEM = ['especialidades','diagnapp','bulas','doses','hidro','infusoes','crescimento','gaso','atb','proced','noticias','interacoes','calc','scores','prescricoes','exames','cid','cardio','precos','vacinas','checklists','notas'];
   const iFc = MODULOS.findIndex(m => m.id === 'flashcards'); if (iFc >= 0) MODULOS.splice(iFc, 1);
   MODULOS.sort((a, b) => (ORDEM.indexOf(a.id) + 1 || 99) - (ORDEM.indexOf(b.id) + 1 || 99));
   await carregarBases();

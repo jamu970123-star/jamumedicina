@@ -19,6 +19,7 @@ const ICONES = {
   noticias: '<rect x="3" y="4" width="18" height="16" rx="2" class="d"/><path d="M7 8h10M7 12h10M7 16h6"/>',
   interacoes: '<circle cx="9" cy="12" r="6" class="d"/><circle cx="15" cy="12" r="6" class="d"/>',
   calc: '<rect x="5" y="2" width="14" height="20" rx="2" class="d"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18.5h.01M12 18.5h.01M16 18.5h.01"/>',
+  scores: '<path d="M3.5 16a8.5 8.5 0 0 1 17 0" class="d"/><path d="M3.5 16a8.5 8.5 0 0 1 17 0"/><path d="m12 16 4-5"/><circle cx="12" cy="16" r="1.6"/><path d="M3 20h18"/>',
   prescricoes: '<rect x="5" y="4" width="14" height="18" rx="2" class="d"/><path d="M9 2h6v4H9zM9 12h6M9 16h4"/>',
   exames: '<path d="M9 2h6M10 2v6l-5 9.5A2 2 0 0 0 6.8 20.5h10.4a2 2 0 0 0 1.8-3L14 8V2"/><path class="d" d="M7.5 14h9l2 3.5a2 2 0 0 1-1.8 3H6.8a2 2 0 0 1-1.8-3z" stroke="none"/><path d="M7.5 14h9"/>',
   cid: '<path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z" class="d"/><circle cx="7.5" cy="7.5" r="1.5"/>',
@@ -62,7 +63,7 @@ const CORES = {
   doses: ['#cff4fc', '#0e7490'], hidro: ['#d6effc', '#1f7fb8'], iot: ['#d3f3ee', '#178f80'], pcr: ['#fddcdc', '#d23b3b'],
   infusoes: ['#dce8fe', '#3667d6'], crescimento: ['#ebe1fd', '#7444d0'], gaso: ['#fcdde3', '#c62a4c'], atb: ['#dcf6dc', '#2f8f3a'],
   proced: ['#e4e9f0', '#4d5d73'], noticias: ['#d9edf9', '#2278ad'], interacoes: ['#f2e1fb', '#9440c4'], calc: ['#d4f1ec', '#1f8072'],
-  prescricoes: ['#dbe5fd', '#2f5bd0'], exames: ['#e9e0fc', '#6c3fcf'], cid: ['#e6eaef', '#52606f'], cardio: ['#fcdada', '#c62828'],
+  scores: ['#dbeefe', '#0b6aa2'], prescricoes: ['#dbe5fd', '#2f5bd0'], exames: ['#e9e0fc', '#6c3fcf'], cid: ['#e6eaef', '#52606f'], cardio: ['#fcdada', '#c62828'],
   precos: ['#d9f4df', '#25853f'], vacinas: ['#d2f2f7', '#1a8aa0'], checklists: ['#e1e2fb', '#4545c0'], notas: ['#fbf0c6', '#a77c0c']
 };
 const ico = n => ICONES[n] ? `<svg class="svgi" viewBox="0 0 24 24" aria-hidden="true">${ICONES[n]}</svg>` : '';

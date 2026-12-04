@@ -1,0 +1,247 @@
+## MASCC — neutropenia febril
+id: mascc
+esp: Infectologia
+sub: Identificar neutropenia febril de baixo risco
+s: Carga de sintomas da doença
+o: 5 | Nenhum sintoma ou sintomas leves
+o: 3 | Sintomas moderados
+o: 0 | Sintomas graves ou moribundo
+c: 5 | Sem hipotensão (PAS ≥ 90 mmHg)
+c: 4 | Sem DPOC
+c: 4 | Tumor sólido ou neoplasia hematológica sem infecção fúngica prévia
+c: 3 | Sem desidratação com necessidade de hidratação IV
+c: 3 | Paciente ambulatorial no início da febre
+c: 2 | Idade < 60 anos
+f: 0-20 | Alto risco | 3 | Internação com antibiótico IV de amplo espectro (cefepima, piperacilina-tazobactam).
+f: 21-26 | Baixo risco | 0 | Complicações < 5%: considerar tratamento oral ambulatorial (amoxicilina-clavulanato + ciprofloxacino) com seguimento próximo.
+def: Escore de 0 a 26 que identifica pacientes oncológicos com neutropenia febril de baixo risco de complicações.
+quando: Febre ≥ 38,3 °C (ou ≥ 38 °C por 1 h) com neutrófilos < 500/mm³ (ou < 1.000 com queda prevista).
+porque: Permite tratamento ambulatorial seguro em casos selecionados.
+interp: ≥ 21 = baixo risco.
+lim: Itens subjetivos ("carga de sintomas"); exige suporte para retorno rápido. Não validado em crianças.
+prox: Hemoculturas e antibiótico na 1ª hora para todos; reavaliação em 48–72 h.
+ref: Klastersky J et al. J Clin Oncol 2000;18:3038-51.
+ref: Taplitz RA et al. ASCO/IDSA Guideline. J Clin Oncol 2018.
+
+## LRINEC — fasciíte necrosante
+id: lrinec
+esp: Infectologia
+sub: Indicador laboratorial de fasciíte necrosante
+s: Proteína C reativa
+o: 0 | < 15 mg/dL (< 150 mg/L)
+o: 4 | ≥ 15 mg/dL (≥ 150 mg/L)
+s: Leucócitos (/mm³)
+o: 0 | < 15.000
+o: 1 | 15.000–25.000
+o: 2 | > 25.000
+s: Hemoglobina (g/dL)
+o: 0 | > 13,5
+o: 1 | 11–13,5
+o: 2 | < 11
+s: Sódio (mEq/L)
+o: 0 | ≥ 135
+o: 2 | < 135
+s: Creatinina (mg/dL)
+o: 0 | ≤ 1,6
+o: 2 | > 1,6
+s: Glicemia (mg/dL)
+o: 0 | ≤ 180
+o: 1 | > 180
+f: 0-5 | Risco baixo | 0 | Probabilidade < 50% (não exclui se clínica sugestiva).
+f: 6-7 | Risco intermediário | 2 | Probabilidade 50–75%: avaliação cirúrgica.
+f: 8-13 | Risco alto | 3 | Probabilidade > 75%: exploração cirúrgica urgente.
+def: Escore laboratorial de 0 a 13 que ajuda a diferenciar fasciíte necrosante de celulite grave.
+quando: Infecção de partes moles grave ou com dor desproporcional ao exame.
+porque: Ajuda a priorizar exploração cirúrgica.
+interp: ≥ 6 suspeito; ≥ 8 alto risco.
+lim: Sensibilidade baixa em estudos de validação: escore baixo NÃO exclui fasciíte. Diagnóstico é cirúrgico.
+prox: Sinais clínicos (dor intensa, crepitação, bolhas, necrose, choque): cirurgia imediata + antibiótico (carbapenêmico/pip-tazo + vancomicina + clindamicina).
+ref: Wong CH et al. Crit Care Med 2004;32:1535-41.
+
+## Escala clínica de desidratação (Gorelick/CDS)
+id: cds
+esp: Pediatria
+sub: Grau de desidratação em crianças com gastroenterite
+s: Aparência geral
+o: 0 | Normal
+o: 1 | Com sede, inquieta ou letárgica, mas irritável ao toque
+o: 2 | Sonolenta, flácida, fria, sudorética, pode estar comatosa
+s: Olhos
+o: 0 | Normais
+o: 1 | Levemente fundos
+o: 2 | Muito fundos
+s: Mucosas (língua)
+o: 0 | Úmidas
+o: 1 | Pegajosas
+o: 2 | Secas
+s: Lágrimas
+o: 0 | Presentes
+o: 1 | Diminuídas
+o: 2 | Ausentes
+f: 0-0 | Sem desidratação | 0 | Plano A: líquidos e SRO após cada evacuação em casa.
+f: 1-4 | Desidratação leve | 2 | Plano B: TRO na unidade, 50–100 mL/kg em 4 h.
+f: 5-8 | Desidratação moderada a grave | 3 | Plano C: hidratação venosa (fase rápida).
+def: Escala de 0 a 8 com 4 sinais clínicos para estimar desidratação.
+quando: Crianças de 1 mês a 5 anos com diarreia ou vômitos.
+porque: Mais objetiva que impressões isoladas; orienta o plano de hidratação.
+interp: 0 sem; 1–4 leve; 5–8 moderada/grave.
+lim: Validado em países de alta renda; complementar com tempo de enchimento capilar, peso e diurese (Planos A/B/C do MS).
+prox: Zinco 10–20 mg/dia por 10–14 dias; reavaliação após cada fase.
+ref: Friedman JN et al. J Pediatr 2004;145:201-7.
+ref: Ministério da Saúde. Manejo do paciente com diarreia, 2023.
+
+## Escala de coma de Glasgow pediátrica
+id: glasgowped
+esp: Pediatria
+sub: Nível de consciência em crianças < 2 anos (pré-verbais)
+s: Abertura ocular
+o: 4 | Espontânea
+o: 3 | Ao som
+o: 2 | À dor
+o: 1 | Ausente
+s: Resposta verbal
+o: 5 | Balbucia, sorri, segue objetos
+o: 4 | Choro irritado, mas consolável
+o: 3 | Choro à dor, inconsolável
+o: 2 | Gemidos à dor
+o: 1 | Ausente
+s: Resposta motora
+o: 6 | Movimentos espontâneos normais
+o: 5 | Retirada ao toque
+o: 4 | Retirada à dor
+o: 3 | Flexão anormal (decorticação)
+o: 2 | Extensão anormal (descerebração)
+o: 1 | Ausente
+f: 13-15 | Leve | 0 | Observação e reavaliação seriada.
+f: 9-12 | Moderado | 2 | TC de crânio e observação em ambiente hospitalar.
+f: 3-8 | Grave | 3 | Proteção de via aérea; neurocirurgia pediátrica.
+def: Adaptação da escala de Glasgow para crianças que ainda não falam.
+quando: TCE ou rebaixamento de consciência em lactentes e crianças pequenas.
+porque: A resposta verbal do adulto não se aplica a lactentes.
+interp: Mesmos cortes do adulto: ≤ 8 grave.
+lim: Choro por fome ou medo interfere; avaliar com os pais presentes.
+prox: TCE leve pediátrico: aplicar as regras PECARN para indicar TC.
+ref: Holmes JF et al. Acad Emerg Med 2005;12:814-9.
+
+## Escore pediátrico de apendicite (PAS)
+id: pas
+esp: Pediatria
+sub: Probabilidade de apendicite em crianças
+c: 2 | Dor em fossa ilíaca direita ao tossir, pular ou à percussão
+c: 1 | Anorexia
+c: 1 | Febre ≥ 38 °C
+c: 1 | Náuseas ou vômitos
+c: 2 | Dor à palpação em fossa ilíaca direita
+c: 1 | Leucocitose ≥ 10.000/mm³
+c: 1 | Neutrofilia (≥ 7.500/mm³)
+c: 1 | Migração da dor para a fossa ilíaca direita
+f: 0-3 | Baixo risco | 0 | Apendicite improvável: observação/alta com orientações.
+f: 4-6 | Risco intermediário | 2 | Ultrassonografia e avaliação cirúrgica.
+f: 7-10 | Alto risco | 3 | Avaliação cirúrgica (imagem conforme protocolo).
+def: Escore de 0 a 10 (Samuel) para apendicite em crianças de 3 a 18 anos.
+quando: Criança com dor abdominal sugestiva.
+porque: Reduz tomografias e cirurgias desnecessárias.
+interp: ≤ 3 baixo; 4–6 intermediário; ≥ 7 alto.
+lim: Menos acurado em menores de 4 anos.
+prox: USG é a imagem de escolha em crianças.
+ref: Samuel M. J Pediatr Surg 2002;37:877-81.
+
+## Mini-Cog — rastreio cognitivo
+id: minicog
+esp: Geriatria e enfermagem
+sub: Rastreamento rápido de demência
+s: Recordação de 3 palavras
+o: 0 | Nenhuma
+o: 1 | Uma palavra
+o: 2 | Duas palavras
+o: 3 | Três palavras
+s: Desenho do relógio (números e ponteiros em 11h10)
+o: 0 | Anormal
+o: 2 | Normal
+f: 0-2 | Rastreio positivo | 3 | Provável comprometimento cognitivo: avaliação completa (MEEM/MoCA, exames).
+f: 3-5 | Rastreio negativo | 0 | Comprometimento cognitivo improvável.
+def: Teste de 0 a 5 pontos combinando memória de 3 palavras e desenho do relógio.
+quando: Idosos com queixa de memória ou na avaliação geriátrica/pré-operatória.
+porque: Leva cerca de 3 minutos, pouco influenciado pela escolaridade.
+interp: ≤ 2 sugere demência (alguns usam ≤ 3).
+lim: Rastreio, não diagnóstico; avaliar delirium, depressão, déficit sensorial.
+prox: Exames para causas reversíveis (B12, TSH, sífilis, HIV, imagem).
+ref: Borson S et al. Int J Geriatr Psychiatry 2000;15:1021-7.
+
+## Índice de Katz — atividades básicas de vida diária
+id: katz
+esp: Geriatria e enfermagem
+sub: Independência funcional para AVDs
+c: 1 | Banho sem ajuda (ou ajuda em uma parte do corpo)
+c: 1 | Veste-se sem ajuda (exceto amarrar sapatos)
+c: 1 | Usa o banheiro sem ajuda
+c: 1 | Transfere-se da cama/cadeira sem ajuda
+c: 1 | Continente (controle de urina e fezes)
+c: 1 | Alimenta-se sem ajuda
+f: 6-6 | Independente | 0 | Independente para todas as AVDs.
+f: 3-5 | Dependência parcial | 2 | Precisa de ajuda em algumas atividades.
+f: 0-2 | Dependência importante | 3 | Dependente para a maioria das AVDs.
+def: Avalia 6 atividades básicas de vida diária (marcar as que o paciente faz sozinho).
+quando: Avaliação geriátrica, planejamento de alta, cuidados domiciliares.
+porque: Quantifica funcionalidade e prognóstico; orienta necessidade de cuidador.
+interp: 6 independente; 3–5 dependência parcial; ≤ 2 dependência importante.
+lim: Não avalia atividades instrumentais (usar Lawton).
+prox: Reabilitação, adaptação do domicílio, rede de apoio (Melhor em Casa).
+ref: Katz S et al. JAMA 1963;185:914-9.
+
+## Escala de Ramsay
+id: ramsay
+esp: Emergência e UTI
+sub: Nível de sedação
+s: Resposta do paciente
+o: 1 | Ansioso, agitado ou inquieto
+o: 2 | Cooperativo, orientado e tranquilo
+o: 3 | Responde apenas a comandos
+o: 4 | Dormindo, resposta rápida a toque glabelar ou som alto
+o: 5 | Dormindo, resposta lenta a toque glabelar ou som alto
+o: 6 | Sem resposta
+f: 1-1 | Sedação insuficiente | 2 | Avaliar dor e causas de agitação.
+f: 2-3 | Sedação leve/adequada | 0 | Alvo habitual em ventilação mecânica.
+f: 4-4 | Sedação moderada | 1 | Considerar reduzir sedativos.
+f: 5-6 | Sedação profunda | 2 | Justificar (HIC, SDRA grave) ou reduzir.
+def: Escala de 1 a 6 para sedação.
+quando: Pacientes sob sedação contínua.
+porque: Simples; ainda usada em muitas UTIs brasileiras.
+interp: Alvo habitual 2–3.
+lim: Não discrimina bem agitação (RASS é preferido).
+prox: Despertar diário, analgossedação.
+ref: Ramsay MA et al. Br Med J 1974;2:656-9.
+
+## Rockall completo — hemorragia digestiva alta
+id: rockall
+esp: Gastroenterologia
+sub: Mortalidade e ressangramento na HDA (pós-endoscopia)
+s: Idade
+o: 0 | < 60 anos
+o: 1 | 60–79 anos
+o: 2 | ≥ 80 anos
+s: Choque
+o: 0 | Sem choque (FC < 100, PAS ≥ 100)
+o: 1 | Taquicardia (FC ≥ 100, PAS ≥ 100)
+o: 2 | Hipotensão (PAS < 100)
+s: Comorbidades
+o: 0 | Nenhuma maior
+o: 2 | Insuficiência cardíaca, doença coronariana ou outra maior
+o: 3 | Insuficiência renal, hepática ou câncer disseminado
+s: Diagnóstico endoscópico
+o: 0 | Mallory-Weiss ou sem lesão e sem sinais de sangramento
+o: 1 | Outros diagnósticos
+o: 2 | Neoplasia do trato digestivo alto
+s: Estigmas de sangramento recente
+o: 0 | Nenhum ou apenas ponto escuro
+o: 2 | Sangue no TGI alto, coágulo aderido, vaso visível ou sangramento ativo
+f: 0-2 | Risco baixo | 0 | Mortalidade ~0–2%: alta precoce possível.
+f: 3-4 | Risco intermediário | 2 | Mortalidade ~5–10%.
+f: 5-11 | Risco alto | 3 | Mortalidade > 10–40%: monitorização intensiva.
+def: Escore de 0 a 11 que combina dados clínicos e endoscópicos.
+quando: Após a endoscopia na hemorragia digestiva alta.
+porque: Estima mortalidade e risco de ressangramento.
+interp: ≤ 2 baixo; ≥ 5 alto risco.
+lim: Requer endoscopia; para decisão pré-endoscópica usar Glasgow-Blatchford.
+prox: IBP em altas doses após hemostasia endoscópica de úlcera de alto risco; erradicação de H. pylori.
+ref: Rockall TA et al. Gut 1996;38:316-21.

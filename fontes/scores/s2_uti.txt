@@ -1,0 +1,360 @@
+## qSOFA — quick SOFA
+id: qsofa
+esp: Emergência e UTI
+sub: Triagem de risco de sepse em paciente com infecção
+c: 1 | Frequência respiratória ≥ 22 irpm
+c: 1 | Alteração do nível de consciência (Glasgow < 15)
+c: 1 | Pressão arterial sistólica ≤ 100 mmHg
+f: 0-1 | qSOFA negativo | 0 | Menor risco, mas não exclui sepse: reavaliar.
+f: 2-3 | qSOFA positivo | 3 | Risco elevado de morte/UTI: investigar disfunção orgânica (SOFA, lactato) e tratar sepse.
+def: Escore à beira do leito com 3 critérios clínicos que identifica pacientes com infecção sob maior risco de desfecho ruim.
+quando: Paciente com infecção suspeita ou confirmada fora da UTI (emergência, enfermaria).
+porque: Rápido, sem exames laboratoriais; ≥ 2 pontos associa-se a mortalidade hospitalar 3 a 14 vezes maior.
+interp: ≥ 2 = positivo. Não é critério diagnóstico de sepse (que exige aumento de ≥ 2 no SOFA).
+lim: Baixa sensibilidade: a Surviving Sepsis Campaign 2021 recomenda NÃO usar o qSOFA isolado como ferramenta de triagem, preferindo SIRS, NEWS ou MEWS.
+prox: Lactato, hemoculturas, antibiótico na 1ª hora se suspeita forte de sepse/choque, 30 mL/kg de cristaloide se hipotensão ou lactato ≥ 4.
+ref: Singer M et al. Sepsis-3. JAMA 2016;315:801-10.
+ref: Evans L et al. Surviving Sepsis Campaign 2021. Crit Care Med 2021.
+
+## SOFA — avaliação de falência orgânica sequencial
+id: sofa
+esp: Emergência e UTI
+sub: Disfunção orgânica na sepse e na UTI
+s: Respiratório — PaO₂/FiO₂ (mmHg)
+o: 0 | ≥ 400
+o: 1 | < 400
+o: 2 | < 300
+o: 3 | < 200 com suporte ventilatório
+o: 4 | < 100 com suporte ventilatório
+s: Coagulação — plaquetas (/mm³)
+o: 0 | ≥ 150.000
+o: 1 | < 150.000
+o: 2 | < 100.000
+o: 3 | < 50.000
+o: 4 | < 20.000
+s: Fígado — bilirrubina (mg/dL)
+o: 0 | < 1,2
+o: 1 | 1,2–1,9
+o: 2 | 2,0–5,9
+o: 3 | 6,0–11,9
+o: 4 | ≥ 12
+s: Cardiovascular
+o: 0 | PAM ≥ 70 mmHg
+o: 1 | PAM < 70 mmHg
+o: 2 | Dopamina ≤ 5 ou dobutamina (qualquer dose)
+o: 3 | Dopamina > 5, adrenalina ≤ 0,1 ou noradrenalina ≤ 0,1 mcg/kg/min
+o: 4 | Dopamina > 15, adrenalina > 0,1 ou noradrenalina > 0,1 mcg/kg/min
+s: Neurológico — Glasgow
+o: 0 | 15
+o: 1 | 13–14
+o: 2 | 10–12
+o: 3 | 6–9
+o: 4 | < 6
+s: Renal — creatinina (mg/dL) ou diurese
+o: 0 | < 1,2
+o: 1 | 1,2–1,9
+o: 2 | 2,0–3,4
+o: 3 | 3,5–4,9 ou diurese < 500 mL/dia
+o: 4 | ≥ 5,0 ou diurese < 200 mL/dia
+f: 0-1 | Sem disfunção relevante | 0 | Mortalidade hospitalar < 10%.
+f: 2-6 | Disfunção orgânica | 2 | Aumento ≥ 2 pontos em paciente com infecção = sepse.
+f: 7-9 | Disfunção moderada a grave | 2 | Mortalidade ~15–20%.
+f: 10-12 | Disfunção grave | 3 | Mortalidade ~40–50%.
+f: 13-24 | Falência múltipla | 3 | Mortalidade > 50–80%.
+def: Escore de 0 a 24 que quantifica a disfunção de 6 sistemas orgânicos.
+quando: Na admissão e a cada 24–48 h em pacientes críticos ou com suspeita de sepse.
+porque: Define sepse (Sepsis-3: infecção + aumento agudo ≥ 2 pontos), mede gravidade e acompanha a resposta ao tratamento.
+interp: Considerar basal 0 se sem disfunção prévia conhecida. Aumento do SOFA nas primeiras 48 h indica pior prognóstico; queda indica resposta.
+lim: Exige gasometria e exames; Glasgow difícil em sedados (usar o valor presumido antes da sedação). Choque séptico = vasopressor para PAM ≥ 65 + lactato > 2 apesar de volume.
+prox: Pacote da 1ª hora: lactato, hemoculturas, antibiótico de amplo espectro, cristaloide 30 mL/kg se hipotensão/lactato ≥ 4, noradrenalina se PAM < 65.
+ref: Vincent JL et al. Intensive Care Med 1996;22:707-10.
+ref: Singer M et al. Sepsis-3. JAMA 2016;315:801-10.
+
+## NEWS2 — National Early Warning Score
+id: news2
+esp: Emergência e UTI
+sub: Deterioração clínica na enfermaria e na triagem
+s: Frequência respiratória (irpm)
+o: 3 | ≤ 8
+o: 1 | 9–11
+o: 0 | 12–20
+o: 2 | 21–24
+o: 3 | ≥ 25
+s: SpO₂ (escala 1 — sem DPOC hipercápnico)
+o: 3 | ≤ 91%
+o: 2 | 92–93%
+o: 1 | 94–95%
+o: 0 | ≥ 96%
+s: Oxigênio suplementar
+o: 2 | Sim
+o: 0 | Ar ambiente
+s: Pressão arterial sistólica (mmHg)
+o: 3 | ≤ 90
+o: 2 | 91–100
+o: 1 | 101–110
+o: 0 | 111–219
+o: 3 | ≥ 220
+s: Frequência cardíaca (bpm)
+o: 3 | ≤ 40
+o: 1 | 41–50
+o: 0 | 51–90
+o: 1 | 91–110
+o: 2 | 111–130
+o: 3 | ≥ 131
+s: Consciência
+o: 0 | Alerta
+o: 3 | Confusão nova, responde à voz, à dor ou não responde
+s: Temperatura (°C)
+o: 3 | ≤ 35,0
+o: 1 | 35,1–36,0
+o: 0 | 36,1–38,0
+o: 1 | 38,1–39,0
+o: 2 | ≥ 39,1
+f: 0-0 | Risco baixo | 0 | Monitorar a cada 12 h.
+f: 1-4 | Risco baixo | 1 | Monitorar a cada 4–6 h; enfermagem avalia necessidade de mais frequência. Se algum parâmetro = 3: avaliação médica urgente.
+f: 5-6 | Risco médio | 2 | Avaliação médica urgente e monitorização a cada 1 h; considerar sepse.
+f: 7-20 | Risco alto | 3 | Avaliação de emergência por equipe de cuidados críticos; monitorização contínua.
+def: Escore de alerta precoce (0–20) baseado em 7 parâmetros fisiológicos.
+quando: Adultos não gestantes na triagem, enfermaria e pós-operatório, a cada aferição de sinais vitais.
+porque: Detecta deterioração clínica precocemente e padroniza a resposta da equipe; recomendado pela Surviving Sepsis Campaign como triagem (melhor que qSOFA).
+interp: 0–4 baixo; 3 em um único parâmetro exige avaliação urgente; 5–6 médio; ≥ 7 alto.
+lim: Não validado em gestantes (usar MEOWS) nem em crianças (PEWS). Na DPOC com alvo 88–92%, usar a escala 2 de SpO₂.
+prox: Escalonar conforme protocolo institucional; investigar sepse, hipovolemia, insuficiência respiratória.
+ref: Royal College of Physicians. NEWS2, 2017.
+ref: Evans L et al. Surviving Sepsis Campaign 2021.
+
+## SIRS — síndrome da resposta inflamatória sistêmica
+id: sirs
+esp: Emergência e UTI
+sub: Critérios de resposta inflamatória
+c: 1 | Temperatura > 38 °C ou < 36 °C
+c: 1 | Frequência cardíaca > 90 bpm
+c: 1 | Frequência respiratória > 20 irpm ou PaCO₂ < 32 mmHg
+c: 1 | Leucócitos > 12.000 ou < 4.000/mm³ ou > 10% bastões
+f: 0-1 | SIRS ausente | 0 | Menos de 2 critérios.
+f: 2-4 | SIRS presente | 2 | Com infecção suspeita: investigar sepse e disfunção orgânica.
+def: 4 critérios clínico-laboratoriais de resposta inflamatória; ≥ 2 define SIRS.
+quando: Triagem de sepse na emergência (protocolos institucionais, ILAS).
+porque: Alta sensibilidade para identificar pacientes infectados que precisam de investigação; ainda usado em protocolos gerenciados de sepse no Brasil.
+interp: ≥ 2 critérios + infecção suspeita = acionar protocolo de sepse (lactato, culturas, antibiótico).
+lim: Pouco específico (exercício, ansiedade, trauma, pancreatite). Sepsis-3 abandonou o SIRS na definição de sepse.
+prox: Avaliar disfunção orgânica: PA, lactato, creatinina, bilirrubina, plaquetas, consciência, SpO₂.
+ref: Bone RC et al. Chest 1992;101:1644-55.
+ref: Instituto Latino-Americano de Sepse (ILAS). Protocolo gerenciado de sepse, 2022.
+
+## APACHE II
+id: apache2
+esp: Emergência e UTI
+sub: Gravidade e mortalidade nas primeiras 24 h de UTI
+s: Temperatura retal (°C)
+o: 4 | ≥ 41 ou ≤ 29,9
+o: 3 | 39–40,9 ou 30–31,9
+o: 2 | 32–33,9
+o: 1 | 38,5–38,9 ou 34–35,9
+o: 0 | 36–38,4
+s: Pressão arterial média (mmHg)
+o: 4 | ≥ 160 ou ≤ 49
+o: 3 | 130–159
+o: 2 | 110–129 ou 50–69
+o: 0 | 70–109
+s: Frequência cardíaca (bpm)
+o: 4 | ≥ 180 ou ≤ 39
+o: 3 | 140–179 ou 40–54
+o: 2 | 110–139 ou 55–69
+o: 0 | 70–109
+s: Frequência respiratória (irpm)
+o: 4 | ≥ 50 ou ≤ 5
+o: 3 | 35–49
+o: 2 | 6–9
+o: 1 | 25–34 ou 10–11
+o: 0 | 12–24
+s: Oxigenação
+o: 4 | FiO₂ ≥ 0,5: A-aDO₂ ≥ 500 · ou FiO₂ < 0,5: PaO₂ < 55
+o: 3 | A-aDO₂ 350–499 · ou PaO₂ 55–60
+o: 2 | A-aDO₂ 200–349
+o: 1 | PaO₂ 61–70
+o: 0 | A-aDO₂ < 200 · ou PaO₂ > 70
+s: pH arterial
+o: 4 | ≥ 7,70 ou < 7,15
+o: 3 | 7,60–7,69 ou 7,15–7,24
+o: 2 | 7,25–7,32
+o: 1 | 7,50–7,59
+o: 0 | 7,33–7,49
+s: Sódio sérico (mEq/L)
+o: 4 | ≥ 180 ou ≤ 110
+o: 3 | 160–179 ou 111–119
+o: 2 | 155–159 ou 120–129
+o: 1 | 150–154
+o: 0 | 130–149
+s: Potássio sérico (mEq/L)
+o: 4 | ≥ 7 ou < 2,5
+o: 3 | 6–6,9
+o: 2 | 2,5–2,9
+o: 1 | 5,5–5,9 ou 3–3,4
+o: 0 | 3,5–5,4
+s: Creatinina (mg/dL) — dobrar os pontos se lesão renal aguda
+o: 8 | ≥ 3,5 com LRA
+o: 4 | ≥ 3,5 (crônica) ou 2–3,4 com LRA
+o: 3 | 2–3,4 (crônica)
+o: 4 | 1,5–1,9 com LRA
+o: 2 | 1,5–1,9 (crônica) ou < 0,6
+o: 0 | 0,6–1,4
+s: Hematócrito (%)
+o: 4 | ≥ 60 ou < 20
+o: 2 | 50–59,9 ou 20–29,9
+o: 1 | 46–49,9
+o: 0 | 30–45,9
+s: Leucócitos (× 1.000/mm³)
+o: 4 | ≥ 40 ou < 1
+o: 2 | 20–39,9 ou 1–2,9
+o: 1 | 15–19,9
+o: 0 | 3–14,9
+s: Glasgow
+o: 0 | 15
+o: 1 | 14
+o: 2 | 13
+o: 3 | 12
+o: 4 | 11
+o: 5 | 10
+o: 6 | 9
+o: 7 | 8
+o: 8 | 7
+o: 9 | 6
+o: 10 | 5
+o: 11 | 4
+o: 12 | 3
+s: Idade (anos)
+o: 0 | ≤ 44
+o: 2 | 45–54
+o: 3 | 55–64
+o: 5 | 65–74
+o: 6 | ≥ 75
+s: Doença crônica grave (cirrose, NYHA IV, DPOC grave, diálise, imunossupressão)
+o: 0 | Não
+o: 5 | Sim — clínico ou cirurgia de urgência
+o: 2 | Sim — pós-operatório de cirurgia eletiva
+f: 0-4 | Mortalidade ~4% | 0 | Gravidade baixa.
+f: 5-9 | Mortalidade ~8% | 1 | Gravidade leve.
+f: 10-14 | Mortalidade ~15% | 1 | Gravidade moderada.
+f: 15-19 | Mortalidade ~25% | 2 | Gravidade moderada a alta.
+f: 20-24 | Mortalidade ~40% | 3 | Gravidade alta.
+f: 25-29 | Mortalidade ~55% | 3 | Gravidade muito alta.
+f: 30-34 | Mortalidade ~75% | 3 | Gravidade extrema.
+f: 35-71 | Mortalidade ~85% | 3 | Gravidade extrema.
+def: Escore de 0 a 71 que combina 12 variáveis fisiológicas (piores valores nas primeiras 24 h de UTI), idade e doença crônica.
+quando: Pacientes adultos nas primeiras 24 h de internação na UTI.
+porque: Estima mortalidade hospitalar, compara gravidade entre UTIs e é usado em pesquisa e auditoria.
+interp: Quanto maior, maior a mortalidade prevista (valores aproximados; variam com o diagnóstico de admissão).
+lim: Não serve para decisões individuais de fim de vida. Calibração ruim em populações atuais; SAPS 3 é mais usado no Brasil. Usar sempre o pior valor das 24 h.
+prox: Usar como indicador de gravidade e qualidade, não para triagem individual.
+ref: Knaus WA et al. Crit Care Med 1985;13:818-29.
+
+## Escala de Braden — risco de lesão por pressão
+id: braden
+esp: Geriatria e enfermagem
+sub: Risco de lesão por pressão em adultos acamados
+s: Percepção sensorial
+o: 1 | Totalmente limitada
+o: 2 | Muito limitada
+o: 3 | Levemente limitada
+o: 4 | Nenhuma limitação
+s: Umidade
+o: 1 | Completamente molhada
+o: 2 | Muito molhada
+o: 3 | Ocasionalmente molhada
+o: 4 | Raramente molhada
+s: Atividade
+o: 1 | Acamado
+o: 2 | Confinado à cadeira
+o: 3 | Anda ocasionalmente
+o: 4 | Anda frequentemente
+s: Mobilidade
+o: 1 | Totalmente imóvel
+o: 2 | Bastante limitada
+o: 3 | Levemente limitada
+o: 4 | Não apresenta limitações
+s: Nutrição
+o: 1 | Muito pobre
+o: 2 | Provavelmente inadequada
+o: 3 | Adequada
+o: 4 | Excelente
+s: Fricção e cisalhamento
+o: 1 | Problema
+o: 2 | Problema em potencial
+o: 3 | Nenhum problema aparente
+f: 19-23 | Sem risco | 0 | Manter avaliação periódica.
+f: 15-18 | Risco leve | 1 | Mudança de decúbito, hidratação da pele, superfície adequada.
+f: 13-14 | Risco moderado | 2 | Mudança de decúbito a cada 2 h, colchão especial, nutrição.
+f: 10-12 | Risco alto | 3 | Medidas intensivas de prevenção.
+f: 6-9 | Risco muito alto | 3 | Medidas intensivas de prevenção e superfície de redistribuição de pressão.
+def: Escala de 6 a 23 pontos (menor = maior risco) para lesão por pressão.
+quando: Na admissão e diariamente em pacientes internados, acamados ou com mobilidade reduzida.
+porque: Recomendada pelo Protocolo de Prevenção de Lesão por Pressão do Ministério da Saúde/Anvisa (Programa Nacional de Segurança do Paciente).
+interp: ≤ 18 indica risco; ≤ 12 alto risco.
+lim: Não substitui a inspeção diária da pele; menor acurácia em UTI e pediatria (usar Braden Q).
+prox: Reposicionamento, proteção de proeminências ósseas, controle de umidade, nutrição e hidratação, colchão de redistribuição.
+ref: Bergstrom N et al. Nurs Res 1987;36:205-10.
+ref: Ministério da Saúde/Anvisa/Fiocruz. Protocolo para prevenção de úlcera por pressão, 2013.
+
+## Escala de Morse — risco de queda
+id: morse
+esp: Geriatria e enfermagem
+sub: Risco de queda em pacientes internados
+s: Histórico de quedas (últimos 3 meses)
+o: 0 | Não
+o: 25 | Sim
+s: Diagnóstico secundário
+o: 0 | Não
+o: 15 | Sim
+s: Auxílio na deambulação
+o: 0 | Nenhum, acamado ou auxiliado pela enfermagem
+o: 15 | Muletas, bengala ou andador
+o: 30 | Apoia-se nos móveis para andar
+s: Terapia endovenosa / dispositivo salinizado
+o: 0 | Não
+o: 20 | Sim
+s: Marcha
+o: 0 | Normal, sem deambulação ou acamado
+o: 10 | Fraca
+o: 20 | Comprometida, cambaleante
+s: Estado mental
+o: 0 | Orientado e consciente da própria capacidade
+o: 15 | Superestima a capacidade ou esquece limitações
+f: 0-24 | Risco baixo | 0 | Cuidados básicos de prevenção.
+f: 25-44 | Risco moderado | 2 | Medidas de prevenção padrão de quedas.
+f: 45-125 | Risco alto | 3 | Medidas intensivas: grades, acompanhante, campainha ao alcance, sinalização.
+def: Escala de 0 a 125 pontos que estima o risco de queda em pacientes hospitalizados.
+quando: Na admissão, transferências, mudança do quadro clínico e após quedas.
+porque: Faz parte do protocolo nacional de prevenção de quedas (PNSP/Anvisa).
+interp: 0–24 baixo; 25–44 moderado; ≥ 45 alto.
+lim: Pontos de corte podem ser ajustados por instituição; não considera medicamentos (sedativos, anti-hipertensivos).
+prox: Revisar medicamentos, iluminação, calçado, acompanhamento na deambulação, pulseira de risco.
+ref: Morse JM et al. Can J Aging 1989;8:366-77.
+ref: Ministério da Saúde/Anvisa. Protocolo de prevenção de quedas, 2013.
+
+## Escala Clínica de Fragilidade (CFS)
+id: cfs
+esp: Geriatria e enfermagem
+sub: Grau de fragilidade em idosos (Rockwood)
+s: Situação nas 2 semanas antes da doença atual
+o: 1 | Muito em forma: robusto, ativo, enérgico
+o: 2 | Em forma: sem doença ativa, menos em forma que o nível 1
+o: 3 | Gerenciando bem: problemas de saúde controlados, pouco ativo além da caminhada
+o: 4 | Vivendo com fragilidade muito leve: não depende, mas sintomas limitam atividades ("mais lento")
+o: 5 | Fragilidade leve: precisa de ajuda em atividades instrumentais (finanças, transporte, tarefas pesadas)
+o: 6 | Fragilidade moderada: ajuda em todas as atividades externas e em parte das básicas (banho)
+o: 7 | Fragilidade grave: totalmente dependente para cuidados pessoais, estável
+o: 8 | Fragilidade muito grave: totalmente dependente, próximo do fim da vida
+o: 9 | Doente terminal: expectativa de vida < 6 meses
+f: 1-3 | Não frágil | 0 | Robusto ou com doença controlada.
+f: 4-4 | Muito levemente frágil | 1 | Pré-fragilidade.
+f: 5-6 | Fragilidade leve a moderada | 2 | Maior risco de complicações e institucionalização.
+f: 7-9 | Fragilidade grave | 3 | Alto risco de morte; discutir objetivos de cuidado.
+def: Escala de julgamento clínico de 1 a 9 que classifica a fragilidade de pessoas idosas.
+quando: Idosos (≥ 65 anos) na admissão hospitalar, na UTI e antes de cirurgias.
+porque: Rápida, prediz mortalidade, tempo de internação e institucionalização; auxilia decisões compartilhadas sobre intensidade de cuidados.
+interp: Pontuar o estado basal (2 semanas antes), não o da doença aguda. ≥ 5 indica fragilidade.
+lim: Não validada para < 65 anos nem para incapacidades estáveis isoladas (ex.: paralisia cerebral).
+prox: CFS ≥ 5: avaliação geriátrica ampla, revisão de medicamentos, discussão de diretivas antecipadas.
+ref: Rockwood K et al. CMAJ 2005;173:489-95.
+ref: Rockwood K, Theou O. Clinical Frailty Scale version 2.0. Can Geriatr J 2020.
