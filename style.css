@@ -713,3 +713,4 @@ body:not(.claro) .ex-mats b,body:not(.claro) .ex-mats em,body:not(.claro) .ex-ca
 .sc-tab{width:100%;margin-top:10px;border-collapse:collapse;font-size:13.5px}.sc-tab td{padding:7px 4px;vertical-align:top}.sc-tab td:first-child{width:62px}
 .sc-tab td:first-child b{display:inline-block;color:#fff;border-radius:6px;padding:2px 7px;font-size:12.5px;white-space:nowrap}
 .sc-refs{padding-left:20px;font-size:14px;line-height:1.5}.sc-refs li{margin-bottom:8px}
+body:has(#scRes) #toast{bottom:auto;top:80px}
