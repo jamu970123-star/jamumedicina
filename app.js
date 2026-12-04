@@ -1,6 +1,6 @@
 /* JAMUMEDICINA – núcleo: dados, atualização, navegação, busca, favoritos, ajustes */
 'use strict';
-const APP_VERSAO = '2.19.0';
+const APP_VERSAO = '2.20.0';
 const DATASETS = ['medicamentos','interacoes','antimicrobianos','protocolos','procedimentos','flashcards','noticias','crescimento','anvisa_registros','anvisa_precos','cardiologia','diagnapp','prescricoes','exames','cid10','vacinas','checklists','diretrizes','doses_ped','scores'];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -289,7 +289,7 @@ function md(txt) {
 
 /* ---------- Início ---------- */
 async function iniciar() {
-  const ab = $('#abertura'); if (ab) setTimeout(() => { ab.classList.add('fim'); setTimeout(() => ab.remove(), 500); }, 2300);
+  const ab = $('#abertura'); if (ab) setTimeout(() => { ab.classList.add('fim'); setTimeout(() => ab.remove(), 500); }, 2900);
   aplicarTema();
   $$('.abas span[data-i]').forEach(s => s.innerHTML = ico(s.dataset.i));
   MODULOS.forEach(m => { if (CORES[m.id]) m.cor = CORES[m.id]; });

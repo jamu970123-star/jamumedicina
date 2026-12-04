@@ -61,22 +61,30 @@ td,th{padding:8px 6px;border-bottom:1px solid var(--bg3);text-align:left;vertica
 svg.curva{width:100%;height:auto;background:var(--bg2);border-radius:12px}
 .md p{margin:6px 0}.md ul,.md ol{padding-left:22px;margin:6px 0}
 .barra{height:8px;background:var(--bg3);border-radius:9px;overflow:hidden}.barra div{height:100%;background:var(--ac);width:0;transition:.2s}
-.logo{width:40px;height:40px;border-radius:11px;flex:none;box-shadow:var(--sh)}
+.logo{width:40px;height:40px;border-radius:11px;flex:none;box-shadow:0 1px 3px rgba(0,0,0,.18)}
 
-/* Animação de abertura */
-#abertura{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:var(--bg);transition:opacity .45s}
-#abertura.fim{opacity:0;pointer-events:none}
-.ab-ico{width:120px;height:120px;border-radius:26px;box-shadow:0 12px 32px rgba(0,0,0,.35);animation:abEntra .6s cubic-bezier(.2,1.4,.4,1) both}
-.ab-cruz{transform-origin:268px 146px;animation:abBate 1s ease-in-out .5s 2}
-.ab-ecg{width:240px;height:48px;overflow:visible;display:block;margin:0 auto}
-.ab-ecg polyline{fill:none;stroke:#e5383b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:240;stroke-dashoffset:240;animation:abEcg 1.1s ease-in-out .35s forwards;filter:drop-shadow(0 0 4px rgba(229,56,59,.7))}
-.ab-nome{font-size:26px;letter-spacing:4px;font-weight:300;color:var(--tx,#fff);opacity:0;animation:abTexto .5s ease-out 1s forwards}
-.ab-nome b{font-weight:800}
-@keyframes abEntra{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
-@keyframes abBate{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}60%{transform:scale(1)}}
-@keyframes abEcg{to{stroke-dashoffset:0}}
-@keyframes abTexto{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){#abertura *{animation-duration:.01s!important;animation-delay:0s!important}}
+/* Animação de abertura (marca JM) */
+#abertura{--abV:#8fc19a;--abO:#e6b84a;position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(circle at 50% 42%,#1c2b21 0,#0f1712 62%);transition:opacity .5s,transform .5s}
+body.claro #abertura{--abV:#4e7457;--abO:#c8962a;background:radial-gradient(circle at 50% 42%,#ffffff 0,#f4f1e9 65%)}
+#abertura.fim{opacity:0;transform:scale(1.04);pointer-events:none}
+.ab-emb{width:min(62vw,250px);height:auto;overflow:visible;animation:abBate .5s ease-in-out 1.75s}
+.ab-a1,.ab-a2,.ab-ecg{stroke-dasharray:1;stroke-dashoffset:1}
+.ab-a1{animation:abTraco .8s cubic-bezier(.6,.1,.3,1) forwards}
+.ab-a2{animation:abTraco .7s cubic-bezier(.6,.1,.3,1) .25s forwards}
+.ab-jm{fill:var(--abV);opacity:0;transform-origin:256px 256px;animation:abJM .75s cubic-bezier(.2,.9,.3,1) .5s forwards}
+.ab-est{fill:var(--abO);transform-origin:256px 58px;transform:scale(0);animation:abEst .6s cubic-bezier(.3,1.6,.5,1) .95s forwards,abBrilho 1.4s ease-in-out 1.6s infinite}
+.ab-ecg{stroke:var(--abO);animation:abTraco .55s ease-in 1.15s forwards;filter:drop-shadow(0 0 6px var(--abO))}
+.ab-nome{width:min(80vw,340px);height:auto;margin-top:6px}
+.ab-n1,.ab-n2{fill:var(--abV);opacity:0;animation:abTexto .55s ease-out forwards}
+.ab-n1{animation-delay:1.35s}.ab-n2{animation-delay:1.5s;opacity:0}
+.ab-lema{margin:0;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--abO);opacity:0;animation:abTexto .5s ease-out 1.75s forwards}
+@keyframes abTraco{to{stroke-dashoffset:0}}
+@keyframes abJM{from{opacity:0;transform:scale(.86) rotate(-4deg);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes abEst{0%{transform:scale(0) rotate(-90deg)}100%{transform:scale(1) rotate(0)}}
+@keyframes abBrilho{0%,100%{transform:scale(1)}50%{transform:scale(1.22) rotate(45deg)}}
+@keyframes abBate{0%,100%{transform:scale(1)}30%{transform:scale(1.05)}55%{transform:scale(.99)}75%{transform:scale(1.03)}}
+@keyframes abTexto{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#abertura *{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
 
 /* ---- Visual minimalista ---- */
 .svgi{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
