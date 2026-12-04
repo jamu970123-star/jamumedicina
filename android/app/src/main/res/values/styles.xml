@@ -3,6 +3,6 @@
     <item name="android:statusBarColor">#f6f7f9</item>
     <item name="android:navigationBarColor">#f6f7f9</item>
     <item name="android:windowLightStatusBar">true</item>
-    <item name="android:windowBackground">#EEF2F8</item>
+    <item name="android:windowBackground">#0B2A5B</item>
   </style>
 </resources>

@@ -40,7 +40,7 @@ def _fitas(P, k):
 def _poli(E, D, i, j):
     pts = E[i:j + 1] + D[i:j + 1][::-1]
     return 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts) + 'Z'
-def desenho(cor='#fff', tras='#cfd8e6', bastao='#fff', fundo='#0b2a5b', k=1.0, olho=None, voltas=2.15, uid='a'):
+def desenho(cor='#fff', tras='#cfd8e6', bastao='#fff', fundo='#0b2a5b', k=1.0, olho=None, voltas=2.15, uid='a', partes=False):
     P = _centro(voltas); E, D = _fitas(P, k)
     corridas, ini = [], 0
     for i in range(1, len(P)):
@@ -59,4 +59,5 @@ def desenho(cor='#fff', tras='#cfd8e6', bastao='#fff', fundo='#0b2a5b', k=1.0, o
     # olho: na cabeça, um pouco acima do eixo
     x, y = P[-24][:2]; px, py = P[-26][:2]; dx, dy = x - px, y - py; L = math.hypot(dx, dy); nx, ny = dy / L, -dx / L
     olho_s = f'<ellipse cx="{x + nx*4.5*k:.1f}" cy="{y + ny*4.5*k:.1f}" rx="{2.6*k:.1f}" ry="{2*k:.1f}" fill="{olho or fundo}"/>'
+    if partes: return back, bast, front + olho_s
     return f'<g class="as-tras">{back}</g><g class="as-bast">{bast}</g><g class="as-frente">{front}{olho_s}</g>'

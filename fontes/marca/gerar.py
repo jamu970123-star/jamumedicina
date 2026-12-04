@@ -1,68 +1,64 @@
-"""Marca JAMUMEDICINA — J-estetoscópio (J da Playfair Display Italic cuja bola final vira o auscultador).
-Cores: fundo branco, J azul-marinho, detalhes vermelho-médico. Uso: python3 fontes/marca/gerar.py
+"""Marca JAMUMEDICINA — vara de Esculápio formal em azul (opção "Azul real"), nome JAMU|MEDICINA em Inter
+e pulso vermelho simétrico. Uso: python3 fontes/marca/gerar.py
 Saídas: icon.svg, logo-mini.svg, logo-completo.svg (raiz); fontes/marca/icone-cheio.svg (maskable),
-icone-frente.svg (Android adaptativo), emblema.svg, abertura.html (trecho do index.html)."""
+icone-frente.svg e icone-fundo.svg (Android adaptativo), abertura.html (trecho do index.html)."""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(D, '..', '..'); sys.path.insert(0, D)
-from glifo import texto, caixa
+from glifo import texto
+from esculapio_formal import desenho
 T = lambda n: os.path.join(D, 'tipos', n)
-FJ, FN1, FN2 = T('playfair-display-latin-700-italic.woff2'), T('playfair-display-latin-600-normal.woff2'), T('playfair-display-latin-400-normal.woff2')
-AZUL, VERM, BRANCO = '#12305a', '#e11d48', '#ffffff'
+NB, NL = T('Inter-ExtraBold.otf'), T('Inter-Light.otf')
+AZC, AZ, MEIO, VM = '#1f5fbf', '#0b2a5b', '#174a9e', '#e5383b'
+GRAD = f'<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{AZC}"/><stop offset="1" stop-color="{AZ}"/></linearGradient>'
+LUZ = '<radialGradient id="lz" cx=".3" cy=".15" r=".95"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+def svg(vb, c): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}">{c}</svg>\n'
+def W(n, s, base=D): open(os.path.join(base, n), 'w').write(s)
+def simbolo(esc=.88, k=1.25, fundo=MEIO, uid='a', anel=True, cy=256):
+    a = f'<circle cx="256" cy="{cy}" r="204" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/>' if anel else ''
+    return a + f'<g transform="translate(256 {cy}) scale({esc}) translate(-262 -268)">' + desenho(k=k, fundo=fundo, tras='#b9cbe8', uid=uid) + '</g>'
+FUNDO = lambda rx=112: f'<rect width="512" height="512" rx="{rx}" fill="url(#g)"/><rect width="512" height="512" rx="{rx}" fill="url(#lz)"/>'
 
-# J com altura 380 centrada em (256,256): bola ~(133,412), travessão y 222 (x 192–352), ponta ~(404,74)
-x0, y0, x1, y1 = caixa(FJ, 'J', 100); k = 380 / (y1 - y0)
-J_D, _ = texto(FJ, 'J', 256 - (x0 + x1) / 2 * k, 256 - (y0 + y1) / 2 * k, 100 * k)
-def cruz(cx, cy, a, b, r=4): return f'<rect x="{cx-b}" y="{cy-a}" width="{2*b}" height="{2*a}" rx="{r}"/><rect x="{cx-a}" y="{cy-b}" width="{2*a}" height="{2*b}" rx="{r}"/>'
+W('icon.svg', svg('0 0 512 512', f'<defs>{GRAD}{LUZ}</defs>' + FUNDO() + simbolo()), R)
+W('logo-mini.svg', svg('0 0 512 512', f'<defs>{GRAD}{LUZ}</defs>' + FUNDO() + simbolo(esc=1.0, k=1.7, anel=False, uid='m')), R)
+W('icone-cheio.svg', svg('0 0 512 512', f'<defs>{GRAD}{LUZ}</defs>' + FUNDO(0) + simbolo(esc=.74, uid='c').replace('r="204"', 'r="172"')))
+W('icone-fundo.svg', svg('0 0 512 512', f'<defs>{GRAD}{LUZ}</defs>' + FUNDO(0)))
+W('icone-frente.svg', svg('0 0 512 512', simbolo(esc=.64, uid='f').replace('r="204"', 'r="150"')))
 
-def emblema(azul=AZUL, verm=VERM, fundo=BRANCO, cls=False, g=1):
-    c = (lambda n: f' class="{n}"') if cls else (lambda n: '')
-    return (f'<path{c("ab-j")} d="{J_D}" fill="{azul}"/>'
-            f'<g{c("ab-aus")}><circle cx="133" cy="412" r="44" fill="{fundo}" stroke="{verm}" stroke-width="{13*g}"/>'
-            f'<circle cx="133" cy="412" r="{17*g:.1f}" fill="{azul}"/></g>'
-            f'<circle{c("ab-oliva")} cx="404" cy="74" r="{16*g:.1f}" fill="{verm}"/>'
-            f'<g{c("ab-cruz")} fill="{verm}">{cruz(410, 318, 32, 11.5)}</g>')
-CENTRO = (252, 258)  # centro visual do conjunto
-def grupo(esc, corpo, cy=256):
-    return f'<g transform="translate(256 {cy}) scale({esc}) translate({-CENTRO[0]} {-CENTRO[1]})">{corpo}</g>'
-SOMBRA = '<filter id="sb" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#12305a" flood-opacity=".18"/></filter>'
-def svg(vb, corpo): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}">{corpo}</svg>\n'
-W = lambda n, s, base=D: open(os.path.join(base, n), 'w').write(s)
-
-W('icon.svg', svg('0 0 512 512', f'<defs>{SOMBRA}</defs><rect width="512" height="512" rx="112" fill="{BRANCO}"/>' + grupo(.88, f'<g filter="url(#sb)">{emblema()}</g>')), R)
-W('logo-mini.svg', svg('0 0 512 512', f'<rect width="512" height="512" rx="112" fill="{BRANCO}"/>' + grupo(.98, emblema(g=1.25))), R)
-W('icone-cheio.svg', svg('0 0 512 512', f'<rect width="512" height="512" fill="{BRANCO}"/>' + grupo(.74, emblema())))
-W('icone-frente.svg', svg('0 0 512 512', grupo(.62, emblema())))
-W('emblema.svg', svg('0 0 512 512', emblema()))
-
-# nome: JAMU (azul, 600) + MEDICINA (vermelho, 400)
-def nome(x, y, size, ls):
-    d1, w1 = texto(FN1, 'JAMU', x, y, size, ls)
-    d2, w2 = texto(FN2, 'MEDICINA', x + w1 + ls, y, size, ls)
+# ---- nome centrado + pulso vermelho simétrico ----
+def nome(cx, y, size, ls):
+    _, w1 = texto(NB, 'JAMU', 0, 0, size, ls); _, w2 = texto(NL, 'MEDICINA', 0, 0, size, ls)
+    x = cx - (w1 + ls + w2) / 2
+    d1, _ = texto(NB, 'JAMU', x, y, size, ls); d2, _ = texto(NL, 'MEDICINA', x + w1 + ls, y, size, ls)
     return d1, d2, w1 + ls + w2
-X = 520; n1, n2, wn = nome(X, 318, 72, 5)
+def pulso(cx, y, meia, a=1.0):
+    """ECG simétrico: pico central + ondas espelhadas; devolve (lado esquerdo, lado direito), ambos partindo do centro"""
+    # metade direita do complexo: centro (pico) -> descida -> retorno -> onda T -> linha
+    dir_ = [(0, -62), (9, 26), (16, 0), (30, 0), (38, -12), (46, 0), (meia, 0)]
+    f = lambda s: 'M' + ' L'.join(f'{cx + s*x*a:.1f} {y + yy*a:.1f}' for x, yy in [(0, -62)] + dir_[1:])
+    return f(1), f(-1)
+d1, d2, wn = nome(600, 432, 58, 4)
+pd, pe = pulso(600, 512, 300, .75)
 W('logo-completo.svg', svg('0 0 1200 630',
-    f'<defs>{SOMBRA}</defs><rect width="1200" height="630" fill="{BRANCO}"/>'
-    f'<g transform="translate(30 70) scale(.96)"><g filter="url(#sb)">{emblema()}</g></g>'
-    f'<path d="{n1}" fill="{AZUL}"/><path d="{n2}" fill="{VERM}"/>'
-    f'<path d="M{X} 362 H{X+wn:.0f}" stroke="{AZUL}" stroke-width="2" opacity=".25"/>'
-    f'<text x="{X}" y="414" font-family="Inter,Helvetica,Arial,sans-serif" font-size="27" letter-spacing="1" fill="#5b6475">Medicina de bolso, com dados oficiais do Brasil</text>'), R)
+    f'<defs>{GRAD}{LUZ}<radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#1b56b3"/><stop offset="1" stop-color="#0a2552"/></radialGradient></defs>'
+    f'<rect width="1200" height="630" fill="url(#bg)"/>'
+    f'<g transform="translate(463 52) scale(.535)"><rect width="512" height="512" rx="112" fill="url(#g)"/><rect width="512" height="512" rx="112" fill="url(#lz)"/>{simbolo(uid="l")}</g>'
+    f'<path d="{d1}" fill="#fff"/><path d="{d2}" fill="#fff"/>'
+    f'<g fill="none" stroke="{VM}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="{pd}"/><path d="{pe}"/></g>'
+    f'<text x="600" y="586" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="24" letter-spacing="6" fill="#c9d7f0">MEDICINA DE BOLSO</text>'), R)
 
-# ---- abertura: a J é "escrita" por uma máscara que segue o traço central ----
-TRACO = ('M196 172 C150 166 122 128 150 98 C182 66 232 88 270 102 C320 120 372 104 404 74 '
-         'M398 82 C330 140 282 210 258 300 C240 368 214 430 168 440 C140 446 118 430 122 410')
-TRAV = 'M186 222 H358'
-m1, m2, wm = nome(0, 60, 64, 6)
-ab = (f'<div id="abertura" aria-hidden="true">\n'
-      f'  <span class="ab-luz"></span>\n'
-      f'  <svg class="ab-emb" viewBox="40 40 432 432"><defs><mask id="abMask" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">'
-      f'<path class="ab-tr" pathLength="1" d="{TRACO}" fill="none" stroke="#fff" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/>'
-      f'<path class="ab-tv" pathLength="1" d="{TRAV}" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round"/></mask></defs>'
-      f'<circle class="ab-onda" cx="133" cy="412" r="44"/><circle class="ab-onda ab-onda2" cx="133" cy="412" r="44"/>'
-      f'<g mask="url(#abMask)">{emblema("var(--abA)", "var(--abV)", "var(--abF)", True).split("<g class=")[0]}</g>'
-      + '<g class=' + '<g class='.join(emblema("var(--abA)", "var(--abV)", "var(--abF)", True).split('<g class=')[1:]).replace('<circle class="ab-oliva"', '</g><circle class="ab-oliva"', 0) +
-      f'</svg>\n'
-      f'  <svg class="ab-nome" viewBox="-4 0 {wm+8:.0f} 80"><path class="ab-n1" d="{m1}"/><path class="ab-n2" d="{m2}"/></svg>\n'
-      f'  <svg class="ab-ecg" viewBox="0 0 300 44"><path pathLength="1" d="M0 26 H104 l7 -9 l7 9 h10 l7 -24 l9 40 l8 -30 l6 14 h12 l8 -10 l8 10 H300"/></svg>\n'
+# ---- abertura ----
+bk, bs, fr = desenho(k=1.25, fundo='#1b56b3', tras='#b9cbe8', uid='ab', partes=True)
+n1, n2, wa = nome(0, 0, 64, 4)
+pd, pe = pulso(300, 44, 292 / .78, .78)
+ab = (f'<div id="abertura" aria-hidden="true">\n  <span class="ab-luz"></span>\n'
+      f'  <svg class="ab-emb" viewBox="40 40 432 432"><defs><mask id="abMk" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">'
+      f'<rect class="ab-rev" x="0" y="0" width="512" height="512" fill="#fff"/></mask></defs>'
+      f'<circle class="ab-anel ab-anel-d" pathLength="1" cx="256" cy="256" r="204"/><circle class="ab-anel ab-anel-e" pathLength="1" cx="256" cy="256" r="204"/>'
+      f'<g transform="translate(256 256) scale(.88) translate(-262 -268)">'
+      f'<g mask="url(#abMk)"><g class="ab-tras">{bk}</g></g><g class="ab-bast">{bs}</g><g mask="url(#abMk)"><g class="ab-fr">{fr}</g></g></g>'
+      f'<circle class="ab-brilho" cx="256" cy="256" r="204"/></svg>\n'
+      f'  <svg class="ab-nome" viewBox="{-wa/2-6:.0f} -58 {wa+12:.0f} 74"><path class="ab-n1" d="{n1}"/><path class="ab-n2" d="{n2}"/></svg>\n'
+      f'  <svg class="ab-pulso" viewBox="0 0 600 80"><path class="ab-p" pathLength="1" d="{pd}"/><path class="ab-p" pathLength="1" d="{pe}"/></svg>\n'
       f'  <p class="ab-lema">Medicina de bolso</p>\n</div>\n')
 W('abertura.html', ab)
-print('ok', round(wn), round(wm))
+print('ok')
