@@ -1,7 +1,7 @@
 """Gera 4 propostas de ícone (fontes/marca/opcoes/op1..op4.svg) para o autor escolher."""
 import os, runpy, sys
 D = os.path.dirname(os.path.abspath(__file__))
-ns = runpy.run_path(os.path.join(D, 'gerar.py'))
+ns = runpy.run_path(os.path.join(D, 'gerar_jm_antigo.py'))
 jm, svg, cruzmed, emblema_med, ECG_D = ns['jm'], ns['svg'], ns['cruzmed'], ns['emblema_med'], ns['ECG_D']
 O = os.path.join(D, 'opcoes'); os.makedirs(O, exist_ok=True)
 def grad(id_, a, b, ang='0 0 1 1'):
