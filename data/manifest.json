@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T07:56:49",
+ "gerado_em": "2026-12-14T08:42:47",
  "arquivos": {
   "antimicrobianos": {
    "arquivo": "antimicrobianos.json",
@@ -9,21 +9,21 @@
   },
   "anvisa_precos": {
    "arquivo": "anvisa_precos.json",
-   "versao": "2026.12.07",
-   "sha1": "51912f8c451a",
+   "versao": "2026.12.14",
+   "sha1": "68c450ed9fcf",
    "tamanho": 5625202
   },
   "anvisa_registros": {
    "arquivo": "anvisa_registros.json",
-   "versao": "2026.12.07",
-   "sha1": "34958f3dee1c",
-   "tamanho": 1658672
+   "versao": "2026.12.14",
+   "sha1": "e9bcbcc81f6f",
+   "tamanho": 1661955
   },
   "cardiologia": {
    "arquivo": "cardiologia.json",
-   "versao": "2026.12.07",
-   "sha1": "19017ad309d5",
-   "tamanho": 96397
+   "versao": "2026.12.14",
+   "sha1": "1e2f498e7121",
+   "tamanho": 96353
   },
   "checklists": {
    "arquivo": "checklists.json",
@@ -51,9 +51,9 @@
   },
   "diretrizes": {
    "arquivo": "diretrizes.json",
-   "versao": "2026.12.07",
-   "sha1": "973038c24b04",
-   "tamanho": 388189
+   "versao": "2026.12.14",
+   "sha1": "52afb6ed7292",
+   "tamanho": 391176
   },
   "doses_ped": {
    "arquivo": "doses_ped.json",
@@ -87,9 +87,9 @@
   },
   "noticias": {
    "arquivo": "noticias.json",
-   "versao": "2026.12.07.0746",
-   "sha1": "2d469670cda4",
-   "tamanho": 10043
+   "versao": "2026.12.14.0831",
+   "sha1": "b21e0ab72ce8",
+   "tamanho": 12840
   },
   "prescricoes": {
    "arquivo": "prescricoes.json",
